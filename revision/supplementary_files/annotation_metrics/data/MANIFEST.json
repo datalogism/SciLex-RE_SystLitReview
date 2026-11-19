@@ -1,0 +1,41 @@
+{
+ "frozen_at": "2026-11-18T11:29:03+00:00",
+ "sources": {
+  "review": "SurveyRE_ScilexV4",
+  "release": "Release_2026-11-18",
+  "gold_manifest": {
+   "exported_at": "2026-11-14T23:22:01+00:00",
+   "review": "SurveyRE_ScilexV4",
+   "scilex_commit": "dd8d2690c55481e8636e3525158e2c432cd1dfad",
+   "cells": 1347,
+   "cells_per_type": {
+    "datasets": 517,
+    "models": 830
+   },
+   "papers_per_type": {
+    "datasets": 38,
+    "models": 59
+   },
+   "files": {
+    "gold.csv": "13afb93ff0b951d5876c14098619d3fe9bb46014fd95c4008ffc1f17759d35e0",
+    "datasets.bib": "6f4696588ddd3f687d3b49d5dc18deab3208bef672c1585f3cfeb70f5b1fcf39",
+    "models.bib": "9a536810deb5d36858a5892e12b8ad9b4dbfc7a5b7739eead08f16e4f615a554",
+    "grid.csv": "c2c4c71b2a8e0bb4fe4334e7a60ee0366a0aff78d1d33ad6edbafb2ea23bbdc9",
+    "guideline.md": "a774c60058ed903af7c523449f17d53cd4015e8b6602ce1001cb84f6ad5d8228"
+   }
+  }
+ },
+ "files": {
+  "corpus_release.bib": "a305c3b81091b1421febe3ade74a23f9805f9ff997092ad42f850e746880e1d1",
+  "corpus_v1.bib": "6c2486abffa3f15a62e2e5636229600f16cbbbde95133ed88b1bf5c900e065fa",
+  "expert_decisions.jsonl": "f25f0077b5a82a6ef726c8457f64a239eec70310fa31a120d8eba6f6167fdcea",
+  "gold_v1.csv": "13afb93ff0b951d5876c14098619d3fe9bb46014fd95c4008ffc1f17759d35e0",
+  "gold_v1_papers.csv": "73362f941112793d9a26c6f881aa8001e6c6ce0f151a571cf72c25ae1ddebc19",
+  "grid_mapping_v6_v7.csv": "9d3caea4409ca436d7910dca8f0c15c4f18eb9ce6796be2acb96bdccb7eac52a",
+  "grid_v7.csv": "c2c4c71b2a8e0bb4fe4334e7a60ee0366a0aff78d1d33ad6edbafb2ea23bbdc9",
+  "model_answers.jsonl": "3d1104590d38b3222b82dc2dac1763ca2c01f95292dfa0f2fb96db0af6c5afa0",
+  "release_metadata.csv": "908eb5bc45596eddeb3aa88dad376309f55865ea3a075534b0278e4d3b9bdfd7",
+  "release_tags.csv": "1726a66e025777a2d0d8d8b733de18499d505e301869687ce0ea18708ac9492a",
+  "v6_agreement.csv": "9ed5c8224610edc1f4eec8e92223edafba0c273973e2fd34b9249341e89590b1"
+ }
+}

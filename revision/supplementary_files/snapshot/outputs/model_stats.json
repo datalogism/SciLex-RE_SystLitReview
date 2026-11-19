@@ -1,0 +1,1037 @@
+{
+ "models": 235,
+ "years": {
+  "2009": 1,
+  "2019": 30,
+  "2020": 27,
+  "2021": 33,
+  "2022": 15,
+  "2023": 7,
+  "2024": 78,
+  "2025": 32,
+  "2026": 10
+ },
+ "since_2024": 120,
+ "first_version_era": 115,
+ "granularity": {
+  "coded": 179,
+  "Document": 57,
+  "Sentence": 108,
+  "CrossDocument": 1,
+  "Both": 13
+ },
+ "lang": {
+  "coded": 163,
+  "english_only": 141,
+  "english_plus": 17,
+  "no_english": 5,
+  "values": {
+   "English": 158,
+   "Chinese": 18,
+   "Multi": 2,
+   "Kazakh": 1,
+   "Russian": 1,
+   "Arabic": 9,
+   "Japanese": 1,
+   "Albanian": 1,
+   "Bosnian": 1,
+   "Bulgarian": 1,
+   "Croatian": 1,
+   "Greek": 1,
+   "Macedonian": 1,
+   "Romanian": 1,
+   "Serbian": 1,
+   "Turkish": 1
+  }
+ },
+ "datasets": {
+  "papers_with_eval": 175,
+  "papers_with_train": 155,
+  "distinct_eval": 188,
+  "distinct_train": 186,
+  "distinct_any": 249,
+  "top_eval": [
+   [
+    "TACRED",
+    29
+   ],
+   [
+    "FewRel",
+    26
+   ],
+   [
+    "DocRED",
+    24
+   ],
+   [
+    "NYT",
+    21
+   ],
+   [
+    "ACE2005",
+    20
+   ],
+   [
+    "CDR",
+    16
+   ],
+   [
+    "SemEval-2010 T8",
+    15
+   ],
+   [
+    "WebNLG",
+    14
+   ],
+   [
+    "SciERC",
+    12
+   ],
+   [
+    "ADE",
+    11
+   ],
+   [
+    "GDA",
+    10
+   ],
+   [
+    "NYT10",
+    9
+   ],
+   [
+    "CoNLL04",
+    8
+   ],
+   [
+    "ChemProt",
+    7
+   ],
+   [
+    "ACE2004",
+    6
+   ],
+   [
+    "DDI",
+    6
+   ],
+   [
+    "FewRel 2.0",
+    5
+   ],
+   [
+    "Re-TACRED",
+    5
+   ],
+   [
+    "TACREV",
+    5
+   ],
+   [
+    "MNRE",
+    5
+   ]
+  ],
+  "top_train": [
+   [
+    "TACRED",
+    22
+   ],
+   [
+    "DocRED",
+    22
+   ],
+   [
+    "FewRel",
+    20
+   ],
+   [
+    "ACE2005",
+    16
+   ],
+   [
+    "NYT",
+    16
+   ],
+   [
+    "CDR",
+    15
+   ],
+   [
+    "SemEval-2010 T8",
+    13
+   ],
+   [
+    "WebNLG",
+    13
+   ],
+   [
+    "ADE",
+    10
+   ],
+   [
+    "CoNLL04",
+    10
+   ],
+   [
+    "NYT10",
+    10
+   ],
+   [
+    "GDA",
+    10
+   ],
+   [
+    "SciERC",
+    9
+   ],
+   [
+    "DDI",
+    6
+   ],
+   [
+    "ChemProt",
+    6
+   ]
+  ],
+  "eval_without_training_on_it": 45,
+  "train_not_evaluated": 45,
+  "eval_only_never_train": [
+   "Aquaint",
+   "CoNLL",
+   "NAry",
+   "NaturalQA",
+   "SQuAD",
+   "SemEval2016",
+   "Tempeval",
+   "Tempeval3",
+   "TimeBANK"
+  ],
+  "train_only_never_eval": [
+   "NYT10HRL",
+   "NYT11HRL",
+   "Wiki80"
+  ],
+  "single_eval_dataset": 36,
+  "median_eval_datasets": 2,
+  "papers_using_a_top5": 103,
+  "unversioned_nyt_ace": {
+   "NYT": 21,
+   "ACE": 0
+  },
+  "models_creating_dataset": 35,
+  "models_also_dataset_papers": 12
+ },
+ "relation_diversity_max_bin": {
+  "0": 22,
+  "1": 67,
+  "2": 35,
+  "3": 2
+ },
+ "relation_diversity_models": 126,
+ "relation_types_of_top_eval": {
+  "TACRED": 1,
+  "FewRel": 1,
+  "DocRED": 1,
+  "NYT": null,
+  "ACE2005": null,
+  "CDR": null,
+  "SemEval-2010 T8": 1,
+  "WebNLG": 2,
+  "SciERC": 0,
+  "ADE": 0,
+  "GDA": 0,
+  "NYT10": 2,
+  "CoNLL04": 0,
+  "ChemProt": null,
+  "ACE2004": 0
+ },
+ "tasks": {
+  "coded": 211,
+  "counts": {
+   "RI": 205,
+   "RC": 204,
+   "RE": 85,
+   "NER": 39,
+   "MD": 5,
+   "EL": 6,
+   "CR": 10,
+   "QA": 6,
+   "OpenRE": 2,
+   "G2T": 2,
+   "ET": 4,
+   "ED": 1,
+   "EventExtraction": 3,
+   "EvidenceExtraction": 4,
+   "SlotFilling": 1,
+   "MRC": 1
+  },
+  "raw": {
+   "RC": 154,
+   "RE": 85,
+   "RI": 74,
+   "NER": 39,
+   "MD": 5,
+   "EL": 6,
+   "CR": 10,
+   "QA": 6,
+   "OpenRE": 2,
+   "G2T": 2,
+   "ED": 1,
+   "ET": 4,
+   "EventExtraction": 3,
+   "EvidenceExtraction": 4,
+   "SlotFilling": 1,
+   "MRC": 1
+  },
+  "RC_only": 119,
+  "RE": 85,
+  "RE_with_NER": 26
+ },
+ "backbone_x_task": {
+  "EncoderDecoder": {
+   "RE": 14,
+   "RC": 8,
+   "other": 3
+  },
+  "EncoderOnly": {
+   "RC": 71,
+   "RE": 31,
+   "other": 6
+  },
+  "DecoderOnly": {
+   "RC": 16,
+   "RE": 5,
+   "other": 4
+  },
+  "NonTransformer": {
+   "RC": 19,
+   "RE": 12
+  }
+ },
+ "inputs": {
+  "coded": 198,
+  "counts": {
+   "GoldEntities": 53,
+   "Text": 186,
+   "RelationDescriptions": 15,
+   "DependencyParse": 10,
+   "KGSubgraph": 6,
+   "POS": 8,
+   "Image": 14,
+   "Rules": 2,
+   "EntityTypes": 7,
+   "NER": 26,
+   "Embedding": 10,
+   "Graph": 7,
+   "Relation": 2,
+   "Subject": 1,
+   "Indexedspan": 1,
+   "Consistencyparsing": 1,
+   "Questions": 1,
+   "Ner": 1,
+   "Document": 1,
+   "Entitydesc": 1,
+   "Uncertaintyproba": 1,
+   "HTML": 1,
+   "Visual": 1
+  },
+  "gold_entities": [
+   53,
+   198
+  ],
+  "multimodal": [
+   15,
+   198
+  ]
+ },
+ "backbone": {
+  "coded": 166,
+  "counts": {
+   "EncoderDecoder": 25,
+   "EncoderOnly": 108,
+   "DecoderOnly": 25,
+   "NonTransformer": 31
+  },
+  "by_year": {
+   "2009": {
+    "NonTransformer": 1
+   },
+   "2019": {
+    "EncoderOnly": 11,
+    "DecoderOnly": 2,
+    "NonTransformer": 16,
+    "EncoderDecoder": 1
+   },
+   "2020": {
+    "NonTransformer": 5,
+    "EncoderOnly": 19,
+    "EncoderDecoder": 2
+   },
+   "2021": {
+    "EncoderDecoder": 5,
+    "EncoderOnly": 27,
+    "NonTransformer": 4
+   },
+   "2022": {
+    "EncoderDecoder": 11,
+    "EncoderOnly": 5,
+    "DecoderOnly": 1
+   },
+   "2023": {
+    "DecoderOnly": 1,
+    "EncoderOnly": 3,
+    "EncoderDecoder": 1
+   },
+   "2024": {
+    "EncoderOnly": 33,
+    "DecoderOnly": 11,
+    "NonTransformer": 5,
+    "EncoderDecoder": 3
+   },
+   "2025": {
+    "EncoderDecoder": 2,
+    "EncoderOnly": 9,
+    "DecoderOnly": 7
+   },
+   "2026": {
+    "DecoderOnly": 2,
+    "EncoderOnly": 1
+   }
+  },
+  "2019_transformer": [
+   13,
+   28
+  ]
+ },
+ "components": {
+  "coded": 147,
+  "distinct": 25,
+  "counts": {
+   "Attention": 40,
+   "EntityMarkers": 29,
+   "MLPHead": 50,
+   "PrototypeNetwork": 9,
+   "KNN": 4,
+   "PositionEmbedding": 18,
+   "EntityEmbedding": 15,
+   "GAN": 2,
+   "RelationEmbedding": 26,
+   "GAT": 4,
+   "BiLSTM": 34,
+   "GCN": 15,
+   "RGCN": 2,
+   "CNN": 14,
+   "CharEmbedding": 7,
+   "GRU": 5,
+   "LSTM": 23,
+   "RuleSystem": 7,
+   "GraphTransformer": 1,
+   "SiameseNetwork": 3,
+   "PointerNetwork": 6,
+   "PCNN": 3,
+   "RNN": 2,
+   "CRF": 6,
+   "UNet": 1
+  },
+  "text": {
+   "CNN": 14,
+   "PCNN": 3,
+   "RNN": 2,
+   "LSTM": 23,
+   "BiLSTM": 34,
+   "GRU": 5,
+   "Attention": 40,
+   "CRF": 6,
+   "PointerNetwork": 6,
+   "UNet": 1,
+   "MLPHead": 50
+  },
+  "graph": {
+   "GCN": 15,
+   "RGCN": 2,
+   "GAT": 4,
+   "GraphTransformer": 1
+  },
+  "representation": {
+   "EntityMarkers": 29,
+   "EntityEmbedding": 15,
+   "RelationEmbedding": 26,
+   "CharEmbedding": 7,
+   "PositionEmbedding": 18
+  },
+  "other": {
+   "GAN": 2,
+   "SiameseNetwork": 3,
+   "PrototypeNetwork": 9,
+   "RuleSystem": 7,
+   "SVM": 0,
+   "KNN": 4
+  },
+  "papers_text": [
+   114,
+   147
+  ],
+  "papers_graph": [
+   21,
+   147
+  ]
+ },
+ "components_by_period": {
+  "2024–26": {
+   "text:MLPHead": 23,
+   "text:Attention": 22,
+   "repr:EntityMarkers": 19,
+   "repr:RelationEmbedding": 10,
+   "other:PrototypeNetwork": 8,
+   "text:BiLSTM": 6,
+   "graph:GCN": 4,
+   "other:KNN": 3,
+   "repr:PositionEmbedding": 3,
+   "repr:EntityEmbedding": 3,
+   "graph:GAT": 3,
+   "text:LSTM": 3,
+   "repr:CharEmbedding": 2,
+   "text:GRU": 2,
+   "other:RuleSystem": 2,
+   "text:PointerNetwork": 2,
+   "other:GAN": 1,
+   "graph:RGCN": 1,
+   "text:CNN": 1,
+   "graph:GraphTransformer": 1,
+   "other:SiameseNetwork": 1,
+   "text:CRF": 1
+  },
+  "2021–23": {
+   "text:MLPHead": 14,
+   "repr:RelationEmbedding": 10,
+   "text:LSTM": 9,
+   "text:Attention": 9,
+   "repr:EntityEmbedding": 8,
+   "repr:EntityMarkers": 7,
+   "text:BiLSTM": 6,
+   "repr:PositionEmbedding": 5,
+   "graph:GCN": 4,
+   "other:RuleSystem": 3,
+   "text:CNN": 3,
+   "text:CRF": 2,
+   "other:KNN": 1,
+   "text:UNet": 1,
+   "repr:CharEmbedding": 1,
+   "graph:RGCN": 1,
+   "other:SiameseNetwork": 1,
+   "text:GRU": 1
+  },
+  "≤2020": {
+   "text:BiLSTM": 22,
+   "text:MLPHead": 13,
+   "text:LSTM": 11,
+   "text:CNN": 10,
+   "repr:PositionEmbedding": 10,
+   "text:Attention": 9,
+   "graph:GCN": 7,
+   "repr:RelationEmbedding": 6,
+   "repr:CharEmbedding": 4,
+   "text:PointerNetwork": 4,
+   "repr:EntityEmbedding": 4,
+   "text:PCNN": 3,
+   "repr:EntityMarkers": 3,
+   "text:CRF": 3,
+   "text:RNN": 2,
+   "other:RuleSystem": 2,
+   "text:GRU": 2,
+   "other:SiameseNetwork": 1,
+   "other:GAN": 1,
+   "other:PrototypeNetwork": 1,
+   "graph:GAT": 1
+  }
+ },
+ "ptm": {
+  "coded": 176,
+  "top": [
+   [
+    "BERT",
+    81
+   ],
+   [
+    "GloVe",
+    26
+   ],
+   [
+    "RoBERTa",
+    26
+   ],
+   [
+    "T5",
+    15
+   ],
+   [
+    "BART",
+    13
+   ],
+   [
+    "None",
+    13
+   ],
+   [
+    "SciBERT",
+    12
+   ],
+   [
+    "GPT4",
+    11
+   ],
+   [
+    "LLaMA",
+    10
+   ],
+   [
+    "GPT3.5",
+    9
+   ],
+   [
+    "BioBERT",
+    5
+   ],
+   [
+    "Word2Vec",
+    5
+   ],
+   [
+    "PubMedBERT",
+    4
+   ],
+   [
+    "FlanT5",
+    4
+   ],
+   [
+    "ALBERT",
+    4
+   ],
+   [
+    "ELMo",
+    4
+   ],
+   [
+    "Mistral",
+    3
+   ],
+   [
+    "GPT3",
+    3
+   ],
+   [
+    "DeBERTa",
+    3
+   ],
+   [
+    "GLM",
+    2
+   ],
+   [
+    "LLaMA2",
+    2
+   ],
+   [
+    "LLaMA3",
+    2
+   ],
+   [
+    "TransE",
+    2
+   ],
+   [
+    "spaCy",
+    2
+   ],
+   [
+    "MacBERT",
+    1
+   ],
+   [
+    "MedLLaMA",
+    1
+   ],
+   [
+    "DistilmBERT",
+    1
+   ],
+   [
+    "XLMRoBERTa",
+    1
+   ],
+   [
+    "mBERT",
+    1
+   ],
+   [
+    "OFA",
+    1
+   ]
+  ],
+  "distinct": 87,
+  "llm_papers": 31,
+  "domain_ptm_papers": 17
+ },
+ "llm_role": {
+  "coded": 85,
+  "counts": {
+   "Extractor": 37,
+   "DataGenerator": 14,
+   "Evaluator": 3,
+   "Annotator": 3,
+   "None": 41
+  },
+  "by_period": {
+   "2024–26": {
+    "Extractor": 30,
+    "DataGenerator": 11,
+    "Evaluator": 3,
+    "Annotator": 3,
+    "None": 1
+   },
+   "≤2023": {
+    "None": 40,
+    "DataGenerator": 3,
+    "Extractor": 6
+   }
+  },
+  "extractor_first_year": 2019,
+  "decoder_only_extractors": 24
+ },
+ "encoder_only_end_to_end": {
+  "n": 28,
+  "examples": [
+   "Evans",
+   "Li",
+   "Batura",
+   "Du",
+   "IPED",
+   "KnowPrompt",
+   "Sainz",
+   "BioRelex",
+   "PFN",
+   "CopyMTL",
+   "PURE",
+   "GP-GNN",
+   "OpenJERE",
+   "MRC4ERE++",
+   "HDP"
+  ]
+ },
+ "training_regime": {
+  "coded": 180,
+  "counts": {
+   "FineTuning": 132,
+   "SelfTraining": 9,
+   "InstructionTuning": 7,
+   "PEFT": 18,
+   "ContrastiveTraining": 16,
+   "FromScratch": 11,
+   "NoTraining": 14,
+   "ContinualLearning": 10,
+   "ContinuedPretraining": 14,
+   "ReinforcementLearning": 5
+  }
+ },
+ "eval_setting": {
+  "coded": 175,
+  "counts": {
+   "Supervised": 138,
+   "CrossDomain": 10,
+   "FewShot": 34,
+   "InContextLearning": 11,
+   "ZeroShot": 16,
+   "CrossLingual": 2
+  }
+ },
+ "loss_update": [
+  108,
+  177
+ ],
+ "negative_examples": {
+  "coded": 88,
+  "counts": {
+   "ExplicitLabel": 9,
+   "ImplicitPairs": 5,
+   "0": 74
+  }
+ },
+ "supervision": {
+  "coded": 134,
+  "counts": {
+   "DistantSupervision": 58,
+   "Manual": 85,
+   "Synthetic": 14,
+   "ModelPredicted": 12,
+   "Crowdsourced": 10
+  }
+ },
+ "synthetic_or_llm_data": 35,
+ "regime_by_period": {
+  "2024–26": {
+   "FineTuning": 46,
+   "Supervised": 58,
+   "SelfTraining": 6,
+   "CrossDomain": 5,
+   "FewShot": 21,
+   "InstructionTuning": 6,
+   "PEFT": 15,
+   "InContextLearning": 10,
+   "ContrastiveTraining": 9,
+   "FromScratch": 3,
+   "NoTraining": 12,
+   "ZeroShot": 11,
+   "ContinualLearning": 5,
+   "ReinforcementLearning": 2,
+   "CrossLingual": 2,
+   "ContinuedPretraining": 2
+  },
+  "≤2023": {
+   "ContinuedPretraining": 12,
+   "FineTuning": 86,
+   "CrossDomain": 5,
+   "Supervised": 80,
+   "NoTraining": 2,
+   "FewShot": 13,
+   "InContextLearning": 1,
+   "FromScratch": 8,
+   "PEFT": 3,
+   "ZeroShot": 5,
+   "ContrastiveTraining": 7,
+   "ReinforcementLearning": 3,
+   "SelfTraining": 3,
+   "ContinualLearning": 5,
+   "InstructionTuning": 1
+  }
+ },
+ "strategy_by_data": {
+  "graph_components": {
+   "document": [
+    12,
+    71
+   ],
+   "sentence": [
+    9,
+    108
+   ]
+  },
+  "prototype_or_contrastive": {
+   "few/zero-shot": [
+    16,
+    46
+   ],
+   "supervised": [
+    7,
+    129
+   ]
+  },
+  "relation_descriptions_input": {
+   "few/zero-shot": [
+    11,
+    46
+   ],
+   "supervised": [
+    4,
+    129
+   ]
+  },
+  "attention_pcnn_distant": {
+   "distant": [
+    20,
+    58
+   ],
+   "others": [
+    11,
+    76
+   ]
+  }
+ },
+ "domain_models": {
+  "biomedical_or_scientific": 57,
+  "with_domain_ptm": 16,
+  "general_with_domain_ptm": 1
+ },
+ "outputs": {
+  "object_grounding": {
+   "coded": 129,
+   "counts": {
+    "IRI": 4,
+    "String": 108,
+    "KBID": 8,
+    "LabelLinked": 9
+   }
+  },
+  "relation_grounding": {
+   "coded": 91,
+   "counts": {
+    "IRI": 1,
+    "String": 72,
+    "KBID": 12,
+    "LabelLinked": 6
+   }
+  },
+  "datatype": {
+   "coded": 96,
+   "counts": {
+    "Date": 15,
+    "String": 67,
+    "Number": 8,
+    "Quantity": 3,
+    "None": 20
+   }
+  },
+  "linearisation": {
+   "coded": 21,
+   "counts": {
+    "RDFSyntax": 1,
+    "AugmentedNL": 3,
+    "(s,p,o)": 9,
+    "JSON": 2,
+    "KeyValue": 2,
+    "StructuredActions": 1,
+    "p(s,o)": 1,
+    "REBELTags": 2
+   }
+  },
+  "linearisation_papers": {
+   "RDFSyntax": [
+    "Kastor"
+   ],
+   "AugmentedNL": [
+    "Yuan",
+    "Paolini",
+    "GPT-RE"
+   ],
+   "(s,p,o)": [
+    "Bhattarai",
+    "Li",
+    "Fan",
+    "DeepStruct",
+    "GenIE",
+    "RSAN",
+    "DORE",
+    "Trisedya",
+    "CGT"
+   ],
+   "JSON": [
+    "Tran",
+    "RELATE"
+   ],
+   "KeyValue": [
+    "Xu",
+    "RelationPrompt"
+   ],
+   "StructuredActions": [
+    "Liu"
+   ],
+   "p(s,o)": [
+    "Dligach"
+   ],
+   "REBELTags": [
+    "ReGen",
+    "REBEL"
+   ]
+  },
+  "factorised": [
+   5,
+   60
+  ],
+  "decoding": {
+   "coded": 47,
+   "counts": {
+    "Greedy": 37,
+    "Sampling": 6,
+    "BeamSearch": 6,
+    "ConstrainedKB": 2,
+    "ConstrainedVocab": 2
+   }
+  },
+  "constrained_kb": [
+   "GenKGC",
+   "GenIE"
+  ],
+  "generative_papers": 48,
+  "generative_with_linearisation_code": 20
+ },
+ "tanl_asp": {
+  "Liu": {
+   "TASK": [
+    "RI",
+    "RC"
+   ],
+   "BACKBONE_FAMILY": [
+    "NonTransformer"
+   ],
+   "LINEARISATION": [],
+   "DECODING": [],
+   "PTM": [
+    "GloVe"
+   ]
+  },
+  "Tran": {
+   "TASK": [],
+   "BACKBONE_FAMILY": [
+    "DecoderOnly"
+   ],
+   "LINEARISATION": [
+    "JSON"
+   ],
+   "DECODING": [],
+   "PTM": [
+    "GPT3.5",
+    "GPT4",
+    "Gemini"
+   ]
+  },
+  "Paolini": {
+   "TASK": [
+    "NER",
+    "ET",
+    "EL",
+    "RI",
+    "RC",
+    "RE",
+    "ED",
+    "EventExtraction",
+    "EvidenceExtraction",
+    "MD",
+    "OpenRE",
+    "QA",
+    "SlotFilling"
+   ],
+   "BACKBONE_FAMILY": [
+    "EncoderDecoder"
+   ],
+   "LINEARISATION": [
+    "AugmentedNL"
+   ],
+   "DECODING": [],
+   "PTM": [
+    "T5"
+   ]
+  }
+ },
+ "coverage": {
+  "TASK": 211,
+  "GRANULARITY": 179,
+  "LANG": 163,
+  "DATASET_TRAIN": 156,
+  "DATASET_EVAL": 175,
+  "INPUT": 198,
+  "BACKBONE_FAMILY": 166,
+  "ARCHI_COMPONENT": 147,
+  "PTM": 176,
+  "TRAINING_REGIME": 180,
+  "EVAL_SETTING": 175,
+  "LLM_ROLE": 85,
+  "LOSS_UPDATE": 177,
+  "NEGATIVE_EXAMPLES": 88,
+  "LINEARISATION": 21,
+  "DECODING": 47,
+  "OBJECT_GROUNDING": 129,
+  "RELATION_GROUNDING": 91,
+  "DATATYPE_PROP": 96
+ }
+}

@@ -1,0 +1,960 @@
+{
+ "papers": 91,
+ "codes_from": {
+  "V7": 63,
+  "not coded": 9,
+  "V6 migrated": 19
+ },
+ "origin": {
+  "added": 25,
+  "first version": 66
+ },
+ "year_min": 2002,
+ "year_max": 2026,
+ "also_model_paper": 13,
+ "model_benchmark_papers_with_eval": 189,
+ "tasks": {
+  "coded": 76,
+  "with_subsumption": {
+   "RI": 55,
+   "RC": 57,
+   "RE": 42,
+   "NER": 46,
+   "EvidenceExtraction": 2,
+   "CR": 18,
+   "NaryRE": 1,
+   "EL": 20,
+   "SlotFilling": 3,
+   "QA": 2,
+   "EventExtraction": 7,
+   "ET": 7,
+   "G2T": 3,
+   "Other": 1
+  },
+  "raw": {
+   "RC": 31,
+   "RE": 42,
+   "RI": 52,
+   "EvidenceExtraction": 2,
+   "NER": 46,
+   "CR": 18,
+   "NaryRE": 1,
+   "EL": 20,
+   "SlotFilling": 3,
+   "QA": 2,
+   "EventExtraction": 7,
+   "ET": 7,
+   "G2T": 3,
+   "Other": 1
+  },
+  "re_without_ner": 12
+ },
+ "granularity": {
+  "Document": 33,
+  "unknown": 13,
+  "Sentence": 39,
+  "NSP": 2,
+  "Both": 4
+ },
+ "lang": {
+  "coded": 78,
+  "english_only": 65,
+  "including_english": 73,
+  "no_english": 5,
+  "multilingual": 9,
+  "values": {
+   "English": 73,
+   "Arabic": 3,
+   "Japanese": 2,
+   "Chinese": 5,
+   "Albanian": 1,
+   "Bosnian": 1,
+   "Bulgarian": 1,
+   "Croatian": 1,
+   "Greek": 2,
+   "Macedonian": 1,
+   "Multi": 4,
+   "Romanian": 1,
+   "Serbian": 1,
+   "Turkish": 1,
+   "Spanish": 4,
+   "French": 3,
+   "German": 3,
+   "Catalan": 1,
+   "Dutch": 1,
+   "Hindi": 1,
+   "Italian": 1,
+   "Korean": 1,
+   "Polish": 1,
+   "Portuguese": 1,
+   "Russian": 1,
+   "Swedish": 1,
+   "Vietnamese": 1
+  },
+  "translated": 1
+ },
+ "manual_annotation": {
+  "Full": 39,
+  "unknown": 13,
+  "Partial": 23,
+  "0": 16
+ },
+ "supervision": {
+  "coded": 57,
+  "values": {
+   "Manual": 35,
+   "DistantSupervision": 19,
+   "ModelPredicted": 10,
+   "Synthetic": 11,
+   "Crowdsourced": 7
+  }
+ },
+ "text_source": {
+  "coded": 60,
+  "values": {
+   "PubMed": 9,
+   "Wikipedia": 29,
+   "Web": 7,
+   "Other": 8,
+   "NYT": 6,
+   "DeutscheWelle": 1,
+   "Reuters": 3,
+   "LDC": 2
+  }
+ },
+ "kb_source": {
+  "coded": 52,
+  "values": {
+   "None": 14,
+   "MeSH": 4,
+   "Wikidata": 23,
+   "DBpedia": 7,
+   "YAGO": 1,
+   "Freebase": 8,
+   "UMLS": 1,
+   "DiffbotKG": 1
+  },
+  "any_kb": 39
+ },
+ "wikipedia_text_or_kb": 35,
+ "domain": {
+  "coded": 76,
+  "values": {
+   "Biomedical": 17,
+   "Encyclopedic": 33,
+   "Scientific": 5,
+   "Finance": 1,
+   "News": 22,
+   "Multi": 1,
+   "Web": 6,
+   "Biography": 1,
+   "Litterature": 1,
+   "Music": 1,
+   "Politic": 1,
+   "Cybersecurity": 2
+  },
+  "group": {
+   "Biomedical": 16,
+   "Not coded": 14,
+   "Encyclopedic": 33,
+   "Scientific": 4,
+   "News": 20,
+   "Other": 4
+  }
+ },
+ "object_grounding": {
+  "coded": 50,
+  "values": {
+   "String": 32,
+   "KBID": 7,
+   "IRI": 6,
+   "LabelLinked": 5
+  }
+ },
+ "relation_grounding": {
+  "coded": 53,
+  "values": {
+   "String": 39,
+   "LabelLinked": 7,
+   "IRI": 2,
+   "KBID": 5
+  }
+ },
+ "datatype": {
+  "coded": 76,
+  "values": {
+   "Date": 19,
+   "None": 8,
+   "String": 62,
+   "Number": 9
+  }
+ },
+ "negative_examples": {
+  "coded": 61,
+  "values": {
+   "0": 47,
+   "ImplicitPairs": 5,
+   "ExplicitLabel": 9
+  }
+ },
+ "tagging_scheme": {
+  "coded": 32,
+  "values": {
+   "None": 3,
+   "Span": 14,
+   "BIO": 14,
+   "TokenIndex": 2
+  }
+ },
+ "nested_entities": {
+  "coded": 40,
+  "values": {
+   "0": 34,
+   "1": 7
+  }
+ },
+ "entity_offsets": {
+  "coded": 43,
+  "values": {
+   "0": 33,
+   "Char": 8,
+   "Token": 2
+  }
+ },
+ "pretrain_overlap_risk": {
+  "coded": 32,
+  "values": {
+   "Low": 7,
+   "High": 19,
+   "Checked": 6
+  }
+ },
+ "human_baseline": {
+  "coded": 41,
+  "values": {
+   "0": 33,
+   "1": 9
+  }
+ },
+ "dataset_split": {
+  "coded": 62,
+  "values": {
+   "ManualTest": 6,
+   "Random": 45,
+   "Balanced": 2,
+   "Bytypeandrel": 1,
+   "Clustering": 1,
+   "Predefined": 1,
+   "Temporal": 5,
+   "ByDocument": 1,
+   "Mostfreqent": 1,
+   "ByRelation": 1,
+   "Stratified": 1
+  }
+ },
+ "selection_method": {
+  "coded": 42,
+  "values": {
+   "KBAlignment": 25,
+   "QualityFilter": 18,
+   "TopicFilter": 17,
+   "Random": 10,
+   "TimeWindow": 6,
+   "ChallengeSampling": 3,
+   "Wikipediabioproject": 1
+  }
+ },
+ "ner_tool": {
+  "coded": 53,
+  "values": {
+   "Manual": 23,
+   "None": 7,
+   "SpaCy": 8,
+   "DBpediaSpotlight": 3,
+   "Wikilinks": 5,
+   "TexSmart": 1,
+   "Literome": 1,
+   "CoreNLP": 5,
+   "Pentreebank": 1,
+   "StanfordNER": 4,
+   "Stanza": 1,
+   "Pubtator": 1
+  }
+ },
+ "artefact_availability": {
+  "coded": 61,
+  "values": {
+   "0": 14,
+   "Code": 27,
+   "Data": 45,
+   "Predictions": 1,
+   "Weights": 4
+  }
+ },
+ "license": {
+  "coded": 12,
+  "values": {
+   "CC-BY-SA": 1,
+   "LDC": 3,
+   "CC-BY-NC-SA-3.0": 1,
+   "CC-BY-NC-SA-4.0": 1,
+   "CC-BY-SA-4.0": 2,
+   "CC-BY-4.0": 3,
+   "CC-BY-SA-3.0": 1
+  }
+ },
+ "ptm": {
+  "coded": 33,
+  "values": {
+   "GPT4": 4,
+   "LLaMA": 2,
+   "mBART": 2,
+   "BERT": 13,
+   "Bioformer": 1,
+   "GPT3.5": 3,
+   "PubMedBERT": 1,
+   "RoBERTa": 3,
+   "spaCy": 2,
+   "BART": 5,
+   "SecureBERT": 1,
+   "SecureBERT+": 1,
+   "Flair": 1,
+   "BiodivBERT": 1,
+   "ELECTRA": 1,
+   "GloVe": 9,
+   "fastText": 1,
+   "mBERT": 1,
+   "Word2Vec": 3,
+   "SciBERT": 1,
+   "TransE": 1,
+   "KnowBERT": 1,
+   "SpanBERT": 1,
+   "TRE": 1,
+   "GPT2": 1
+  }
+ },
+ "derived": 34,
+ "scale": {
+  "NB_DOC": {
+   "coded": 54,
+   "min": 1,
+   "median": 3.0,
+   "max": 6,
+   "bins": {
+    "5": 8,
+    "2": 13,
+    "3": 19,
+    "6": 6,
+    "4": 7,
+    "1": 1
+   }
+  },
+  "NB_SENT": {
+   "coded": 49,
+   "min": 3,
+   "median": 4,
+   "max": 7,
+   "bins": {
+    "3": 13,
+    "4": 20,
+    "5": 11,
+    "6": 4,
+    "7": 1
+   }
+  },
+  "NB_TRIPLES": {
+   "coded": 61,
+   "min": 3,
+   "median": 4,
+   "max": 9,
+   "bins": {
+    "4": 22,
+    "6": 9,
+    "3": 18,
+    "5": 10,
+    "9": 1,
+    "7": 1
+   }
+  },
+  "NB_REL_TYPE": {
+   "coded": 73,
+   "min": 0,
+   "median": 1,
+   "max": 4,
+   "bins": {
+    "2": 18,
+    "1": 26,
+    "0": 25,
+    "4": 1,
+    "3": 3
+   }
+  },
+  "NB_ENTITY": {
+   "coded": 42,
+   "min": 1,
+   "median": 4.0,
+   "max": 7,
+   "bins": {
+    "2": 2,
+    "7": 1,
+    "3": 9,
+    "4": 19,
+    "6": 4,
+    "1": 3,
+    "5": 4
+   }
+  },
+  "NB_ENTITY_TYPE": {
+   "coded": 53,
+   "min": 0,
+   "median": 0,
+   "max": 3,
+   "bins": {
+    "0": 31,
+    "1": 13,
+    "2": 7,
+    "3": 2
+   }
+  }
+ },
+ "by_domain": {
+  "Encyclopedic": {
+   "papers": 33,
+   "since_2024": 4,
+   "document": [
+    13,
+    33
+   ],
+   "full_manual": [
+    8,
+    32
+   ],
+   "distant": [
+    10,
+    23
+   ],
+   "kb_aligned": [
+    25,
+    26
+   ],
+   "grounded": [
+    10,
+    20
+   ],
+   "non_english": [
+    4,
+    32
+   ],
+   "median_rel_types": 2,
+   "median_triples": 4,
+   "median_docs": 3,
+   "adoption_total": 84,
+   "adoption_median": 1,
+   "adopted": 18
+  },
+  "News": {
+   "papers": 20,
+   "since_2024": 2,
+   "document": [
+    7,
+    18
+   ],
+   "full_manual": [
+    14,
+    20
+   ],
+   "distant": [
+    6,
+    16
+   ],
+   "kb_aligned": [
+    9,
+    11
+   ],
+   "grounded": [
+    1,
+    15
+   ],
+   "non_english": [
+    6,
+    18
+   ],
+   "median_rel_types": 1,
+   "median_triples": 4,
+   "median_docs": 3,
+   "adoption_total": 105,
+   "adoption_median": 2.5,
+   "adopted": 16
+  },
+  "Biomedical": {
+   "papers": 16,
+   "since_2024": 6,
+   "document": [
+    11,
+    14
+   ],
+   "full_manual": [
+    11,
+    16
+   ],
+   "distant": [
+    1,
+    12
+   ],
+   "kb_aligned": [
+    3,
+    8
+   ],
+   "grounded": [
+    6,
+    9
+   ],
+   "non_english": [
+    2,
+    15
+   ],
+   "median_rel_types": 0,
+   "median_triples": 4,
+   "median_docs": 3,
+   "adoption_total": 61,
+   "adoption_median": 1.5,
+   "adopted": 9
+  },
+  "Scientific": {
+   "papers": 4,
+   "since_2024": 1,
+   "document": [
+    3,
+    4
+   ],
+   "full_manual": [
+    3,
+    4
+   ],
+   "distant": [
+    1,
+    2
+   ],
+   "kb_aligned": [
+    1,
+    3
+   ],
+   "grounded": [
+    0,
+    3
+   ],
+   "non_english": [
+    0,
+    4
+   ],
+   "median_rel_types": 0,
+   "median_triples": 3,
+   "median_docs": 2,
+   "adoption_total": 20,
+   "adoption_median": 2.5,
+   "adopted": 3
+  },
+  "Other": {
+   "papers": 4,
+   "since_2024": 1,
+   "document": [
+    2,
+    4
+   ],
+   "full_manual": [
+    2,
+    3
+   ],
+   "distant": [
+    1,
+    2
+   ],
+   "kb_aligned": [
+    1,
+    3
+   ],
+   "grounded": [
+    1,
+    3
+   ],
+   "non_english": [
+    0,
+    4
+   ],
+   "median_rel_types": 1,
+   "median_triples": 5,
+   "median_docs": 3,
+   "adoption_total": 18,
+   "adoption_median": 0.5,
+   "adopted": 2
+  }
+ },
+ "by_origin": {
+  "first version": {
+   "papers": 66,
+   "document": [
+    30,
+    64
+   ],
+   "non_english": [
+    7,
+    64
+   ],
+   "full_manual": [
+    33,
+    62
+   ],
+   "distant": [
+    15,
+    44
+   ],
+   "model_or_synthetic": [
+    15,
+    44
+   ],
+   "llm_in_construction": [
+    0,
+    21
+   ],
+   "encyclopedic_or_news": [
+    48,
+    63
+   ],
+   "domains": {
+    "Encyclopedic": 30,
+    "Multi": 1,
+    "News": 19,
+    "Web": 6,
+    "Biomedical": 11,
+    "Scientific": 4,
+    "Biography": 1,
+    "Litterature": 1,
+    "Music": 1,
+    "Politic": 1,
+    "Cybersecurity": 1
+   }
+  },
+  "added": {
+   "papers": 25,
+   "document": [
+    7,
+    12
+   ],
+   "non_english": [
+    6,
+    14
+   ],
+   "full_manual": [
+    6,
+    16
+   ],
+   "distant": [
+    4,
+    13
+   ],
+   "model_or_synthetic": [
+    6,
+    13
+   ],
+   "llm_in_construction": [
+    5,
+    12
+   ],
+   "encyclopedic_or_news": [
+    5,
+    13
+   ],
+   "domains": {
+    "Biomedical": 6,
+    "Encyclopedic": 3,
+    "Scientific": 1,
+    "Finance": 1,
+    "News": 3,
+    "Cybersecurity": 1
+   }
+  }
+ },
+ "adoption": {
+  "eval_papers": 189,
+  "adopted": 52,
+  "top10_share": 0.604,
+  "total_uses": 323,
+  "top": [
+   [
+    "TACRED",
+    2017,
+    33
+   ],
+   [
+    "FewRel",
+    2018,
+    29
+   ],
+   [
+    "DocRED",
+    2019,
+    27
+   ],
+   [
+    "ACE",
+    2004,
+    20
+   ],
+   [
+    "CDR",
+    2016,
+    18
+   ],
+   [
+    "SemEval-2010 T8",
+    2009,
+    17
+   ],
+   [
+    "SciERC",
+    2018,
+    15
+   ],
+   [
+    "WebNLG",
+    2017,
+    14
+   ],
+   [
+    "ADE",
+    2012,
+    12
+   ],
+   [
+    "ChemProt",
+    2016,
+    10
+   ],
+   [
+    "GDA (RENET)",
+    2019,
+    10
+   ],
+   [
+    "CoNLL04",
+    2004,
+    9
+   ],
+   [
+    "NYT10",
+    2010,
+    9
+   ],
+   [
+    "Re-DocRED",
+    2022,
+    6
+   ],
+   [
+    "FewRel 2.0",
+    2019,
+    6
+   ]
+  ],
+  "unversioned": {
+   "NYT": 22,
+   "CONLL": 3,
+   "SEMEVAL": 1,
+   "ACE": 1
+  },
+  "never_used_first_version": 16,
+  "never_used_added": 23,
+  "versions": {
+   "TACRED": 33,
+   "TACREV": 6,
+   "Re-TACRED": 5,
+   "DocRED": 27,
+   "Re-DocRED": 6,
+   "FewRel": 29,
+   "FewRel 2.0": 6,
+   "NYT10": 9,
+   "NYT-H": 0
+  }
+ },
+ "version_pairs_after_correction": [
+  {
+   "original": "TACRED",
+   "corrected": "TACREV",
+   "correction_year": 2020,
+   "papers_after": 135,
+   "original_only": 20,
+   "corrected_only": 2,
+   "both": 3
+  },
+  {
+   "original": "TACRED",
+   "corrected": "Re-TACRED",
+   "correction_year": 2021,
+   "papers_after": 102,
+   "original_only": 14,
+   "corrected_only": 0,
+   "both": 4
+  },
+  {
+   "original": "DocRED",
+   "corrected": "Re-DocRED",
+   "correction_year": 2022,
+   "papers_after": 85,
+   "original_only": 2,
+   "corrected_only": 1,
+   "both": 5
+  }
+ ],
+ "adoption_factors_pre2024": {
+  "full_manual": {
+   "with": [
+    33,
+    3,
+    6.2
+   ],
+   "without": [
+    29,
+    2,
+    2.8
+   ]
+  },
+  "document": {
+   "with": [
+    30,
+    2.0,
+    4.8
+   ],
+   "without": [
+    34,
+    2.0,
+    5.1
+   ]
+  },
+  "english_only": {
+   "with": [
+    57,
+    2,
+    5.0
+   ],
+   "without": [
+    7,
+    1,
+    3.7
+   ]
+  },
+  "encyclopedic_or_news": {
+   "with": [
+    48,
+    2.0,
+    3.9
+   ],
+   "without": [
+    15,
+    3,
+    6.6
+   ]
+  },
+  "rel_types_ge_1e2": {
+   "with": [
+    20,
+    1.0,
+    2.6
+   ],
+   "without": [
+    42,
+    3.0,
+    6.2
+   ]
+  },
+  "triples_ge_1e5": {
+   "with": [
+    17,
+    1,
+    2.5
+   ],
+   "without": [
+    33,
+    2,
+    5.3
+   ]
+  },
+  "distant": {
+   "with": [
+    15,
+    2,
+    3.8
+   ],
+   "without": [
+    29,
+    1,
+    2.8
+   ]
+  }
+ },
+ "coverage_note": {
+  "not_coded": [
+   "CO-Fun: A German Dataset on Company Outsourcing in Fund Prospectuses for Named Entity Recognition and Relation Extraction",
+   "FIRE: A Dataset for Financial Relation Extraction",
+   "Adapting WebNLG to DBpedia Evolution for Evaluating LLM-based Triple Extraction",
+   "LLMPEDIA: Browsing, Verifying, and Comparing the Parametric Encyclopedic Knowledge of LLMs",
+   "LLMpedia: A Transparent Framework to Materialize an LLM's Encyclopedic Knowledge at Scale",
+   "Re2-DocRED: Revisiting Revisited-DocRED for Joint Entity and Relation Extraction",
+   "GPTKB 2.0: Browsing, Querying, and Auditing a Disambiguated LLM-Derived Knowledge Base",
+   "Few-Shot Document-Level Relation Extraction",
+   "SciER: An Entity and Relation Extraction Dataset for Datasets, Methods, and Tasks in Scientific Documents"
+  ],
+  "v6_migrated": [
+   "Re-DocRED",
+   "DWIE",
+   "WikiHop",
+   "Re-TACRED",
+   "BioRED",
+   "REDFM",
+   "CrossRE",
+   "CDR",
+   "TACRED",
+   "FewRel",
+   "GDS",
+   "SciERC",
+   "FewRel 2.0",
+   "TACREV",
+   "DocRED",
+   "HyperRED",
+   "Text2KGBench",
+   "WikiBio",
+   "TEKGEN"
+  ],
+  "no_cite_key": [
+   "Enhancing biomedical relation extraction with directionality",
+   "CO-Fun: A German Dataset on Company Outsourcing in Fund Prospectuses for Named Entity Recognition and Relation Extraction",
+   "AREEj: Arabic Relation Extraction with Evidence",
+   "Towards Structuring Clinical Texts: Joint Entity and Relation Extraction from Japanese Case Report Corpus",
+   "EnzChemRED, a rich enzyme chemistry relation extraction dataset",
+   "FIRE: A Dataset for Financial Relation Extraction",
+   "Guided Distant Supervision for Multilingual Relation Extraction Data: Adapting to a New Language",
+   "PolyNERE: A Novel Ontology and Corpus for Named Entity Recognition and Relation Extraction in Polymer Science Domain",
+   "FREDC: A Few-Shot Relation Extraction Dataset for Chinese",
+   "Overcoming the Generalization Limits of SLM Finetuning for Shape-Based Extraction of Datatype and Object Properties",
+   "TIJERE: A Novel Threat Intelligence Joint Extraction Model Based on Analyst Expert Knowledge",
+   "UNER: Universal Named-Entity Recognition Framework",
+   "BiodiViz: Leveraging NER and RE for Automated Knowledge Graph Generation in Biodiversity Research",
+   "Adapting WebNLG to DBpedia Evolution for Evaluating LLM-based Triple Extraction",
+   "LLMPEDIA: Browsing, Verifying, and Comparing the Parametric Encyclopedic Knowledge of LLMs",
+   "LLMpedia: A Transparent Framework to Materialize an LLM's Encyclopedic Knowledge at Scale",
+   "Re2-DocRED: Revisiting Revisited-DocRED for Joint Entity and Relation Extraction",
+   "GPTKB 2.0: Browsing, Querying, and Auditing a Disambiguated LLM-Derived Knowledge Base",
+   "Constructing Datasets for Multi-hop Reading Comprehension Across Documents",
+   "WNUT-2020 Task 1 Overview: Extracting Entities and Relations from Wet Lab Protocols",
+   "Cross-Sentence N-ary Relation Extraction with Graph LSTMs",
+   "Towards Realistic Few-Shot Relation Extraction: A New Meta Dataset and Evaluation",
+   "RadGraph-XL: A Large-Scale Expert-Annotated Dataset for Entity and Relation Extraction from Radiology Reports",
+   "Few-Shot Document-Level Relation Extraction",
+   "FRACAS: a FRench Annotated Corpus of Attribution relations in newS",
+   "SciER: An Entity and Relation Extraction Dataset for Datasets, Methods, and Tasks in Scientific Documents",
+   "MASSIVE Multilingual Abstract Meaning Representation: A Dataset and Baselines for Hallucination Detection",
+   "A Trustworthy Dataset for APT Intelligence with an Auto-Annotation Framework",
+   "SemEval-2016 Task 12: Clinical TempEval",
+   "SemEval-2010 task 8: multi-way classification of semantic relations between pairs of nominals"
+  ]
+ }
+}

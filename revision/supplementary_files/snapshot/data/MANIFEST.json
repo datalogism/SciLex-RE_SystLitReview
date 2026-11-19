@@ -1,0 +1,16 @@
+{
+ "frozen_at": "2026-11-19T10:34:41+00:00",
+ "source": {
+  "review": "Survey2026",
+  "zotero_group": "6768790",
+  "zotero_library_version": 770,
+  "synced_at": "2026-11-19T11:33:56"
+ },
+ "papers": 388,
+ "result_records": 28825,
+ "files": {
+  "grid_v7.csv": "c2c4c71b2a8e0bb4fe4334e7a60ee0366a0aff78d1d33ad6edbafb2ea23bbdc9",
+  "papers.csv": "4dd5f6fa8cedb889b4884acc7402610eef8389e6348aab840ad1cd06c4a46193",
+  "result_records.jsonl": "9e8a481d44bd226d367253b7e2be3f49ccf9f272f1b25f2b9f75538c40174317"
+ }
+}

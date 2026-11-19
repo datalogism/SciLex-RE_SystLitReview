@@ -1,0 +1,41 @@
+check,subset,papers,finding,value,coded
+citation threshold,>= 0 citations,385,English,0.934,241
+citation threshold,>= 0 citations,385,Sentence-level only,0.557,230
+citation threshold,>= 0 citations,385,Encoder-only backbone,0.658,155
+citation threshold,>= 0 citations,385,Code released,0.548,228
+citation threshold,>= 0 citations,385,top-5 evaluation datasets,TACRED; DocRED; FewRel; NYT; ACE2005,5
+citation threshold,>= 2 citations,355,English,0.943,227
+citation threshold,>= 2 citations,355,Sentence-level only,0.558,215
+citation threshold,>= 2 citations,355,Encoder-only backbone,0.681,144
+citation threshold,>= 2 citations,355,Code released,0.561,212
+citation threshold,>= 2 citations,355,top-5 evaluation datasets,TACRED; DocRED; FewRel; NYT; ACE2005,5
+citation threshold,>= 5 citations,292,English,0.959,195
+citation threshold,>= 5 citations,292,Sentence-level only,0.559,177
+citation threshold,>= 5 citations,292,Encoder-only backbone,0.672,125
+citation threshold,>= 5 citations,292,Code released,0.601,178
+citation threshold,>= 5 citations,292,top-5 evaluation datasets,DocRED; TACRED; NYT; FewRel; ACE2005,5
+citation threshold,>= 10 citations,270,English,0.962,182
+citation threshold,>= 10 citations,270,Sentence-level only,0.551,167
+citation threshold,>= 10 citations,270,Encoder-only backbone,0.655,116
+citation threshold,>= 10 citations,270,Code released,0.623,167
+citation threshold,>= 10 citations,270,top-5 evaluation datasets,DocRED; TACRED; NYT; FewRel; ACE2005,5
+citation threshold,>= 25 citations,220,English,0.959,145
+citation threshold,>= 25 citations,220,Sentence-level only,0.557,131
+citation threshold,>= 25 citations,220,Encoder-only backbone,0.656,90
+citation threshold,>= 25 citations,220,Code released,0.623,130
+citation threshold,>= 25 citations,220,top-5 evaluation datasets,TACRED; DocRED; ACE2005; NYT; FewRel,5
+citation threshold,>= 50 citations,180,English,0.957,115
+citation threshold,>= 50 citations,180,Sentence-level only,0.535,101
+citation threshold,>= 50 citations,180,Encoder-only backbone,0.676,71
+citation threshold,>= 50 citations,180,Code released,0.602,103
+citation threshold,>= 50 citations,180,top-5 evaluation datasets,ACE2005; NYT; DocRED; FewRel; CDR,4
+strict vs light selection,first version,209,English,0.957,163
+strict vs light selection,first version,209,Sentence-level only,0.528,142
+strict vs light selection,first version,209,Encoder-only backbone,0.629,89
+strict vs light selection,first version,209,Code released,0.659,135
+strict vs light selection,first version,209,top-5 evaluation datasets,DocRED; NYT; ACE2005; TACRED; FewRel,5
+strict vs light selection,added,176,English,0.885,78
+strict vs light selection,added,176,Sentence-level only,0.602,88
+strict vs light selection,added,176,Encoder-only backbone,0.697,66
+strict vs light selection,added,176,Code released,0.387,93
+strict vs light selection,added,176,top-5 evaluation datasets,TACRED; FewRel; SemEval2010Task8; SciERC; MNRE,2

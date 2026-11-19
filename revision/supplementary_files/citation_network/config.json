@@ -1,0 +1,98 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Célian Ringwald"
+  },
+  "text": {
+    "more": "",
+    "intro": "Backbone view: the 369 papers of the review and the works linked to at least two of them (7,249 nodes, 28,721 citations). green: models, orange: datasets, purple: benchmarks, blue: surveys; grey: cited or citing works. Full network: explore.html?config=config_full.json",
+    "title": "Citation Network SciLEx RE (revised release)"
+  },
+  "legend": {
+    "edgeLabel": "Cite",
+    "colorLabel": "Type of paper",
+    "nodeLabel": "Papers"
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": "typeofpaper",
+    "hoverBehavior": "dim"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": false,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "line",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#fff",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 8.5,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 12
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.6,
+      "minEdgeSize": 0.3,
+      "minNodeSize": 0.5,
+      "maxNodeSize": 9
+    },
+    "mouseProperties": {
+      "maxRatio": 40,
+      "minRatio": 0.5
+    }
+  },
+  "groups": [
+    {
+      "key": "survey",
+      "name": "Surveys",
+      "color": "rgb(0,183,218)"
+    },
+    {
+      "key": "model",
+      "name": "Models / methods",
+      "color": "rgb(104,173,54)"
+    },
+    {
+      "key": "dataset",
+      "name": "Datasets",
+      "color": "rgb(255,116,62)"
+    },
+    {
+      "key": "benchmark",
+      "name": "Benchmarks",
+      "color": "rgb(152,78,163)"
+    },
+    {
+      "key": "cited or citing work",
+      "name": "Cited or citing works (outside the review)",
+      "color": "rgb(200,200,200)"
+    }
+  ],
+  "sizeOptions": [
+    {
+      "key": "default",
+      "name": "Default (review papers larger)"
+    },
+    {
+      "key": "In-Degree",
+      "name": "Citations (all sources)"
+    },
+    {
+      "key": "Cited by review papers",
+      "name": "Citations within the review corpus"
+    },
+    {
+      "key": "PageRank",
+      "name": "PageRank"
+    }
+  ]
+}

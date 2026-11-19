@@ -1,0 +1,31 @@
+{
+ "papers_in_review": 384,
+ "papers_with_citation_data": 351,
+ "nodes": 25575,
+ "edges": 47066,
+ "core_nodes": 369,
+ "neighbour_nodes": 25206,
+ "density": 0.0001437738306584438,
+ "average_degree": 3.676871945259042,
+ "modularity": 0.6508272686253739,
+ "communities": 57,
+ "communities_with_10_plus_nodes": 26,
+ "giant_component_nodes": 25536,
+ "diameter_giant_component_approx": 8,
+ "average_clustering": 0.08421897049407182,
+ "core_by_type": {
+  "survey": 45,
+  "benchmark": 37,
+  "model": 227,
+  "dataset": 89
+ },
+ "core_by_origin": {
+  "first version": 192,
+  "added by the revision": 177
+ },
+ "backbone_nodes": 7249,
+ "backbone_edges": 28721,
+ "excluded": {
+  "10.48550/arxiv.2511.03610": "the review itself (preprint of the first version)"
+ }
+}

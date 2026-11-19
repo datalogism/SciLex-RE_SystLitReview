@@ -1,0 +1,28 @@
+zotero_key,year,title,methodology,slr_first_version,refs_retrieved,s2_reference_count,refs_source,refs_in_corpus,citable,cited,recall,datasets_cited,datasets_citable,models_cited,models_citable,citable_since_2019,cited_since_2019
+SH68EXH2,2018,A retrospective of knowledge graphs,None,False,39,,scilex_cache,0,25,0,0.0,0,24,0,0,0,0
+J76LCAYB,2018,Relation Extraction Using Distant Supervision: A Survey,None,False,52,76,scilex_cache,0,25,0,0.0,0,24,0,0,0,0
+FE64EA5S,2019,A Survey of Event Extraction From Text,None,False,172,240,scilex_cache,0,66,0,0.0,0,34,0,29,40,0
+BAJ6JLV8,2019,"Grammar checking and relation extraction in text: approaches, techniques and open challenges",Partial SLR,False,14,87,scilex_cache,0,66,0,0.0,0,34,0,29,40,0
+CXA5CK5G,2020,A Brief Review of Relation Extraction Based on Pre-Trained Language Models,None,False,48,67,scilex_cache,14,105,14,0.133,9,40,6,56,79,6
+C35UG4R5,2020,A survey on neural relation extraction,None,False,38,113,scilex_cache,12,105,12,0.114,5,40,8,56,79,8
+V9W7W644,2020,Information extraction meets the Semantic Web: A survey,SLR (V6),True,263,346,scilex_cache,1,105,1,0.01,1,40,0,56,79,0
+S3PGNJ74,2020,Machine Knowledge: Creation and Curation of Comprehensive Knowledge   Bases,None,False,559,,scilex_cache,13,105,13,0.124,7,40,4,56,79,9
+PX4BEAFB,2020,"More Data, More Relations, More Context and More Openness: A Review and Outlook for Relation Extraction",None,False,104,137,openalex,12,105,12,0.114,9,40,4,56,79,5
+GPPDT5F7,2020,"Towards information-rich, logical text generation with   knowledge-enhanced neural models",None,False,13,56,scilex_cache,0,105,0,0.0,0,40,0,56,79,0
+KIH6ILEG,2021,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,None,False,137,153,scilex_cache,34,148,34,0.23,16,50,18,88,122,24
+I2DAH8IW,2021,Named Entity Recognition and Relation Extraction: State-of-the-Art,None,True,43,157,scilex_cache,2,148,2,0.014,1,50,0,88,122,0
+KHBIVBUH,2021,Neural relation extraction: a review,None,False,60,77,scilex_cache,10,148,10,0.068,8,50,3,88,122,5
+P63NXF48,2021,Temporal Relation Extraction in Clinical Texts,SLR (V6),True,107,154,scilex_cache,2,148,2,0.014,1,50,1,88,122,1
+52UUQ6ML,2022,A Decade of Knowledge Graphs in Natural Language Processing: A Survey,to code,True,65,67,openalex,4,180,4,0.022,2,58,1,103,154,2
+CJ9K9DK2,2022,A Survey on Neural Open Information Extraction: Current Status and   Future Directions,None,False,49,53,openalex,1,180,1,0.006,1,58,1,103,154,1
+NFCIK69H,2022,Knowledge Mining: A Cross-disciplinary Survey,None,False,113,151,scilex_cache,13,180,13,0.072,6,58,6,103,154,7
+VSKIA7VB,2022,What do You Mean by Relation Extraction? A Survey on Datasets and Study on Scientific Relation Classification,None,True,79,87,openalex,29,180,29,0.161,14,58,16,103,154,22
+TEUT5R7Q,2023,A Comprehensive Survey on Automatic Knowledge Graph Construction,None,True,352,400,scilex_cache,25,195,25,0.128,4,62,18,110,169,22
+Y8ERMYGP,2023,Large Language Models and Knowledge Graphs: Opportunities and Challenges,None,False,206,221,openalex,10,195,10,0.051,1,62,6,110,169,10
+ILTZ7IUU,2024,A Comprehensive Survey on Document-Level Information Extraction,None,False,69,70,openalex,23,288,23,0.08,11,73,14,183,262,21
+5DAANEKT,2024,A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers,to code,True,214,233,semantic_scholar,49,288,49,0.17,12,73,34,183,262,42
+3BXFPS97,2024,A Survey on Knowledge-Enhanced Pre-trained Language Models,None,False,131,145,scilex_cache,7,288,6,0.021,2,73,3,183,262,4
+N5NLIBHM,2024,Deep mining the textual gold in relation extraction,to code,False,145,147,scilex_cache,13,288,13,0.045,2,73,6,183,262,11
+3PPZP3RF,2025,A survey on cutting-edge relation extraction techniques based on language models,Full SLR,False,123,124,scilex_cache,28,327,28,0.086,9,77,19,209,301,25
+LLNGKF6M,2025,"Few-Shot Relation Extraction Based on Prompt Learning: A Taxonomy, Survey, Challenges and Future Directions",to code,False,174,198,scilex_cache,32,327,32,0.098,9,77,17,209,301,28
+T8ZJ73VR,2026,A Systematic Literature Review on RDF Triple Generation From Natural Language Texts,to code,True,55,72,semantic_scholar,6,337,6,0.018,2,82,1,216,311,5

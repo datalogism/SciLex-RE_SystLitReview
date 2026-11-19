@@ -1,0 +1,15 @@
+\begin{table}[ht!]
+\centering
+\footnotesize
+\caption{Agreement of annotation models with the domain expert on the human codes of the V7 grid (gold v1, cells without any LLM proposal). Exact: the model's value set equals the expert's. $\alpha$: Krippendorff's alpha with MASI distance, pooled within dimensions; CI by bootstrap over papers.}
+\label{tab:model_vs_expert}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Papers} & \textbf{Cells} & \textbf{Exact} & \textbf{F1} & \textbf{$\alpha$ [95\% CI]} \\
+\midrule
+DeepSeek V4.1 Flash & 76 & 1004 & 0.48 & 0.64 & 0.30 [0.23, 0.33] \\
+GLiNER2 (BM25 passages) & 89 & 842 & 0.25 & 0.40 & -0.21 [-0.25, -0.20] \\
+Claude Haiku 5.5 & 34 & 462 & 0.43 & 0.60 & 0.18 [0.10, 0.22] \\
+\bottomrule
+\end{tabular}
+\end{table}

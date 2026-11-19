@@ -1,0 +1,53 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Célian Ringwald"
+  },
+  "text": {
+    "more": "",
+    "intro": "Backbone view: the 370 papers of the review and the works linked to at least two of them (7,252 nodes, 28,847 citations). green: models, orange: datasets, purple: benchmarks, blue: surveys; grey: cited or citing works. Full network: index.html?config=config_full.json",
+    "title": "Citation Network SciLEx RE (revised release)"
+  },
+  "legend": {
+    "edgeLabel": "Cite",
+    "colorLabel": "Type of paper",
+    "nodeLabel": "Papers"
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": "typeofpaper",
+    "hoverBehavior": "dim"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": false,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "curve",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#ddd",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 10,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "bold",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 14
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.5,
+      "minEdgeSize": 0.2,
+      "minNodeSize": 1,
+      "maxNodeSize": 7
+    },
+    "mouseProperties": {
+      "maxRatio": 20,
+      "minRatio": 0.75
+    }
+  }
+}

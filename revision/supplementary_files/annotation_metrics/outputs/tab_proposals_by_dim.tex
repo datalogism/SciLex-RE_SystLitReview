@@ -1,0 +1,68 @@
+\begin{table}[ht!]
+\centering
+\scriptsize
+\caption{Expert review of the proposals per V7 dimension (at least 30 proposals), sorted by correction rate. $\alpha$ post-edit: Krippendorff's alpha (MASI) between proposal and final code.}
+\label{tab:proposals_by_dim}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Dimension} & \textbf{Proposals} & \textbf{Accepted} & \textbf{Corrected} & \textbf{Mean change} & \textbf{$\alpha$ post-edit} \\
+\midrule
+\texttt{DECODING} & 92 & 42\% & 58\% & 0.37 & 0.50 \\
+\texttt{LINEARISATION\_FACTORISED} & 150 & 43\% & 57\% & 0.41 & -0.10 \\
+\texttt{HUMAN\_BASELINE} & 148 & 45\% & 55\% & 0.37 & 0.15 \\
+\texttt{MATCH\_CRITERION} & 86 & 47\% & 53\% & 0.37 & 0.50 \\
+\texttt{MANUAL\_ANNOTATION} & 115 & 51\% & 48\% & 0.33 & 0.43 \\
+\texttt{LLM\_ROLE} & 109 & 54\% & 46\% & 0.33 & 0.51 \\
+\texttt{VERSION\_UNSTATED} & 86 & 59\% & 41\% & 0.28 & 0.39 \\
+\texttt{TEXT\_SOURCE} & 118 & 60\% & 40\% & 0.28 & 0.67 \\
+\texttt{NB\_DOC} & 111 & 61\% & 39\% & 0.27 & 0.67 \\
+\texttt{EVAL\_METRIC} & 246 & 61\% & 38\% & 0.26 & 0.64 \\
+\texttt{NB\_TRIPLES} & 132 & 64\% & 36\% & 0.25 & 0.69 \\
+\texttt{NEGATIVE\_EXAMPLES} & 112 & 65\% & 35\% & 0.24 & 0.58 \\
+\texttt{OBJECT\_GROUNDING} & 232 & 66\% & 34\% & 0.25 & 0.56 \\
+\texttt{LINEARISATION} & 79 & 66\% & 34\% & 0.24 & 0.71 \\
+\texttt{DOMAIN} & 225 & 68\% & 29\% & 0.20 & 0.76 \\
+\texttt{EVAL\_SETTING} & 194 & 72\% & 27\% & 0.20 & 0.65 \\
+\texttt{NER\_TOOL} & 62 & 73\% & 27\% & 0.19 & 0.73 \\
+\texttt{SELECTION\_METHOD} & 131 & 74\% & 26\% & 0.17 & 0.80 \\
+\texttt{NOREL\_EXCLUDED} & 73 & 74\% & 26\% & 0.18 & 0.72 \\
+\texttt{SUPERVISION\_SOURCE} & 237 & 75\% & 25\% & 0.17 & 0.77 \\
+\texttt{NB\_ENTITY\_TYPE} & 96 & 76\% & 24\% & 0.17 & 0.76 \\
+\texttt{MODEL} & 204 & 78\% & 22\% & 0.13 & 0.87 \\
+\texttt{RELATION\_GROUNDING} & 185 & 78\% & 22\% & 0.15 & 0.65 \\
+\texttt{NB\_SENT} & 138 & 79\% & 21\% & 0.14 & 0.83 \\
+\texttt{NESTED\_ENTITIES} & 87 & 79\% & 21\% & 0.14 & 0.47 \\
+\texttt{DERIVED\_FROM} & 70 & 80\% & 19\% & 0.13 & 0.87 \\
+\texttt{COST\_REPORT} & 111 & 83\% & 17\% & 0.12 & 0.85 \\
+\texttt{DATATYPE\_PROP} & 50 & 84\% & 16\% & 0.12 & 0.84 \\
+\texttt{PRETRAIN\_OVERLAP\_RISK} & 221 & 86\% & 14\% & 0.10 & 0.86 \\
+\texttt{BACKBONE\_FAMILY} & 140 & 87\% & 13\% & 0.09 & 0.88 \\
+\texttt{DATASET\_SPLIT} & 102 & 89\% & 11\% & 0.08 & 0.89 \\
+\texttt{TAGGING\_SCHEME} & 66 & 89\% & 11\% & 0.08 & 0.90 \\
+\texttt{ARTEFACT\_AVAILABILITY} & 334 & 89\% & 10\% & 0.07 & 0.90 \\
+\texttt{TRAINING\_REGIME} & 114 & 90\% & 10\% & 0.07 & 0.92 \\
+\texttt{DATASET\_TRAIN} & 181 & 92\% & 8\% & 0.04 & 0.96 \\
+\texttt{ARCHI\_COMPONENT} & 118 & 92\% & 8\% & 0.05 & 0.95 \\
+\texttt{LOSS\_UPDATE} & 112 & 92\% & 8\% & 0.06 & 0.89 \\
+\texttt{ENTITY\_OFFSETS} & 90 & 92\% & 8\% & 0.06 & 0.82 \\
+\texttt{INPUT} & 131 & 93\% & 7\% & 0.04 & 0.94 \\
+\texttt{NB\_REL\_TYPE} & 90 & 93\% & 7\% & 0.04 & 0.94 \\
+\texttt{KB\_SOURCE} & 73 & 93\% & 7\% & 0.05 & 0.94 \\
+\texttt{BASE\_SYSTEM} & 136 & 94\% & 6\% & 0.04 & 0.96 \\
+\texttt{GRANULARITY} & 123 & 93\% & 6\% & 0.04 & 0.93 \\
+\texttt{DATASET\_CREATED} & 202 & 96\% & 4\% & 0.03 & 0.96 \\
+\texttt{NB\_ENTITY} & 75 & 96\% & 4\% & 0.03 & 0.95 \\
+\texttt{LANG\_ORIGIN} & 148 & 96\% & 3\% & 0.02 & 0.42 \\
+\texttt{TASK} & 117 & 97\% & 3\% & 0.02 & 0.97 \\
+\texttt{NB\_DATASET} & 183 & 98\% & 2\% & 0.02 & 0.98 \\
+\texttt{PTM} & 116 & 98\% & 2\% & 0.01 & 0.99 \\
+\texttt{REPORTS} & 66 & 98\% & 2\% & 0.02 & 0.97 \\
+\texttt{DATASET\_EVAL} & 99 & 99\% & 1\% & 0.01 & 0.99 \\
+\texttt{LANG} & 126 & 100\% & 0\% & 0.00 & 1.00 \\
+\texttt{DATASET\_MODEL\_INTERACTION} & 42 & 100\% & 0\% & 0.00 & 1.00 \\
+\texttt{NB\_MODEL} & 42 & 100\% & 0\% & 0.00 & 1.00 \\
+\texttt{SW\_COVERAGE} & 40 & 100\% & 0\% & 0.00 & 1.00 \\
+\texttt{SURVEY\_TYPE} & 33 & 100\% & 0\% & 0.00 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

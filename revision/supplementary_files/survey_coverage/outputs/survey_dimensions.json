@@ -1,0 +1,929 @@
+{
+ "surveys": 27,
+ "coded": 27,
+ "of_which_proposed": [
+  "A Decade of Knowledge Graphs in Natural Language Processing: A Survey",
+  "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+  "Deep mining the textual gold in relation extraction",
+  "Few-Shot Relation Extraction Based on Prompt Learning: A Taxonomy, Survey, Challenges and Future Directions",
+  "A Systematic Literature Review on RDF Triple Generation From Natural Language Texts"
+ ],
+ "not_coded": [],
+ "type": {
+  "Qualitative": 27,
+  "Experimental": 2,
+  "ResultsCompilation": 7
+ },
+ "slr": {
+  "None": 21,
+  "PartialSLR": 3,
+  "V6": 2,
+  "FullSLR": 1
+ },
+ "tasks": {
+  "EL": 7,
+  "NER": 16,
+  "RC": 10,
+  "RI": 21,
+  "RE": 8,
+  "CR": 3,
+  "ET": 2
+ },
+ "with_other_tasks": 12,
+ "all_seven_tasks": [
+  "A Comprehensive Survey on Automatic Knowledge Graph Construction"
+ ],
+ "sw_coverage": {
+  "Mention": 14,
+  "not coded": 6,
+  "Central": 2,
+  "None": 3,
+  "Section": 2
+ },
+ "dataset_model_interaction": {
+  "None": 3,
+  "not coded": 6,
+  "Mention": 10,
+  "Analytical": 7,
+  "Experimental": 1
+ },
+ "reports": {
+  "EvaluationCritique": 14,
+  "CodeAvailability": 3,
+  "Cost": 10,
+  "LLMExtraction": 5,
+  "Reproducibility": 1
+ },
+ "reports_none_of_cost_code": 15,
+ "with_period": 14,
+ "rows": [
+  {
+   "key": "SH68EXH2",
+   "year": 2018,
+   "title": "A retrospective of knowledge graphs",
+   "doi": "10.1007/s11704-016-5228-9",
+   "cite": "Yan2018ARO",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "EL",
+    "NER",
+    "RC",
+    "RI"
+   ],
+   "other_tasks": [
+    "KBMANAGEMENT",
+    "REASONING"
+   ],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "None"
+   ],
+   "reports": []
+  },
+  {
+   "key": "J76LCAYB",
+   "year": 2018,
+   "title": "Relation Extraction Using Distant Supervision: A Survey",
+   "doi": "10.1145/3241741",
+   "cite": "smirnova_relation_2018",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [
+    "TOPICMODEL"
+   ],
+   "sw": [],
+   "dm": [],
+   "reports": []
+  },
+  {
+   "key": "FE64EA5S",
+   "year": 2019,
+   "title": "A Survey of Event Extraction From Text",
+   "doi": "10.1109/access.2019.2956831",
+   "cite": "8918013",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [
+    "EVENTEXTRACTION"
+   ],
+   "sw": [],
+   "dm": [],
+   "reports": []
+  },
+  {
+   "key": "BAJ6JLV8",
+   "year": 2019,
+   "title": "Grammar checking and relation extraction in text: approaches, techniques and open challenges",
+   "doi": "10.1108/dta-01-2019-0001",
+   "cite": "nora_madi_grammar_2019",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "PartialSLR"
+   ],
+   "period": "",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "CXA5CK5G",
+   "year": 2020,
+   "title": "A Brief Review of Relation Extraction Based on Pre-Trained Language Models",
+   "doi": "10.3233/faia200755",
+   "cite": "tiange_xu_brief_2020",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "RC",
+    "RE"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "None"
+   ],
+   "reports": []
+  },
+  {
+   "key": "C35UG4R5",
+   "year": 2020,
+   "title": "A survey on neural relation extraction",
+   "doi": "10.1007/s11431-020-1673-6",
+   "cite": "",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [],
+   "dm": [],
+   "reports": []
+  },
+  {
+   "key": "V9W7W644",
+   "year": 2020,
+   "title": "Information extraction meets the Semantic Web: A survey",
+   "doi": "10.3233/sw-180333",
+   "cite": "martinez-rodriguez_information_2020",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "V6"
+   ],
+   "period": "1999--2017",
+   "tasks": [
+    "EL",
+    "NER",
+    "RC",
+    "RI"
+   ],
+   "other_tasks": [
+    "RELCLUSTERING"
+   ],
+   "sw": [
+    "Central"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": []
+  },
+  {
+   "key": "S3PGNJ74",
+   "year": 2020,
+   "title": "Machine Knowledge: Creation and Curation of Comprehensive Knowledge   Bases",
+   "doi": "10.1561/1900000064",
+   "cite": "weikum2021machineknowledgecreationcuration",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "1980",
+   "tasks": [
+    "EL",
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [
+    "KBMANAGEMENT"
+   ],
+   "sw": [],
+   "dm": [],
+   "reports": [
+    "CodeAvailability",
+    "Cost",
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "PX4BEAFB",
+   "year": 2020,
+   "title": "More Data, More Relations, More Context and More Openness: A Review and Outlook for Relation Extraction",
+   "doi": "10.18653/v1/2020.aacl-main.75",
+   "cite": "xu_han_more_2020",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Experimental",
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "1995--2020",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Experimental"
+   ],
+   "reports": [
+    "CodeAvailability",
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "GPPDT5F7",
+   "year": 2020,
+   "title": "Towards information-rich, logical text generation with   knowledge-enhanced neural models",
+   "doi": "10.1016/j.neucom.2021.08.131",
+   "cite": "",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "None"
+   ],
+   "dm": [
+    "None"
+   ],
+   "reports": []
+  },
+  {
+   "key": "KIH6ILEG",
+   "year": 2021,
+   "title": "Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey",
+   "doi": "10.1007/s12559-021-09917-7",
+   "cite": "nayak_deep_2021",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "2004--2020",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "I2DAH8IW",
+   "year": 2021,
+   "title": "Named Entity Recognition and Relation Extraction: State-of-the-Art",
+   "doi": "10.1145/3445965",
+   "cite": "nasar_named_2021",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "CR",
+    "EL",
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "None"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "Cost"
+   ]
+  },
+  {
+   "key": "KHBIVBUH",
+   "year": 2021,
+   "title": "Neural relation extraction: a review",
+   "doi": "10.3906/elk-2005-119",
+   "cite": "m_aydar_neural_2021",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "2005--2020",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "P63NXF48",
+   "year": 2021,
+   "title": "Temporal Relation Extraction in Clinical Texts",
+   "doi": "10.1145/3462475",
+   "cite": "yohan_bonescki_gumiel_temporal_2021",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "V6"
+   ],
+   "period": "2020",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [],
+   "dm": [],
+   "reports": [
+    "Cost",
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "52UUQ6ML",
+   "year": 2022,
+   "title": "A Decade of Knowledge Graphs in Natural Language Processing: A Survey",
+   "doi": "10.18653/v1/2022.aacl-main.46",
+   "cite": "schneider_decade_2022",
+   "coded": true,
+   "proposed": true,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "PartialSLR"
+   ],
+   "period": "2012--2021",
+   "tasks": [
+    "EL",
+    "NER",
+    "RE"
+   ],
+   "other_tasks": [
+    "OTHER",
+    "QA"
+   ],
+   "sw": [
+    "Section"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": []
+  },
+  {
+   "key": "3BXFPS97",
+   "year": 2022,
+   "title": "A Survey on Knowledge-Enhanced Pre-trained Language Models",
+   "doi": "10.1109/tkde.2023.3310002",
+   "cite": "hu_survey_2024",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "ET",
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [
+    "QA",
+    "REPRESENTATIONLEARNING",
+    "SENTIMENTANALYSIS"
+   ],
+   "sw": [
+    "None"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "Cost"
+   ]
+  },
+  {
+   "key": "CJ9K9DK2",
+   "year": 2022,
+   "title": "A Survey on Neural Open Information Extraction: Current Status and   Future Directions",
+   "doi": "10.24963/ijcai.2022/793",
+   "cite": "shaowen_zhou_survey_2022",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "2018--2021",
+   "tasks": [
+    "RC"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "NFCIK69H",
+   "year": 2022,
+   "title": "Knowledge Mining: A Cross-disciplinary Survey",
+   "doi": "10.1007/s11633-022-1323-6",
+   "cite": "",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "Cost",
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "VSKIA7VB",
+   "year": 2022,
+   "title": "What do You Mean by Relation Extraction? A Survey on Datasets and Study on Scientific Relation Classification",
+   "doi": "10.18653/v1/2022.acl-srw.7",
+   "cite": "bassignana_what_2022",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": true,
+   "type": [
+    "Experimental",
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "2004",
+   "tasks": [
+    "NER",
+    "RC",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [],
+   "reports": [
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "TEUT5R7Q",
+   "year": 2023,
+   "title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+   "doi": "10.1145/3618295",
+   "cite": "lingfeng_zhong_comprehensive_2023",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "1984--2022",
+   "tasks": [
+    "CR",
+    "EL",
+    "ET",
+    "NER",
+    "RC",
+    "RE",
+    "RI"
+   ],
+   "other_tasks": [],
+   "sw": [],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "CodeAvailability",
+    "EvaluationCritique"
+   ]
+  },
+  {
+   "key": "Y8ERMYGP",
+   "year": 2023,
+   "title": "Large Language Models and Knowledge Graphs: Opportunities and Challenges",
+   "doi": "10.4230/tgdk.1.1.2",
+   "cite": "pan_et_al:TGDK.1.1.2",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "2023",
+   "tasks": [
+    "NER",
+    "RI"
+   ],
+   "other_tasks": [
+    "LINKPRED",
+    "ONTOLOGYBUILD",
+    "QA",
+    "RAG"
+   ],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "Cost",
+    "EvaluationCritique",
+    "LLMExtraction"
+   ]
+  },
+  {
+   "key": "ILTZ7IUU",
+   "year": 2024,
+   "title": "A Comprehensive Survey on Document-Level Information Extraction",
+   "doi": "10.18653/v1/2024.futured-1.6",
+   "cite": "zheng_comprehensive_2024",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "1992--2024",
+   "tasks": [
+    "RI"
+   ],
+   "other_tasks": [
+    "EVENTEXTRACTION"
+   ],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "Cost",
+    "EvaluationCritique",
+    "LLMExtraction"
+   ]
+  },
+  {
+   "key": "5DAANEKT",
+   "year": 2024,
+   "title": "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+   "doi": "10.1145/3674501",
+   "cite": "10.1145/3674501",
+   "coded": true,
+   "proposed": true,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "RC",
+    "RE"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "LLMExtraction",
+    "Cost"
+   ]
+  },
+  {
+   "key": "N5NLIBHM",
+   "year": 2024,
+   "title": "Deep mining the textual gold in relation extraction",
+   "doi": "10.1007/s10462-024-11042-4",
+   "cite": "sharma_deep_2025",
+   "coded": true,
+   "proposed": true,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "RC",
+    "RE",
+    "RI"
+   ],
+   "other_tasks": [
+    "EVENTEXTRACTION",
+    "NARYRE",
+    "OPENRE"
+   ],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": []
+  },
+  {
+   "key": "3PPZP3RF",
+   "year": 2025,
+   "title": "A survey on cutting-edge relation extraction techniques based on language models",
+   "doi": "10.1007/s10462-025-11280-0",
+   "cite": "diaz_garcia_survey_2025",
+   "coded": true,
+   "proposed": false,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "FullSLR"
+   ],
+   "period": "2020--2023",
+   "tasks": [
+    "CR",
+    "NER",
+    "RC",
+    "RE",
+    "RI"
+   ],
+   "other_tasks": [
+    "EVENTEXTRACTION",
+    "EVIDENCEEXTRACTION",
+    "NARYRE",
+    "OPENRE"
+   ],
+   "sw": [
+    "Mention"
+   ],
+   "dm": [
+    "Analytical"
+   ],
+   "reports": [
+    "Cost",
+    "EvaluationCritique",
+    "LLMExtraction"
+   ]
+  },
+  {
+   "key": "LLNGKF6M",
+   "year": 2025,
+   "title": "Few-Shot Relation Extraction Based on Prompt Learning: A Taxonomy, Survey, Challenges and Future Directions",
+   "doi": "10.1145/3746281",
+   "cite": "hang_fewshot_2025",
+   "coded": true,
+   "proposed": true,
+   "first_version_slr": false,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "None"
+   ],
+   "period": "",
+   "tasks": [
+    "RC",
+    "RE"
+   ],
+   "other_tasks": [],
+   "sw": [
+    "Section"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "Cost",
+    "LLMExtraction"
+   ]
+  },
+  {
+   "key": "T8ZJ73VR",
+   "year": 2026,
+   "title": "A Systematic Literature Review on RDF Triple Generation From Natural Language Texts",
+   "doi": "10.1177/22104968251398355",
+   "cite": "JWStripleGen",
+   "coded": true,
+   "proposed": true,
+   "first_version_slr": true,
+   "type": [
+    "Qualitative",
+    "ResultsCompilation"
+   ],
+   "slr": [
+    "PartialSLR"
+   ],
+   "period": "2013--2023",
+   "tasks": [
+    "EL",
+    "NER",
+    "RE"
+   ],
+   "other_tasks": [
+    "OPENRE"
+   ],
+   "sw": [
+    "Central"
+   ],
+   "dm": [
+    "Mention"
+   ],
+   "reports": [
+    "EvaluationCritique",
+    "Reproducibility"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+key,paper_type,doi,title
+3YWTCNW4,datasets,10.18653/v1/2022.findings-emnlp.29,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study
+RXTDU74M,datasets,10.18653/v1/w19-5006,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets
+Z6KNUJ6N,datasets,10.18653/v1/2021.findings-emnlp.204,REBEL: Relation Extraction By End-to-end Language generation
+A3A8JQ2C,datasets,10.18653/v1/2021.naacl-main.272,ZS-BERT: Towards Zero-Shot Relation Extraction with Attribute Representation Learning
+3CFEJDHK,datasets,10.18653/v1/2020.coling-main.217,GenWiki: A Dataset of 1.3 Million Content-Sharing Text and Graphs for Unsupervised Graph-to-Text Generation
+U2GLANAW,datasets,10.18653/v1/d16-1128,Neural Text Generation from Structured Data with Application to the Biography Domain
+RKNZAIZG,datasets,10.1093/bib/bbac282,BioRED: a rich biomedical relation extraction dataset
+459ER59H,datasets,10.18653/v1/2020.coling-main.566,Towards Accurate and Consistent Evaluation: A Dataset for Distantly-Supervised Relation Extraction.
+EA3SCXRS,datasets,10.18653/v1/2020.acl-main.670,SciREX: A Challenge Dataset for Document-Level Information Extraction
+86GUZAF4,datasets,10.18653/v1/2021.emnlp-main.366,CodRED: A Cross-Document Relation Extraction Dataset for Acquiring Knowledge in the Wild
+H6923JUL,datasets,10.18653/v1/p19-1023,Neural Relation Extraction for Knowledge Base Enrichment
+IN5FIFNL,datasets,10.18653/v1/p19-1074,DocRED: A Large-Scale Document-Level Relation Extraction Dataset
+N6K8UJ4Q,datasets,10.18653/v1/d19-1069,KnowledgeNet: A Benchmark Dataset for Knowledge Base Population
+MFJDJ7BI,datasets,10.18653/v1/d19-1649,FewRel 2.0: Towards More Challenging Few-Shot Relation Classification
+DERY837U,datasets,10.1609/aaai.v33i01.33017072,A hierarchical framework for relation extraction with reinforcement learning
+7C8ULMP9,datasets,10.18653/v1/s18-1111,SemEval-2018 Task 7: Semantic Relation Extraction and Classification in Scientific Papers
+GK849GTP,datasets,10.18653/v1/d18-1360,"Multi-Task Identification of Entities, Relations, and Coreference for Scientific Knowledge Graph Construction"
+J9HCS228,datasets,10.1162/tacl\_a\_00049,Cross-Sentence N-ary Relation Extraction with Graph LSTMs
+QT7A8GPI,datasets,10.18653/v1/d17-1188,Context-Aware Representations for Knowledge Base Relation Extraction
+92VHKRN6,datasets,10.18653/v1/d18-1514,FewRel: A Large-Scale Supervised Few-Shot Relation Classification Dataset with State-of-the-Art Evaluation
+HEN2B37C,datasets,10.18653/v1/p18-1047,Extracting Relational Facts by an End-to-End Neural Model with Copy Mechanism
+WAR4XJ4J,datasets,10.1162/tacl\_a\_00021,Constructing Datasets for Multi-hop Reading Comprehension Across Documents
+BKLQPADW,datasets,10.18653/v1/d17-1004,Position-aware Attention and Supervised Data Improve Slot Filling
+WCF9PTF7,datasets,10.18653/v1/p17-1017,Creating Training Corpora for NLG Micro-Planners
+G2VJTD8B,datasets,10.18653/v1/s16-1165,SemEval-2016 Task 12: Clinical TempEval
+RDTR2WAH,datasets,10.1162/tacl\_a\_00095,Discrete-State Variational Autoencoders for Joint Discovery and Factorization of Relations
+NSQ4XCHC,datasets,10.1093/database/baw068,BioCreative V CDR task corpus: a resource for chemical disease relation extraction
+CRAP763D,datasets,10.3115/1621969.1621986,SemEval-2010 task 8: multi-way classification of semantic relations between pairs of nominals
+BGS43F4R,datasets,10.35111/mwxc-vh88,"The Automatic Content Extraction (ACE) Program Tasks, Data, and Evaluation"
+7RLLJ7RY,datasets,10.1016/j.jbi.2012.04.008,Development of a benchmark corpus to support the automatic extraction of drug-related adverse effects from medical case reports
+RB9PWJB9,datasets,10.1007/978-3-642-15939-8\_10,Modeling relations and their mentions without labeled text
+7I5Q34CH,datasets,10.3115/1119176.1119195,Introduction to the CoNLL-2003 Shared Task: Language-Independent Named Entity Recognition
+CIHXTABI,datasets,10.1016/j.ipm.2021.102563,DWIE: An entity-centric dataset for multi-task document-level information extraction
+NY29XKFY,datasets,10.18653/v1/2023.acl-long.237,RED\$\textasciicircum\\textbackslashrm FM\\$: a Filtered and Multilingual Relation Extraction Dataset
+V9534JPG,datasets,10.1007/978-3-030-17083-7\_17,RENET: A Deep Learning Approach for Extracting Gene-Disease Associations from Literature
+D6KAE3DA,datasets,,Benchmark Saturation: AI Evaluation Metrics and Ceiling Effects
+2A8Y8IEH,datasets,10.18653/v1/2022.acl-srw.7,What do You Mean by Relation Extraction? A Survey on Datasets and Study on Scientific Relation Classification
+PKN7RCPS,datasets,10.1145/3462475,Temporal Relation Extraction in Clinical Texts
+37L46ZSM,models,10.18653/v1/2021.acl-long.277,Revisiting the Negative Data of Distantly Supervised Relation Extraction.
+Z75H3XBG,models,10.18653/v1/2020.acl-main.142,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task
+CGFQ3CVI,models,10.18653/v1/2020.acl-main.669,Revisiting Unsupervised Relation Extraction
+A6J97ISS,models,10.18653/v1/p19-1134,Fine-tuning Pre-Trained Transformer Language Models to Distantly Supervised Relation Extraction
+IKUZYX64,models,10.1609/aaai.v34i05.6407,Are Noisy Sentences Useless for Distant Supervised Relation Extraction?
+PVY8ZV8M,models,10.18653/v1/2022.findings-acl.23,Eider: Empowering Document-level Relation Extraction with Efficient Evidence Extraction and Inference-stage Fusion.
+FPYE9MN4,models,10.1609/aaai.v33i01.33016300,Joint extraction of entities and overlapping relations using position-attentive sequence labeling
+XTKDPH8U,models,10.18653/v1/2023.eacl-main.145,DREEAM: Guiding Attention with Evidence for Improving Document-Level Relation Extraction
+Q4X38UNX,models,10.18653/v1/p19-1279,Matching the Blanks: Distributional Similarity for Relation Learning
+GFRPLPIX,models,10.18653/v1/2020.emnlp-main.127,Double Graph Based Reasoning for Document-level Relation Extraction
+V8H9UAC8,models,10.18653/v1/2021.emnlp-main.17,A Partition Filter Network for Joint Entity and Relation Extraction
+Q6CFGGTA,models,10.24963/ijcai.2021/551,Document-level Relation Extraction as Semantic Segmentation
+9QT5YPH4,models,10.1609/aaai.v34i05.6374,Effective Modeling of Encoder-Decoder Architecture for Joint Entity and Relation Extraction
+BBKXUJLW,models,10.18653/v1/p19-1136,GraphRel: Modeling Text as Relational Graphs for Joint Entity and Relation Extraction
+5258M3MR,models,10.18653/v1/n19-1288,Distant Supervision Relation Extraction with Intra-Bag and Inter-Bag Attentions
+6NIWMW9T,models,10.1609/aaai.v34i05.6495,CopyMTL: Copy Mechanism for Joint Extraction of Entities and Relations with Multi-Task Learning
+U67C7TM7,models,10.24963/ijcai.2019/750,Beyond Word Attention: Using Segment Attention in Neural Relation Extraction
+NBB2GT8D,models,10.18653/v1/p18-2014,A Walk-based Model on Entity Graphs for Relation Extraction
+Y8IUCCIQ,models,10.18653/v1/2021.naacl-main.5,A Frustratingly Easy Approach for Entity and Relation Extraction
+NT82QLQ4,models,10.1609/aaai.v35i16.17667,Document-Level Relation Extraction with Reconstruction
+CB5IG6EH,models,10.18653/v1/p19-1024,Attention Guided Graph Convolutional Networks for Relation Extraction
+UGD4XSRE,models,10.18653/v1/p19-1128,Graph Neural Networks with Generated Parameters for Relation Extraction
+MK95F8MX,models,10.18653/v1/2020.emnlp-main.523,LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention
+FC5PI993,models,10.18653/v1/p19-1525,Span-Level Model for Relation Extraction
+UXJQ47II,models,10.18653/v1/2021.findings-acl.47,SIRE: Separate Intra- and Inter-sentential Reasoning for Document-level Relation Extraction
+PKVQ3B5P,models,10.24963/ijcai.2020/546,Asking Effective and Diverse Questions: A Machine Reading Comprehension based Framework for Joint Entity-Relation Extraction
+EDY3GC5Z,models,10.18653/v1/2021.findings-emnlp.44,Semi-supervised Relation Extraction via Incremental Meta Self-Training
+QCI6WPVI,models,10.18653/v1/2020.emnlp-main.304,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations
+DBKDZ2DF,models,10.18653/v1/p19-1131,Joint Type Inference on Entities and Relations via Graph Convolutional Networks
+NNM2PPYB,models,10.18653/v1/n19-1323,Connecting Language and Knowledge with Heterogeneous Representations for Neural Relation Extraction
+3A8Z6JLP,models,10.18653/v1/n19-1370,Document-Level N-ary Relation Extraction with Multiscale Representation Learning
+PAJSE225,models,10.18653/v1/2020.emnlp-main.133,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders
+HUGHBV25,models,10.18653/v1/2022.findings-acl.67,DeepStruct: Pretraining of Language Models for Structure Prediction
+ETC77JCH,models,10.18653/v1/2022.naacl-main.342,GenIE: Generative Information Extraction
+CCH6NENQ,models,10.18653/v1/2022.findings-acl.5,RelationPrompt: Leveraging Prompts to Generate Synthetic Data for Zero-Shot Relation Triplet Extraction
+9MAQ5757,models,10.18653/v1/2022.acl-long.395,Unified Structure Generation for Universal Information Extraction
+R2GRX669,models,10.18653/v1/p19-1023,Neural Relation Extraction for Knowledge Base Enrichment
+9XHB7UAH,models,10.18653/v1/d19-1035,Learning the Extraction Order of Multiple Relational Facts in a Sentence with Reinforcement Learning
+4GUESY8U,models,10.18653/v1/2020.acl-main.136,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction
+I8Y89X7H,models,10.18653/v1/d17-1108,A Structured Learning Approach to Temporal Relation Extraction
+6JV39S32,models,10.18653/v1/2021.findings-emnlp.204,REBEL: Relation Extraction By End-to-end Language generation
+ZP2LH75G,models,10.18653/v1/2021.naacl-main.272,ZS-BERT: Towards Zero-Shot Relation Extraction with Attribute Representation Learning
+VA7IJSHB,models,10.18653/v1/2021.acl-long.19,UniRE: A Unified Label Space for Entity Relation Extraction
+DBJ624PR,models,10.1093/bioinformatics/btaa1087,BERT-GT: Cross-sentence n-ary relation extraction with BERT and Graph Transformer
+BPU8H9ZY,models,10.18653/v1/2021.acl-long.344,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks
+PPJEKK5N,models,10.18653/v1/2021.eacl-main.319,An End-to-end Model for Entity-level Relation Extraction using Multi-instance Learning
+UBQTFGJI,models,10.18653/v1/2020.coling-main.138,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.
+Q22WQALC,models,10.18653/v1/2020.acl-main.141,Reasoning with Latent Structure Refinement for Document-Level Relation Extraction
+GF5QHGV5,models,10.18653/v1/2020.emnlp-main.303,Global-to-Local Neural Networks for Document-Level Relation Extraction
+VJTMW93Z,models,10.1145/3442381.3449895,A Trigger-Sense Memory Flow Framework for Joint Entity and Relation Extraction
+YX8DUDXT,models,10.18653/v1/d19-1585,"Entity, Relation, and Event Extraction with Contextualized Span Representations."
+IWCXTTFJ,models,10.18653/v1/p19-1132,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers
+HVD5I89I,models,10.18653/v1/p19-1074,DocRED: A Large-Scale Document-Level Relation Extraction Dataset
+6PDKAA8U,models,10.3233/faia200321,Span-based Joint Entity and Relation Extraction with Transformer Pre-training
+5IEQ3532,models,,Structured Prediction as Translation between Augmented Natural Languages
+AXIJ4KXH,models,10.18653/v1/2022.findings-emnlp.70,Autoregressive Structured Prediction with Language Models
+38ZX8UUI,models,10.18653/v1/2023.findings-acl.50,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors
+EG5QISFX,models,,Distant supervision for relation extraction without labeled data
+VAHGQ5J9,models,10.18653/v1/2023.emnlp-main.214,GPT-RE: In-context Learning for Relation Extraction using Large Language Models

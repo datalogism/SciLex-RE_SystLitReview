@@ -1,0 +1,18 @@
+measure,value
+surveys published in 2018,3
+surveys published in 2019,5
+surveys published in 2020,7
+surveys published in 2021,4
+surveys published in 2022,5
+surveys published in 2023,4
+surveys published in 2024,18
+surveys published in 2025,5
+surveys published in 2026,1
+surveys published since 2024,24
+surveys published after 2024,6
+surveys with a coded coverage end,10
+latest coverage end,2024
+dataset/benchmark papers published since 2023,55
+  of which with a coded dataset name,12
+  of which mentioned by a survey of the corpus,3
+  covered datasets,ArSRED; BioRED; DocREDFE

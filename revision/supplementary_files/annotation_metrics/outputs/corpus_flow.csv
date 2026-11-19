@@ -1,0 +1,9 @@
+set,papers
+first version (V1),210
+V1 entries found in the release,210
+  distinct papers,198
+V1 papers not in the release,0
+papers new in the release,177
+  of which carry expert codes,156
+release (V2),385
+  of which duplicate copies (same title),16

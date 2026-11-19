@@ -1,0 +1,92 @@
+label,year,group,origin,model_benchmark_papers_evaluating
+TACRED,2017,News,first version,33
+FewRel,2018,Encyclopedic,first version,29
+DocRED,2019,Not coded,first version,27
+ACE,2004,News,first version,20
+CDR,2016,Biomedical,first version,18
+SemEval-2010 T8,2009,Other,first version,17
+SciERC,2018,Scientific,first version,15
+WebNLG,2017,Encyclopedic,first version,14
+ADE,2012,Biomedical,first version,12
+ChemProt,2016,Biomedical,first version,10
+GDA (RENET),2019,Biomedical,first version,10
+CoNLL04,2004,News,first version,9
+NYT10,2010,News,first version,9
+Re-DocRED,2022,Encyclopedic,first version,6
+FewRel 2.0,2019,Encyclopedic,first version,6
+TACREV,2020,Not coded,first version,6
+DWIE,2021,News,first version,5
+Re-TACRED,2021,News,first version,5
+SemEval-2018 T7,2018,Scientific,first version,4
+MAVEN-ERE,2022,Encyclopedic,first version,4
+WIKI-ZSL,2021,Encyclopedic,first version,4
+REBEL,2021,Encyclopedic,first version,4
+MATRES,2018,News,first version,4
+NYT11-HRL,2019,News,first version,4
+HIEVE,2014,News,first version,3
+TempEval-3,2013,News,first version,3
+GoogleRE,2015,Encyclopedic,first version,3
+BioRED,2022,Biomedical,first version,3
+Clinical TempEval,2016,Biomedical,first version,3
+T-REx,2018,Encyclopedic,first version,2
+LIFELONGSIMPLEQUESTIONS/LIFELONGFEWREL,2019,Encyclopedic,first version,2
+N-ary (Peng),2017,Biomedical,first version,2
+TimeBank 1.2,2006,News,first version,2
+GENIA,2002,Biomedical,first version,2
+GDS,2018,Encyclopedic,first version,2
+TEKGEN,2021,Encyclopedic,first version,2
+CoNLL03,2003,News,first version,2
+NYT-FB,2016,News,first version,2
+NYT-Multi,2018,News,first version,2
+Kastor2.0,2025,Encyclopedic,added,1
+TIJERE,2026,Not coded,added,1
+WIKI-EVENTS,2021,Encyclopedic,first version,1
+WikiHop,2018,Not coded,first version,1
+SciREX,2020,Scientific,first version,1
+WIKI-NRE/GEO-NRE,2019,Encyclopedic,first version,1
+FSL TACRED,2021,News,first version,1
+Biographical,2022,Encyclopedic,first version,1
+REDFM,2023,Encyclopedic,first version,1
+CrossRE,2022,Other,first version,1
+BioRelEx 1.0,2019,Biomedical,first version,1
+CASIE,2020,News,first version,1
+CodRED,2021,Encyclopedic,first version,1
+BioREDirect,2025,Biomedical,added,0
+CO-Fun,2024,Not coded,added,0
+AREEJ,2024,Encyclopedic,added,0
+CliJapRel,2024,Biomedical,added,0
+EnzChemRED,2024,Biomedical,added,0
+FIRE,2024,Not coded,added,0
+GDSMRE,2024,Encyclopedic,added,0
+PolyNERE,2024,Scientific,added,0
+FREDC,2025,Biomedical,added,0
+UNER,2024,News,added,0
+BiodiViz,2024,Biomedical,added,0
+WebNLG-DBpedia,2026,Not coded,added,0
+LLMpedia (demo),2026,Not coded,added,0
+LLMpedia,2026,Not coded,added,0
+Re2-DocRED,2026,Not coded,added,0
+GPTKB 2.0,2026,Not coded,added,0
+RELD,2023,Other,first version,0
+TAC-KBP 2015,2015,News,first version,0
+X-WikiRE,2019,Encyclopedic,first version,0
+DocRED-FE,2023,Encyclopedic,first version,0
+WNUT-2020,2020,Biomedical,first version,0
+HacRED,2021,Encyclopedic,first version,0
+METAFewRel,2024,Encyclopedic,added,0
+RafGraph-XL,2024,Biomedical,added,0
+FREDo,2022,Not coded,added,0
+WDV,2022,Encyclopedic,first version,0
+WikiGraphs,2021,Encyclopedic,first version,0
+HyperRED,2022,Encyclopedic,first version,0
+Text2KGBench,2023,Encyclopedic,first version,0
+WikiBio,2016,Encyclopedic,first version,0
+WikiGEN,2019,Encyclopedic,first version,0
+FRACAS,2024,News,added,0
+SciER,2024,Not coded,added,0
+KnowledgeNet,2019,Encyclopedic,first version,0
+NYT-H,2020,News,first version,0
+GenWiki,2020,Encyclopedic,first version,0
+MASSIVE,2024,Not coded,added,0
+APTI,2025,Other,added,0
+WIKI-KB,2017,Encyclopedic,first version,0

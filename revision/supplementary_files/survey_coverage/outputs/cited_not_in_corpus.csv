@@ -1,0 +1,41 @@
+surveys,year,title,doi,arxiv,cited_by
+14,2019,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.18653/v1/n19-1423,1810.04805,3BXFPS97|52UUQ6ML|5DAANEKT|CJ9K9DK2|CXA5CK5G|KHBIVBUH|KIH6ILEG|LLNGKF6M|NFCIK69H|PX4BEAFB|T8ZJ73VR|TEUT5R7Q|VSKIA7VB|Y8ERMYGP
+7,2019,Enriching Pre-trained Language Model with Entity Information for Relation Classification,10.1145/3357384.3358119,1905.08284,5DAANEKT|CXA5CK5G|KHBIVBUH|LLNGKF6M|PX4BEAFB|S3PGNJ74|T8ZJ73VR
+6,2019,Language Models as Knowledge Bases?,10.18653/v1/d19-1250,1909.01066,3BXFPS97|C35UG4R5|LLNGKF6M|S3PGNJ74|TEUT5R7Q|Y8ERMYGP
+6,2019,Inter-sentence Relation Extraction with Document-level Graph Convolutional Neural Network,10.18653/v1/p19-1423,1906.04684,5DAANEKT|C35UG4R5|ILTZ7IUU|KIH6ILEG|S3PGNJ74|TEUT5R7Q
+6,2019,Entity-Relation Extraction as Multi-Turn Question Answering,10.18653/v1/p19-1129,1905.05529,5DAANEKT|KIH6ILEG|NFCIK69H|S3PGNJ74|TEUT5R7Q|VSKIA7VB
+6,2019,BioBERT: a pre-trained biomedical language representation model for biomedical text mining,10.1093/bioinformatics/btz682,1901.08746,3BXFPS97|3PPZP3RF|5DAANEKT|KIH6ILEG|N5NLIBHM|P63NXF48
+5,2020,Language Models are Few-Shot Learners,10.48550/arxiv.2005.14165,2005.14165,3BXFPS97|5DAANEKT|KHBIVBUH|LLNGKF6M|Y8ERMYGP
+5,2019,ERNIE: Enhanced Language Representation with Informative Entities,10.18653/v1/p19-1139,1905.07129,3BXFPS97|52UUQ6ML|C35UG4R5|CXA5CK5G|PX4BEAFB
+5,2019,SciBERT: A Pretrained Language Model for Scientific Text,10.18653/v1/d19-1371,1903.10676,3BXFPS97|5DAANEKT|CXA5CK5G|NFCIK69H|VSKIA7VB
+4,2021,Entity Concept-enhanced Few-shot Relation Extraction,10.18653/v1/2021.acl-short.124,2106.02401,3PPZP3RF|5DAANEKT|LLNGKF6M|VSKIA7VB
+4,2019,How Can We Know What Language Models Know?,10.1162/tacl_a_00324,1911.12543,5DAANEKT|LLNGKF6M|S3PGNJ74|Y8ERMYGP
+4,2019,Open Relation Extraction: Relational Knowledge Transfer from Supervised Data to Unsupervised Data,10.18653/v1/d19-1021,,LLNGKF6M|NFCIK69H|PX4BEAFB|TEUT5R7Q
+4,2019,Connecting the Dots: Document-level Neural Relation Extraction with Edge-oriented Graphs,10.18653/v1/d19-1498,1909.00228,5DAANEKT|ILTZ7IUU|KIH6ILEG|TEUT5R7Q
+4,2019,RoBERTa: A Robustly Optimized BERT Pretraining Approach,10.48550/arxiv.1907.11692,1907.11692,5DAANEKT|KIH6ILEG|LLNGKF6M|Y8ERMYGP
+3,2021,PTR: Prompt Tuning with Rules for Text Classification,10.48550/arxiv.2105.11259,2105.11259,3BXFPS97|5DAANEKT|LLNGKF6M
+3,2021,Prefix-Tuning: Optimizing Continuous Prompts for Generation,10.18653/v1/2021.acl-long.353,2101.00190,3BXFPS97|5DAANEKT|LLNGKF6M
+3,2021,Representation iterative fusion based on heterogeneous graph neural network for joint entity and relation extraction,10.1016/j.knosys.2021.106888,,5DAANEKT|N5NLIBHM|TEUT5R7Q
+3,2021,TIMERS: Document-level Temporal Relation Extraction,10.18653/v1/2021.acl-short.67,,3PPZP3RF|TEUT5R7Q|VSKIA7VB
+3,2021,Three Sentences Are All You Need: Local Path Enhanced Document Relation Extraction,10.18653/v1/2021.acl-short.126,2106.01793,3PPZP3RF|ILTZ7IUU|VSKIA7VB
+3,2021,A Relation-Oriented Clustering Method for Open Relation Extraction,10.18653/v1/2021.emnlp-main.765,2109.07205,3PPZP3RF|5DAANEKT|LLNGKF6M
+3,2021,Multilingual Entity and Relation Extraction Dataset and Model,10.18653/v1/2021.eacl-main.166,,3PPZP3RF|5DAANEKT|VSKIA7VB
+3,2021,Multimodal Relation Extraction with Efficient Graph Alignment,10.1145/3474085.3476968,,3PPZP3RF|5DAANEKT|LLNGKF6M
+3,2020,Gated POS-Level Language Model for Authorship Verification,10.24963/ijcai.2020/557,,5DAANEKT|KIH6ILEG|N5NLIBHM
+3,2020,Exploiting the Syntax-Model Consistency for Neural Relation Extraction,10.18653/v1/2020.acl-main.715,,3PPZP3RF|KIH6ILEG|VSKIA7VB
+3,2020,Graph Enhanced Dual Attention Network for Document-Level Relation Extraction,10.18653/v1/2020.coling-main.136,,5DAANEKT|ILTZ7IUU|KIH6ILEG
+3,2020,Graph Convolution over Multiple Dependency Sub-graphs for Relation Extraction,10.18653/v1/2020.coling-main.565,,5DAANEKT|KIH6ILEG|N5NLIBHM
+3,2020,Knowledge Graphs,10.1145/3447772,2003.02320,3BXFPS97|52UUQ6ML|TEUT5R7Q
+3,2020,Exploiting Cloze-Questions for Few-Shot Text Classification and Natural Language Inference,10.48550/arxiv.2001.07676,2001.07676,3BXFPS97|5DAANEKT|LLNGKF6M
+3,2020,Few-shot Relation Extraction via Bayesian Meta-learning on Relation Graphs,10.48550/arxiv.2007.02387,2007.02387,5DAANEKT|LLNGKF6M|TEUT5R7Q
+3,2019,ARNOR: Attention Regularization based Noise Reduction for Distant Supervision Relation Classification,10.18653/v1/p19-1135,,C35UG4R5|KIH6ILEG|VSKIA7VB
+3,2019,Multi-Level Matching and Aggregation Network for Few-Shot Relation Classification,10.18653/v1/p19-1277,1906.06678,KHBIVBUH|PX4BEAFB|TEUT5R7Q
+3,2019,Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks,10.18653/v1/n19-1306,1903.01306,52UUQ6ML|PX4BEAFB|TEUT5R7Q
+3,2019,OpenNRE: An Open and Extensible Toolkit for Neural Relation Extraction,10.18653/v1/d19-3029,1909.13078,KHBIVBUH|PX4BEAFB|TEUT5R7Q
+3,2019,Joint Extraction of Entities and Relations Based on a Novel Decomposition Strategy,10.48550/arxiv.1909.04273,1909.04273,5DAANEKT|KIH6ILEG|NFCIK69H
+3,2019,SpanBERT: Improving Pre-training by Representing and Predicting Spans,10.1162/tacl_a_00300,1907.10529,3PPZP3RF|5DAANEKT|KIH6ILEG
+3,2019,Hybrid Attention-Based Prototypical Networks for Noisy Few-Shot Relation Classification,10.1609/aaai.v33i01.33016407,,5DAANEKT|KHBIVBUH|TEUT5R7Q
+3,2019,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,10.48550/arxiv.1910.10683,1910.10683,3BXFPS97|LLNGKF6M|NFCIK69H
+3,2019,KEPLER: A Unified Model for Knowledge Embedding and Pre-trained Language Representation,10.1162/tacl_a_00360,1911.06136,3BXFPS97|52UUQ6ML|Y8ERMYGP
+3,2019,K-BERT: Enabling Language Representation with Knowledge Graph,10.48550/arxiv.1909.07606,1909.07606,3BXFPS97|5DAANEKT|LLNGKF6M
+3,2019,Fine-Grained Temporal Relation Extraction,10.18653/v1/p19-1280,1902.01390,5DAANEKT|P63NXF48|TEUT5R7Q

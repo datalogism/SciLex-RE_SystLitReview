@@ -1,0 +1,28 @@
+{
+ "papers_in_review": 384,
+ "papers_with_citation_data": 351,
+ "nodes": 25587,
+ "edges": 47201,
+ "core_nodes": 370,
+ "neighbour_nodes": 25217,
+ "density": 0.0001440514253659875,
+ "average_degree": 3.6856997694141556,
+ "modularity": 0.6521717272659563,
+ "communities": 56,
+ "communities_with_10_plus_nodes": 25,
+ "giant_component_nodes": 25548,
+ "diameter_giant_component_approx": 8,
+ "average_clustering": 0.08428241960799245,
+ "core_by_type": {
+  "survey": 46,
+  "benchmark": 37,
+  "model": 227,
+  "dataset": 89
+ },
+ "core_by_origin": {
+  "added by the revision": 178,
+  "first version": 192
+ },
+ "backbone_nodes": 7252,
+ "backbone_edges": 28847
+}

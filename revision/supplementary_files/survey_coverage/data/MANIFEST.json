@@ -1,0 +1,10 @@
+{
+ "source_folder": "Survey2026",
+ "own_doi": "10.48550/arxiv.2511.03610",
+ "frozen_at": "2026-11-18T14:28:29",
+ "sha256": {
+  "corpus.csv": "a8ce7c5100ec30286aa897e620196b925fa5b2057882d53163ab3940afaf59d9",
+  "s2_ids.json": "85522afde43fe44af695a0a77d3b54a957e80d3456858751754bc12ccfbff07f",
+  "survey_refs.json": "ae32c577936bf1f35b854d82bdfc379403f98c5d212a498e8deaa4be0521ec63"
+ }
+}

@@ -1,0 +1,42 @@
+release_key,doi,title,v1_dimensions_coded
+10_48550_arxiv_2205_12696,10.48550/arxiv.2205.12696,Revisiting DocRED -- Addressing the False Negative Problem in Relation Extraction,15
+10_18653_v1_2022_findings-emnlp_263,10.18653/v1/2022.findings-emnlp.263,CrossRE: A Cross-Domain Dataset for Relation Extraction,14
+Unknown_12ShadesOfRDF,,12ShadesOfRDF Github repository,0
+10_18653_v1_P19-1074,10.18653/v1/p19-1074,DocRED: A Large-Scale Document-Level Relation Extraction Dataset,19
+10_18653_V1_2020_COLING-MAIN_138,10.18653/v1/2020.coling-main.138,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,19
+10_18653_v1_2022_acl-long_395,10.18653/v1/2022.acl-long.395,Unified Structure Generation for Universal Information Extraction,21
+10_1609_aaai_v37i13_27084,10.1609/aaai.v37i13.27084,KnowGL: Knowledge Generation and Linking from Text,19
+10_18653_v1_2023_emnlp-main_96,10.18653/v1/2023.emnlp-main.96,Exploiting Asymmetry for Synthetic Training Data Generation: SynthIE and the Case of Information Extraction,22
+10_18653_v1_2020_emnlp-main_523,10.18653/v1/2020.emnlp-main.523,LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention,17
+10_18653_v1_2021_naacl-main_5,10.18653/v1/2021.naacl-main.5,A Frustratingly Easy Approach for Entity and Relation Extraction,18
+10_18653_v1_w19-5006,10.18653/v1/w19-5006,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,12
+10_18653_v1_2022_emnlp-main_1,10.18653/v1/2022.emnlp-main.1,Generative Knowledge Graph Construction: A Review,12
+10_18653_v1_2022_findings-emnlp_29,10.18653/v1/2022.findings-emnlp.29,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study,12
+10_1109_TNNLS_2021_3070843,10.1109/tnnls.2021.3070843,"A Survey on Knowledge Graphs: Representation, Acquisition and Applications",11
+https:_doi_org_10_1109_TKDE_2024_3352100,10.1109/tkde.2024.3352100,Unifying Large Language Models and Knowledge Graphs: A Roadmap,8
+10_18653_v1_2022_aacl-main_46,10.18653/v1/2022.aacl-main.46,A Decade of Knowledge Graphs in Natural Language Processing: A Survey,11
+10_1007_s11704-024-40555-y,10.1007/s11704-024-40555-y,Large language models for generative information extraction: a survey,11
+10_1109_JPROC_2023_3279374,10.1109/jproc.2023.3279374,Zero-Shot and Few-Shot Learning With Knowledge Graphs: A Comprehensive Survey,12
+10_1109_TKDE_2024_3469578,10.1109/tkde.2024.3469578,Large Language Models on Graphs: A Comprehensive Survey,13
+10_18653_v1_2020_emnlp-main_582,10.18653/v1/2020.emnlp-main.582,Coreferential Reasoning Learning for Language Representation,20
+10_18653_v1_P19-1470,10.18653/v1/p19-1470,COMET: Commonsense Transformers for Automatic Knowledge Graph Construction,19
+10_18653_v1_2020_acl-main_142,10.18653/v1/2020.acl-main.142,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,21
+10_18653_V1_2021_EMNLP-MAIN_92,10.18653/v1/2021.emnlp-main.92,Label Verbalization and Entailment for Effective Zero and Few-Shot Relation Extraction.,19
+10_1145_3485447_3511998,10.1145/3485447.3511998,KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction,19
+10_18653_v1_2023_acl-long_237,10.18653/v1/2023.acl-long.237,RED\$^\\textbackslashrm FM\\$: a Filtered and Multilingual Relation Extraction Dataset,25
+10_1016_j_ipm_2021_102563,10.1016/j.ipm.2021.102563,DWIE: An entity-centric dataset for multi-task document-level information extraction,17
+10_1093_database_baw068,10.1093/database/baw068,BioCreative V CDR task corpus: a resource for chemical disease relation extraction,14
+10_18653_v1_d17-1004,10.18653/v1/d17-1004,Position-aware Attention and Supervised Data Improve Slot Filling,17
+10_1162_tacl_a_00021,10.1162/tacl\_a\_00021,Constructing Datasets for Multi-hop Reading Comprehension Across Documents,1
+10_18653_v1_d18-1514,10.18653/v1/d18-1514,FewRel: A Large-Scale Supervised Few-Shot Relation Classification Dataset with State-of-the-Art Evaluation,18
+10_48550_arXiv_1804_06987,10.48550/arxiv.1804.06987,Improving Distantly Supervised Relation Extraction using Word and Entity Based Attention,17
+10_18653_v1_D18-1360,10.18653/v1/d18-1360,"Multi-Task Identification of Entities, Relations, and Coreference for Scientific Knowledge Graph Construction",17
+10_18653_v1_d19-1649,10.18653/v1/d19-1649,FewRel 2.0: Towards More Challenging Few-Shot Relation Classification,17
+10_48550_arXiv_2004_14855,10.48550/arxiv.2004.14855,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,17
+10_18653_v1_2021_naacl-main_200,10.18653/v1/2021.naacl-main.200,KILT: a Benchmark for Knowledge Intensive Language Tasks,9
+10_18653_v1_2022_emnlp-main_688,10.18653/v1/2022.emnlp-main.688,A Dataset for Hyper-Relational Extraction and a Cube-Filling Approach,17
+10_48550_arXiv_2104_08398,10.48550/arxiv.2104.08398,Re-TACRED: Addressing Shortcomings of the TACRED Dataset,16
+10_1093_bib_bbac282,10.1093/bib/bbac282,BioRED: a rich biomedical relation extraction dataset,16
+10_18653_v1_2021_naacl-main_278,10.18653/v1/2021.naacl-main.278,Knowledge Graph Based Synthetic Corpus Generation for Knowledge-Enhanced Language Model Pre-training,16
+10_18653_v1_D16-1128,10.18653/v1/d16-1128,Neural Text Generation from Structured Data with Application to the Biography Domain,14
+10_48550_arXiv_2308_02357,10.48550/arxiv.2308.02357,Text2KGBench: A Benchmark for Ontology-Driven Knowledge Graph Generation from Text,15

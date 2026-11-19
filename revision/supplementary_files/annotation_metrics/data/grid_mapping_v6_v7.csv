@@ -1,0 +1,707 @@
+old_dimension,old_value,new_dimension,new_value,note
+NBDOC,*,NB_DOC,,
+NBDOC,10²,NB_DOC,1e2,
+NBDOC,10³,NB_DOC,1e3,
+NBDOC,10⁵,NB_DOC,1e5,
+NBDOC,Nsp,NB_DOC,NSP,
+NBDOC,10⁴,NB_DOC,1e4,
+NBDOC,10^6,NB_DOC,1e6,
+NBDOC,10⁶,NB_DOC,1e6,
+NBDOC,10¹,NB_DOC,1e1,
+NBDOC,10^3,NB_DOC,1e3,
+NBSENT,*,NB_SENT,,
+NBSENT,10⁴,NB_SENT,1e4,
+NBSENT,Nsp,NB_SENT,NSP,
+NBSENT,10⁵,NB_SENT,1e5,
+NBSENT,10³,NB_SENT,1e3,
+NBSENT,10^3,NB_SENT,1e3,
+NBSENT,10^6,NB_SENT,1e6,
+NBSENT,10⁶,NB_SENT,1e6,
+NBSENT,10⁷,NB_SENT,1e7,
+NBSENT,10^5,NB_SENT,1e5,
+NBTRIPLES,*,NB_TRIPLES,,
+NBTRIPLES,10⁷,NB_TRIPLES,1e7,
+NBTRIPLES,10⁴,NB_TRIPLES,1e4,
+NBTRIPLES,10³,NB_TRIPLES,1e3,
+NBTRIPLES,Nsp,NB_TRIPLES,NSP,
+NBTRIPLES,10⁵,NB_TRIPLES,1e5,
+NBTRIPLES,10⁶,NB_TRIPLES,1e6,
+NBTRIPLES,10^6,NB_TRIPLES,1e6,
+NBTRIPLES,10⁹,NB_TRIPLES,1e9,
+NBTRIPLES,0,NBTRIPLES,,re-check
+NBENTITY,*,NB_ENTITY,,
+NBENTITY,10⁴,NB_ENTITY,1e4,
+NBENTITY,10³,NB_ENTITY,1e3,
+NBENTITY,10¹,NB_ENTITY,1e1,
+NBENTITY,Nsp,NB_ENTITY,NSP,
+NBENTITY,10⁶,NB_ENTITY,1e6,
+NBENTITY,10^5,NB_ENTITY,1e5,
+NBENTITY,10^6,NB_ENTITY,1e6,
+NBENTITY,10⁷,NB_ENTITY,1e7,
+NBENTITY,10⁵,NB_ENTITY,1e5,
+NBENTITY,10²,NB_ENTITY,1e2,
+NBTYPEENTITY,*,NB_ENTITY_TYPE,,
+NBTYPEENTITY,10¹,NB_ENTITY_TYPE,1e1,
+NBTYPEENTITY,10²,NB_ENTITY_TYPE,1e2,
+NBTYPEENTITY,10⁰,NB_ENTITY_TYPE,1e0,
+NBTYPEENTITY,Nsp,NB_ENTITY_TYPE,NSP,
+NBTYPEENTITY,10³,NB_ENTITY_TYPE,1e3,
+NBTYPEENTITY,10^1,NB_ENTITY_TYPE,1e1,
+NBTYPEREL,*,NB_REL_TYPE,,
+NBTYPEREL,10²,NB_REL_TYPE,1e2,
+NBTYPEREL,10¹,NB_REL_TYPE,1e1,
+NBTYPEREL,10⁰,NB_REL_TYPE,1e0,
+NBTYPEREL,96,NB_REL_TYPE,1e1,
+NBTYPEREL,10^1,NB_REL_TYPE,1e1,
+NBTYPEREL,10^2,NB_REL_TYPE,1e2,
+NBTYPEREL,10^0,NB_REL_TYPE,1e0,
+NBTYPEREL,34,NB_REL_TYPE,1e1,
+NBTYPEREL,10³,NB_REL_TYPE,1e3,
+NBTYPEREL,10⁴,NB_REL_TYPE,1e4,
+NBTYPEREL,0,NBTYPEREL,,re-check
+NBTYPEREL,10^3,NB_REL_TYPE,1e3,
+NBTYPEREL,7,NB_REL_TYPE,1e0,
+NBTYPEREL,6,NB_REL_TYPE,1e0,
+NBTYPEREL,42,NB_REL_TYPE,1e1,
+NBTYPEREL,4,NB_REL_TYPE,1e0,
+NBMODEL,*,NB_MODEL,,
+NBMODEL,10²,NB_MODEL,1e2,
+NBMODEL,10¹,NB_MODEL,1e1,
+NBMODEL,10⁰,NB_MODEL,1e0,
+NBMODEL,1,NB_MODEL,1e0,
+NBMODEL,6,NB_MODEL,1e0,
+NBMODEL,Nsp,NB_MODEL,NSP,
+NBDATASET,*,NB_DATASET,,
+NBDATASET,10¹,NBDATASET,,re-check
+NBDATASET,10°,NBDATASET,,re-check
+NBDATASET,10^1,NBDATASET,,re-check
+NBDATASET,10⁰,NBDATASET,,re-check
+NBDATASET,10^0,NBDATASET,,re-check
+NBDATASET,Nsp,NB_DATASET,NSP,
+MANUALANNOTATION,*,MANUAL_ANNOTATION,,
+MANUALANNOTATION,Nsp,MANUAL_ANNOTATION,NSP,
+MANUALANNOTATION,Partial,MANUAL_ANNOTATION,Partial,
+MANUALANNOTATION,1,MANUAL_ANNOTATION,Full,
+MANUALANNOTATION,0,MANUAL_ANNOTATION,0,
+MANUALANNOTATION,Ns,MANUAL_ANNOTATION,NSP,
+DATATYPEPROP,*,DATATYPE_PROP,,
+DATATYPEPROP,Values,DATATYPE_PROP,Number,
+DATATYPEPROP,0,DATATYPEPROP,,re-check
+DATATYPEPROP,Str,DATATYPE_PROP,String,
+DATASETSPLIT,*,DATASET_SPLIT,,
+DATASETSPLIT,Timeselection,DATASET_SPLIT,Temporal,
+DATASETSPLIT,AnnotatedData,DATASET_SPLIT,ManualTest,
+DATASETSPLIT,ChallengingCriteria,DATASETSPLIT,,re-check
+DATASETSPLIT,TimeSelection,DATASET_SPLIT,Temporal,
+DATASETSPLIT,Challengingcriteria,DATASETSPLIT,,re-check
+DATASETSPLIT,OfficialSplit,DATASET_SPLIT,Predefined,
+DATASETSPLIT,0,DATASETSPLIT,,re-check
+LOSSUPDATE_BIN,*,LOSS_UPDATE,,
+USE_NER,*,NER_TOOL,,
+USE_NER,Spacy,NER_TOOL,SpaCy,
+USE_NER,Standfordcrf-Ner,NER_TOOL,StanfordNER,
+USE_NER,spacy,NER_TOOL,SpaCy,
+USE_NER,1,USE_NER,,re-check
+USE_NER,Wikilinks,NER_TOOL,Wikilinks,
+USE_NER,StandfordNER,NER_TOOL,StanfordNER,
+USE_NER,Dbpediaspotlight,NER_TOOL,DBpediaSpotlight,
+USE_NER,Corenlp,NER_TOOL,CoreNLP,
+USE_NER,Standfordner,NER_TOOL,StanfordNER,
+USE_NER,ToolkitTexsmart,NER_TOOL,TexSmart,
+USE_NER,0,NER_TOOL,None,
+USE_NER,"Wikilinks,Stanza",NER_TOOL,Wikilinks,
+USE_NER,"Wikilinks,Stanza",NER_TOOL,Stanza,
+SELECTIONMETHOD,*,SELECTION_METHOD,,
+SELECTIONMETHOD,Timeselection,SELECTION_METHOD,TimeWindow,
+GRANULARITY,*,GRANULARITY,,
+GRANULARITY,Sentences,GRANULARITY,Sentence,
+GRANULARITY,Document,GRANULARITY,Document,
+GRANULARITY,Nsp,GRANULARITY,NSP,
+LANG,*,LANG,,
+LANG,Nsp,LANG,NSP,
+DOMAIN,*,DOMAIN,,
+DOMAIN,Medical,DOMAIN,Biomedical,
+DOMAIN,General,DOMAIN,General,
+DOMAIN,Science,DOMAIN,Scientific,
+DOMAIN,Encyclo,DOMAIN,Encyclopedic,
+DOMAIN,Biomedical,DOMAIN,Biomedical,
+DOMAIN,Bio,DOMAIN,Biomedical,
+DOMAIN,Multi,DOMAIN,,re-check
+DOMAIN,Cybersecu,DOMAIN,Cybersecurity,
+DOMAIN,Biography,DOMAIN,,re-check
+DOMAIN,Nsp,DOMAIN,NSP,
+DOMAIN,general,DOMAIN,General,
+DATASET,*,DATASET_EVAL,,re-check versions; DATASET_TRAIN
+DATASET,Semeval2017,DATASET_EVAL,SemEval2017,re-check versions; DATASET_TRAIN
+DATASET,Semeval2015,DATASET_EVAL,SemEval2015,re-check versions; DATASET_TRAIN
+DATASET,Semeval2016,DATASET_EVAL,SemEval2016,re-check versions; DATASET_TRAIN
+DATASET,Semeval2018,DATASET_EVAL,SemEval2018,re-check versions; DATASET_TRAIN
+DATASET,Scierc,DATASET_EVAL,SciERC,re-check versions; DATASET_TRAIN
+DATASET,Docred,DATASET_EVAL,DocRED,re-check versions; DATASET_TRAIN
+DATASET,Semeval2007,DATASET_EVAL,SemEval2007,re-check versions; DATASET_TRAIN
+DATASET,Conll04,DATASET_EVAL,CoNLL04,re-check versions; DATASET_TRAIN
+DATASET,Tacred,DATASET_EVAL,TACRED,re-check versions; DATASET_TRAIN
+DATASET,Fsl_Tacred,DATASET_EVAL,FSLTACRED,re-check versions; DATASET_TRAIN
+DATASET,Semeval2010,DATASET_EVAL,SemEval2010,re-check versions; DATASET_TRAIN
+DATASET,Ace,DATASET_EVAL,ACE,re-check versions; DATASET_TRAIN
+DATASET,Fewrel2,DATASET_EVAL,FewRel2,re-check versions; DATASET_TRAIN
+DATASET,Dwie,DATASET_EVAL,DWIE,re-check versions; DATASET_TRAIN
+DATASET,Nyt,DATASET_EVAL,NYT,re-check versions; DATASET_TRAIN
+DATASET,Googlere,DATASET_EVAL,GoogleRE,re-check versions; DATASET_TRAIN
+DATASET,Fewrel,DATASET_EVAL,FewRel,re-check versions; DATASET_TRAIN
+DATASET,Rebel,DATASET_EVAL,REBEL,re-check versions; DATASET_TRAIN
+DATASET,Webnlg,DATASET_EVAL,WebNLG,re-check versions; DATASET_TRAIN
+DATASET,Conll03,DATASET_EVAL,CoNLL03,re-check versions; DATASET_TRAIN
+DATASET,TREX,DATASET_EVAL,TREx,re-check versions; DATASET_TRAIN
+DATASET,SQUAD,DATASET_EVAL,SQuAD,re-check versions; DATASET_TRAIN
+DATASET,Conll,DATASET_EVAL,CoNLL,re-check versions; DATASET_TRAIN
+DATASET,Ace2005,DATASET_EVAL,ACE2005,re-check versions; DATASET_TRAIN
+DATASET,TEKGEN,DATASET_EVAL,TekGen,re-check versions; DATASET_TRAIN
+DATASET,Chemprot,DATASET_EVAL,ChemProt,re-check versions; DATASET_TRAIN
+DATASET,Duie,DATASET_EVAL,DuIE,re-check versions; DATASET_TRAIN
+DATASET,Tacrev,DATASET_EVAL,TACREV,re-check versions; DATASET_TRAIN
+DATASET,Dialogre,DATASET_EVAL,DialogRE,re-check versions; DATASET_TRAIN
+DATASET,Cdr,DATASET_EVAL,CDR,re-check versions; DATASET_TRAIN
+DATASET,Wiki-Events,DATASET_EVAL,WikiEvents,re-check versions; DATASET_TRAIN
+DATASET,Rams,DATASET_EVAL,RAMS,re-check versions; DATASET_TRAIN
+DATASET,Genia,DATASET_EVAL,GENIA,re-check versions; DATASET_TRAIN
+DATASET,Fewrel2.0,DATASET_EVAL,FewRel2,re-check versions; DATASET_TRAIN
+DATASET,N-ary,DATASET_EVAL,NAry,re-check versions; DATASET_TRAIN
+DATASET,Wiki-ZSL,DATASET_EVAL,WikiZSL,re-check versions; DATASET_TRAIN
+DATASET,Ade,DATASET_EVAL,ADE,re-check versions; DATASET_TRAIN
+DATASET,Retacred,DATASET_EVAL,ReTACRED,re-check versions; DATASET_TRAIN
+DATASET,Nyt-Multi,DATASET_EVAL,NYTMulti,re-check versions; DATASET_TRAIN
+DATASET,Wiki-KBP,DATASET_EVAL,WikiKBP,re-check versions; DATASET_TRAIN
+DATASET,Wiki-Zsl,DATASET_EVAL,WikiZSL,re-check versions; DATASET_TRAIN
+DATASET,Wiki-NRE,DATASET_EVAL,WikiNRE,re-check versions; DATASET_TRAIN
+DATASET,Geo-NRE,DATASET_EVAL,GeoNRE,re-check versions; DATASET_TRAIN
+DATASET,Ontonotes,DATASET_EVAL,OntoNotes,re-check versions; DATASET_TRAIN
+DATASET,Ace2004,DATASET_EVAL,ACE2004,re-check versions; DATASET_TRAIN
+DATASET,NYT-FB,DATASET_EVAL,NYTFB,re-check versions; DATASET_TRAIN
+DATASET,DUIE,DATASET_EVAL,DuIE,re-check versions; DATASET_TRAIN
+DATASET,N-ARY,DATASET_EVAL,NAry,re-check versions; DATASET_TRAIN
+DATASET,DOCRED,DATASET_EVAL,DocRED,re-check versions; DATASET_TRAIN
+DATASET,DocRed,DATASET_EVAL,DocRED,re-check versions; DATASET_TRAIN
+DATASET,Nyt10,DATASET_EVAL,NYT10,re-check versions; DATASET_TRAIN
+DATASET,Kbp,DATASET_EVAL,KBP,re-check versions; DATASET_TRAIN
+DATASET,Muc,DATASET_EVAL,MUC,re-check versions; DATASET_TRAIN
+DATASET,Nyt11,DATASET_EVAL,NYT11,re-check versions; DATASET_TRAIN
+DATASET,Wikihop,DATASET_EVAL,WikiHop,re-check versions; DATASET_TRAIN
+DATASET,Gds,DATASET_EVAL,GDS,re-check versions; DATASET_TRAIN
+DATASET,Naturalqa,DATASET_EVAL,NaturalQA,re-check versions; DATASET_TRAIN
+DATASET,Openentity,DATASET_EVAL,OpenEntity,re-check versions; DATASET_TRAIN
+DATASET,DocRED-IE,DATASET_EVAL,DocREDIE,re-check versions; DATASET_TRAIN
+DATASET,Biored,DATASET_EVAL,BioRED,re-check versions; DATASET_TRAIN
+DATASET,DocRED-FE,DATASET_EVAL,DocREDFE,re-check versions; DATASET_TRAIN
+DATASET,Ace2002,DATASET_EVAL,ACE2002,re-check versions; DATASET_TRAIN
+DATASET,Ace2003,DATASET_EVAL,ACE2003,re-check versions; DATASET_TRAIN
+DATASET,Ace2007,DATASET_EVAL,ACE2007,re-check versions; DATASET_TRAIN
+DATASET,Conll02,DATASET_EVAL,CoNLL02,re-check versions; DATASET_TRAIN
+DATASET,VIsualGenome,DATASET_EVAL,VisualGenome,re-check versions; DATASET_TRAIN
+DATASET,N-Ary,DATASET_EVAL,NAry,re-check versions; DATASET_TRAIN
+DARASET,*,DATASET_EVAL,,typo of DATASET
+DARASET,Squad,DATASET_EVAL,SQuAD,typo of DATASET
+DATSET,*,DATASET_EVAL,,typo of DATASET
+TASL,*,TASL,,typo: TASK or DATASET? re-check
+TASK,KnowledgeGraphCompletion,TASK,,re-check: not a V7 task (Other?)
+TASK,RelationExtraction,TASK,RE,re-check: RC/RE decision tree
+TASK,MachineTranslation,TASK,,re-check: not a V7 task (Other?)
+TASK,QuestionAnswering,TASK,QA,
+TASK,NaturalLanguageInference,TASK,,re-check: not a V7 task (Other?)
+TASK,Retrieval,TASK,,re-check: not a V7 task (Other?)
+TASK,NamedEntityRecognition,TASK,NER,
+TASK,DocumentUnderstanding,TASK,,re-check: not a V7 task (Other?)
+TASK,RelationIdentification,TASK,RI,
+TASK,DomainGeneralization,TASK,,re-check: not a V7 task (Other?)
+TASK,RetrievalAugmentedGeneration,TASK,,re-check: not a V7 task (Other?)
+TASK,UnsupervisedDomainAdaptation,TASK,,re-check: not a V7 task (Other?)
+TASK,RelationClassif,TASK,RC,re-check: add RI when negatives exist
+TASK,CoreferenceResolution,TASK,CR,
+TASK,Entitytyping,TASK,ET,
+TASK,Coref,TASK,CR,
+TASK,Relationextraction,TASK,RE,re-check: RC/RE decision tree
+TASK,EndToEndRE,TASK,RE,re-check: RC/RE decision tree
+TASK,Ner,TASK,NER,
+TASK,Entitylinking,TASK,EL,
+TASK,Slotfilling,TASK,SlotFilling,
+TASK,Relationclassif,TASK,RC,re-check: add RI when negatives exist
+TASK,Tabletotext,TASK,,re-check: not a V7 task (Other?)
+TASK,NLU,TASK,,re-check: usually removed or Other
+TASK,LongContext,TASK,,re-check: not a V7 task (Other?)
+TASK,GraphMachineLearning,TASK,,re-check: not a V7 task (Other?)
+TASK,AutomaticSpeechRecognition,TASK,,re-check: not a V7 task (Other?)
+TASK,IntentDetection,TASK,,re-check: not a V7 task (Other?)
+TASK,HealthcareMedicalAi,TASK,,re-check: not a V7 task (Other?)
+TASK,SceneGraphGeneration,TASK,,re-check: not a V7 task (Other?)
+TASK,ObjectDetection,TASK,,re-check: not a V7 task (Other?)
+TASK,VideoUnderstanding,TASK,,re-check: not a V7 task (Other?)
+TASK,MetaLearning,TASK,,re-check: not a V7 task (Other?)
+TASK,LanguageModeling,TASK,,re-check: not a V7 task (Other?)
+TASK,TableStructureRecognition,TASK,,re-check: not a V7 task (Other?)
+TASK,Ocr,TASK,,re-check: not a V7 task (Other?)
+TASK,EmotionRecognition,TASK,,re-check: not a V7 task (Other?)
+TASK,AspectBasedSentimentAnalysis,TASK,,re-check: not a V7 task (Other?)
+TASK,ReinforcementLearning,TASK,,re-check: not a V7 task (Other?)
+TASK,Summarization,TASK,,re-check: not a V7 task (Other?)
+TASK,ImageUnderstanding,TASK,,re-check: not a V7 task (Other?)
+TASK,Agents,TASK,,re-check: not a V7 task (Other?)
+TASK,MedicalImaging,TASK,,re-check: not a V7 task (Other?)
+TASK,MaterialsChemistry,TASK,,re-check: not a V7 task (Other?)
+TASK,TextClassification,TASK,,re-check: not a V7 task (Other?)
+TASK,Graph-To-Text,TASK,G2T,
+TASK,Eventrelationextraction,TASK,,re-check: not a V7 task (Other?)
+TASK,,TASK,,re-check: not a V7 task (Other?)
+TASK,Documentclassif,TASK,,re-check: not a V7 task (Other?)
+TASK,Nlu,TASK,,re-check: usually removed or Other
+TASK,Nli,TASK,,re-check: not a V7 task (Other?)
+TASK,ObjectExtraction,TASK,,re-check: not a V7 task (Other?)
+TASK,EventReasoning,TASK,,re-check: not a V7 task (Other?)
+TASK,reasoning,TASK,,re-check: not a V7 task (Other?)
+TASK,Relclustering,TASK,,re-check: not a V7 task (Other?)
+TASK,Eventextraction,TASK,EventExtraction,
+TASK,Temporalre,TASK,,re-check: not a V7 task (Other?)
+TASK,Continualqa,TASK,,re-check: not a V7 task (Other?)
+TASK,Continualre,TASK,,re-check: not a V7 task (Other?)
+TASK,Qa,TASK,QA,
+TASK,CausalRelationExtraction,TASK,,re-check: not a V7 task (Other?)
+TASK,Texttograph,TASK,,re-check: not a V7 task (Other?)
+TASK,TriggerExtraction,TASK,,re-check: not a V7 task (Other?)
+TASK,TypeExtract,TASK,,re-check: not a V7 task (Other?)
+TASK,TemporalRE,TASK,,re-check: not a V7 task (Other?)
+TASK,AnnotationText,TASK,,re-check: not a V7 task (Other?)
+TASK,RuleGeneration,TASK,,re-check: not a V7 task (Other?)
+TASK,NoiseClassif,TASK,,re-check: not a V7 task (Other?)
+TASK,Topicmodel,TASK,,re-check: not a V7 task (Other?)
+TASK,Probing,TASK,,re-check: not a V7 task (Other?)
+TASK,Sentimentanalysis,TASK,,re-check: not a V7 task (Other?)
+TASK,IMPLICIT_Discourse,TASK,,re-check: not a V7 task (Other?)
+TASK,PseudoLabelling,TASK,,re-check: not a V7 task (Other?)
+TASK,Unsuperviseddomainadaptation,TASK,,re-check: not a V7 task (Other?)
+TASK,Ontologybuild,TASK,,re-check: not a V7 task (Other?)
+TASK,Linkpred,TASK,,re-check: not a V7 task (Other?)
+TASK,Representationlearning,TASK,,re-check: not a V7 task (Other?)
+TASK,RAnking,TASK,,re-check: not a V7 task (Other?)
+TASK,NodeCLassif,TASK,,re-check: not a V7 task (Other?)
+TASK,EdgeClassif,TASK,,re-check: not a V7 task (Other?)
+TASK,Classif,TASK,,re-check: not a V7 task (Other?)
+TASK,ImageClassif,TASK,,re-check: not a V7 task (Other?)
+TASK,VQA,TASK,,re-check: not a V7 task (Other?)
+TASK,Kbmanagement,TASK,,re-check: not a V7 task (Other?)
+TASK,RELclustering,TASK,,re-check: not a V7 task (Other?)
+TASK,Reasoning,TASK,,re-check: not a V7 task (Other?)
+TASK,RAG,TASK,,re-check: not a V7 task (Other?)
+TASK,Tripleclassif,TASK,,re-check: not a V7 task (Other?)
+ARCHI,LargeLanguageModelLlm,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,InContextLearningFewShotPrompting,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,TransferLearning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Adam,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Finbert,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LSTM,ARCHI_COMPONENT,LSTM,
+ARCHI,GRU,ARCHI_COMPONENT,GRU,
+ARCHI,Crf,ARCHI_COMPONENT,CRF,
+ARCHI,Svm,ARCHI_COMPONENT,SVM,
+ARCHI,ILP,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rulesystem,ARCHI_COMPONENT,RuleSystem,
+ARCHI,RandomForest,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,CRF,ARCHI_COMPONENT,CRF,
+ARCHI,RNN,ARCHI_COMPONENT,RNN,
+ARCHI,CNN,ARCHI_COMPONENT,CNN,
+ARCHI,BILSTM,ARCHI_COMPONENT,BiLSTM,
+ARCHI,Llama3,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,FineTuning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Qlora,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rlhf,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,KnowledgeDistillation,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Llama31,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Mistral7b,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Transformer,ARCHI,,re-check: which backbone family?
+ARCHI,MultiHeadAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Peft,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Llama2,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Bpe,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LayerNormalization,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rag,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Dropout,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Softmax,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Elmo,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gcn,ARCHI_COMPONENT,GCN,
+ARCHI,DeepseekR1,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Adamw,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,AutoregressiveModelAr,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DomainAdaptationDa,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,AutoencoderAe,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Llava,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,PrefixTuning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Encoder,BACKBONE_FAMILY,EncoderOnly,
+ARCHI,ChainOfThoughtCot,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SupervisedFineTuningSft,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Seq2seq,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Embedding,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,PreTraining,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Attention,ARCHI_COMPONENT,Attention,
+ARCHI,Encoder-Decoder,BACKBONE_FAMILY,EncoderDecoder,
+ARCHI,TokenEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,PositionnalEMbed,ARCHI_COMPONENT,PositionEmbedding,
+ARCHI,ENtityEmbedding,ARCHI_COMPONENT,EntityEmbedding,
+ARCHI,TypeEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,POSEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,MultiAtttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,ContextCompression,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gru,ARCHI_COMPONENT,GRU,
+ARCHI,ContextRot,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,ContrastiveLearning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SelfConsistency,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,TreeOfThoughts,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GraphNeuralNetwork,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Whisper,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Sentencepiece,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,ConstitutionalAi,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Qwen3,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Jailbreak,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rlaif,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DeepseekV3,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gcg,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Qwen25Vl,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,VisionLanguageModelVlm,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gemini25,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Graphrag,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Hallucination,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Mamba,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DirectPreferenceOptimizationDpo,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Adafactor,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Detr,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rpn,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,FasterRCnn,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,PromptTuning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LabelSmoothing,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Roipool,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DeformableAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,FastRcnn,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,RCnn,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,MultiTaskLearning,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Lora,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Colbert,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SwinTransformer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,React,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Convolution,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,BatchNormalization,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,1x1Convolution,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GlobalAveragePooling,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Grpo,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gelu,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GptOss,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Qwen25,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gpt4o,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Qwen2Vl,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gemma3,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Probing,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Mixtral,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,ResidualBlock,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Resnet,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,KeyValueCache,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SkipConnection,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,OptimalTransport,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,MixtureOfExpertsMoe,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Diffusion,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,CosineAnnealing,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,StableDiffusion,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Sora,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Vae,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SlidingWindowAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Agent,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Stylegan,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,AttentionUNet,ARCHI_COMPONENT,UNet,
+ARCHI,AgentSkills,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,NucleusSampling,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rouge,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Performer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Mlp,ARCHI_COMPONENT,MLPHead,
+ARCHI,AdaptiveThreshold,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Pooling,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,BinaryClassif,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SpanGraphPropagation,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DynamicTimeWarpingPooling,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GCN,ARCHI_COMPONENT,GCN,
+ARCHI,classifLayer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GaussianGraphGenerator,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,ProtoNet,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GNN,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GraphAttentionNetwork,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,FNN,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Memory,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DataAugmentation,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,FFN,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LeakyRelu,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,MLP,ARCHI_COMPONENT,MLPHead,
+ARCHI,StochasticMap,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,RelEmbedding,ARCHI_COMPONENT,RelationEmbedding,
+ARCHI,Graphtransformer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,CorefEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,KB,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SentenceEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,StructuredPerceptron,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,CascadeDecoder,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SSAN,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Birnn,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Pointernet,ARCHI_COMPONENT,PointerNetwork,
+ARCHI,NgramAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Decoder,BACKBONE_FAMILY,DecoderOnly,
+ARCHI,GateMechanism,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,NER,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LabelEMbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,CMAN,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,HierarchicalBilstm,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,EpisodicMemoryReplay,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,HyperbolicClassif,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SiameseNetwork,ARCHI_COMPONENT,SiameseNetwork,
+ARCHI,CommonSenseKG,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,HyperbolicGRU,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,UMtreeDecoder,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,RGCN,ARCHI_COMPONENT,RGCN,
+ARCHI,CharacterEmbed,ARCHI_COMPONENT,CharEmbedding,
+ARCHI,BAgEncoder,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,BiLinearClassif,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,NodeEmbed,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,linearCombinationLayer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Atttention,ARCHI_COMPONENT,Attention,
+ARCHI,DenselyConnectedLayer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,HeterogeneousGraph,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,WalkLayer,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,EntityMapping,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Pipeline,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Gan,ARCHI_COMPONENT,GAN,
+ARCHI,PCNN,ARCHI_COMPONENT,PCNN,
+ARCHI,HierarchicalAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,BRAT,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Unet,ARCHI_COMPONENT,UNet,
+ARCHI,ATLOP,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,LookUp,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Ranker,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SelectedAttention,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DistanceFct,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Rnn,ARCHI_COMPONENT,RNN,
+ARCHI,MLM,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,SelfTraining,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Largelanguagemodelllm,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Domainadaptationda,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,DocEmbeding,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GAT,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Markovnet,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,GAN,ARCHI_COMPONENT,GAN,
+ARCHI,SVM,ARCHI_COMPONENT,SVM,
+ARCHI,SAE,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,VAE,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Multi,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Protonet,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Ilp,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Markovchain,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Lda,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,Mmc,ARCHI,,re-check: not a V7 component (PwC method?)
+ARCHI,?,ARCHI_COMPONENT,,
+PTM,Bert,PTM,BERT,
+PTM,Gpt3,PTM,GPT3,
+PTM,BERT,PTM,BERT,
+PTM,Llama,PTM,LLaMA,
+PTM,Gpt4,PTM,GPT4,
+PTM,SciBERT,PTM,SciBERT,
+PTM,Glove,PTM,GloVe,
+PTM,Albert,PTM,ALBERT,
+PTM,Roberta,PTM,RoBERTa,
+PTM,Spanbert,PTM,SpanBERT,
+PTM,Rebel,BASE_SYSTEM,REBEL,
+PTM,Gpt2,PTM,GPT2,
+PTM,Clip,PTM,CLIP,
+PTM,Biobert,PTM,BioBERT,
+PTM,ELMO,PTM,ELMo,
+PTM,Characterbert,PTM,CharacterBERT,re-check: check it is used
+PTM,BioBart,PTM,BioBART,
+PTM,Glm,PTM,GLM,
+PTM,Ernie,PTM,ERNIE,
+PTM,Transformerxl,PTM,TransformerXL,
+PTM,Xlnet,PTM,XLNet,
+PTM,Luke,PTM,LUKE,
+PTM,GPT4,PTM,GPT4,
+PTM,LLAMA2,PTM,LLaMA2,
+PTM,GLM,PTM,GLM,
+PTM,LLAMA,PTM,LLaMA,
+PTM,GPT3,PTM,GPT3,
+LEARNINGMETHOD,Finetuning,TRAINING_REGIME,FineTuning,
+LEARNINGMETHOD,1,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,Pretraining,TRAINING_REGIME,ContinuedPretraining,re-check: FromScratch?
+LEARNINGMETHOD,Instruct,TRAINING_REGIME,InstructionTuning,
+LEARNINGMETHOD,Promptbased,LEARNINGMETHOD,,re-check: InContextLearning or ZeroShot
+LEARNINGMETHOD,Reinforcement,TRAINING_REGIME,ReinforcementLearning,
+LEARNINGMETHOD,Prompttuning,TRAINING_REGIME,PEFT,
+LEARNINGMETHOD,Contrastive,TRAINING_REGIME,ContrastiveTraining,
+LEARNINGMETHOD,Continual,TRAINING_REGIME,ContinualLearning,
+LEARNINGMETHOD,Fewshot,EVAL_SETTING,FewShot,
+LEARNINGMETHOD,Training,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,Zeroshot,EVAL_SETTING,ZeroShot,
+LEARNINGMETHOD,Contraint-drivenLearning,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,AdversarialTraining,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,Self-Training,TRAINING_REGIME,SelfTraining,
+LEARNINGMETHOD,Distant,SUPERVISION_SOURCE,DistantSupervision,
+LEARNINGMETHOD,None,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,TeacherForcing,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,EM_optimisation,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,?,LEARNINGMETHOD,,re-check: TRAINING_REGIME / EVAL_SETTING
+LEARNINGMETHOD,Snowball,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,HLR,LEARNINGMETHOD,,re-check: no V7 value
+LEARNINGMETHOD,PEFT,TRAINING_REGIME,PEFT,
+SOURCE,Wikidata,KB_SOURCE,Wikidata,
+SOURCE,Wikipedia,TEXT_SOURCE,Wikipedia,
+SOURCE,Deutschewelle,TEXT_SOURCE,DeutscheWelle,
+SOURCE,Mesh,KB_SOURCE,MeSH,
+SOURCE,Pubmed,TEXT_SOURCE,PubMed,
+SOURCE,Tac-Kbp,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,?,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Semeval2018,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Semeval2017,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Fewrel,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Umls,KB_SOURCE,UMLS,
+SOURCE,Gnormplus,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Nlm-Gene,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Ncbi,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,ConceptNet,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,WEBNLG,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Nyt,TEXT_SOURCE,NYT,
+SOURCE,Freebase,KB_SOURCE,Freebase,
+SOURCE,Diffbotkg,KB_SOURCE,DiffbotKG,
+SOURCE,PWC,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Wikitext-103,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Dbpedia,KB_SOURCE,DBpedia,
+SOURCE,OpenBG500,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,BOOKCORPUS,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Wiki-Kb,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Nyt-Fb,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Trex,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Docred,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Googlere,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Webnlg,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Semeval2010,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Reuters,TEXT_SOURCE,Reuters,
+SOURCE,Medline,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Web,TEXT_SOURCE,Web,
+SOURCE,NYT,TEXT_SOURCE,NYT,
+SOURCE,BaseKB,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Xinhua,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,GraphEVe,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CognitiveCompGroup,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Ldc,TEXT_SOURCE,LDC,
+SOURCE,Timebank,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Aquaint,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Thyme,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Gdkd,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Civic,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Tbdense,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Aclpapers,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Sciencejournal,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Simplequestions,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Tacred,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Aptreppoirt,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Hotpotqa,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Triviaqa,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Wned,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Zeroshotre,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Fever,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Wizardofwikipedia,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,AidaConll-Yago,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Eli5,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Autoprotocol,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Cn-Dbpedia,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Wikibio,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,TEKGEN,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,PANTHEON,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,WIKIDATA,KB_SOURCE,Wikidata,
+SOURCE,ProBase,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,PMCOA,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,OncoKB,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CKB,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CIVIC,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,GDKD,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,ATOMIC,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,NELL,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,VerbNET,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CN-DBpedia,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CiteSeer,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,DBLP,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Cora,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,WordNET,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,WordNet,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,DBpedia,KB_SOURCE,DBpedia,
+SOURCE,YAGO,KB_SOURCE,YAGO,
+SOURCE,TransOMCS,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,ASER,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,Vikidia,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,KnowledgeOccean,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+SOURCE,CausalBank,SOURCE,,"re-check: text source, KB source or DERIVED_FROM?"
+INPUT,TEXT,INPUT,Text,
+INPUT,Graph,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,TypeEntity,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,NER,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,Embedding,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,POSTAG,INPUT,POS,
+INPUT,TExt,INPUT,Text,
+INPUT,Indexedspan,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,subject,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,relation,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,Visual,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,DependencyParsing,INPUT,DependencyParse,
+INPUT,document,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,EntityDesc,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,UncertaintyProba,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,text,INPUT,Text,
+INPUT,RelationDescription,INPUT,RelationDescriptions,
+INPUT,Relation,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,Questions,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,ConsistencyParsing,INPUT,,re-check: not a V7 input (NER: GoldEntities?)
+INPUT,RUle,INPUT,Rules,
+INPUT,NERType,INPUT,EntityTypes,
+COSTEVAL_BIN,0,COST_REPORT,0,
+COSTEVAL_BIN,1,COSTEVAL_BIN,,re-check: which items?
+COSTEVAL_BIN,?,COST_REPORT,?,
+USENEGATIVEEXAMPLE_BIN,0,NEGATIVE_EXAMPLES,0,
+USENEGATIVEEXAMPLE_BIN,1,USENEGATIVEEXAMPLE_BIN,,re-check: ExplicitLabel or ImplicitPairs
+USENEGATIVEEXAMPLE_BIN,?,NEGATIVE_EXAMPLES,?,
+USENEGATIVEEXAMPLE_BIN,NSP,NEGATIVE_EXAMPLES,NSP,
+DECODINGMETHOD_BIN,0,DECODINGMETHOD_BIN,,re-check: which method?
+DECODINGMETHOD_BIN,1,DECODINGMETHOD_BIN,,re-check: which method?
+DECODINGMETHOD_BIN,NSP,DECODING,NSP,
+DECODINGMETHOD_BIN,?,DECODING,?,
+OBJECTPROPERTIES_BIN,0,OBJECTPROPERTIES_BIN,,re-check: all (alpha poor)
+OBJECTPROPERTIES_BIN,1,OBJECTPROPERTIES_BIN,,re-check: all (alpha poor)
+OBJECTPROPERTIES_BIN,?,OBJECT_GROUNDING,?,
+OBJECTPROPERTIES_BIN,NSP,OBJECT_GROUNDING,NSP,
+OBJECTPROPERTIES_BIN,Nsp,OBJECT_GROUNDING,NSP,
+SYNTHGENERATION_BIN,0,SYNTHGENERATION_BIN,,re-check: label source
+SYNTHGENERATION_BIN,?,SUPERVISION_SOURCE,?,
+SYNTHGENERATION_BIN,1,SUPERVISION_SOURCE,Synthetic,re-check
+SYNTHGENERATION_BIN,,SYNTHGENERATION_BIN,,re-check: label source
+SURVEY_METHODO_BIN,1,SURVEY_METHODO_BIN,,re-check: FullSLR or PartialSLR
+SURVEY_METHODO_BIN,0,SURVEY_METHODOLOGY,None,
+SURVEY_METHODO_BIN,?,SURVEY_METHODOLOGY,?,
+BENCHMARKTYPE,Quali,SURVEY_TYPE,Qualitative,
+BENCHMARKTYPE,Quanti,BENCHMARKTYPE,,re-check: ResultsCompilation or Experimental
+BENCHMARKTYPE,?,SURVEY_TYPE,?,
+SEMANTICWEBTECHNO,?,SW_COVERAGE,?,
+LINEARIZEDGRAPH_BIN,1,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,0,LINEARISATION,NA,
+LINEARIZEDGRAPH_BIN,"(entytyType: s, (r:o),...)",LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,JsonData,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,[s]s[r]p[o]...,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,Subject: s Object: o Relation: p,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,"(s,p,o)",LINEARISATION,"(s,p,o)",
+LINEARIZEDGRAPH_BIN,NSP,LINEARISATION,NSP,
+LINEARIZEDGRAPH_BIN,<triplet>s<subj> o <obj> p <subj>...,LINEARISATION,REBELTags,
+LINEARIZEDGRAPH_BIN,"<s,p,o>",LINEARISATION,"<s,p,o>",
+LINEARIZEDGRAPH_BIN,HeadEntity: s TailEntity: o Relation:p,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+LINEARIZEDGRAPH_BIN,"p(s,o) p(s,o)",LINEARISATION,"p(s,o)",
+LINEARIZEDGRAPH_BIN,?,LINEARISATION,?,
+LINEARIZEDGRAPH_BIN,None,LINEARIZEDGRAPH_BIN,,re-check: template (KeyValue?)
+DATASET_CREATED,*,DATASET_CREATED,,
+MODEL,*,MODEL,,
+PTM,*,PTM,,
+INPUT,*,INPUT,,
+TASK,*,TASK,,
+PAPER_TYPE,*,PAPER_TYPE,,
