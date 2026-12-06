@@ -1,0 +1,251 @@
+paper_key,paper,year,system,dataset,setting,micro,macro,diff
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,KECPM (Text-Image),JMERE,few-shot,39.96,21.29,18.67
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,AGBAN+MEGA (Text-Image),JMERE,few-shot,32.71,15.1,17.61
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,BiRTE (Text),JMERE,few-shot,35.1,15.7,19.4
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,EEGA (Text-Image),JMERE,few-shot,36.44,17.43,19.01
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,SpERT (Text),JMERE,few-shot,37.69,19.6,18.09
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,Tplinker (Text),JMERE,few-shot,29.0,12.21,16.79
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cros,2024,UMGF+MEGA (Text-Image),JMERE,few-shot,31.53,13.94,17.59
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Ens.+ASP,ADE,,82.21,82.21,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,GPT+ASP,ADE,,83.89,83.89,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,ADE,"one-shot, no ASP Checking",88.3,88.75,-0.45
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,ADE,"one-shot, no ASP Checking",37.28,37.28,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"10% TD + ASP checker, E",90.4,90.91,-0.51
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"10% TD + ASP checker, ER",83.89,83.89,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"15% TD + ASP checker, E",90.73,91.16,-0.43
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"15% TD + ASP checker, ER",84.0,84.0,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"5% TD + ASP checker, E",90.13,90.61,-0.48
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,ADE,"5% TD + ASP checker, ER",79.61,79.61,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ASPER,ADE,,75.3,75.3,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,ADE,"fine-tuned, no ASP Checking",90.32,90.84,-0.52
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,ADE,"fine-tuned, no ASP Checking",82.84,82.84,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ITER,ADE,,75.7,75.7,0.0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Ens.+ASP,CoNLL04,,60.54,58.59,1.95
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,GPT+ASP,CoNLL04,,60.51,58.91,1.6
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,CoNLL04,"one-shot, no ASP Checking",73.29,67.42,5.87
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,CoNLL04,"one-shot, no ASP Checking",44.78,48.42,-3.64
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"10% TD + ASP checker, E",80.45,74.79,5.66
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"10% TD + ASP checker, ER",60.51,58.91,1.6
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"15% TD + ASP checker, E",80.2,73.58,6.62
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"15% TD + ASP checker, ER",57.71,55.31,2.4
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"5% TD + ASP checker, E",77.68,72.52,5.16
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,CoNLL04,"5% TD + ASP checker, ER",58.07,58.64,-0.57
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ASPER,CoNLL04,,52.41,53.27,-0.86
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,CoNLL04,"fine-tuned, no ASP Checking",80.27,74.59,5.68
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,CoNLL04,"fine-tuned, no ASP Checking",58.82,57.31,1.51
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ITER,CoNLL04,,34.37,27.58,6.79
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Ens.+ASP,SciERC,,37.23,35.37,1.86
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,GPT+ASP,SciERC,,38.23,35.37,2.86
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,SciERC,"one-shot, no ASP Checking",42.83,35.56,7.27
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,One-shot prompt,SciERC,"one-shot, no ASP Checking",7.89,7.37,0.52
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"10% TD + ASP checker, E",62.32,61.55,0.77
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"10% TD + ASP checker, ER",38.23,35.37,2.86
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"15% TD + ASP checker, E",64.16,64.1,0.06
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"15% TD + ASP checker, ER",40.63,35.05,5.58
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"5% TD + ASP checker, E",59.14,59.15,-0.01
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,fine-tuned ChatGPT,SciERC,"5% TD + ASP checker, ER",32.46,31.14,1.32
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ASPER,SciERC,,21.73,16.06,5.67
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,SciERC,"fine-tuned, no ASP Checking",61.7,60.94,0.76
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,Fine-tuned GPT,SciERC,"fine-tuned, no ASP Checking",26.55,22.94,3.61
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,2026,ITER,SciERC,,10.53,10.0,0.53
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,TableSequence,ACE04,,63.3,59.6,3.7
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,,ACE04,,59.7,49.4,10.3
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,TableSequence,ACE05,,67.6,64.3,3.3
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,,ACE05,,63.4,60.2,3.2
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,TableSequence,ADE,,80.1,80.1,0.0
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,,ADE,,89.3,79.2,10.1
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,TableSequence,CoNLL04,,75.8,75.4,0.4
+79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequenc,2020,,CoNLL04,,73.8,73.6,0.2
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,ERICA BERT,FIGER,,74.71,77.85,-3.14
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,ERICA RoBERTa,FIGER,,77.04,80.77,-3.73
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,BERT,FIGER,,72.68,75.5,-2.82
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,CP,FIGER,,72.48,76.27,-3.79
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,ERNIE,FIGER,,73.39,76.51,-3.12
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,MTB,FIGER,,72.94,76.37,-3.43
+9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Mode,2020,RoBERTa,FIGER,,76.38,79.24,-2.86
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,Entity-Aware BERT,SemEval-2018 T7,multiple-per-pass,83.9,80.5,3.4
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,Entity-Aware BERT,SemEval-2018 T7,single-per-pass,83.1,81.4,1.7
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,Entity-Aware BERT (multiple-per-pass),SemEval-2018 T7,,83.9,80.5,3.4
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,Entity-Aware BERT (single-per-pass),SemEval-2018 T7,,83.1,81.4,1.7
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,,SemEval-2018 T7,Top 3 in the Shared Task,82.8,76.7,6.1
+8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,Top 3 in the Shared Task,SemEval-2018 T7,,82.8,76.7,6.1
+7X3UKQHL,CrossRE: A Cross-Domain Dataset for Relation Extraction,2022,,CrossRE,,45.4,30.66,14.74
+7X3UKQHL,CrossRE: A Cross-Domain Dataset for Relation Extraction,2022,,CrossRE,avg.,55.63,28.29,27.34
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,DeBERTa-v3 large 304M,Biographical,,92.0,83.0,9.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,LLaMA 3.1 8B,Biographical,,91.0,75.0,16.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,SOTA,Biographical,,93.0,87.0,6.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,DeBERTa-v3 large 304M,NYT,,93.0,84.0,9.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,LLaMA 3.1 8B,NYT,,94.0,89.0,5.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,SOTA,NYT,,90.0,87.0,3.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,DeBERTa-v3 large 304M,TACRED-RE,,85.0,71.0,14.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,LLaMA 3.1 8B,TACRED-RE,,89.0,78.0,11.0
+3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits o,2025,SOTA,TACRED-RE,,87.0,78.0,9.0
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"Balance, 10%",79.82,62.3,17.52
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"Balance, 100%",90.48,84.37,6.11
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"DA, 10%",80.43,67.22,13.21
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"DA, 100%",90.56,86.31,4.25
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"Normal, 8-shot",17.05,13.68,3.37
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,CMeIE,"ST, 10%",78.92,58.46,20.46
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"Balance, 10%",83.38,67.59,15.79
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"Balance, 100%",92.08,86.42,5.66
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"DA, 10%",83.4,67.84,15.56
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"DA, 100%",92.14,86.68,5.46
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"Normal, 8-shot",38.02,36.54,1.48
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,CMeIE,"ST, 10%",81.26,65.79,15.47
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"Balance, 10%",49.2,27.96,21.24
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"Balance, 100%",68.81,47.35,21.46
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"DA, 10%",54.98,33.38,21.6
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"DA, 100%",68.77,47.35,21.42
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"Normal, 8-shot",8.93,2.18,6.75
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,ChemProt,"ST, 10%",54.17,30.67,23.5
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"Balance, 10%",56.96,36.43,20.53
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"Balance, 100%",69.14,47.16,21.98
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"DA, 10%",57.28,38.99,18.29
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"DA, 100%",69.12,47.07,22.05
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"Normal, 8-shot",8.65,6.17,2.48
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,ChemProt,"ST, 10%",53.55,33.62,19.93
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"Balance, 10%",23.37,2.17,21.2
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"Balance, 100%",41.52,25.31,16.21
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"DA, 10%",24.53,5.84,18.69
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"DA, 100%",41.24,27.28,13.96
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"Normal, 8-shot",3.92,1.13,2.79
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DialogRE,"ST, 10%",0.0,0.0,0.0
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"Balance, 10%",54.16,45.51,8.65
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"Balance, 100%",73.66,64.49,9.17
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"DA, 10%",55.65,46.22,9.43
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"DA, 100%",73.52,71.73,1.79
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"Normal, 8-shot",45.7,44.96,0.74
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DialogRE,"ST, 10%",46.54,34.7,11.84
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"Balance, 10%",94.42,90.46,3.96
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"Balance, 100%",96.22,95.01,1.21
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"DA, 10%",94.46,92.91,1.55
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"DA, 100%",96.13,96.0,0.13
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"Normal, 8-shot",39.0,36.62,2.38
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,DuIE2.0,"ST, 10%",93.81,89.27,4.54
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"Balance, 10%",95.09,93.48,1.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"Balance, 100%",96.43,95.73,0.7
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"DA, 10%",95.23,93.7,1.53
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"DA, 100%",96.44,96.01,0.43
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"Normal, 8-shot",82.14,80.31,1.83
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,DuIE2.0,"ST, 10%",93.35,90.49,2.86
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SciERC,Few,69.9,71.57,-1.67
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SciERC,Many,92.88,93.51,-0.63
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SciERC,Medium,89.51,89.94,-0.43
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SciERC,Overall,88.91,83.09,5.82
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"Balance, 10%",54.66,10.31,44.35
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"Balance, 100%",89.12,83.41,5.71
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"DA, 10%",54.72,10.11,44.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"DA, 100%",87.78,81.17,6.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"Normal, 8-shot",39.12,10.41,28.71
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SciERC,"ST, 10%",64.07,31.48,32.59
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SciERC,Few,72.38,73.47,-1.09
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SciERC,Many,94.08,94.83,-0.75
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SciERC,Medium,91.54,91.88,-0.34
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SciERC,Overall,90.04,84.83,5.21
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SciERC,Few,69.28,71.34,-2.06
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SciERC,Many,93.33,93.9,-0.57
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SciERC,Medium,88.82,89.42,-0.6
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SciERC,Overall,88.81,82.95,5.86
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SciERC,Few,70.55,72.32,-1.77
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SciERC,Many,93.98,94.61,-0.63
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SciERC,Medium,87.73,88.48,-0.75
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SciERC,Overall,89.22,83.31,5.91
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SciERC,Few,67.78,69.98,-2.2
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SciERC,Many,91.93,92.98,-1.05
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SciERC,Medium,87.52,88.05,-0.53
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SciERC,Overall,89.01,83.27,5.74
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"Balance, 10%",74.0,51.71,22.29
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"Balance, 100%",89.01,83.27,5.74
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"DA, 10%",76.9,60.55,16.35
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"DA, 100%",90.04,84.83,5.21
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"Normal, 8-shot",22.07,23.26,-1.19
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SciERC,"ST, 10%",76.32,56.94,19.38
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SciERC,Few,69.64,71.79,-2.15
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SciERC,Many,92.25,92.96,-0.71
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SciERC,Medium,87.83,88.49,-0.66
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SciERC,Overall,87.58,82.61,4.97
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SemEval-2010 T8,Few,73.87,49.8,24.07
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SemEval-2010 T8,Many,89.52,88.97,0.55
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SemEval-2010 T8,Medium,88.0,87.84,0.16
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,DSC,SemEval-2010 T8,Overall,89.0,82.19,6.81
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"Balance, 10%",54.61,34.63,19.98
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"Balance, 100%",89.1,81.88,7.22
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"DA, 10%",58.26,41.84,16.42
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"DA, 100%",89.44,82.44,7.0
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"Normal, 8-shot",9.7,2.69,7.01
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,SemEval-2010 T8,"ST, 10%",74.12,60.1,14.02
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SemEval-2010 T8,Few,77.69,53.31,24.38
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SemEval-2010 T8,Many,91.06,90.71,0.35
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SemEval-2010 T8,Medium,89.57,89.5,0.07
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Focal,SemEval-2010 T8,Overall,90.55,84.21,6.34
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SemEval-2010 T8,Few,0.0,0.0,0.0
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SemEval-2010 T8,Many,75.81,70.42,5.39
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SemEval-2010 T8,Medium,6.27,3.39,2.88
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,GHM-C,SemEval-2010 T8,Overall,70.99,43.79,27.2
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SemEval-2010 T8,Few,79.66,53.53,26.13
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SemEval-2010 T8,Many,90.6,90.32,0.28
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SemEval-2010 T8,Medium,88.98,88.71,0.27
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,LDAM,SemEval-2010 T8,Overall,90.15,83.83,6.32
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SemEval-2010 T8,Few,74.58,50.42,24.16
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SemEval-2010 T8,Many,90.59,90.17,0.42
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SemEval-2010 T8,Medium,89.02,89.53,-0.51
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Normal,SemEval-2010 T8,Overall,90.01,83.4,6.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"Balance, 10%",69.9,44.71,25.19
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"Balance, 100%",90.01,83.4,6.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"DA, 10%",76.53,54.54,21.99
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"DA, 100%",92.31,83.2,9.11
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"Normal, 8-shot",54.55,48.54,6.01
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,SemEval-2010 T8,"ST, 10%",76.81,63.55,13.26
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SemEval-2010 T8,Few,56.18,38.17,18.01
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SemEval-2010 T8,Many,71.54,71.22,0.32
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SemEval-2010 T8,Medium,70.56,70.13,0.43
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Re-sample,SemEval-2010 T8,Overall,71.31,65.37,5.94
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"Balance, 10%",65.43,47.32,18.11
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"Balance, 100%",71.68,63.41,8.27
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"DA, 10%",67.19,48.64,18.55
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"DA, 100%",73.86,63.38,10.48
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"Normal, 8-shot",1.76,1.02,0.74
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,TACREV,"ST, 10%",66.89,48.84,18.05
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"Balance, 10%",77.0,61.4,15.6
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"Balance, 100%",78.3,67.08,11.22
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"DA, 10%",76.25,63.09,13.16
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"DA, 100%",81.41,69.63,11.78
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"Normal, 8-shot",30.88,29.46,1.42
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,TACREV,"ST, 10%",32.93,7.32,25.61
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"Balance, 10%",46.5,37.82,8.68
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"Balance, 100%",72.82,71.31,1.51
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"DA, 10%",49.74,44.37,5.37
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"DA, 100%",74.2,73.36,0.84
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"Normal, 8-shot",44.85,37.89,6.96
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Fine-Tune,Wiki80,"ST, 10%",45.91,37.47,8.44
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"Balance, 10%",64.86,60.67,4.19
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"Balance, 100%",82.96,82.79,0.17
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"DA, 10%",67.86,63.99,3.87
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"DA, 100%",83.86,83.72,0.14
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"Normal, 8-shot",76.34,75.11,1.23
+RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical B,2022,Prompt,Wiki80,"ST, 10%",65.04,60.86,4.18
+FG6KPQ6Y,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Netwo,2020,Context-Aware LSTM,Wikidata,,72.07,17.2,54.87
+FG6KPQ6Y,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Netwo,2020,GP-GNN,Wikidata,,82.29,31.12,51.17
+FG6KPQ6Y,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Netwo,2020,RECON-EAC,Wikidata,,85.42,38.96,46.46
+FG6KPQ6Y,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Netwo,2020,RECON-EAC-KGGAT,Wikidata,,86.48,40.6,45.88
+FG6KPQ6Y,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Netwo,2020,RECON,Wikidata,,87.23,44.23,43.0
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Baseline,GutBrainIE,NER task,79.0,70.0,9.0
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Baseline,GutBrainIE,NEL task,52.0,39.0,13.0
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Baseline,GutBrainIE,M-RE task,33.0,21.0,12.0
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Baseline,GutBrainIE,C-RE task,27.0,20.0,7.0
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,GutUZH,GutBrainIE,NER,84.08,76.13,7.95
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Gut-Instincts,GutBrainIE,NER,83.82,75.91,7.91
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,NLPatVCU,GutBrainIE,NER,83.7,71.69,12.01
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,ICUE,GutBrainIE,NER,83.31,75.46,7.85
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,LYX-DMIIP-FDU,GutBrainIE,NER,82.59,73.47,9.12
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,ata2425ds,GutBrainIE,NER,81.64,72.17,9.47
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,greenday,GutBrainIE,NER,81.14,74.71,6.43
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Graphswise-1,GutBrainIE,NER,80.1,71.85,8.25
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,BASELINE,GutBrainIE,NER,79.27,70.47,8.8
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,ataupd2425-gainer,GutBrainIE,NER,78.37,52.81,25.56
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,DS@GT-bioasq-task6,GutBrainIE,NER,77.43,68.72,8.71
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,DS@GT-BioNER,GutBrainIE,NER,76.06,64.69,11.37
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,ataupd2425-pam,GutBrainIE,NER,72.47,67.63,4.84
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,Schemalink,GutBrainIE,NER,56.02,46.5,9.52
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,BIU-ONLP,GutBrainIE,NER,48.16,37.11,11.05
+RSUHPF6S,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extra,2026,lasigeBioTM,GutBrainIE,NER,25.09,8.63,16.46

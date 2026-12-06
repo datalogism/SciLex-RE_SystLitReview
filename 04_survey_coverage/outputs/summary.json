@@ -1,0 +1,43 @@
+{
+ "corpus_papers_with_doi": 352,
+ "corpus_records_without_doi": 20,
+ "surveys_compared": 27,
+ "surveys_with_references": 27,
+ "surveys_slr_v7": [
+  "BAJ6JLV8",
+  "3PPZP3RF"
+ ],
+ "surveys_slr_v6_only": [
+  "V9W7W644",
+  "P63NXF48"
+ ],
+ "surveys_to_code": [
+  "52UUQ6ML",
+  "5DAANEKT",
+  "N5NLIBHM",
+  "T8ZJ73VR"
+ ],
+ "median_recall": 0.051,
+ "max_recall": [
+  0.228,
+  "KIH6ILEG"
+ ],
+ "corpus_cited_by_some_survey": 142,
+ "corpus_uncited": 210,
+ "uncited_by_period": {
+  "2019-2022": "53/156",
+  "2023-2026": "151/170",
+  "<2019": "6/26"
+ },
+ "uncited_by_type": {
+  "benchmarks": "23/29",
+  "datasets": "46/86",
+  "models": "141/226",
+  "surveys": "32/51"
+ },
+ "cited_by_ge3_surveys_since_2019_not_in_corpus": 40,
+ "survey_refs_distinct": 2625,
+ "survey_refs_in_corpus": 142,
+ "own_v1_refs": 134,
+ "own_v1_refs_in_corpus": 109
+}

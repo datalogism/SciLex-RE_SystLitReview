@@ -1,0 +1,15 @@
+\begin{table}[ht!]
+\centering
+\footnotesize
+\caption{Answers of the annotation models. Full text: share of answers made on the PDF text (otherwise title and abstract). Quotes found: share of evidence quotes located in the paper text (fuzzy match, score $\geq 90$). GLiNER2 quotes are the passages it classified, not text it wrote.}
+\label{tab:model_profile}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Answers} & \textbf{Full text} & \textbf{Confidence H / M / L (\%)} & \textbf{Quotes} & \textbf{Quotes found} \\
+\midrule
+DeepSeek V4.1 Flash & 13,059 & 89\% & 63 / 19 / 18 & 17,424 & 96.3\% \\
+GLiNER2 & 6,288 & 81\% & 14 / 56 / 30 & 5,563 & 88.2\% \\
+Claude Opus 5.5 & 6,259 & 87\% & 49 / 38 / 13 & 4,842 & 98.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}

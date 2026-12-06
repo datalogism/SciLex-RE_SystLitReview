@@ -1,0 +1,3230 @@
+{
+ "IWSVLPIS": {},
+ "LLNGKF6M": {
+  "TASK": [
+   "RC",
+   "RE"
+  ],
+  "REPORTS": [
+   "Cost",
+   "LLMExtraction"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SW_COVERAGE": [
+   "Section"
+  ]
+ },
+ "N5NLIBHM": {
+  "TASK": [
+   "EventExtraction",
+   "NaryRE",
+   "OpenRE",
+   "RC",
+   "RE",
+   "RI"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ]
+ },
+ "L77WIUIK": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "NER",
+   "EL",
+   "Other"
+  ],
+  "REPORTS": [
+   "LLMExtraction"
+  ],
+  "SURVEY_TYPE": [
+   "Experimental"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "COVERAGE_START": [
+   "2023"
+  ],
+  "COVERAGE_END": [
+   "2023"
+  ]
+ },
+ "3PPZP3RF": {
+  "COVERAGE_END": [
+   "2023"
+  ],
+  "COVERAGE_START": [
+   "2020"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "Cost",
+   "EvaluationCritique",
+   "LLMExtraction"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "FullSLR"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "CR",
+   "EventExtraction",
+   "EvidenceExtraction",
+   "NER",
+   "NaryRE",
+   "OpenRE",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "XEPKERPR": {},
+ "M7ETV86F": {
+  "TASK": [
+   "NER",
+   "EL"
+  ],
+  "SW_COVERAGE": [
+   "Section"
+  ],
+  "SURVEY_TYPE": [
+   "Experimental"
+  ]
+ },
+ "ZL77T2EN": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "UKVCZN94": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "QA",
+   "RI"
+  ]
+ },
+ "I4VN5R26": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "TASK": [
+   "NER",
+   "QA",
+   "RC",
+   "RI"
+  ]
+ },
+ "DCPQS64K": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "EventExtraction",
+   "NER",
+   "RI"
+  ]
+ },
+ "S3PGNJ74": {
+  "COVERAGE_START": [
+   "1980"
+  ],
+  "REPORTS": [
+   "CodeAvailability",
+   "Cost",
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "EL",
+   "Kbmanagement",
+   "NER",
+   "RI"
+  ]
+ },
+ "V9W7W644": {
+  "COVERAGE_END": [
+   "2017"
+  ],
+  "COVERAGE_START": [
+   "1999"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Central"
+  ],
+  "TASK": [
+   "EL",
+   "NER",
+   "RC",
+   "RI",
+   "Relclustering"
+  ]
+ },
+ "SH68EXH2": {
+  "COVERAGE_START": [
+   "NSP"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "None"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "EL",
+   "Kbmanagement",
+   "NER",
+   "RC",
+   "RI",
+   "Reasoning"
+  ]
+ },
+ "ILTZ7IUU": {
+  "COVERAGE_END": [
+   "2024"
+  ],
+  "COVERAGE_START": [
+   "1992"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "Cost",
+   "EvaluationCritique",
+   "LLMExtraction"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "EventExtraction",
+   "RI"
+  ]
+ },
+ "52UUQ6ML": {
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "EL",
+   "NER",
+   "QA",
+   "RI"
+  ]
+ },
+ "Y8ERMYGP": {
+  "COVERAGE_END": [
+   "2023"
+  ],
+  "COVERAGE_START": [
+   "NSP"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "Cost",
+   "EvaluationCritique",
+   "LLMExtraction"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "Linkpred",
+   "NER",
+   "Ontologybuild",
+   "QA",
+   "RI",
+   "Rag"
+  ]
+ },
+ "SIH53TFH": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "TASK": [
+   "CR",
+   "ET",
+   "NER",
+   "RI"
+  ]
+ },
+ "TEUT5R7Q": {
+  "COVERAGE_END": [
+   "2022"
+  ],
+  "COVERAGE_START": [
+   "1984"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "CodeAvailability",
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "CR",
+   "EL",
+   "ET",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "NFCIK69H": {
+  "COVERAGE_START": [
+   "NSP"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "Cost",
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "NER",
+   "RI"
+  ]
+ },
+ "5QGJT3J7": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "CJ9K9DK2": {
+  "COVERAGE_END": [
+   "2021"
+  ],
+  "COVERAGE_START": [
+   "2018"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "RC"
+  ]
+ },
+ "KHBIVBUH": {
+  "COVERAGE_END": [
+   "2020"
+  ],
+  "COVERAGE_START": [
+   "2005"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "I2DAH8IW": {
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "Cost"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "None"
+  ],
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RI"
+  ]
+ },
+ "GPPDT5F7": {
+  "DATASET_MODEL_INTERACTION": [
+   "None"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "None"
+  ],
+  "TASK": [
+   "NER",
+   "RI"
+  ]
+ },
+ "PX4BEAFB": {
+  "COVERAGE_END": [
+   "2020"
+  ],
+  "COVERAGE_START": [
+   "1995"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Experimental"
+  ],
+  "REPORTS": [
+   "CodeAvailability",
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Experimental",
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "C35UG4R5": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "BAJ6JLV8": {
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "PartialSLR"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "FE64EA5S": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "Eventextraction",
+   "Ner",
+   "Ri"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "COVERAGE_START": [
+   "1987"
+  ]
+ },
+ "J76LCAYB": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "NER",
+   "RI",
+   "Topicmodel"
+  ]
+ },
+ "YM83754K": {
+  "COVERAGE_END": [
+   "2023"
+  ],
+  "COVERAGE_START": [
+   "2018"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "Cost"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "None"
+  ],
+  "TASK": [
+   "Et",
+   "Probing",
+   "Qa",
+   "Ri",
+   "Sentimentanalysis"
+  ]
+ },
+ "SUDG37BT": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "EL",
+   "NER",
+   "RI"
+  ]
+ },
+ "KIH6ILEG": {
+  "COVERAGE_END": [
+   "2020"
+  ],
+  "COVERAGE_START": [
+   "2004"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Analytical"
+  ],
+  "REPORTS": [
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "Ner",
+   "Ri"
+  ]
+ },
+ "CXA5CK5G": {
+  "DATASET_MODEL_INTERACTION": [
+   "None"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "Rc",
+   "Re"
+  ]
+ },
+ "IMJXEQF2": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "KBDBGLVZ": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "J3RAFH3Z": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "KDQU754Q": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "PYASTM64": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "EUD3BBYX": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "486ZVE7Y": {
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "T9239WHW": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "EL"
+  ]
+ },
+ "RE74A53R": {
+  "COVERAGE_END": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ]
+ },
+ "38YVNXFQ": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "VVJBIGI3": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "5QY6CNZR": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "FXLSX7BA": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "BK7JU56J": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "K6TIXUKZ": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "J6ERZQMC": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "F7YUK2RE": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "3AGZHWHI": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "HJCIHKIK": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "JR928C2Y": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "HCE4LTNT": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "DTTWQ6RR": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "KVP8ISSW": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "2UILXT6W": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "RVS2LNDZ": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "F74N5LGN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "YV92FVMA": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "P28SS8W2": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "FWXAI2VX": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "JXIJZQXM": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "4ARX9UN2": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "MKZ2Y5Z9": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "HLVGXYXY": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "NZ43J7ZH": {
+  "TASK": [
+   "MD",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "ZX9ULKQV": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "AYPVLJHH": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "QM8IAMWD": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "JSD2N858": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "TJUR6VQL": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "FVE2QLRY": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "YA6KKHMI": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "8VEH3CZW": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "R5ADR6E3": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "5IG3GTG2": {
+  "TASK": [
+   "EL",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "FPTFHHZ3": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "BCCMRHG7": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "NER"
+  ]
+ },
+ "G6PR2HMS": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "7AGMW79A": {
+  "TASK": [
+   "Other"
+  ]
+ },
+ "KHIPZP4I": {},
+ "68L4FK23": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "VLIXAT3X": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "7PH952XK": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "NN848TJ8": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "PPPS86AE": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "8AEQCNMI": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "IC3CYINY": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "78YU8F82": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "24V57ZNG": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "5HTUXIQM": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "AHV25EAR": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "UYRNWDFQ": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "EBMFX49L": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "MFY3VDY6": {
+  "TASK": [
+   "EL",
+   "MD",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "L9IRLA7C": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "UBIVEBHV": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "FU8RM7WC": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "PFQ9IKPX": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "6R7X9E7K": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "VGXGYJH3": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "VDBQVHUM": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "JP9ZXDP6": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "KCJV4EVD": {
+  "TASK": [
+   "CR",
+   "RC",
+   "RI"
+  ]
+ },
+ "3Q3JPYIP": {
+  "TASK": [
+   "OpenRE",
+   "RC"
+  ]
+ },
+ "Z3CRIHLM": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "9KV3ZD4I": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "P53WRGQJ": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "4HN5VVYU": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "89HTBWR7": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "7FTUEQLM": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "U2ZRI9CP": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "HLYWSVN9": {
+  "TASK": [
+   "RI"
+  ]
+ },
+ "GQV7LY89": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "PHYATTNC": {
+  "TASK": [
+   "NER",
+   "Other",
+   "QA",
+   "RC",
+   "RI"
+  ]
+ },
+ "9EXLY7J6": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "4PNZHL3U": {
+  "TASK": [
+   "OpenRE",
+   "RC"
+  ]
+ },
+ "EYRN53HP": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "KZMYRNGX": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "QA"
+  ]
+ },
+ "CNWFH898": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "ZBGQMNX7": {
+  "TASK": [
+   "MD",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "8UZS8J6U": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "EQTMYXEE": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "FNNDSH7R": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "6PSH2XD2": {
+  "TASK": [
+   "Other",
+   "RC"
+  ]
+ },
+ "T338GEM9": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "TYBU4CZW": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "76WPJS3V": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "EQEJXLXB": {
+  "TASK": [
+   "Other"
+  ]
+ },
+ "DZ2BRQA8": {
+  "TASK": [
+   "G2T",
+   "RC",
+   "RI"
+  ]
+ },
+ "ZC7J8I2D": {},
+ "I5IBGWZ9": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "UUHVZ8HY": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "NFLK7LR6": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "CW7AU8GY": {
+  "TASK": [
+   "MD",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "7ETZYX9E": {},
+ "UQ8QE377": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "EGQ3DWPX": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "VSAVPIBS": {
+  "TASK": [
+   "ED",
+   "EL",
+   "ET",
+   "EventExtraction",
+   "EvidenceExtraction",
+   "MD",
+   "NER",
+   "OpenRE",
+   "QA",
+   "RE",
+   "RI",
+   "SlotFilling"
+  ]
+ },
+ "LGU8LGES": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RE"
+  ]
+ },
+ "6DIZR8ZU": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "Z887A96B": {
+  "TASK": [
+   "QuestionAnswering",
+   "RelationExtraction"
+  ]
+ },
+ "RSSV6MY7": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "NER"
+  ]
+ },
+ "AQCVD2BD": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "CCIH2YYG": {
+  "TASK": [
+   "Implicit_Discourse",
+   "RC"
+  ]
+ },
+ "SJP4SZ5K": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "5MXZR6AX": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "HS9ZVCMV": {
+  "TASK": [
+   "Nlu"
+  ]
+ },
+ "L3KUZULS": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "ZKXAYE88": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "JWSNQWYH": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "VTB8EMJS": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "8PVPTNZN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "4L3JJWCP": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "3GCL8CIN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "CTRE5RZC": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "2BLA8TGP": {
+  "TASK": [
+   "Noiseclassif",
+   "RC"
+  ]
+ },
+ "FD2WPTU7": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "SUVF83ZP": {
+  "TASK": [
+   "EventExtraction",
+   "RC"
+  ]
+ },
+ "PQWZI288": {
+  "TASK": [
+   "EvidenceExtraction",
+   "RC"
+  ]
+ },
+ "D3Q46JF2": {
+  "TASK": [
+   "RC",
+   "Rulegeneration"
+  ]
+ },
+ "57JQI755": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "FFJA9FXH": {
+  "TASK": [
+   "EvidenceExtraction",
+   "RC"
+  ]
+ },
+ "WQPGDJU6": {
+  "TASK": [
+   "CR",
+   "QA",
+   "RC"
+  ]
+ },
+ "62ETFNBN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "4NDZSBGA": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "8TAT35CP": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "IGWPSIXS": {
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "TV9S9LUG": {
+  "TASK": [
+   "Eventreasoning",
+   "RC",
+   "RI",
+   "Reasoning"
+  ]
+ },
+ "MA9UPT9Z": {
+  "TASK": [
+   "Objectextraction"
+  ]
+ },
+ "7UZRCBHT": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "9ZUX9X9B": {
+  "TASK": [
+   "Annotationtext",
+   "Cr",
+   "Et",
+   "Eventextraction"
+  ]
+ },
+ "6KRE9Y2H": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "F9P5J7XT": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "T5SJTTLN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "5MAZUD5Z": {
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "G94TBTWE": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "HTQYSA9L": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "6GXJ4PX3": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "GXCD2KWI": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "4TUHXV23": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE"
+  ]
+ },
+ "9W4JGJVB": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "CTE6PHGE": {
+  "TASK": [
+   "RC",
+   "RE"
+  ]
+ },
+ "AJURR4MN": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "CH6VXDNJ": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "9EIUB54G": {
+  "TASK": [
+   "ET",
+   "NER",
+   "QA",
+   "RC"
+  ]
+ },
+ "7F6LMXCA": {
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "J858WCXJ": {
+  "TASK": [
+   "EL",
+   "NER",
+   "RC",
+   "RE"
+  ]
+ },
+ "BXZFX3CA": {
+  "TASK": [
+   "RC",
+   "Temporalre"
+  ]
+ },
+ "LTXYGLL6": {
+  "TASK": [
+   "EvidenceExtraction",
+   "RC"
+  ]
+ },
+ "FRCEU8ZJ": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "GSP8HNNM": {
+  "TASK": [
+   "Mrc",
+   "QA",
+   "RE"
+  ]
+ },
+ "XGYX5TND": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "JBLX2W9D": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "87MYXZGQ": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "F9ZCQS2K": {
+  "TASK": [
+   "Nlu",
+   "RC"
+  ]
+ },
+ "YYTHYUKL": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "EZWRWVF2": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "FG6KPQ6Y": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "L4P2L3SH": {
+  "TASK": [
+   "Rc"
+  ]
+ },
+ "PQWPZKHW": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "GRMX8AMY": {
+  "TASK": [
+   "RC",
+   "RE"
+  ]
+ },
+ "PGFQ4DEF": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "B6SZC3GW": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE"
+  ]
+ },
+ "UCZTV6KI": {
+  "TASK": [
+   "Nlu",
+   "RC"
+  ]
+ },
+ "79EZCFJZ": {
+  "TASK": [
+   "NER"
+  ]
+ },
+ "8JGMJCAQ": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "UGNNVVR3": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "G7SF5CT2": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "QUUM5NQ7": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "TX3ENUAM": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "6D7DYW95": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "F7ZKBR8J": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "Y6CYWDLI": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "EV4JAK9V": {
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "CVVLLV2E": {
+  "TASK": [
+   "G2T",
+   "RE"
+  ]
+ },
+ "ED95Y6G2": {
+  "TASK": [
+   "Re"
+  ]
+ },
+ "S3DINC5K": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "6ELFUQFC": {
+  "TASK": [
+   "CR",
+   "RC",
+   "RI"
+  ]
+ },
+ "RQ4YQUDI": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "ZJ75ZR24": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "U3EPVFBC": {
+  "TASK": [
+   "Ner",
+   "Nlu",
+   "Re"
+  ]
+ },
+ "FCHJL5IX": {
+  "TASK": [
+   "Rc"
+  ]
+ },
+ "DRF29YUT": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "77BRGY97": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "IKI9FNCZ": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "EMUQ98JA": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "XQWYVFIL": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "RNKU3T4G": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "44RHS6N2": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE"
+  ]
+ },
+ "YHEJ5U7L": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "2ZHQ5DPN": {
+  "TASK": [
+   "RC",
+   "RE"
+  ]
+ },
+ "BB2IB652": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RC",
+   "Typeextract"
+  ]
+ },
+ "BS8TQIAM": {
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "YQHLC8MD": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "LEFZIZGN": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "J6YUMN6B": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "9TWLL53D": {
+  "TASK": [
+   "ET",
+   "Nlu",
+   "QA",
+   "RC"
+  ]
+ },
+ "AZHE8Q6T": {
+  "TASK": [
+   "NER",
+   "Nlu",
+   "RC"
+  ]
+ },
+ "LH5GL8FX": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "CB6GCZG3": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "94WZDL7N": {
+  "TASK": [
+   "RC",
+   "Triggerextraction"
+  ]
+ },
+ "L7VZM3JH": {
+  "TASK": [
+   "RE"
+  ]
+ },
+ "APRM2UYC": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "JWL2WADR": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "8FNAUDAU": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "NUM26HEG": {
+  "TASK": [
+   "CR",
+   "EL",
+   "ET",
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "MAUIPPK9": {},
+ "HW4HMSEY": {
+  "TASK": [
+   "EL",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "L3T33GNU": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "QIN6FV65": {
+  "TASK": [
+   "G2T",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "ACVC5PTI": {
+  "TASK": [
+   "ED",
+   "Other"
+  ]
+ },
+ "CDJPDZ36": {
+  "TASK": [
+   "GraphToText"
+  ]
+ },
+ "99H9XR95": {},
+ "7LGH753B": {
+  "COVERAGE_END": [
+   "NA"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "LZUVLBND": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "TASK": [
+   "RC"
+  ]
+ },
+ "LEXA584T": {
+  "TASK": [
+   "NER",
+   "RC"
+  ]
+ },
+ "DERMVLZK": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "9KEDLAIQ": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "CR",
+   "NER",
+   "NaryRE",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "P5ZLNV29": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ]
+ },
+ "BKBZYRUX": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "GXJVEQUK": {},
+ "TAC2IXCZ": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "G7U53IGM": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "4M9HMLMX": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "BVFH4JQ4": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "2QXHLS6Z": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "QUAPGL3P": {
+  "TASK": [
+   "NER"
+  ]
+ },
+ "WTQPRN83": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "4V8WW8YL": {
+  "TASK": [
+   "Other"
+  ]
+ },
+ "9J8SNVLX": {
+  "TASK": [
+   "Re"
+  ]
+ },
+ "FMJIITCL": {
+  "TASK": [
+   "NER",
+   "RC",
+   "RE"
+  ]
+ },
+ "P9SHB6GR": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "3JH6LN54": {
+  "TASK": [
+   "G2T",
+   "Ner"
+  ]
+ },
+ "FVLPIHSA": {
+  "TASK": [
+   "Ner",
+   "Re",
+   "Tabletotext"
+  ]
+ },
+ "PKAQGKWN": {
+  "TASK": [
+   "Tabletotext"
+  ]
+ },
+ "9PSH3MML": {
+  "TASK": [
+   "Texttograph"
+  ]
+ },
+ "9VCWZUW7": {
+  "TASK": [
+   "CR",
+   "Causalrelationextraction",
+   "ET",
+   "EventExtraction",
+   "Eventrelationextraction",
+   "RI"
+  ]
+ },
+ "3222N6S7": {
+  "TASK": [
+   "NER",
+   "EL",
+   "RE",
+   "RC",
+   "RI",
+   "Other"
+  ]
+ },
+ "VX6Z9J3X": {
+  "TASK": [
+   "El",
+   "Ner",
+   "Rc"
+  ]
+ },
+ "SYERSNEZ": {
+  "TASK": [
+   "ET",
+   "NER",
+   "RC"
+  ]
+ },
+ "ZAZAAYEN": {
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "2BLLCIED": {
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "ZASPSKQC": {
+  "TASK": [
+   "El",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "QP34XXX3": {
+  "TASK": [
+   "EL",
+   "NER",
+   "RC"
+  ]
+ },
+ "CK7EQN8M": {
+  "TASK": [
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "LDVQHAAU": {
+  "TASK": [
+   "Re",
+   "Ri"
+  ]
+ },
+ "EX3TTA6L": {
+  "TASK": [
+   "Cr",
+   "Ner",
+   "Ri"
+  ]
+ },
+ "LY2GIBDH": {
+  "TASK": [
+   "Eventextraction"
+  ]
+ },
+ "6BE59RUX": {
+  "TASK": [
+   "Ner",
+   "Reasoning",
+   "Retrieval",
+   "Ri"
+  ]
+ },
+ "A5YJ5WPQ": {
+  "TASK": [
+   "RI"
+  ]
+ },
+ "6ZSVI67W": {
+  "TASK": [
+   "Continualqa",
+   "Continualre",
+   "Qa",
+   "Rc"
+  ]
+ },
+ "BEGQMKW5": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Ner",
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "RH6HV3B5": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Et",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "4WI7VJBN": {
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RC",
+   "RI"
+  ]
+ },
+ "8S7RZAVX": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "SE89IIXL": {
+  "TASK": [
+   "El",
+   "Ner",
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "Y6SRC6D9": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "K38KHIQ8": {
+  "TASK": [
+   "Ri"
+  ]
+ },
+ "DX9YBYQX": {
+  "TASK": [
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "K4674E8Z": {
+  "TASK": [
+   "Cr",
+   "Et",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "NST97FQY": {
+  "TASK": [
+   "Eventrelationextraction",
+   "Temporalre"
+  ]
+ },
+ "TCFQ4CKD": {
+  "TASK": [
+   "Re",
+   "Ri"
+  ]
+ },
+ "9HBQXG7V": {
+  "TASK": [
+   "El",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "DZAY7N74": {
+  "TASK": [
+   "RE",
+   "RI"
+  ]
+ },
+ "NF6HAWLI": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Ner",
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "KVNCQTXA": {
+  "TASK": [
+   "Re",
+   "Ri"
+  ]
+ },
+ "CU47Z9GW": {
+  "TASK": [
+   "MRC",
+   "SlotFilling"
+  ]
+ },
+ "4ZTC677B": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "XBZS6JHH": {
+  "TASK": [
+   "El",
+   "Et",
+   "G2T",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "T5LZL8NI": {
+  "TASK": [
+   "Eventextraction"
+  ]
+ },
+ "CPK85GH4": {
+  "TASK": [
+   "Re",
+   "Ri"
+  ]
+ },
+ "JUWKCLG8": {
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RI"
+  ]
+ },
+ "N2KVEF4I": {
+  "TASK": [
+   "EventExtraction",
+   "NER"
+  ]
+ },
+ "ILD3CJBL": {
+  "TASK": [
+   "NER",
+   "EL",
+   "RE",
+   "RC",
+   "RI"
+  ]
+ },
+ "82IAII7J": {
+  "TASK": [
+   "Ner",
+   "Rc"
+  ]
+ },
+ "GF2SWKT3": {
+  "TASK": [
+   "Eventextraction",
+   "Eventrelationextraction"
+  ]
+ },
+ "T5K3ZVNF": {
+  "TASK": [
+   "Cr",
+   "El",
+   "Eventextraction",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "TUM2FN6A": {
+  "TASK": [
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "ICZ8NUZR": {
+  "TASK": [
+   "Re",
+   "Ri"
+  ]
+ },
+ "QLTWCFVD": {
+  "TASK": [
+   "NER",
+   "RI"
+  ]
+ },
+ "296AX68Y": {
+  "TASK": [
+   "Ner"
+  ]
+ },
+ "RUJG5JHA": {
+  "TASK": [
+   "Cr",
+   "Ner",
+   "Re",
+   "Ri"
+  ]
+ },
+ "TCLZCW43": {
+  "TASK": [
+   "EvidenceExtraction",
+   "Nlu",
+   "QA",
+   "RI",
+   "SlotFilling"
+  ]
+ },
+ "RRA79MCD": {
+  "TASK": [
+   "Ner",
+   "Ri"
+  ]
+ },
+ "MZZ4Q8NY": {
+  "TASK": [
+   "CR",
+   "ET",
+   "Eventextraction",
+   "Eventrelationextraction"
+  ]
+ },
+ "7FZ3597B": {
+  "TASK": [
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "KCCRKLFP": {
+  "TASK": [
+   "EL",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "TZMSBRP7": {
+  "TASK": [
+   "NER",
+   "CR",
+   "RE",
+   "RC",
+   "RI",
+   "EL",
+   "Other"
+  ]
+ },
+ "M2HVLRDA": {
+  "TASK": [
+   "RC"
+  ]
+ },
+ "LI4PILVK": {
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RI",
+   "SlotFilling"
+  ]
+ },
+ "Z9V99IYQ": {
+  "TASK": [
+   "Et",
+   "Rc",
+   "Re",
+   "Ri"
+  ]
+ },
+ "99YK4MEN": {
+  "TASK": [
+   "Rc"
+  ]
+ },
+ "7X3UKQHL": {
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "KD9VJ3D5": {
+  "TASK": [
+   "EL",
+   "NER",
+   "RE",
+   "RI",
+   "Relclustering"
+  ]
+ },
+ "A3FVFBSU": {
+  "TASK": [
+   "G2T"
+  ]
+ },
+ "T7JXWKC8": {
+  "TASK": [
+   "CR",
+   "NER",
+   "RE",
+   "RI"
+  ]
+ },
+ "I59QF9CS": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "NER",
+   "NaryRE"
+  ]
+ },
+ "5IMJV57T": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "NER"
+  ]
+ },
+ "78U52PL6": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI"
+  ]
+ },
+ "RSUHPF6S": {
+  "TASK": [
+   "NER",
+   "EL",
+   "RE",
+   "RC",
+   "RI"
+  ]
+ },
+ "SGQQS38L": {},
+ "UY53HXE7": {},
+ "JYDBKKGZ": {
+  "DATASET_MODEL_INTERACTION": [
+   "Experimental"
+  ],
+  "REPORTS": [
+   "Cost",
+   "LLMExtraction"
+  ],
+  "SURVEY_TYPE": [
+   "Experimental",
+   "Qualitative"
+  ]
+ },
+ "LCMSYHSM": {
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "OpenRE",
+   "MD"
+  ]
+ },
+ "89D779PM": {
+  "TASK": [
+   "QA"
+  ]
+ },
+ "TSI5M66W": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "3Q45YLH8": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "KYJPBY3Y": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "8YYYVJ75": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ]
+ },
+ "AC7DVF32": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "EL",
+   "RE"
+  ]
+ },
+ "RSHSIG9S": {
+  "COVERAGE_START": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "MD",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "D8F4ITK7": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "5IBUJK5P": {
+  "COVERAGE_END": [
+   "NA"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "TASK": [
+   "Other",
+   "RE"
+  ]
+ },
+ "YLQ22L9F": {
+  "REPORTS": [
+   "0"
+  ],
+  "TASK": [
+   "RC",
+   "RI"
+  ]
+ },
+ "6ETXRMXF": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "VNGKTIWW": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "Continualre"
+  ]
+ },
+ "W8INATCW": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "CR",
+   "RC",
+   "RI"
+  ]
+ },
+ "ZVHXFH9Y": {
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "5UHWL7L8": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ]
+ },
+ "P7SEDC7F": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "CR",
+   "EL",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "VUNB63UN": {
+  "COVERAGE_END": [
+   "NA"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "NA"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "IMG68W8I": {
+  "REPORTS": [
+   "0"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "NER",
+   "RE"
+  ]
+ },
+ "5N394HKI": {
+  "TASK": [
+   "Other"
+  ]
+ },
+ "FZQUWSVH": {
+  "TASK": [
+   "NA",
+   "Other"
+  ]
+ },
+ "2N8KIFU5": {
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "VSKIA7VB": {
+  "COVERAGE_START": [
+   "2004"
+  ],
+  "REPORTS": [
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Experimental",
+   "Qualitative"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "TASK": [
+   "NER",
+   "RC",
+   "RI"
+  ]
+ },
+ "P63NXF48": {
+  "COVERAGE_END": [
+   "2020"
+  ],
+  "COVERAGE_START": [
+   "NSP"
+  ],
+  "REPORTS": [
+   "Cost",
+   "EvaluationCritique"
+  ],
+  "SURVEY_METHODO_BIN": [
+   "1"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "RI"
+  ]
+ },
+ "RR2JIJW7": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "TASK": [
+   "RC"
+  ]
+ },
+ "BDCWEM32": {
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "TASK": [
+   "Documentclassif",
+   "Nli",
+   "Nlu"
+  ]
+ },
+ "2Q8IXBWI": {
+  "COVERAGE_START": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "TASK": [
+   "RC"
+  ]
+ },
+ "JF9WF8AK": {
+  "TASK": [
+   "EL",
+   "ET",
+   "SlotFilling"
+  ]
+ },
+ "T8ZJ73VR": {},
+ "5DAANEKT": {},
+ "PG4RWSTE": {
+  "TASK": [
+   "G2T"
+  ]
+ },
+ "ETH4Z466": {
+  "TASK": [
+   "G2T",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "8PMV2XA2": {
+  "COVERAGE_END": [
+   "NA"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "NA"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "SURVEY_TYPE": [
+   "NA"
+  ],
+  "SW_COVERAGE": [
+   "NA"
+  ],
+  "TASK": [
+   "EvidenceExtraction",
+   "NER",
+   "RC",
+   "RE",
+   "RI"
+  ]
+ },
+ "Q6VS9ZBZ": {
+  "TASK": [
+   "NaturalLanguageInference",
+   "QuestionAnswering",
+   "RelationExtraction",
+   "Retrieval"
+  ]
+ }
+}

@@ -1,0 +1,1060 @@
+config,model,key,year,score,status,corroborated,n_papers_same_value,source,n_reports,note
+ACE2005,,,2020,83.6,baseline (unverified),False,1,79EZCFJZ,20,1 citing paper(s); 19 distinct value(s); year = first report
+ACE2005,GAT,gat,2021,77.2,baseline (unverified),False,0,2ZHQ5DPN,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,BERT,bert,2021,75.3,baseline (unverified),False,1,2ZHQ5DPN,4,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,Task-specific model,taskspecificmodel,2022,75.05,baseline (unverified),False,0,8JGMJCAQ,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,PL-Marker (ALBERT),plmarker,2022,73.0,own paper (checked in paper),False,1,EGQ3DWPX,2,checked: corrected; 91.1 is ACE05 entity F1 (ALBERT-xxlarge row; not ACE04); relation F1 boundaries 73.0 (strict Rel+ 71.1); uses cross-sentence context (paper's main test result) [PL-Marker (ACL 2022) Table 3]
+ACE2005,"Li et al., 2019b","lietal,2019b",2020,72.5,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,BERT-MTL Tag*,bertmtltag,2021,72.0,baseline (unverified),False,1,77BRGY97,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,ASP,asp,2022,71.6,baseline (unverified),False,0,K6TIXUKZ,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,"Sun et al., 2019","sunetal,2019",2020,71.6,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,"Zhang et al., 2017","zhangetal,2017",2020,70.5,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,"Miwa and Bansal, 2016","miwaandbansal,2016",2020,69.5,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,YE ET AL. (2019),yeetal,2021,68.9,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,MTL Tag,mtltag,2021,68.9,baseline (unverified),False,1,77BRGY97,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,ATG,atg,2024,68.7,own paper (checked in paper),False,1,K6TIXUKZ,2,checked: ok; boundaries (strict 66.2); dataset labelled ACE with version 05 in the extraction [ATG (2024) Table 2]
+ACE2005,PURE-F (BERT/SciBERT),puref,2022,68.55,baseline (unverified),False,0,EGQ3DWPX,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,GraphER,grapher,2024,68.4,own paper (checked in paper),False,1,6R7X9E7K,4,checked: ok; boundaries (strict 66.4) [GraphER]
+ACE2005,HySPA,hyspa,2024,68.2,baseline (unverified),False,1,K6TIXUKZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,"Katiyar and Cardie, 2017","katiyarandcardie,2017",2020,68.1,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,UTC-IE,utcie,2024,67.8,baseline (unverified),False,1,6R7X9E7K,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,TableSequence,tablesequence,2020,67.6,own paper (checked in paper),False,1,79EZCFJZ,3,checked: corrected; 89.5 is NER F1; relation F1 boundaries 67.6 (strict 64.3) [Table-Sequence (EMNLP 2020)]
+ACE2005,TableSeq (ALBERT),tableseq,2022,67.6,baseline (unverified),False,1,EGQ3DWPX,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,OneIE (BERT/SciBERT),oneie,2022,67.5,baseline (unverified),False,1,EGQ3DWPX,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,DeepStruct,deepstruct,2022,66.8,own paper (checked in paper),False,1,8JGMJCAQ,3,checked: ok; criterion not stated [DeepStruct (Findings ACL 2022)]
+ACE2005,PFN,pfn,2021,66.8,baseline,True,2,6R7X9E7K;K6TIXUKZ,2,2 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,UIE,uie,2024,66.6,baseline (unverified),False,1,K6TIXUKZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,PURE-A (BERT/SciBERT),purea,2022,66.5,baseline (unverified),False,1,EGQ3DWPX,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,TriMF,trimf,2021,66.49,own paper (checked in paper),True,2,AZHE8Q6T,12,checked: ok; boundaries (strict 62.77) [TriMF]
+ACE2005,LasUIE,lasuie,2024,66.4,baseline (unverified),False,1,K6TIXUKZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,PURE,pure,2021,66.15,baseline (unverified),False,0,6R7X9E7K;DRF29YUT;K6TIXUKZ,6,3 citing paper(s); 6 distinct value(s); year = first report
+ACE2005,UniRE (ALBERT XXLARGE),unire,2021,66.0,own paper,True,3,DRF29YUT,3,best of 3 test scores of the proposed model (UniRE: A Unified Label Space for Entity Relation Extraction)
+ACE2005,SPTree,sptree,2019,65.3,baseline,True,2,77BRGY97;GXCD2KWI,2,2 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,"Li and Ji, 2014","liandji,2014",2020,65.15,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,Tab-Seq,tabseq,2024,64.3,baseline (unverified),False,1,K6TIXUKZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,CHRISTOPOULOU ET AL. (2018),christopoulouetal,2021,64.2,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Walk-based Model,walkbasedmodel,2021,64.2,baseline (unverified),False,1,77BRGY97,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Structured Prediction as Translation between Augmented Natural Languages,tanl,2021,63.7,own paper,True,3,VSAVPIBS,2,best of 2 test scores of the proposed model (Structured Prediction as Translation between Augmented Natur)
+ACE2005,DyGIE++,dygie,2019,63.4,baseline,True,3,6R7X9E7K;AZHE8Q6T;EGQ3DWPX;K6TIXUKZ;VSAVPIBS,6,5 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,TablERT,tablert,2024,63.4,baseline (unverified),False,0,K6TIXUKZ,2,1 citing paper(s); 2 distinct value(s); year = first report
+ACE2005,SpERT (BERT BASE),spert,2020,63.2,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,No walks l = 1,nowalksl=1,2019,62.7,own paper,False,1,GXCD2KWI,1,best of 1 test scores of the proposed model (A Walk-based Model on Entity Graphs for Relation Extraction)
+ACE2005,MRC4ERE++,mrc4ere,2020,62.1,own paper (checked in paper),False,1,GSP8HNNM,9,checked: corrected; 85.5 is entity F1; relation F1 62.1 (criterion not stated) [MRC4ERE++ (IJCAI 2020)]
+ACE2005,Baseline,baseline,2019,61.4,baseline (unverified),False,1,GXCD2KWI,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Wang et al. (2020) (BERT LARGE),wangetal,2021,60.2,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Multi-turn QA,multiturnqa,2021,60.2,baseline (unverified),False,1,AZHE8Q6T,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,GCN (dynamic + hard),gcn,2019,59.1,own paper,False,1,GRMX8AMY,5,best of 5 test scores of the proposed model (Joint Type Inference on Entities and Relations via Graph Con)
+ACE2005,Bekoulis et al. (2018) (LSTM),bekoulisetal,2021,59.1,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Sun (NN) (2018),sun,2019,57.8,baseline (unverified),False,1,GRMX8AMY,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Miwa and Bansal (2016) (LSTM),miwaandbansal,2021,55.6,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Katiyar and Cardie (2017) (LSTM),katiyarandcardie,2021,53.6,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ACE2005,Li and Ji (2014) (-),liandji,2021,49.5,baseline (unverified),False,1,DRF29YUT,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,BERT-MRC,bertmrc,2021,86.9,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,PFN,pfn,2021,83.2,own paper (checked in paper),False,1,IGWPSIXS,4,checked: corrected; 91.0 not in the paper; relation macro-F1 strict 83.2 (ALBERT; BERT 80.0) [PFN (EMNLP 2021)]
+ADE,Flan T5 (Large),flant5large,2023,83.2,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Vanilla Fine-Tune Flan-T5-Large,vanillafinetune,2023,83.2,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Few-Shot In-Context Prompting GPT-3,fewshotincontextpromptinggpt3,2023,82.7,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Rel-Metric,relmetric,2021,82.2,baseline (unverified),False,0,IGWPSIXS,2,1 citing paper(s); 2 distinct value(s); year = first report
+ADE,BERT-PAIR,bertpair,2021,81.8,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,CMAN,cman,2020,81.14,own paper (checked in paper),False,1,B6SZC3GW,1,"checked: ok; end-to-end relation F1, 10-fold CV; strict evaluation stated (entities + relation type); macro/micro not stated; entity F1 is 89.40 [CMAN (IJCAI 2020) Table 2]"
+ADE,Structured Prediction as Translation between Augmented Natural Languages,tanl,2021,80.6,own paper (checked in paper),False,1,VSAVPIBS,8,checked: corrected; 88.2 is a FewRel score; ADE relation macro-F1 80.6 [TANL (ICLR 2021)]
+ADE,TableSequence,tablesequence,2020,80.1,own paper (checked in paper),True,2,79EZCFJZ,3,checked: corrected; 89.7 is NER F1; relation macro-F1 80.1 [Table-Sequence (EMNLP 2020)]
+ADE,,,2020,79.35,baseline (unverified),False,1,79EZCFJZ,12,1 citing paper(s); 12 distinct value(s); year = first report
+ADE,SpERT,spert,2020,79.24,baseline (checked in paper),True,5,7FZ3597B;B6SZC3GW;IGWPSIXS;RSSV6MY7;U3EPVFBC;VSAVPIBS,7,checked: corrected; macro strict [SpERT (ECAI 2020)]
+ADE,Task-specific model,taskspecificmodel,2022,78.8,baseline (unverified),False,1,8JGMJCAQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Relation-Metric *,relationmetric,2020,77.3,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Relation-Metric with AT,relationmetricwithat,2020,77.2,baseline (unverified),False,1,B6SZC3GW,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,CorefQA+SpanBERT,corefqa,2021,75.8,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Multi-head + AT,multiheadat,2020,75.5,baseline,True,3,B6SZC3GW;IGWPSIXS;UQ8QE377,4,3 citing paper(s); 2 distinct value(s); year = first report
+ADE,Multi-head,multihead,2020,74.6,baseline,True,2,IGWPSIXS;UQ8QE377,3,2 citing paper(s); 2 distinct value(s); year = first report
+ADE,BiLSTM + SDP,bilstmsdp,2020,71.4,baseline,True,2,IGWPSIXS;UQ8QE377,3,2 citing paper(s); 2 distinct value(s); year = first report
+ADE,Neural joint model,neuraljointmodel,2020,71.4,baseline (unverified),False,1,B6SZC3GW,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,BERT+c2f-coref,bertc2fcoref,2021,68.8,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,Higher-order c2f-coref,higherorderc2fcoref,2021,67.6,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+ADE,CNN + Global features,cnnglobalfeatures,2020,63.4,baseline,True,2,IGWPSIXS;UQ8QE377,3,2 citing paper(s); 2 distinct value(s); year = first report
+ADE,Joint Model,jointmodel,2020,63.4,baseline (unverified),False,1,B6SZC3GW,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,Ours,ours,2025,72.7,own paper,False,1,5HTUXIQM,1,best of 1 test scores of the proposed model (Biomedical Relation Extraction via Adaptive Document-Relatio)
+BioRED,HTGRS,htgrs,2025,66.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,SAIS,sais,2025,63.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,ATLOP,atlop,2025,63.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,PubMedBERT,pubmedbert,2025,58.6,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,BERT-GT,bertgt,2021,56.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,TriA-BioRE,triabiore,2025,50.3,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,GPT4,gpt4,2025,46.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,GPT-3.5,gpt35,2025,42.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+BioRED,LLaMA2-7B-Chat,llama27bchat,2025,24.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Topic-BiGRU-U-Net,topicbigruunet,2025,87.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,HTGRS,htgrs,2025,86.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,PSD,psd,2025,86.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,FILR,filr,2025,85.7,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GPT4,gpt4,2025,80.0,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,MMR+BioBERT*,mmrbiobert,2025,79.0,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SAIS,sais,2025,79.0,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SAIS O RE+CR+ET-SciBERT,saisorecret,2022,79.0,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,MMR+SciBERT *,mmrscibert,2025,78.6,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DocuNet+BioBERT*,docunetbiobert,2025,77.3,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DocRE-SD,docresd,2025,76.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DocuNet+SciBERT *,docunetscibert,2025,76.3,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DocuNet-SciBERT,docunet,2021,76.3,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,CGM2IR,cgm2ir,2025,73.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,KGAGN*,kgagn,2025,73.3,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DocRE-II,docreii,2025,73.2,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,DORE-BioBART large,dorebio,2022,72.6,own paper (checked in paper),False,1,TX3ENUAM,2,checked: ok; training data not stated [DORE]
+CDR,FCDS,fcds,2025,72.6,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,LLaMA2-7B-Chat,llama27bchat,2025,72.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BioREDirect (Ours),bioredirect,2025,71.4,own paper (checked in paper),False,1,BKBZYRUX,1,checked: ok; BC5CDR test F1; train+dev (retrained on combined sets); initialised from BioREx checkpoint trained on nine combined RE datasets (caution: extra RE data) [BioREDirect (2025) Table 3]
+CDR,KCN*,kcn,2025,71.3,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Multi-Span,multispan,2025,71.2,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GPT-3.5,gpt35,2025,70.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BioREx,biorex,2025,70.6,baseline (unverified),False,1,BKBZYRUX,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,ATLOP-SciBERT,atlop,2022,69.65,baseline (unverified),False,0,BKBZYRUX;TX3ENUAM,2,2 citing paper(s); 2 distinct value(s); year = first report
+CDR,SciBERT-ATLOP,scibertatlop,2020,69.4,own paper (checked in paper),False,1,JWL2WADR,1,checked: ok; train only [ATLOP]
+CDR,ALOTP,alotp,2025,69.4,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,HTG,htg,2025,69.4,baseline (unverified),False,1,BKBZYRUX,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,ATLOP+SciBERT *,atlopscibert,2025,69.2,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SSAN Biaffine,ssanbiaffine,2021,68.7,own paper (checked in paper),False,1,6ELFUQFC,6,checked: ok; train+dev [SSAN]
+CDR,MGSN+SciBERT *,mgsnscibert,2025,68.7,baseline (unverified),False,1,JR928C2Y,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GLRE,glre,2020,68.6,own paper (checked in paper),False,1,J6YUMN6B,4,checked: ok; train only (train+dev 72.5) [GLRE (BERT-Large)]
+CDR,seq2rel,seq2rel,2022,67.2,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BERT-GT,bertgt,2021,65.99,own paper (checked in paper),True,2,XQWYVFIL,4,checked: ok; train+dev [BERT-GT]
+CDR,MRN,mrn,2021,65.9,own paper,False,1,YHEJ5U7L,1,best of 1 test scores of the proposed model (MRN: A Locally and Globally Mention-Based Reasoning Network )
+CDR,SciBERT-E,sciberte,2020,65.9,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SciBERT Baseline,scibertbaseline,2021,65.8,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BRAN + ensemble,branensemble,2021,65.1,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SciBERT (our implementation),scibertourimplementation,2020,65.1,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,TriA-BioRE,triabiore,2025,65.0,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,LSR,lsr,2020,64.8,baseline,True,2,6ELFUQFC;JWL2WADR;YHEJ5U7L,3,3 citing paper(s); 2 distinct value(s); year = first report
+CDR,DHG,dhg,2021,64.7,baseline (unverified),False,1,YHEJ5U7L,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SciBERT,scibert,2021,64.55,baseline (unverified),False,0,6ELFUQFC;TX3ENUAM,2,2 citing paper(s); 2 distinct value(s); year = first report
+CDR,BlueBERT,blue,2021,63.75,baseline (unverified),False,1,XQWYVFIL,2,1 citing paper(s); 2 distinct value(s); year = first report
+CDR,EoG,eog,2020,63.6,baseline,True,5,6ELFUQFC;BKBZYRUX;JWL2WADR;TX3ENUAM;YHEJ5U7L,5,5 citing paper(s); 1 distinct value(s); year = first report
+CDR,BERT Large Baseline,bertlargebaseline,2021,63.6,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,CNN+CNNchar,cnncnnchar,2021,62.3,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,C-CHAR,cchar,2021,62.3,baseline (unverified),False,1,YHEJ5U7L,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BRAN,bran,2020,62.1,baseline,True,4,6ELFUQFC;JWL2WADR;XQWYVFIL;YHEJ5U7L,4,4 citing paper(s); 1 distinct value(s); year = first report
+CDR,BERT Base Baseline,bertbasebaseline,2021,61.4,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,CNN + post-processing,cnnpostprocessing,2021,61.3,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Feature-TreeK-LSTM + post-processing,featuretreeklstmpostprocessing,2021,61.3,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,ME-CNN,mecnn,2021,61.3,baseline (unverified),False,1,YHEJ5U7L,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,CNN,cnn,2020,61.25,baseline (unverified),False,0,JWL2WADR;XQWYVFIL,2,2 citing paper(s); 2 distinct value(s); year = first report
+CDR,BERT,bert,2021,60.3,baseline (unverified),False,0,6ELFUQFC;XQWYVFIL,2,2 citing paper(s); 2 distinct value(s); year = first report
+CDR,RNN-CNN,rnncnn,2021,59.1,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GCNN,gcnn,2021,58.6,baseline,True,2,6ELFUQFC;YHEJ5U7L,2,2 citing paper(s); 1 distinct value(s); year = first report
+CDR,Feature-TreeK-LSTM,featuretreek,2021,56.0,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BioBART base,bio,2022,52.1,baseline (unverified),False,0,TSI5M66W;TX3ENUAM,4,2 citing paper(s); 4 distinct value(s); year = first report
+CDR,T5-Large,t5large,2024,50.8,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,CD-REST,cdrest,2021,50.7,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Flan-T5-Large,flant5large,2024,50.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Flan-T5-Base,flant5base,2024,45.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,SciFive-Base,scifive,2024,43.9,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+CDR,GT,gt,2021,42.8,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,T5-Base,t5base,2024,42.8,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GS LSTM,gs,2021,40.7,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BART-Large,bartlarge,2024,40.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,Flan-T5-Small,flant5small,2024,37.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,In-BoXBART,inbox,2024,36.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BART-Base,bartbase,2024,36.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,AGGCN,aggcn,2019,32.3,baseline (unverified),False,1,XQWYVFIL,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BioGPT,biogpt,2024,29.85,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+CDR,T5-Small,t5small,2024,29.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GPT-2-Medium,gpt2medium,2024,16.3,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GPT-2-XL,gpt2,2024,16.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,GPT-Neo-2.7B,gptneo27b,2024,10.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CDR,BioMedLM,biomedlm,2024,7.9,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,SARE,biobertsslatt,2024,82.8,own paper (checked in paper),False,0,YA6KKHMI,13,checked: ok; averaging not stated; baseline columns of its table copied with errors (caution) [SARE (2024)]
+ChemProt,PubMedBERT+CLEK,biobertcl,2021,78.7,own paper (checked in paper),False,0,L3KUZULS,4,checked: ok; micro; external knowledge-base data [CLEK]
+ChemProt,PubMedBERT,pubmedbert,2021,77.24,baseline (checked in paper),True,2,L3KUZULS;YA6KKHMI,4,checked: corrected; micro [PubMedBERT (2021)]
+ChemProt,BioBERT,biobert,2019,76.46,baseline (checked in paper),True,2,BDCWEM32;L3KUZULS;YA6KKHMI,5,checked: corrected; 75.3 is CLEK's re-run [BioBERT v1.1]
+ChemProt,Our BERT Large (P),our,2019,74.4,own paper (checked in paper),False,1,BDCWEM32,5,checked: ok; micro [BLUE (BlueBERT large)]
+ChemProt,BlueBERT,blue,2024,72.2,baseline (unverified),False,0,YA6KKHMI,6,1 citing paper(s); 6 distinct value(s); year = first report
+ChemProt,SOTA*,sota,2019,64.1,baseline (unverified),False,1,BDCWEM32,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,ATLOP,atlop,2024,33.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,ENT,ent,2024,33.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,T5-Small,t5small,2024,30.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,T5-Large,t5large,2024,27.3,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,Flan-T5-Large,flant5large,2024,26.9,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,CLS,cls,2024,24.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,SciFive-Base,scifive,2024,17.35,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+ChemProt,BioMedLM,biomedlm,2024,17.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,Flan-T5-Base,flant5base,2024,16.2,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,BART-Large,bartlarge,2024,15.7,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,T5-Base,t5base,2024,15.6,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,GPT-2-XL,gpt2,2024,14.9,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,GPT-2-Medium,gpt2medium,2024,14.7,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,GPT-Neo-2.7B,gptneo27b,2024,11.7,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,BioBART-Base,bio,2024,11.4,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+ChemProt,BART-Base,bartbase,2024,11.3,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,In-BoXBART,inbox,2024,10.5,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+ChemProt,BioGPT,biogpt,2024,10.4,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+ChemProt,Flan-T5-Small,flant5small,2024,1.3,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,BERT-MRC+DSC,bertmrcdsc,2021,92.1,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,BERT-MRC,bertmrc,2021,91.1,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,GSL,gsl,2021,90.2,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,BERT-PAIR,bertpair,2021,89.5,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,BERT SRL,bertsrl,2021,86.5,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Dep and Span,depandspan,2021,83.1,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Flan T5 (Large) + GPT-3-generated CoT,flant5gpt3generatedcot,2023,80.76,own paper (checked in paper),False,1,RSSV6MY7,3,checked: ok; end-to-end strict micro-F1 (entity types required); fine-tuned on full train labels + GPT-3-generated CoT explanations [Wadhwa et al. (ACL 2023) Table 2 row 1.f]
+CoNLL04,"Li et al., 2019b","lietal,2019b",2020,78.35,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,DeepStruct,deepstruct,2022,78.3,own paper (checked in paper),False,1,8JGMJCAQ,10,checked: ok; TANL scripts [DeepStruct]
+CoNLL04,CorefQA+SpanBERT,corefqa,2021,77.6,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,"Zhang et al., 2017","zhangetal,2017",2020,76.7,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,GraphER + Edge features,grapher,2024,76.6,own paper (checked in paper),False,1,6R7X9E7K,4,checked: ok; strict = boundaries [GraphER]
+CoNLL04,Few-Shot In-Context Prompting GPT-3,fewshotincontextpromptinggpt3,2023,76.5,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,ASP + l,asp,2022,76.3,own paper (checked in paper),False,0,LGU8LGES,10,checked: corrected; 90.5 is entity F1; best ASP relation F1 76.3 [ASP (EMNLP 2022)]
+CoNLL04,REBELpre-training,rebel,2021,75.4,own paper,False,1,U3EPVFBC,2,best of 2 test scores of the proposed model (REBEL: Relation Extraction By End-to-end Language generation)
+CoNLL04,Flan T5 (Large),flant5large,2023,75.3,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Vanilla Fine-Tune Flan-T5-Large,vanillafinetune,2023,75.3,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,ReLiK-L,relikb,2024,75.0,own paper,False,0,MFY3VDY6,3,"best of 3 test scores of the proposed model (ReLiK: Retrieve and LinK, Fast and Accurate Entity Linking a)"
+CoNLL04,TableSequence,tablesequence,2020,73.6,own paper (checked in paper),False,1,79EZCFJZ,3,checked: corrected; 86.9 is macro NER F1; relation strict micro 73.6 [Table-Sequence]
+CoNLL04,CMAN,cman,2020,72.97,own paper,False,1,B6SZC3GW,1,best of 1 test scores of the proposed model (Modeling Dense Cross-Modal Interactions for Joint Entity-Rel)
+CoNLL04,"Bekoulis et al., 2018","bekoulisetal,2018",2020,72.95,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,SpERT,spert,2020,72.87,own paper,False,1,UQ8QE377,2,best of 2 test scores of the proposed model (Span-based Joint Entity and Relation Extraction with Transfo)
+CoNLL04,TriMF,trimf,2021,72.35,own paper,False,1,AZHE8Q6T,1,best of 1 test scores of the proposed model (A Trigger-Sense Memory Flow Framework for Joint Entity and R)
+CoNLL04,"Adel and Schütze, 2017","adelandschütze,2017",2020,72.3,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,MRC4ERE++,mrc4ere,2020,71.9,own paper (checked in paper),False,1,GSP8HNNM,9,checked: corrected; 88.9 is entity F1; relation micro-F1 71.9 [MRC4ERE++]
+CoNLL04,Task-specific model,taskspecificmodel,2022,71.9,baseline (unverified),False,1,8JGMJCAQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,BERT+c2f-coref,bertc2fcoref,2021,71.7,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Structured Prediction as Translation between Augmented Natural Languages,tanl,2021,71.4,own paper (checked in paper),False,1,VSAVPIBS,14,checked: corrected; 96.4 is FewRel 5-way 5-shot; CoNLL04 relation micro-F1 71.4 [TANL (ICLR 2021)]
+CoNLL04,"Miwa and Sasaki, 2014","miwaandsasaki,2014",2020,70.85,baseline (unverified),False,0,GSP8HNNM,2,1 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,Higher-order c2f-coref,higherorderc2fcoref,2021,70.8,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Multi-turn QA,multiturnqa,2020,68.9,baseline,True,2,AZHE8Q6T;B6SZC3GW;UQ8QE377,3,3 citing paper(s); 2 distinct value(s); year = first report
+CoNLL04,Global Optimization,globaloptimization,2020,67.8,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Relation-Metric *,relationmetric,2020,62.7,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Hierarchical Attention *,hierarchicalattention,2020,62.3,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Relation-Metric with AT,relationmetricwithat,2020,62.3,baseline (unverified),False,1,B6SZC3GW,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Multi-head,multihead,2020,62.0,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Multi-head + AT,multiheadat,2020,62.0,baseline,True,3,AZHE8Q6T;B6SZC3GW;UQ8QE377,3,3 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Table-filling *,tablefilling,2020,61.0,baseline (unverified),False,1,UQ8QE377,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,Table Representation,tablerepresentation,2020,61.0,baseline (unverified),False,1,B6SZC3GW,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,J3EE,j3ee,2021,59.9,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+CoNLL04,DyGIE++,dygie,2019,55.4,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,SARE,biobertsslatt,2024,92.0,own paper (checked in paper),False,0,YA6KKHMI,13,checked: ok; averaging not stated (caution) [SARE (2024)]
+DDI,PubMedBERT+CLEK,biobertcl,2021,82.9,own paper (checked in paper),False,0,L3KUZULS,4,checked: ok; micro; external DrugBank data [CLEK]
+DDI,PubMedBERT,pubmedbert,2021,82.36,baseline (checked in paper),True,2,L3KUZULS;YA6KKHMI,4,checked: corrected; micro [PubMedBERT]
+DDI,Our BERT Large (P),our,2019,79.9,own paper (checked in paper),False,1,BDCWEM32,5,checked: ok; micro [BLUE]
+DDI,BioBERT,biobert,2019,78.8,baseline (checked in paper),True,2,BDCWEM32;L3KUZULS;PHYATTNC;YA6KKHMI,6,checked: corrected; 79.0 is CLEK's re-run [BLUE]
+DDI,MedicalBERT,medic,2025,76.89,own paper,False,1,PHYATTNC,2,best of 2 test scores of the proposed model (MedicalBERT: enhancing biomedical natural language processin)
+DDI,BlueBERT,blue,2024,75.45,baseline (unverified),False,1,YA6KKHMI,6,1 citing paper(s); 6 distinct value(s); year = first report
+DDI,SciBERT,scibert,2025,75.2,baseline (unverified),False,1,PHYATTNC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,SOTA*,sota,2019,72.9,baseline (unverified),False,1,BDCWEM32,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,RoBERTa,roberta,2025,72.9,baseline (unverified),False,1,PHYATTNC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,ClinicalBERT,clinic,2025,72.0,baseline (unverified),False,1,PHYATTNC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,BERT,bert,2025,71.9,baseline (unverified),False,1,PHYATTNC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,ATLOP,atlop,2024,41.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,ENT,ent,2024,40.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,CLS,cls,2024,36.0,baseline (unverified),False,1,PPPS86AE,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,Flan-T5-Large,flant5large,2024,32.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,T5-Large,t5large,2024,27.5,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,GPT-2-XL,gpt2,2024,24.3,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,GPT-Neo-2.7B,gptneo27b,2024,24.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,BioGPT,biogpt,2024,19.25,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+DDI,BioMedLM,biomedlm,2024,19.1,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,BART-Large,bartlarge,2024,17.0,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,SciFive-Base,scifive,2024,16.25,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+DDI,T5-Base,t5base,2024,15.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,Flan-T5-Base,flant5base,2024,15.2,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,GPT-2-Medium,gpt2medium,2024,14.2,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,In-BoXBART,inbox,2024,13.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,BART-Base,bartbase,2024,12.4,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,BioBART-Base,bio,2024,11.6,baseline (unverified),False,0,TSI5M66W,2,1 citing paper(s); 2 distinct value(s); year = first report
+DDI,T5-Small,t5small,2024,2.9,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DDI,Flan-T5-Small,flant5small,2024,2.9,baseline (unverified),False,1,TSI5M66W,1,1 citing paper(s); 1 distinct value(s); year = first report
+DialogRE,GDPNet,gdpnet,2020,64.9,own paper,False,1,94WZDL7N,3,best of 3 test scores of the proposed model (GDPNet: Refining Latent Multi-View Graph for Relation Extrac)
+DialogRE,BERTs,berts,2020,61.2,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+DialogRE,BERT,bert,2020,58.5,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+DialogRE,BiLSTM,bilstm,2020,48.6,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+DialogRE,CNN,cnn,2020,48.0,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+DialogRE,LSTM,lstm,2020,47.4,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,DocRE-CLiP,docreclip,2024,68.51,own paper (checked in paper),False,1,KDQU754Q,3,checked: ok; test; no distant data but external knowledge-base context [DocRE-CLiP (2024)]
+DocRED,NCRL+ATLOP-DeBERTa large + distant,ncrlatlopdebertalargedistant,2022,67.5,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,KD-DocRE,kddocre,2022,67.3,baseline (unverified),False,1,JSD2N858;KDQU754Q;T7JXWKC8,6,3 citing paper(s); 4 distinct value(s); year = first report
+DocRED,KD-RoBERTa large,kd,2024,67.3,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,"SSAN-RoBERTa-large+Adaptation (Xu et al., 2021a)",ssanrobertalargeadaptation,2024,65.9,baseline (unverified),False,1,ILTZ7IUU,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,SAIS,sais,2024,65.11,baseline (checked in paper),True,3,3PPZP3RF;ILTZ7IUU;KDQU754Q,5,checked: corrected; test; no distant data [SAIS (NAACL 2022)]
+DocRED,SAIS B All-RoBERTa large,saisball,2022,65.1,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,EIDER-RoBERTa large,eider,2022,64.79,own paper (checked in paper),True,4,PQWZI288,12,checked: ok; test; no distant data [EIDER (Findings ACL 2022)]
+DocRED,DocuNet-RoBERTa large,docunet,2021,64.55,own paper,True,3,7UZRCBHT,4,best of 4 test scores of the proposed model (Document-level Relation Extraction as Semantic Segmentation)
+DocRED,SSAN-RoBERTa-large,ssan,2024,63.65,baseline (unverified),False,0,3PPZP3RF;68L4FK23,2,2 citing paper(s); 2 distinct value(s); year = first report
+DocRED,RoBERTa-ATLOP LARGE,bertatlop,2020,63.4,own paper,False,0,JWL2WADR,3,best of 3 test scores of the proposed model (Document-Level Relation Extraction with Adaptive Thresholdin)
+DocRED,AA,aa,2025,63.1,baseline (unverified),False,1,YLQ22L9F,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,GAIN-BERT large,gain,2020,62.76,own paper,True,2,4NDZSBGA,11,best of 11 test scores of the proposed model (Double Graph Based Reasoning for Document-level Relation Ext)
+DocRED,NCRL-BERT base,ncrl,2024,62.7,baseline (unverified),False,0,JSD2N858,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED,E2GRE-RoBERTa large,e2gre,2022,62.5,baseline (unverified),False,1,PQWZI288,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,DocuNet-RoBERTa large + EVRT,docunetbertevrt,2024,62.46,own paper,False,0,JSD2N858,6,best of 6 test scores of the proposed model (On the Robustness of Document-Level Relation Extraction Mode)
+DocRED,SIRE-BERT,sire,2021,62.05,own paper,True,2,LTXYGLL6,2,best of 2 test scores of the proposed model (SIRE: Separate Intra- and Inter-sentential Reasoning for Doc)
+DocRED,MRN+BERT,mrn,2021,61.74,own paper,True,1,YHEJ5U7L,2,best of 2 test scores of the proposed model (MRN: A Locally and Globally Mention-Based Reasoning Network )
+DocRED,ATLOP + LogiRE,gainlogire,2021,61.45,own paper,False,0,D3Q46JF2,2,best of 2 test scores of the proposed model (Learning Logic Rules for Document-Level Relation Extraction.)
+DocRED,DRN +BERT base,drn,2021,61.37,own paper,True,2,EMUQ98JA,2,best of 2 test scores of the proposed model (Discriminative Reasoning for Document-level Relation Extract)
+DocRED,ATLOP,atlop,2021,61.3,baseline,True,5,7UZRCBHT;D3Q46JF2;EMUQ98JA;ILTZ7IUU;KDQU754Q;PQWZI288;T7JXWKC8;UBIVEBHV;YLQ22L9F,16,9 citing paper(s); 5 distinct value(s); year = first report
+DocRED,LMRC LLaMA3-8B-Instruct,lmrcllama213bchat,2024,60.84,own paper,False,0,68L4FK23,4,best of 4 test scores of the proposed model (LLM With Relation Classifier for Document-Level Relation Ext)
+DocRED,ERICA BERT DocRED (Entity Marker),erica,2020,60.8,own paper,False,0,9TWLL53D,6,best of 6 test scores of the proposed model (ERICA: Improving Entity and Relation Understanding for Pre-t)
+DocRED,strong RoBERTa large,strong,2022,60.5,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,(MRC),jerex,2021,60.4,own paper,False,1,BB2IB652,4,best of 4 test scores of the proposed model (An End-to-end Model for Entity-level Relation Extraction usi)
+DocRED,CorefRo,corefro,2021,60.2,baseline (unverified),False,1,BB2IB652,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,MIUK (three-view),miuk,2021,59.99,own paper,True,1,77BRGY97,1,best of 1 test scores of the proposed model (Multi-view Inference for Relation Extraction with Uncertain )
+DocRED,CorefRoBERTa-RE large,corefrobertare,2020,59.9,baseline (unverified),False,1,4NDZSBGA,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,RoBERTa large,robertalarge,2021,59.6,baseline,True,2,7UZRCBHT;PQWZI288;TX3ENUAM,3,3 citing paper(s); 2 distinct value(s); year = first report
+DocRED,HeterGSAN-Rec,hetergsanrec,2021,59.5,baseline,True,2,EMUQ98JA;KDQU754Q,5,2 citing paper(s); 2 distinct value(s); year = first report
+DocRED,HeterGSAN+reconstruction,hetergsanreconstruction,2020,59.5,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,Reconstruct-BERT base,reconstruct,2022,59.5,baseline (unverified),False,1,PQWZI288,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,HeterGSAN-BERT base,hetergsan,2020,59.5,baseline,True,1,7UZRCBHT,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT+LSR,bertlsr,2020,59.05,own paper,True,2,YQHLC8MD,2,best of 2 test scores of the proposed model (Reasoning with Latent Structure Refinement for Document-Leve)
+DocRED,GLRE,glre,2020,59.0,own paper,True,1,J6YUMN6B,4,best of 4 test scores of the proposed model (Global-to-Local Neural Networks for Document-Level Relation )
+DocRED,LSR,lsr,2020,59.0,baseline,True,8,4NDZSBGA;77BRGY97;7UZRCBHT;BB2IB652;EMUQ98JA;LTXYGLL6;PQWZI288;YHEJ5U7L,13,8 citing paper(s); 2 distinct value(s); year = first report
+DocRED,BERT large,bertlarge,2021,58.7,baseline (unverified),False,1,7UZRCBHT,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,RoBERTa,roberta,2020,58.5,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-E BASE,berte,2020,58.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-E - Entity Marker,berteentitymarker,2020,58.3,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT (Entity Marker),bertentitymarker,2020,58.0,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,CorefBERT-RE base,corefbertre,2020,57.85,baseline (unverified),False,0,4NDZSBGA,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED,RoBERTa-RE base,robertare,2020,57.7,baseline (unverified),False,0,4NDZSBGA,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED,BERT-E - Group Bilinear,bertegroupbilinear,2020,57.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,T5 large,t5large,2022,57.4,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-E - Logsumexp Pooling,bertelogsumexppooling,2020,57.4,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,SpanBERT,spanbert,2020,57.3,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,DEMMT,demmt,2021,57.1,baseline (unverified),False,1,77BRGY97,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,CorefBERT base,coref,2020,57.0,baseline,True,7,68L4FK23;7UZRCBHT;9TWLL53D;JWL2WADR;LTXYGLL6;PQWZI288;YHEJ5U7L,12,7 citing paper(s); 3 distinct value(s); year = first report
+DocRED,MTB,mtb,2019,56.9,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT (Mean Pool),bertmeanpool,2020,56.8,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,ERNIE,ernie,2020,56.6,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-RE base,bertre,2020,55.95,baseline (unverified),False,0,4NDZSBGA,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED,GEDA-BERT base,geda,2021,55.7,baseline,True,2,77BRGY97;7UZRCBHT,2,2 citing paper(s); 1 distinct value(s); year = first report
+DocRED,HIN-BERT base,hin,2020,55.6,baseline,True,8,4NDZSBGA;68L4FK23;7UZRCBHT;BB2IB652;JWL2WADR;LTXYGLL6;PQWZI288;WQPGDJU6;YHEJ5U7L,12,9 citing paper(s); 2 distinct value(s); year = first report
+DocRED,CP,cp,2020,55.2,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,FT Flan-UL2,ftflanul2,2024,54.5,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BiLSTM-LSR,bilstmlsr,2020,54.2,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-Two-Step,berttwostep,2020,53.9,baseline,True,4,4NDZSBGA;77BRGY97;LTXYGLL6;PQWZI288,4,4 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT-TS,bertts,2020,53.9,baseline,True,3,7UZRCBHT;JWL2WADR;WQPGDJU6,3,3 citing paper(s); 1 distinct value(s); year = first report
+DocRED,Two-Phase BERT base,twophase,2020,53.9,baseline,True,3,EMUQ98JA;YHEJ5U7L;YQHLC8MD,3,3 citing paper(s); 1 distinct value(s); year = first report
+DocRED,TwoStep,twostep,2021,53.9,baseline (unverified),False,1,BB2IB652,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT base,bertbase,2020,53.2,baseline,True,5,7UZRCBHT;EMUQ98JA;JWL2WADR;PQWZI288;TX3ENUAM,5,5 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BERT,bert,2020,53.2,baseline,True,3,9TWLL53D;LTXYGLL6;YHEJ5U7L;YQHLC8MD,4,4 citing paper(s); 2 distinct value(s); year = first report
+DocRED,RECON,recon,2024,52.3,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,KB-Graph,kbgraph,2024,52.2,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,KIRE,kire,2024,52.0,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,EoG,eog,2020,51.8,baseline,True,5,4NDZSBGA;77BRGY97;EMUQ98JA;YHEJ5U7L;YQHLC8MD,5,5 citing paper(s); 1 distinct value(s); year = first report
+DocRED,GCNN,gcnn,2020,51.6,baseline,True,5,4NDZSBGA;77BRGY97;EMUQ98JA;YHEJ5U7L;YQHLC8MD,5,5 citing paper(s); 1 distinct value(s); year = first report
+DocRED,AGGCN,aggcn,2019,51.5,baseline,True,3,4NDZSBGA;EMUQ98JA;YQHLC8MD,3,3 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BiLSTM-AGGCN,bilstmaggcn,2020,51.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,BiLSTM,bilstm,2019,51.1,baseline,True,10,4NDZSBGA;BB2IB652;JWL2WADR;LTXYGLL6;NUM26HEG;RH6HV3B5;WQPGDJU6;YHEJ5U7L;YLQ22L9F;YQHLC8MD,11,10 citing paper(s); 1 distinct value(s); year = first report
+DocRED,ContextAware,contextaware,2019,50.7,own paper,True,5,RH6HV3B5,1,best of 1 test scores of the proposed model (DocRED: A Large-Scale Document-Level Relation Extraction Dat)
+DocRED,RESIDE,reside,2024,50.7,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,Ctx-Aware,ctxaware,2021,50.7,baseline (unverified),False,1,BB2IB652,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,ContexAware,contexaware,2020,50.7,baseline (unverified),False,1,YQHLC8MD,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,LSTM,lstm,2019,50.1,baseline,True,6,4NDZSBGA;BB2IB652;NUM26HEG;RH6HV3B5;WQPGDJU6;YQHLC8MD,7,6 citing paper(s); 1 distinct value(s); year = first report
+DocRED,JMRL-GAIN,jmrlatlop,2024,49.58,own paper,False,0,UBIVEBHV,6,best of 6 test scores of the proposed model (End-to-end Learning of Logical Rules for Enhancing Document-)
+DocRED,GAT,gat,2020,49.5,baseline,True,4,4NDZSBGA;EMUQ98JA;YHEJ5U7L;YQHLC8MD,4,4 citing paper(s); 1 distinct value(s); year = first report
+DocRED,CNN,cnn,2019,42.3,baseline,True,9,4NDZSBGA;BB2IB652;JWL2WADR;NUM26HEG;RH6HV3B5;WQPGDJU6;YHEJ5U7L;YLQ22L9F;YQHLC8MD,10,9 citing paper(s); 1 distinct value(s); year = first report
+DocRED,,,2024,38.7,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,LoRA FT LLaMA2-13B-Chat,loraftllama213bchat,2024,38.7,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,LoRA FT LLaMA2-7B-Chat,loraftllama27bchat,2024,34.3,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,MDP GPT-4,mdpgpt4,2024,21.3,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,0-shot GPT-4,0shotgpt4,2024,15.6,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED,DocGNRE,docgnre,2025,11.7,baseline (unverified),False,1,YLQ22L9F,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-DS,DREEAM,dreeam,2024,67.53,baseline (checked in paper),True,3,3PPZP3RF;68L4FK23;KDQU754Q;YLQ22L9F,7,checked: move; with distantly supervised data [DREEAM (EACL 2023)]
+DocRED-DS,KD-Rb-l,kdrbl,2024,67.28,baseline (checked in paper),True,2,3PPZP3RF;ILTZ7IUU,2,checked: move; with distantly supervised data [KD-DocRE (Findings ACL 2022)]
+DocRED-DS,DREEAM +Refiner,aarefiner,2025,65.82,own paper (checked in paper),False,0,YLQ22L9F,5,checked: move; with distantly supervised data []
+DocRED-DS,DORE + negative sampling diagonal + distant,dore,2022,65.26,own paper (checked in paper),False,0,TX3ENUAM,5,checked: move; with distantly supervised data [DORE]
+DocRED-IgnF1,DocRE-CLiP,docreclip,2024,66.31,own paper (checked in paper),False,1,KDQU754Q,3,"checked: ok; test Ign F1 (F1 68.51), same row; no distant data, external KB context [DocRE-CLiP (2024) Table 3]"
+DocRED-IgnF1,NCRL+ATLOP-DeBERTa large + distant,ncrlatlopdebertalargedistant,2022,65.8,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,DREEAM,dreeam,2024,65.5,baseline,True,2,68L4FK23;KDQU754Q;YLQ22L9F,6,3 citing paper(s); 3 distinct value(s); year = first report
+DocRED-IgnF1,"KD-Rb-l (Tan et al., 2022a)",kdrbl,2024,65.2,baseline (unverified),False,1,ILTZ7IUU,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,KD-DocRE,kddocre,2022,65.2,baseline (unverified),False,1,JSD2N858;KDQU754Q;T7JXWKC8,6,3 citing paper(s); 4 distinct value(s); year = first report
+DocRED-IgnF1,KD-RoBERTa large,kd,2024,65.2,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,"SSAN-RoBERTa-large+Adaptation (Xu et al., 2021a)",ssanrobertalargeadaptation,2024,63.8,baseline (unverified),False,1,ILTZ7IUU,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,SSAN Biaffine + Adaptation,ssanbiaffine,2021,63.78,own paper,False,0,6ELFUQFC,9,best of 9 test scores of the proposed model (Entity Structure Within and Throughout: Modeling Mention Dep)
+DocRED-IgnF1,DREEAM +Refiner,aarefiner,2025,63.47,own paper,False,0,YLQ22L9F,5,best of 5 test scores of the proposed model (Rethinking the Role of LLMs for Document-level Relation Extr)
+DocRED-IgnF1,SAIS,sais,2024,63.4,baseline,True,2,ILTZ7IUU;KDQU754Q,4,2 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,SAIS B All-RoBERTa large,saisball,2022,63.4,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,DORE + negative sampling diagonal + distant,dore,2022,63.26,own paper,False,0,TX3ENUAM,5,best of 5 test scores of the proposed model (DORE: Document Ordered Relation Extraction based on Generati)
+DocRED-IgnF1,EIDER-RoBERTa large,eider,2022,62.85,own paper,True,3,PQWZI288,12,best of 12 test scores of the proposed model (Eider: Empowering Document-level Relation Extraction with Ef)
+DocRED-IgnF1,DocuNet-RoBERTa large,docunet,2021,62.39,own paper,True,3,7UZRCBHT,4,best of 4 test scores of the proposed model (Document-level Relation Extraction as Semantic Segmentation)
+DocRED-IgnF1,ATLOP,atlop,2021,61.4,baseline,True,5,7UZRCBHT;D3Q46JF2;EMUQ98JA;ILTZ7IUU;KDQU754Q;PQWZI288;T7JXWKC8;UBIVEBHV;YLQ22L9F,16,9 citing paper(s); 4 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa-ATLOP LARGE,bertatlop,2020,61.39,own paper,False,0,JWL2WADR,3,best of 3 test scores of the proposed model (Document-Level Relation Extraction with Adaptive Thresholdin)
+DocRED-IgnF1,AA,aa,2025,60.8,baseline (unverified),False,1,YLQ22L9F,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,NCRL-BERT base,ncrl,2024,60.5,baseline (unverified),False,0,JSD2N858,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,KDDocRE-RoBERTa large + EVRT,docunetbertevrt,2024,60.49,own paper,False,0,JSD2N858,6,best of 6 test scores of the proposed model (On the Robustness of Document-Level Relation Extraction Mode)
+DocRED-IgnF1,GAIN-BERT large,gain,2020,60.31,own paper,True,2,4NDZSBGA,11,best of 11 test scores of the proposed model (Double Graph Based Reasoning for Document-level Relation Ext)
+DocRED-IgnF1,E2GRE-RoBERTa large,e2gre,2022,60.3,baseline (unverified),False,1,PQWZI288,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,SIRE-BERT,sire,2021,60.18,own paper,True,2,LTXYGLL6,2,best of 2 test scores of the proposed model (SIRE: Separate Intra- and Inter-sentential Reasoning for Doc)
+DocRED-IgnF1,MRN+BERT,mrn,2021,59.52,own paper,False,1,YHEJ5U7L,2,best of 2 test scores of the proposed model (MRN: A Locally and Globally Mention-Based Reasoning Network )
+DocRED-IgnF1,SSAN-RoBERTa large,ssan,2024,59.5,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,ATLOP + LogiRE,gainlogire,2021,59.48,own paper,False,0,D3Q46JF2,2,best of 2 test scores of the proposed model (Learning Logic Rules for Document-Level Relation Extraction.)
+DocRED-IgnF1,DRN +BERT base,drn,2021,59.15,own paper,True,2,EMUQ98JA,2,best of 2 test scores of the proposed model (Discriminative Reasoning for Document-level Relation Extract)
+DocRED-IgnF1,LMRC LLaMA3-8B-Instruct,lmrcllama213bchat,2024,58.77,own paper,False,0,68L4FK23,4,best of 4 test scores of the proposed model (LLM With Relation Classifier for Document-Level Relation Ext)
+DocRED-IgnF1,(MRC),jerex,2021,58.44,own paper,False,1,BB2IB652,4,best of 4 test scores of the proposed model (An End-to-end Model for Entity-level Relation Extraction usi)
+DocRED-IgnF1,ERICA BERT DocRED (Entity Marker),erica,2020,58.4,own paper,False,0,9TWLL53D,8,best of 8 test scores of the proposed model (ERICA: Improving Entity and Relation Understanding for Pre-t)
+DocRED-IgnF1,strong RoBERTa large,strong,2022,58.4,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa Large Baseline,robertalargebaseline,2021,58.4,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,MIUK (three-view),miuk,2021,58.05,own paper,False,1,77BRGY97,1,best of 1 test scores of the proposed model (Multi-view Inference for Relation Extraction with Uncertain )
+DocRED-IgnF1,BERT Large Baseline,bertlargebaseline,2021,57.9,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CorefRo,corefro,2021,57.9,baseline (unverified),False,1,BB2IB652,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CorefRoBERTa-RE large,corefrobertare,2020,57.7,baseline (unverified),False,1,4NDZSBGA,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa large,robertalarge,2021,57.5,baseline,True,2,7UZRCBHT;PQWZI288;TX3ENUAM,3,3 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa Base Baseline,robertabasebaseline,2021,57.3,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,HeterGSAN +BERT +Reconstruction,hetergsan,2020,57.12,own paper,False,1,9W4JGJVB,5,best of 5 test scores of the proposed model (Document-Level Relation Extraction with Reconstruction)
+DocRED-IgnF1,HeterGSAN-Rec,hetergsanrec,2021,57.1,baseline,True,2,EMUQ98JA;KDQU754Q,5,2 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,Reconstruct-BERT base,reconstruct,2022,57.1,baseline (unverified),False,1,PQWZI288,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,LSR,lsr,2020,57.0,baseline,True,8,4NDZSBGA;77BRGY97;7UZRCBHT;9W4JGJVB;BB2IB652;EMUQ98JA;LTXYGLL6;PQWZI288;YHEJ5U7L,14,9 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,BERT+LSR,bertlsr,2020,56.97,own paper,True,4,YQHLC8MD,2,best of 2 test scores of the proposed model (Reasoning with Latent Structure Refinement for Document-Leve)
+DocRED-IgnF1,GLRE,glre,2020,56.8,own paper,False,1,J6YUMN6B,4,best of 4 test scores of the proposed model (Global-to-Local Neural Networks for Document-Level Relation )
+DocRED-IgnF1,BERT-RE large,bertre,2020,56.5,baseline (unverified),False,1,4NDZSBGA,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT large,bertlarge,2021,56.5,baseline (unverified),False,1,7UZRCBHT,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT-E BASE,berte,2020,56.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT-E - Entity Marker,berteentitymarker,2020,56.2,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa,roberta,2020,56.1,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT (Entity Marker),bertentitymarker,2020,55.6,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CorefBERT-RE base,corefbertre,2020,55.5,baseline (unverified),False,0,4NDZSBGA,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,RoBERTa-RE base,robertare,2020,55.5,baseline (unverified),False,0,4NDZSBGA,2,1 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,BERT-E - Group Bilinear,bertegroupbilinear,2020,55.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,T5 large,t5large,2022,55.4,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT-E - Logsumexp Pooling,bertelogsumexppooling,2020,55.4,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT Base Baseline,bertbasebaseline,2021,55.1,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,SpanBERT,spanbert,2020,55.0,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,DEMMT,demmt,2021,54.9,baseline (unverified),False,1,77BRGY97,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CorefBERT base,coref,2020,54.5,baseline,True,8,68L4FK23;6ELFUQFC;7UZRCBHT;9TWLL53D;JWL2WADR;LTXYGLL6;PQWZI288;YHEJ5U7L,15,8 citing paper(s); 5 distinct value(s); year = first report
+DocRED-IgnF1,BERT,bert,2020,54.5,baseline (unverified),False,1,9TWLL53D,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT (Mean Pool),bertmeanpool,2020,54.5,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,MTB,mtb,2019,54.3,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,ERNIE,ernie,2020,54.2,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BERT Two-Phase,berttwophase,2021,53.9,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,HIN-BERT base,hin,2020,53.7,baseline,True,9,4NDZSBGA;68L4FK23;6ELFUQFC;7UZRCBHT;BB2IB652;JWL2WADR;LTXYGLL6;PQWZI288;WQPGDJU6;YHEJ5U7L,13,10 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,GEDA-BERT base,geda,2021,53.7,baseline,True,2,77BRGY97;7UZRCBHT,2,2 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CP,cp,2020,52.7,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BiLSTM-LSR,bilstmlsr,2020,52.1,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,RECON,recon,2024,50.0,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,KB-Graph,kbgraph,2024,49.9,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,KIRE,kire,2024,49.7,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,GCNN,gcnn,2020,49.6,baseline,True,6,4NDZSBGA;77BRGY97;9W4JGJVB;EMUQ98JA;YHEJ5U7L;YQHLC8MD,6,6 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,EoG,eog,2020,49.5,baseline,True,7,4NDZSBGA;6ELFUQFC;77BRGY97;9W4JGJVB;EMUQ98JA;YHEJ5U7L;YQHLC8MD,7,7 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,AGGCN,aggcn,2019,48.9,baseline,True,4,4NDZSBGA;9W4JGJVB;EMUQ98JA;YQHLC8MD,4,4 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BiLSTM-AGGCN,bilstmaggcn,2020,48.9,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,BiLSTM,bilstm,2019,48.8,baseline,True,10,4NDZSBGA;9W4JGJVB;BB2IB652;JWL2WADR;LTXYGLL6;NUM26HEG;RH6HV3B5;WQPGDJU6;YHEJ5U7L;YLQ22L9F;YQHLC8MD,12,11 citing paper(s); 2 distinct value(s); year = first report
+DocRED-IgnF1,RESIDE,reside,2024,48.6,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,ContextAware,contextaware,2019,48.4,own paper,True,5,RH6HV3B5,1,best of 1 test scores of the proposed model (DocRED: A Large-Scale Document-Level Relation Extraction Dat)
+DocRED-IgnF1,ContexAware,contexaware,2020,48.4,baseline,True,3,6ELFUQFC;9W4JGJVB;YQHLC8MD,3,3 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,Ctx-Aware,ctxaware,2021,48.4,baseline (unverified),False,1,BB2IB652,2,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,JMRL-GAIN,jmrlatlop,2024,47.85,own paper,False,0,UBIVEBHV,6,best of 6 test scores of the proposed model (End-to-end Learning of Logical Rules for Enhancing Document-)
+DocRED-IgnF1,LSTM,lstm,2019,47.7,baseline,True,6,4NDZSBGA;BB2IB652;NUM26HEG;RH6HV3B5;WQPGDJU6;YQHLC8MD,7,6 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,GAT,gat,2020,47.4,baseline,True,5,4NDZSBGA;9W4JGJVB;EMUQ98JA;YHEJ5U7L;YQHLC8MD,5,5 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,CNN,cnn,2019,40.3,baseline,True,10,4NDZSBGA;9W4JGJVB;BB2IB652;JWL2WADR;NUM26HEG;RH6HV3B5;WQPGDJU6;YHEJ5U7L;YLQ22L9F;YQHLC8MD,11,10 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,,,2024,38.1,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,LoRA FT LLaMA2-13B-Chat,loraftllama213bchat,2024,38.1,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,LoRA FT LLaMA2-7B-Chat,loraftllama27bchat,2024,34.0,baseline (unverified),False,1,68L4FK23,1,1 citing paper(s); 1 distinct value(s); year = first report
+DocRED-IgnF1,Uniform KG,attpriorkb,2021,22.8,own paper,False,0,7F6LMXCA,12,best of 12 test scores of the proposed model (Injecting Knowledge Base Information into End-to-End Joint E)
+DocRED-IgnF1,Baseline,baseline,2021,21.1,baseline (unverified),False,1,7F6LMXCA,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,DiffFSRE,difffsre,2024,95.64,own paper (checked in paper),False,1,5QY6CNZR,1,checked: corrected; validation -> test [DiffFSRE Table 1]
+FewRel-10w1s,MapRE,mapre,2021,93.18,own paper (checked in paper),False,1,IKI9FNCZ,1,checked: ok; test [MapRE]
+FewRel-10w1s,BERTEM+MTB,mtb,2019,89.2,own paper (checked in paper),False,1,62ETFNBN,1,checked: ok; test [MTB]
+FewRel-10w1s,GM_GEN,gmgen,2024,86.8,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,SimpleFSRE,simplefsre,2024,86.1,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,CP,cp,2021,85.85,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w1s,HCRP,hcrp,2024,84.1,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,REGRAB,regrab,2021,84.1,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,BERT-PAIR,bertpair,2021,80.6,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,LPD,lpd,2024,79.6,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,TD-Proto,tdproto,2024,74.3,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,Proto-BERT,proto,2021,72.35,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w1s,MLMAN,mlman,2024,62.5,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,Proto-HATT,protohatt,2024,60.1,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,Prototypical Network (CNN),prototypicalnetwork,2018,56.44,baseline (checked in paper),True,2,62ETFNBN;NF6HAWLI,2,checked: corrected; test [FewRel (EMNLP 2018)]
+FewRel-10w1s,Meta Network (CNN),metanetwork,2018,54.0,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,SNAIL (CNN),snail,2018,53.3,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,GNN (CNN),gnn,2018,46.3,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w1s,kNN (CNN),knn,2018,43.65,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w1s,Finetune (CNN),finetune,2018,28.45,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w5s,Mistral-7B-CPL,mistral7bcpl,2024,96.6,baseline (unverified),False,1,NFLK7LR6,16,1 citing paper(s); 8 distinct value(s); year = first report
+FewRel-10w5s,DiffFSRE,difffsre,2024,96.47,own paper (checked in paper),False,1,5QY6CNZR,1,checked: corrected; validation -> test [DiffFSRE Table 1]
+FewRel-10w5s,Llama2-7B-CPL,llama27bcpl,2024,95.7,baseline (unverified),False,1,NFLK7LR6,16,1 citing paper(s); 8 distinct value(s); year = first report
+FewRel-10w5s,MapRE,mapre,2021,95.64,own paper (checked in paper),False,1,IKI9FNCZ,1,checked: ok; test [MapRE]
+FewRel-10w5s,Llama2-7B-SCKD,llama27bsckd,2024,95.6,baseline (unverified),False,1,NFLK7LR6,16,1 citing paper(s); 8 distinct value(s); year = first report
+FewRel-10w5s,CPL+MI+augment (BERT),cplmiaugment,2025,94.8,baseline (unverified),False,1,8UZS8J6U,16,1 citing paper(s); 8 distinct value(s); year = first report
+FewRel-10w5s,Llama2-7B-ConPL,llama27bconpl,2024,94.7,baseline (unverified),False,1,NFLK7LR6,16,1 citing paper(s); 8 distinct value(s); year = first report
+FewRel-10w5s,BERTEM+MTB,mtb,2019,94.3,own paper (checked in paper),False,1,62ETFNBN,1,checked: ok; test [MTB]
+FewRel-10w5s,CP,cp,2021,91.65,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w5s,GM_GEN,gmgen,2024,91.3,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,REGRAB,regrab,2021,89.9,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,SimpleFSRE,simplefsre,2024,89.7,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,HCRP,hcrp,2024,87.8,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,BERT-PAIR,bertpair,2021,87.0,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,TD-Proto,tdproto,2024,85.9,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,Proto-BERT,proto,2021,83.3,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w5s,LPD,lpd,2024,82.2,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,SIRUS (BERT),sirus,2025,81.9,baseline (unverified),False,1,8UZS8J6U,32,1 citing paper(s); 32 distinct value(s); year = first report
+FewRel-10w5s,MLMAN,mlman,2024,77.5,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,Proto-HATT,protohatt,2024,76.2,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,Prototypical Network (CNN),prototypicalnetwork,2018,75.55,baseline (checked in paper),True,2,62ETFNBN;NF6HAWLI,2,checked: corrected; test [FewRel (EMNLP 2018)]
+FewRel-10w5s,Meta Network (CNN),metanetwork,2018,69.2,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,SNAIL (CNN),snail,2018,68.3,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,GNN (CNN),gnn,2018,64.0,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-10w5s,kNN (CNN),knn,2018,57.5,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-10w5s,Finetune (CNN),finetune,2018,46.2,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w1s,DiffFSRE,difffsre,2024,96.35,own paper (checked in paper),False,1,5QY6CNZR,1,checked: corrected; 93.14 is validation; test 96.35 [DiffFSRE (2024) Table 1]
+FewRel-5w1s,MapRE,mapre,2021,95.73,own paper (checked in paper),False,1,IKI9FNCZ,1,checked: ok; test [MapRE (Findings EMNLP 2021)]
+FewRel-5w1s,BERTEM+MTB,mtb,2019,93.9,own paper (checked in paper),True,2,62ETFNBN,1,checked: ok; test [MTB (ACL 2019)]
+FewRel-5w1s,GM_GEN,gmgen,2024,92.7,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,CP,cp,2021,91.7,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w1s,SimpleFSRE,simplefsre,2024,91.3,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,HCRP,hcrp,2024,90.9,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,REGRAB,regrab,2021,90.3,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,Soares et al. [26],soaresetal,2021,88.9,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,LPD,lpd,2024,88.8,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,BERT-PAIR,bertpair,2019,88.32,baseline (checked in paper),True,3,IKI9FNCZ;PX4BEAFB;SE89IIXL,9,checked: corrected; test [FewRel 2.0 paper (on 1.0)]
+FewRel-5w1s,TD-Proto,tdproto,2024,84.8,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,Proto (BERT),proto,2019,80.68,baseline (checked in paper),True,2,5QY6CNZR;IKI9FNCZ;SE89IIXL,14,checked: corrected; test [FewRel 2.0 paper (on 1.0)]
+FewRel-5w1s,MLMAN,mlman,2020,75.0,baseline (unverified),False,1,5QY6CNZR;PX4BEAFB,3,2 citing paper(s); 3 distinct value(s); year = first report
+FewRel-5w1s,Proto-ADV (BERT),protoadv,2019,73.35,own paper (checked in paper),False,1,SE89IIXL,4,checked: ok; domain-adaptation variant tested on 1.0 [FewRel 2.0 paper]
+FewRel-5w1s,Proto-HATT,protohatt,2024,72.7,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,Prototypical Network (CNN),prototypicalnetwork,2018,69.2,baseline,True,2,62ETFNBN;NF6HAWLI,2,2 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,Proto-CNN,protocnn,2020,68.45,baseline (unverified),False,0,PX4BEAFB,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w1s,SNAIL (CNN),snail,2018,67.3,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,GNN (CNN),gnn,2018,66.2,baseline,True,2,NF6HAWLI;SE89IIXL,3,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w1s,Meta Network (CNN),metanetwork,2018,64.5,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w1s,kNN (CNN),knn,2018,57.5,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w1s,Finetune (CNN),finetune,2018,44.9,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w5s,DiffFSRE,difffsre,2024,97.86,own paper (checked in paper),False,1,5QY6CNZR,1,checked: corrected; validation -> test [DiffFSRE Table 1]
+FewRel-5w5s,MapRE,mapre,2021,97.84,own paper (checked in paper),False,1,IKI9FNCZ,1,checked: ok; test [MapRE]
+FewRel-5w5s,BERTEM+MTB,mtb,2019,97.1,own paper (checked in paper),False,1,62ETFNBN,1,checked: ok; test [MTB]
+FewRel-5w5s,GM_GEN,gmgen,2024,95.6,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,CP,cp,2021,94.95,baseline (unverified),False,0,5QY6CNZR;IKI9FNCZ,2,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w5s,REGRAB,regrab,2021,94.2,baseline (unverified),False,1,IKI9FNCZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,SimpleFSRE,simplefsre,2024,94.0,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,BERT-PAIR,bertpair,2019,93.22,baseline (checked in paper),True,2,IKI9FNCZ;SE89IIXL,7,checked: corrected; test [FewRel 2.0 paper]
+FewRel-5w5s,HCRP,hcrp,2024,93.2,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,Ye and Ling [50],yeandling,2021,92.7,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,TD-Proto,tdproto,2024,92.4,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,LPD,lpd,2024,90.7,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,Proto (BERT),proto,2019,89.6,baseline (checked in paper),True,2,5QY6CNZR;IKI9FNCZ;SE89IIXL,14,checked: ok; test [FewRel 2.0 paper]
+FewRel-5w5s,MLMAN,mlman,2024,87.1,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,Proto-HATT,protohatt,2024,86.2,baseline (unverified),False,1,5QY6CNZR,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,Prototypical Network (CNN),prototypicalnetwork,2018,84.79,baseline (checked in paper),True,2,62ETFNBN;NF6HAWLI,2,checked: corrected; test [FewRel (EMNLP 2018)]
+FewRel-5w5s,Proto-ADV (CNN),protoadv,2019,84.63,own paper,False,1,SE89IIXL,4,best of 4 test scores of the proposed model (FewRel 2.0: Towards More Challenging Few-Shot Relation Class)
+FewRel-5w5s,GNN (CNN),gnn,2018,81.3,baseline,True,2,NF6HAWLI;SE89IIXL,3,2 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w5s,Meta Network (CNN),metanetwork,2018,80.6,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,SNAIL (CNN),snail,2018,79.4,baseline (unverified),False,1,NF6HAWLI,1,1 citing paper(s); 1 distinct value(s); year = first report
+FewRel-5w5s,kNN (CNN),knn,2018,70.6,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+FewRel-5w5s,Finetune (CNN),finetune,2018,63.3,baseline (unverified),False,0,NF6HAWLI,2,1 citing paper(s); 2 distinct value(s); year = first report
+GDA,FCDS,fcds,2025,87.4,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,HTGRS,htgrs,2025,87.3,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SAIS,sais,2025,87.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SAIS O RE+CR+ET-SciBERT,saisorecret,2022,87.1,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,DocRE-SD,docresd,2025,86.4,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,DocRE-II,docreii,2025,85.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,DORE-BioBART large,dorebio,2022,85.3,own paper (checked in paper),False,1,TX3ENUAM,2,checked: ok;  [DORE]
+GDA,DocuNet-SciBERT,docunet,2021,85.3,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,Multi-Span,multispan,2025,85.2,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,PSD,psd,2025,84.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,seq2rel,seq2rel,2022,84.9,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,CGM2IR,cgm2ir,2025,84.7,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,FILR,filr,2025,84.7,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,Topic-BiGRU-U-Net,topicbigruunet,2025,84.1,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SSAN Biaffine,ssanbiaffine,2021,83.9,own paper (checked in paper),False,1,6ELFUQFC,6,checked: ok;  [SSAN (BERT-Large)]
+GDA,SciBERT-ATLOP,scibertatlop,2020,83.9,own paper (checked in paper),False,1,JWL2WADR,1,checked: ok; train only [ATLOP]
+GDA,ALOTP,alotp,2025,83.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,ATLOP-SciBERT,atlop,2022,83.9,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,TriA-BioRE,triabiore,2025,83.8,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SciBERT Baseline,scibertbaseline,2021,83.6,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SciBERT-E,sciberte,2020,83.3,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,MRN,mrn,2021,82.9,own paper (checked in paper),False,1,YHEJ5U7L,1,checked: ok; GDA test F1 (non-BERT model) [MRN (Findings ACL 2021) Table 3]
+GDA,SciBERT,scibert,2022,82.5,baseline (unverified),False,1,TX3ENUAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,SciBERT (our implementation),scibertourimplementation,2020,82.5,baseline (unverified),False,1,JWL2WADR,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,DHG,dhg,2021,82.2,baseline (unverified),False,1,YHEJ5U7L,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,BioBART base,bio,2022,81.95,baseline (unverified),False,0,TX3ENUAM,2,1 citing paper(s); 2 distinct value(s); year = first report
+GDA,BERT Large Baseline,bertlargebaseline,2021,81.6,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,EoG,eog,2020,81.5,baseline (checked in paper),True,5,6ELFUQFC;JWL2WADR;TX3ENUAM;YHEJ5U7L;YQHLC8MD,5,checked: ok;  [EoG]
+GDA,BERT Base Baseline,bertbasebaseline,2021,81.2,baseline (unverified),False,1,6ELFUQFC,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,Full,full,2020,80.8,baseline (unverified),False,1,YQHLC8MD,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,LSR,lsr,2020,79.6,own paper (checked in paper),True,2,YQHLC8MD,1,checked: ok; full model (best variant 82.2) [LSR]
+GDA,NoInf,noinf,2020,74.6,baseline (unverified),False,1,YQHLC8MD,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,LLaMA2-7B-Chat,llama27bchat,2025,69.4,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,GPT4,gpt4,2025,64.6,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+GDA,GPT-3.5,gpt35,2025,60.9,baseline (unverified),False,1,5HTUXIQM,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT10-Riedel-AUC,REDSandT,redsandt,2021,42.4,own paper,False,1,XGYX5TND,6,best of 6 test scores of the proposed model (Improving Distantly-Supervised Relation Extraction Through B)
+NYT10-Riedel-AUC,DISTRE,distre,2021,42.2,baseline (unverified),False,1,XGYX5TND,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT10-Riedel-AUC,RESIDE,reside,2021,41.5,baseline (unverified),False,1,XGYX5TND,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT10-Riedel-AUC,PCNN+ATT,pcnnatt,2021,34.1,baseline (unverified),False,1,XGYX5TND,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT10-Riedel-AUC,Mintz,mintz,2021,10.7,baseline (unverified),False,1,XGYX5TND,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,TDEERBERT,tdeer,2021,59.3,own paper (checked in paper),False,1,RNKU3T4G,2,"checked: ok; NYT11-HRL of Takanobu et al. 2019; micro F1 (P 63.5, R 55.7); matching not stated [TDEER (EMNLP 2021) Table 2]"
+NYT11-HRL,ReRe,rere,2021,56.23,own paper,False,1,5MXZR6AX,3,best of 3 test scores of the proposed model (Revisiting the Negative Data of Distantly Supervised Relatio)
+NYT11-HRL,CasRel,casrel,2020,53.9,own paper (checked in paper),True,2,RQ4YQUDI,1,checked: ok; partial match [CasRel (ACL 2020)]
+NYT11-HRL,HRL,hrl,2020,53.8,baseline (checked in paper),True,3,5MXZR6AX;EZWRWVF2;RQ4YQUDI,3,checked: ok;  [HRL (AAAI 2019) Table 2]
+NYT11-HRL,PA-LSTM-CRF,palstmcrf,2019,53.8,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,SPTree,sptree,2020,53.1,baseline (checked in paper),True,2,5MXZR6AX;RQ4YQUDI,2,checked: ok; re-run by HRL [HRL (AAAI 2019) Table 2]
+NYT11-HRL,ReHession,rehession,2020,48.0,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,NovelTagging,noveltagging,2020,47.9,baseline (checked in paper),True,4,5MXZR6AX;EZWRWVF2;RNKU3T4G;RQ4YQUDI,4,checked: ok; re-run by HRL [HRL (AAAI 2019) Table 2]
+NYT11-HRL,CoType,cotype,2020,43.0,baseline (checked in paper),True,2,5MXZR6AX;RQ4YQUDI,2,checked: ok; re-run by HRL [HRL (AAAI 2019) Table 2]
+NYT11-HRL,LSTM-CRF,lstmcrf,2020,42.8,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,CopyR,copyr,2018,42.1,baseline,True,4,5MXZR6AX;EZWRWVF2;RNKU3T4G;RQ4YQUDI,4,4 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,KB Match,kbmatch,2021,37.7,baseline (unverified),False,1,5MXZR6AX,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,"FCM (Gormley et al., 2015)",fcm,2020,35.0,baseline (unverified),False,1,RQ4YQUDI,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT11-HRL,MultiR,multir,2020,31.7,baseline,True,2,5MXZR6AX;RQ4YQUDI,2,2 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,Flan T5 (Large) + GPT-3-generated CoT,flant5gpt3generatedcot,2023,95.23,own paper (checked in paper),False,1,RSSV6MY7,2,checked: move; strict exact-match evaluation with entity types (same protocol as REBEL 92.0 in that table); NYT of Zeng et al. 2018; CoT explanations for 25k of 56k train sentences [Wadhwa et al. (ACL 2023) Table 2 row 1.f]
+NYT24-exact,ReLiK-L,relikb,2024,95.0,own paper (checked in paper),False,0,MFY3VDY6,3,checked: move; exact spans without entity types (boundaries evaluation) [ReLiK (Findings ACL 2024)]
+NYT24-exact,IPED,iped,2024,94.1,own paper (checked in paper),False,1,CW7AU8GY,1,checked: move; whole-span version [IPED 4.2]
+NYT24-exact,DeepStruct,deepstruct,2022,93.7,own paper (checked in paper),False,1,8JGMJCAQ,3,checked: move; full-span NYT of Yu et al. 2020 evaluated with TANL scripts; multi-task 10B [DeepStruct (Findings ACL 2022) Table 2]
+NYT24-exact,REBELpre-training,rebel,2021,93.4,own paper (checked in paper),False,0,U3EPVFBC,2,checked: corrected; 92.0 is strict (entity types required); 93.4 = exact boundaries without types as TPLinker/ReLiK [REBEL (Findings EMNLP 2021)]
+NYT24-exact,SPN BERT,spn,2021,92.3,baseline (unverified),False,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,TPLinker BERT,tplinker,2020,92.0,own paper (checked in paper),True,5,BS8TQIAM,2,checked: move; whole-span version [TPLinker (COLING 2020) 4.2]
+NYT24-exact,TANL,tanl,2021,90.8,baseline,True,2,7FZ3597B;U3EPVFBC,4,2 citing paper(s); 2 distinct value(s); year = first report
+NYT24-exact,PMEIBERT,pmei,2021,88.7,own paper,False,1,44RHS6N2,2,best of 2 test scores of the proposed model (Progressive Multi-task Learning with Controlled Information )
+NYT24-exact,RIN,rin,2020,84.7,own paper,True,2,EZWRWVF2,1,best of 1 test scores of the proposed model (Recurrent Interaction Network for Jointly Extracting Entitie)
+NYT24-exact,RSAN,rsan,2020,84.6,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,MTL,mtl,2021,82.35,baseline (unverified),False,0,44RHS6N2,2,1 citing paper(s); 2 distinct value(s); year = first report
+NYT24-exact,WDec,wdec,2021,81.7,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,PNDec,pndec,2021,78.9,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,ETLSpan,etlspan,2021,78.0,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,HRL,hrl,2021,77.6,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,MrMep,mrmep,2021,77.1,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,CopyMTL Mul,copymtlmul,2021,72.0,baseline,True,2,44RHS6N2;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,CopyMLT-Mul,copymltmul,2020,72.0,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,CopyMLT-One,copymltone,2020,70.9,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,CopyMTL-One,copymtlone,2021,70.9,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,GraphRel2p,graphrel,2019,61.9,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,GraphRel1p,graphrel1p,2019,60.0,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-exact,NovelTagging,noveltagging,2021,42.0,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,IPED,iped,2024,93.9,own paper (checked in paper),False,1,CW7AU8GY,1,checked: ok; NYT* partial [IPED]
+NYT24-partial,ODRTE,odrte,2024,93.7,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,RFBFN,rfbfn,2024,93.3,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,RelU-Net,relunet,2024,93.1,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,BiRTE,birte,2024,93.0,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,GRTE,grte,2024,93.0,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,OneRel,onerel,2022,92.8,baseline (checked in paper),True,2,CW7AU8GY;FVE2QLRY;SUDG37BT,3,checked: move; partial match [OneRel (AAAI 2022) Table 2]
+NYT24-partial,PRGC,prgc,2024,92.6,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,PFN,pfn,2021,92.4,own paper (checked in paper),False,1,IGWPSIXS,2,checked: corrected; 91.8 is CasRel on WebNLG in the same table [PFN (EMNLP 2021)]
+NYT24-partial,EmRel,emrel,2024,92.1,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,TPLinker BERT,tplinker,2020,91.9,own paper (checked in paper),True,3,BS8TQIAM,2,checked: ok; partial [TPLinker (COLING 2020) 4.2]
+NYT24-partial,PMEIBERT,pmei,2021,90.1,own paper (checked in paper),False,1,44RHS6N2,3,"checked: ok; NYT of Zeng et al. 2018, partial match (heads of entities) section; exact match is 88.7; average of 3 runs [PMEI (AAAI 2021) Table 3]"
+NYT24-partial,MTLBERT,mtl,2021,89.7,baseline (unverified),False,1,44RHS6N2,3,1 citing paper(s); 2 distinct value(s); year = first report
+NYT24-partial,CasRel BERT,casrel,2020,89.6,baseline (checked in paper),True,4,44RHS6N2;BS8TQIAM;IGWPSIXS;KIH6ILEG,10,checked: ok; partial [CasRel (ACL 2020) 4.1]
+NYT24-partial,RIN,rin,2020,87.3,own paper (checked in paper),False,1,EZWRWVF2,1,checked: ok; partial [RIN (EMNLP 2020) 5.1]
+NYT24-partial,WDec,wdec,2020,84.4,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,ETLSpan,etlspan,2020,78.1,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,CopyRRL,copyrrl,2021,72.1,baseline,True,1,IGWPSIXS,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,OrderRL,orderrl,2020,72.1,baseline,True,2,44RHS6N2;EZWRWVF2,2,2 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,OrderCopyRE,ordercopyre,2020,72.1,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,GraphR,graphrel,2019,61.9,baseline,True,5,BS8TQIAM;CW7AU8GY;EZWRWVF2;IGWPSIXS;KIH6ILEG,6,5 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,GraphRel 1p,graphrel1p,2019,60.0,baseline,True,2,EZWRWVF2;IGWPSIXS,2,2 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,CopyR,copyr,2018,58.7,baseline,True,4,44RHS6N2;BS8TQIAM;EZWRWVF2;KIH6ILEG,5,4 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,OneDecoder,onedecoder,2018,56.0,baseline,True,2,44RHS6N2;EZWRWVF2,2,2 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,Tagging,tagging,2021,42.0,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-partial,NovelTagging,noveltagging,2020,42.0,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,ODRTE,odrte,2024,93.9,baseline (unverified),False,1,CW7AU8GY,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,RFBFN,rfbfn,2024,93.6,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,UIE,uie,2022,93.5,baseline (unverified),False,1,SUDG37BT,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,GRTE,grte,2024,93.4,baseline (unverified),False,1,CW7AU8GY,2,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,,,2025,92.8,own paper (checked in paper),False,1,FVE2QLRY,2,checked: ok; matching not stated [Applied Sciences 2025 (MoE + dependency parsing)]
+NYT24-unspecified,BiRTE,birte,2024,92.8,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,PRGC,prgc,2024,92.7,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,EmRel,emrel,2024,92.6,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,TDEERBERT,tdeer,2021,92.5,own paper (checked in paper),False,1,RNKU3T4G,2,"checked: ok; NYT of Zeng et al. 2018; matching not stated (baseline numbers copied are the partial ones of CasRel/TPLinker, so likely partial) [TDEER (EMNLP 2021) Table 2]"
+NYT24-unspecified,SPN,spn,2022,92.5,baseline (unverified),False,1,SUDG37BT,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,PFN BERT,pfn,2021,91.8,own paper,False,1,IGWPSIXS,2,best of 2 test scores of the proposed model (A Partition Filter Network for Joint Entity and Relation Ext)
+NYT24-unspecified,Flan T5 (Large),flant5large,2023,91.0,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Vanilla Fine-Tune Flan-T5-Large,vanillafinetune,2023,91.0,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Structured Prediction as Translation between Augmented Natural Languages,tanl,2021,90.8,own paper,True,4,VSAVPIBS,5,best of 5 test scores of the proposed model (Structured Prediction as Translation between Augmented Natur)
+NYT24-unspecified,CasDE,casde,2025,90.6,baseline (unverified),False,1,FVE2QLRY,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,CasRel,casrel,2020,89.6,own paper,True,6,RQ4YQUDI,2,best of 2 test scores of the proposed model (A Novel Cascade Binary Tagging Framework for Relational Trip)
+NYT24-unspecified,CGT BERT,cgt,2020,89.1,baseline (checked in paper),True,1,KIH6ILEG,2,checked: move; matching not stated in the paper; data from the CasRel repository (likely partial) [CGT (AAAI 2021)]
+NYT24-unspecified,SOTA,sota,2025,88.5,baseline (unverified),False,0,3Q45YLH8,2,1 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,RSAN,rsan,2020,84.6,own paper,True,3,QUUM5NQ7,2,best of 2 test scores of the proposed model (A Relation-Specific Attention Network for Joint Entity and R)
+NYT24-unspecified,SGEP,sgep,2024,82.1,own paper,False,1,VLIXAT3X,2,best of 2 test scores of the proposed model (Relation Semantic Guidance and Entity Position Location for )
+NYT24-unspecified,WDec,wdec,2020,81.7,baseline (unverified),False,1,QUUM5NQ7,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,PNDec,pndec,2020,81.35,baseline (unverified),False,0,L7VZM3JH;SUDG37BT,2,2 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,CorefQA+SpanBERT,corefqa,2021,79.9,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,MA-DCGCN [55],madcgcn,2024,79.4,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Li et al. [25],lietal,2024,79.3,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,ETLSpan,etlspan,2020,78.0,baseline (unverified),False,1,BS8TQIAM;QUUM5NQ7;VLIXAT3X,3,3 citing paper(s); 3 distinct value(s); year = first report
+NYT24-unspecified,Seq2UMTree,seq2umtree,2022,77.1,baseline (unverified),False,1,SUDG37BT,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,MrMep,mrmep,2020,77.1,baseline (unverified),False,1,L7VZM3JH,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,HADNet [59],hadnet,2024,74.8,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,BERT+c2f-coref,bertc2fcoref,2021,73.9,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Higher-order c2f-coref,higherorderc2fcoref,2021,73.0,baseline (unverified),False,1,VSAVPIBS,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,ImprovingGCN [57],improvinggcn,2024,72.8,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,CopyRRL,copyrrl,2020,72.1,baseline,True,3,IGWPSIXS;RQ4YQUDI;SUDG37BT,4,3 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,OrderCopyRE [52],ordercopyre,2024,72.1,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,OrderRL,orderrl,2020,72.1,baseline (unverified),False,1,QUUM5NQ7,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,OrderCopyR,ordercopyr,2021,72.1,baseline (unverified),False,1,RNKU3T4G,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,CopyMTL,copymtl,2020,72.0,baseline,True,3,L7VZM3JH;QUUM5NQ7;SUDG37BT,3,3 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,CopyMTL-Mul [48],copymtlmul,2024,72.0,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,HRL,hrl,2020,71.0,baseline (unverified),False,0,L7VZM3JH;QUUM5NQ7,2,2 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,CopyMTL-One [48],copymtlone,2024,70.9,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,MAGCN [56],magcn,2024,70.2,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Few-Shot In-Context Prompting GPT-3,fewshotincontextpromptinggpt3,2023,68.5,baseline (unverified),False,1,RSSV6MY7,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,att-MLGCN [58],attmlgcn,2024,68.2,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,GraphRel2p,graphrel1p,2019,61.9,own paper,False,0,F9P5J7XT,2,best of 2 test scores of the proposed model (GraphRel: Modeling Text as Relational Graphs for Joint Entit)
+NYT24-unspecified,Task-specific model,taskspecificmodel,2022,61.45,baseline (unverified),False,0,8JGMJCAQ,2,1 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,MultiHead,multihead,2020,59.6,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,MultiDecoder,copyr,2018,58.7,own paper,True,7,KVNCQTXA,2,best of 2 test scores of the proposed model (Extracting Relational Facts by an End-to-End Neural Model wi)
+NYT24-unspecified,"CopyRMultiDecoder (Zeng et al., 2018)",copyrmultidecoder,2020,58.7,baseline (unverified),False,1,RQ4YQUDI,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,"CopyROneDecoder (Zeng et al., 2018)",copyronedecoder,2020,56.0,baseline (unverified),False,1,RQ4YQUDI,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,PA-LSTM-CRF,palstmcrf,2019,53.8,own paper,False,1,57JQI755,1,best of 1 test scores of the proposed model (Joint extraction of entities and overlapping relations using)
+NYT24-unspecified,LSTM-LSTM-Bias,lstmlstmbias,2019,49.5,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,Tagging,tagging,2020,49.5,baseline (unverified),False,1,L7VZM3JH,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,ReHession,rehession,2019,48.0,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,CoType,cotype,2019,46.3,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,LSTM-CRF,lstmcrf,2019,42.8,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,NovelTagging,noveltagging,2018,42.0,baseline,True,6,BS8TQIAM;F9P5J7XT;IGWPSIXS;KVNCQTXA;QUUM5NQ7;RNKU3T4G;RQ4YQUDI;VLIXAT3X,8,8 citing paper(s); 2 distinct value(s); year = first report
+NYT24-unspecified,DS-Joint,dsjoint,2019,35.4,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT24-unspecified,MultiR,multir,2019,33.3,baseline (unverified),False,1,57JQI755,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT29,PMEIBERT,pmei,2021,74.5,own paper (checked in paper),False,1,44RHS6N2,1,"checked: ok; NYT10 preprocessed by Takanobu et al. 2019 (= NYT29, 4,006 test sentences); partial match [PMEI (2021) Table 4]"
+NYT29,ReRe,rere,2021,73.95,own paper,True,1,5MXZR6AX,3,best of 3 test scores of the proposed model (Revisiting the Negative Data of Distantly Supervised Relatio)
+NYT29,MTLBERT,mtl,2021,73.7,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT29,CasRel,casrel,2020,73.0,own paper (checked in paper),False,1,RQ4YQUDI,1,checked: ok; partial match [CasRel (ACL 2020)]
+NYT29,WDec,wdec,2021,68.2,baseline (checked in paper),True,1,KIH6ILEG,1,"checked: ok; single model (median of 5 runs), exact match; ensemble is 71.6 [WDec/PNDec (Nayak & Ng AAAI 2020) Table 3]"
+NYT29,PNDec,pndec,2021,67.3,baseline (checked in paper),True,1,KIH6ILEG,1,"checked: ok; single model (median of 5 runs), exact match; ensemble is 71.6 [WDec/PNDec (Nayak & Ng AAAI 2020) Table 3]"
+NYT29,HRL,hrl,2020,64.4,baseline,True,3,5MXZR6AX;KIH6ILEG;RQ4YQUDI,3,3 citing paper(s); 2 distinct value(s); year = first report
+NYT29,SPTree,sptree,2020,52.2,baseline,True,3,5MXZR6AX;KIH6ILEG;RQ4YQUDI,3,3 citing paper(s); 1 distinct value(s); year = first report
+NYT29,CopyR,copyr,2018,50.4,baseline,True,3,5MXZR6AX;KIH6ILEG;RQ4YQUDI,3,3 citing paper(s); 1 distinct value(s); year = first report
+NYT29,NovelTagging,noveltagging,2020,46.4,baseline (checked in paper),True,2,5MXZR6AX;RQ4YQUDI,2,checked: ok;  [HRL (AAAI 2019) Table 2]
+NYT29,Tagging,tagging,2021,46.4,baseline,True,1,KIH6ILEG,1,1 citing paper(s); 1 distinct value(s); year = first report
+NYT29,KB Match,kbmatch,2021,35.0,baseline (unverified),False,1,5MXZR6AX,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,AA +Refiner,aarefiner,2025,82.03,own paper (checked in paper),False,1,YLQ22L9F,4,checked: ok; test; distant data not stated []
+Re-DocRED,DocRE-CLiP,docreclip,2024,81.55,own paper (checked in paper),False,1,KDQU754Q,3,checked: ok; test; external knowledge-base context [DocRE-CLiP]
+Re-DocRED,DREEAM,dreeam,2024,81.4,baseline (unverified),False,1,KDQU754Q;UBIVEBHV;VVJBIGI3;YLQ22L9F,6,4 citing paper(s); 3 distinct value(s); year = first report
+Re-DocRED,AA,aa,2025,81.2,baseline (unverified),False,1,YLQ22L9F,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,KD-DocRE,kddocre,2022,81.0,baseline (unverified),False,1,JSD2N858;KDQU754Q;T7JXWKC8;UBIVEBHV,8,4 citing paper(s); 4 distinct value(s); year = first report
+Re-DocRED,DocuNet,docunet,2021,79.5,baseline (unverified),False,1,JSD2N858;KDQU754Q;T7JXWKC8;UBIVEBHV,8,4 citing paper(s); 4 distinct value(s); year = first report
+Re-DocRED,JMRL-DREEAM,jmrldreeam,2024,78.61,own paper (checked in paper),False,1,UBIVEBHV,1,checked: ok; test [JMRL]
+Re-DocRED,KD-RoBERTa large,kd,2025,78.3,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,ATLOP,atlop,2022,77.56,baseline (checked in paper),True,4,DZ2BRQA8;KDQU754Q;T7JXWKC8;UBIVEBHV;YLQ22L9F,8,checked: corrected; test [Tan et al. 2022 (Re-DocRED)]
+Re-DocRED,NCRL-RoBERTa large + EVRT,docunetbertevrt,2024,77.48,own paper (checked in paper),False,0,JSD2N858,6,checked: ok; test (plain NCRL-RoBERTa-large 79.31) [NCRL]
+Re-DocRED,EIDER,eider,2022,77.1,baseline (unverified),False,1,YLQ22L9F,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,DuRE,dure,2024,76.84,own paper (checked in paper),False,1,DZ2BRQA8,2,checked: ok; semi-supervised with the distant set as unlabelled data [DuRE]
+Re-DocRED,NCRL-BERT base,ncrl,2024,76.55,baseline (unverified),False,0,JSD2N858,2,1 citing paper(s); 2 distinct value(s); year = first report
+Re-DocRED,DRN*,drn,2021,75.6,baseline (unverified),False,1,KDQU754Q,3,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,CAST,cast,2024,74.7,baseline (unverified),False,1,DZ2BRQA8,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,LMRC-LLaMA2-13B-Chat,lmrcllama213bchat,2024,74.6,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,SSR-PU,ssrpu,2024,74.3,baseline (unverified),False,1,DZ2BRQA8,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,CREST,crest,2024,74.2,baseline (unverified),False,1,DZ2BRQA8,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,VST,vst,2024,74.1,baseline (unverified),False,1,DZ2BRQA8,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,NS,ns,2024,73.2,baseline (unverified),False,1,DZ2BRQA8,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,LMRC-LLaMA2-7B-Chat,lmrcllama27bchat,2024,72.9,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,JEREX,jerex,2021,72.6,baseline (unverified),False,1,T7JXWKC8,2,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,LoRA FT LLaMA2-7B-Chat,loraftllama27bchat,2025,53.0,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,LoRA FT LLaMA2-13B-Chat,loraftllama213bchat,2025,52.5,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,AutoRE,autore,2025,51.9,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,GenRDK,genrdk,2025,41.3,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,CoR,cor,2025,37.1,baseline (unverified),False,1,VVJBIGI3,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-DocRED,GLiREL (+ predicted coref clusters),glirel,2025,25.08,own paper,False,1,VVJBIGI3,1,best of 1 test scores of the proposed model (GLiREL - Generalist Model for Zero-Shot Relation Extraction)
+Re-TACRED,TCohPrompt,tcohprompt,2024,91.4,own paper (checked in paper),False,1,QM8IAMWD,2,checked: ok; micro-F1; row labelled KCohPrompt (ours); cell 91.4 (+0.1); also Table 3 full model 91.4 [TCohPrompt (2024) Table 2]
+Re-TACRED,KnowPrompt,knowprompt,2022,91.3,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,PTR-[RoBERTa],ptr,2024,90.9,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,"RoBERTaLARGE + entity marker (Zhou and Chen, 2021)",robertalargeentitymarker,2021,90.5,baseline,True,2,7FZ3597B;U3EPVFBC,2,2 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,REBEL,rebel,2021,90.4,own paper,True,2,U3EPVFBC,2,best of 2 test scores of the proposed model (REBEL: Relation Extraction By End-to-end Language generation)
+Re-TACRED,"LUKE (Yamada et al., 2020)",luke,2020,90.3,baseline,True,2,7FZ3597B;U3EPVFBC,2,2 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,KnowBERT,know,2024,89.1,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,SpanBERT,spanbert,2024,85.3,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+Re-TACRED,RoBERTa,roberta,2024,84.9,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,RELA,rela,2024,90.3,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,IRE,ire,2024,88.9,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,LUKE,luke,2020,87.7,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,Focal,focal,2022,87.4,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,MTB,mtb,2019,87.4,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,REBEL,rebel,2021,86.3,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,LDAM,ldam,2022,86.25,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,Normal,normal,2022,86.15,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,DSC,dsc,2022,86.0,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,GHM-C,ghmc,2022,85.9,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,Re-sample,resample,2022,85.1,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,LSTM+CRF+ELMo,lstmcrfelmo,2018,63.5,baseline (unverified),False,1,K4674E8Z,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,LSTM+CRF,lstmcrf,2018,62.0,baseline (unverified),False,1,K4674E8Z,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,PL-Marker (BERT/SciBERT),plmarker,2022,53.2,own paper (checked in paper),False,1,EGQ3DWPX,1,checked: corrected; 69.9 is SciERC entity F1 (SciBERT); relation F1 boundaries 53.2 (strict Rel+ 41.6); uses cross-sentence context [PL-Marker (ACL 2022) Table 3]
+SciERC,TriMF,trimf,2021,52.44,own paper (checked in paper),True,2,AZHE8Q6T,11,checked: ok; boundaries [TriMF]
+SciERC,ATG,atg,2024,51.1,own paper (checked in paper),False,1,K6TIXUKZ,2,checked: ok; boundaries (strict 38.6) [ATG]
+SciERC,SpERT (using SciBERT),spert,2020,50.84,own paper (checked in paper),True,2,UQ8QE377,2,checked: ok; boundaries [SpERT]
+SciERC,GraphER,grapher,2024,50.6,own paper (checked in paper),False,1,6R7X9E7K,4,checked: ok; boundaries (strict 39.1) [GraphER]
+SciERC,PURE-F (BERT/SciBERT),puref,2022,50.1,baseline (unverified),False,1,EGQ3DWPX,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,B+ ELMo,belmo,2018,49.4,baseline (unverified),False,0,K4674E8Z,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,PURE,pure,2021,48.2,baseline (checked in paper),True,2,6DIZR8ZU;6R7X9E7K;DRF29YUT;K6TIXUKZ,6,checked: ok; boundaries single-sentence (strict 35.6) [PURE (NAACL 2021)]
+SciERC,PURE-A (BERT/SciBERT),purea,2022,48.1,baseline (unverified),False,1,EGQ3DWPX,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,B pipeline,bpipeline,2018,47.7,baseline (unverified),False,0,K4674E8Z,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,B joint,bjoint,2018,47.05,baseline (unverified),False,0,K4674E8Z,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,DyGIE++ (mean),best,2019,46.2,own paper,False,0,APRM2UYC,3,"best of 3 test scores of the proposed model (Entity, Relation, and Event Extraction with Contextualized S)"
+SciERC,E2E Coref,e2ecoref,2018,46.2,baseline (unverified),False,1,K4674E8Z,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,SOTA,sota,2019,41.6,baseline (unverified),False,1,APRM2UYC,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,LSTM,lstm,2018,41.05,baseline (unverified),False,0,K4674E8Z,2,1 citing paper(s); 2 distinct value(s); year = first report
+SciERC,SciERC,scierc,2018,39.3,own paper (checked in paper),False,1,K4674E8Z,10,checked: corrected; system is SciIE; 64.5 not in the paper; relation F1 39.3 [SciIE (EMNLP 2018)]
+SciERC,SciIE,sciie,2019,39.3,baseline,True,2,6GXJ4PX3;AZHE8Q6T;UQ8QE377,3,3 citing paper(s); 2 distinct value(s); year = first report
+SciERC,UTC-IE,utcie,2024,38.8,baseline (unverified),False,1,6R7X9E7K,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,PFN,pfn,2021,38.4,baseline,True,2,6R7X9E7K;K6TIXUKZ,2,2 citing paper(s); 1 distinct value(s); year = first report
+SciERC,UniRE (SciBERT),unire,2021,36.9,own paper,True,3,DRF29YUT,1,best of 1 test scores of the proposed model (UniRE: A Unified Label Space for Entity Relation Extraction)
+SciERC,UIE,uie,2024,36.5,baseline (unverified),False,1,K6TIXUKZ,1,1 citing paper(s); 1 distinct value(s); year = first report
+SciERC,LSTM+ELMo,lstmelmo,2018,34.1,baseline (unverified),False,1,K4674E8Z,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,GPT-RE,gptre,2024,91.9,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,KLG,klg,2024,90.5,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,RELA,rela,2024,90.4,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Zhao et al. [27],zhaoetal,2021,90.2,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,LUKE,luke,2020,90.1,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,PTR-[RoBERTa],ptr,2024,89.9,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,A-GCN (BERT) (L + G),agcn,2021,89.85,own paper (checked in paper),False,1,2ZHQ5DPN,16,checked: ok; official macro-F1; best run [A-GCN (ACL 2021)]
+SemEval2010T8,IRE,ire,2024,89.8,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,"BERTEM+MTB (entity markers, entity start)",mtb,2019,89.5,own paper (checked in paper),False,1,62ETFNBN,1,checked: corrected; 89.2 is BERTEM without MTB [MTB (ACL 2019) Table 4]
+SemEval2010T8,Soares et al. [26],soaresetal,2021,89.35,baseline (unverified),False,1,2ZHQ5DPN;KHBIVBUH,2,2 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,Wu and He [25],wuandhe,2021,89.25,baseline (checked in paper),True,2,2ZHQ5DPN;KHBIVBUH,2,checked: corrected; official macro-F1 [R-BERT (CIKM 2019)]
+SemEval2010T8,ERICA RoBERTa,erica,2020,89.2,own paper (checked in paper),False,1,9TWLL53D,2,checked: ok; metric not named (F1) [ERICA (ACL 2021)]
+SemEval2010T8,BERT EM,bertem,2021,89.2,baseline (checked in paper),True,1,KIH6ILEG,2,checked: ok;  [MTB (ACL 2019) Table 4]
+SemEval2010T8,KnowBERT,know,2024,89.1,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Entity-Aware BERT SP,entityaware,2019,89.0,own paper (checked in paper),False,0,8FNAUDAU,4,checked: ok; official macro-F1 [Wang et al. (ACL 2019)]
+SemEval2010T8,GAT,gat,2021,88.9,baseline (unverified),False,0,2ZHQ5DPN,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,GCN (1 layer),gcn,2019,88.85,baseline (unverified),False,1,2ZHQ5DPN,6,1 citing paper(s); 6 distinct value(s); year = first report
+SemEval2010T8,BERT SP,bertsp,2019,88.8,baseline (unverified),False,1,8FNAUDAU,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,CP,cp,2020,88.5,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,RoBERTa,roberta,2020,88.2,baseline (unverified),False,0,9TWLL53D;QM8IAMWD,2,2 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,Wang et al. [31],wangetal,2021,88.0,baseline,True,2,2ZHQ5DPN;KHBIVBUH,2,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Att-Pooling-CNN,attpoolingcnn,2021,88.0,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,BERT-base,bertbase,2021,88.0,baseline (unverified),False,0,2ZHQ5DPN,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,Best published result,bestpublishedresult,2019,88.0,baseline (unverified),False,1,8FNAUDAU,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,BERT,bert,2020,87.9,baseline (unverified),False,1,2ZHQ5DPN;9TWLL53D,5,2 citing paper(s); 3 distinct value(s); year = first report
+SemEval2010T8,Wei et al. [21],weietal,2021,87.5,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Att-Input-CNN,attinputcnn,2021,87.5,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Focal,focal,2022,87.35,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,LDAM,ldam,2022,87.0,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,Normal,normal,2022,86.7,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,YU ET AL. (2020),yuetal,2021,86.4,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Cai et al. [32],caietal,2021,86.3,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,SUN ET AL. (2020),sunetal,2021,86.0,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,MANDYA ET AL. (2020),mandyaetal,2021,85.9,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,C-AGGCN,caggcn,2019,85.7,own paper,True,2,CTE6PHGE,1,best of 1 test scores of the proposed model (Attention Guided Graph Convolutional Networks for Relation E)
+SemEval2010T8,DSC,dsc,2022,85.6,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,GUO ET AL. (2019),guoetal,2021,85.4,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,C-GCN,cgcn,2019,84.8,baseline,True,2,CTE6PHGE;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,SOTA,sota,2019,84.8,baseline (unverified),False,1,62ETFNBN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,ZHANG ET AL. (2018),zhangetal,2021,84.8,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,SPTree,sptree,2019,84.4,baseline,True,2,CTE6PHGE;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Santos et al [15],santosetal,2021,84.1,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Zhou et al. [20],zhouetal,2021,84.0,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,SDP-LSTM,sdp,2019,83.7,baseline,True,2,CTE6PHGE;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,XU ET AL. (2015),xuetal,2021,83.7,baseline (unverified),False,1,2ZHQ5DPN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Nguyen and Grishman [30],nguyenandgrishman,2021,82.8,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Zeng et al. [14],zengetal,2021,82.7,baseline (unverified),False,1,KHBIVBUH,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,CNN,cnn,2021,82.7,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,PA-LSTM,pa,2019,82.7,baseline,True,2,CTE6PHGE;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,SVM,svm,2019,82.2,baseline,True,2,CTE6PHGE;KIH6ILEG,3,2 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,BERT out-of-box,bertoutofbox,2019,80.9,baseline (unverified),False,1,8FNAUDAU,2,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,,,2019,78.6,baseline (unverified),False,0,62ETFNBN,4,1 citing paper(s); 4 distinct value(s); year = first report
+SemEval2010T8,GPT-3,gpt3,2024,70.1,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,PURE,pure,2023,69.7,baseline (unverified),False,1,6DIZR8ZU,1,1 citing paper(s); 1 distinct value(s); year = first report
+SemEval2010T8,Re-sample,resample,2022,68.35,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+SemEval2010T8,GHM-C,ghmc,2022,57.4,baseline (unverified),False,0,RR2JIJW7,2,1 citing paper(s); 2 distinct value(s); year = first report
+TACRED,MixORE,mixore,2025,88.3,baseline (unverified),False,1,3Q3JPYIP,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,KNoRD,knord,2025,85.2,baseline (unverified),False,1,3Q3JPYIP,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,LLaMA w/ RE4,bartbasew/re4,2024,77.2,own paper (checked in paper),False,0,ZL77T2EN,5,checked: ok; micro-F1 excluding NA; full training set (LoRA LLaMA-7B + retrieved demonstrations); avg of 3 seeds [RE4 (IJCAI 2024) Table 2]
+TACRED,DeepStruct,deepstruct,2022,76.8,baseline (checked in paper),True,2,3PPZP3RF;ZL77T2EN,2,checked: ok; original TACRED test [DeepStruct]
+TACRED,KLG,klg,2024,75.6,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,UNIST,unist,2025,75.5,baseline (unverified),False,1,3PPZP3RF,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,RE-MC,remc,2025,75.4,baseline (unverified),False,1,3PPZP3RF,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,GEN-PT,genpt,2025,75.3,baseline (unverified),False,1,3PPZP3RF,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,IRE,ire,2024,74.6,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Task-specific model,taskspecificmodel,2022,73.9,baseline (unverified),False,1,8JGMJCAQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,NLI-DeBERTa,nli,2024,73.9,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,REBEL,rebel,2021,73.7,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,TCohPrompt,tcohprompt,2024,73.4,own paper (checked in paper),False,1,QM8IAMWD,2,checked: ok; micro-F1; row labelled KCohPrompt (ours); cell 73.4 (+0.7); also Table 3 [TCohPrompt (2024) Table 2]
+TACRED,TANL,tanl,2021,73.35,baseline (unverified),False,0,8JGMJCAQ;ZL77T2EN,2,2 citing paper(s); 2 distinct value(s); year = first report
+TACRED,LUKE,luke,2020,72.7,own paper (checked in paper),True,3,9EIUB54G,1,checked: ok;  [LUKE (EMNLP 2020)]
+TACRED,PTR-[RoBERTa],ptr,2024,72.4,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,KnowPrompt,knowprompt,2022,72.4,baseline (checked in paper),True,2,QM8IAMWD;ZL77T2EN,2,"checked: ok; same value in both tables (KnowPrompt, WWW 2022); original paper not available locally [TCohPrompt (2024) Table 2; RE4 (IJCAI 2024) Table 2]"
+TACRED,GPT-RE,gptre,2024,72.1,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,K-Adapter,kadapter,2020,72.0,baseline (unverified),False,1,9EIUB54G,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,KEPLER,kepler,2020,71.7,baseline (unverified),False,1,9EIUB54G,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"BERTEM+MTB (entity markers, entity start)",mtb,2019,71.5,own paper (checked in paper),True,2,62ETFNBN,1,checked: corrected; 70.1 is BERTEM without MTB [MTB (ACL 2019) Table 4]
+TACRED,KnowBERT,know,2020,71.5,baseline (checked in paper),True,5,94WZDL7N;9EIUB54G;A5YJ5WPQ;QM8IAMWD;ZKXAYE88,5,checked: ok;  [KnowBert (EMNLP 2019)]
+TACRED,RELA,rela,2024,71.2,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,SpanBERT,spanbert,2020,70.8,baseline (checked in paper),True,6,94WZDL7N;9EIUB54G;A5YJ5WPQ;KIH6ILEG;QM8IAMWD;ZAZAAYEN;ZKXAYE88,8,checked: ok;  [SpanBERT (TACL 2020)]
+TACRED,,,2019,70.8,baseline (unverified),False,0,62ETFNBN,2,1 citing paper(s); 2 distinct value(s); year = first report
+TACRED,GDPNet,gdpnet,2020,70.5,own paper (checked in paper),False,1,94WZDL7N,1,checked: ok;  [GDPNet (AAAI 2021)]
+TACRED,BERT EM,bertem,2021,70.1,baseline (checked in paper),True,1,KIH6ILEG,2,checked: ok;  [MTB (ACL 2019) Table 4]
+TACRED,ERICA RoBERTa,erica,2020,69.8,own paper,False,1,9TWLL53D,2,best of 2 test scores of the proposed model (ERICA: Improving Entity and Relation Understanding for Pre-t)
+TACRED,RoBERTa,roberta,2020,69.7,baseline (unverified),False,1,9EIUB54G;9TWLL53D;QM8IAMWD,3,3 citing paper(s); 3 distinct value(s); year = first report
+TACRED,C-AGGCN,caggcn,2019,69.0,own paper,True,2,CTE6PHGE,7,best of 7 test scores of the proposed model (Attention Guided Graph Convolutional Networks for Relation E)
+TACRED,LST-AGCN,lstagcn,2020,68.8,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,PURE,pure,2023,68.5,baseline (unverified),False,1,6DIZR8ZU,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,C-GCN + PA-LSTM,cgcnpa,2021,68.2,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,SOTA,sota,2019,68.2,baseline (unverified),False,1,62ETFNBN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,CP,cp,2020,68.1,baseline (unverified),False,1,9TWLL53D,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,ERNIE,ernie,2020,68.0,baseline (unverified),False,1,9EIUB54G,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,SA-LSTM+D,sa,2019,67.6,own paper,False,0,G94TBTWE,2,best of 2 test scores of the proposed model (Beyond Word Attention: Using Segment Attention in Neural Rel)
+TACRED,TRE,tre,2020,67.4,baseline,True,2,A5YJ5WPQ;ZKXAYE88,2,2 citing paper(s); 1 distinct value(s); year = first report
+TACRED,GCN + PA-LSTM,gcnpa,2021,67.1,baseline,True,1,KIH6ILEG,2,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"S-Att. + BERT cased, masked","sattbertcased,masked",2020,66.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"S-Att. + BERT uncased, masked","sattbertuncased,masked",2020,66.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"S-Att. + ELMo, masked","sattelmo,masked",2020,66.6,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,BERT,bert,2020,66.4,baseline,True,1,3PPZP3RF;9EIUB54G;9TWLL53D;KIH6ILEG,5,4 citing paper(s); 4 distinct value(s); year = first report
+TACRED,C-GCN,cgcn,2019,66.4,baseline,True,5,9EIUB54G;CTE6PHGE;G94TBTWE;KIH6ILEG;ZAZAAYEN,6,5 citing paper(s); 2 distinct value(s); year = first report
+TACRED,"GCN + ELMo, masked w/ POS/NER","gcnelmo,maskedw/pos/ner",2020,66.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"GCN + BERT uncased, masked","gcnbertuncased,masked",2020,66.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"CNN + BERT cased, masked","cnnbertcased,masked",2020,66.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"Bi-LSTM + BERT cased, masked","bilstmbertcased,masked",2020,66.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,PA-LSTM+D,palstmd,2019,66.0,baseline (unverified),False,1,G94TBTWE,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"GCN + BERT cased, masked","gcnbertcased,masked",2020,65.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"S-Att., masked","satt,masked",2020,65.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"Bi-LSTM + BERT uncased, masked","bilstmbertuncased,masked",2020,65.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"CNN + BERT uncased, masked","cnnbertuncased,masked",2020,65.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"LSTM + BERT cased, masked","lstmbertcased,masked",2020,65.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,PA-LSTM,pa,2019,65.1,baseline,True,4,94WZDL7N;CTE6PHGE;G94TBTWE;KIH6ILEG;ZAZAAYEN,6,5 citing paper(s); 2 distinct value(s); year = first report
+TACRED,"LSTM + BERT uncased, masked","lstmbertuncased,masked",2020,65.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"GCN + ELMo, masked","gcnelmo,masked",2020,64.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,S-Att. + ELMo,sattelmo,2020,64.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"LSTM + ELMo, masked w/ POS/NER","lstmelmo,maskedw/pos/ner",2020,64.6,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"LSTM + ELMo, masked","lstmelmo,masked",2020,64.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"Bi-LSTM + ELMo, masked w/ POS/NER","bilstmelmo,maskedw/pos/ner",2020,64.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"GCN, masked w/ POS/NER","gcn,maskedw/pos/ner",2020,64.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"Bi-LSTM + ELMo, masked","bilstmelmo,masked",2020,64.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,GCN,gcn,2019,64.0,baseline,True,2,A5YJ5WPQ;CTE6PHGE;KIH6ILEG,6,3 citing paper(s); 4 distinct value(s); year = first report
+TACRED,S-Att.,satt,2020,63.8,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACRED,"CNN + ELMo, masked w/ POS/NER","cnnelmo,maskedw/pos/ner",2020,63.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"Bi-LSTM, masked","bilstm,masked",2020,62.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,LSTM + BERT cased,lstm+bertcased,2020,62.8,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"GCN, masked","gcn,masked",2020,62.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Bi-LSTM,bi,2020,62.5,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACRED,Tree-LSTM,tree,2019,62.4,baseline,True,3,CTE6PHGE;G94TBTWE;KIH6ILEG,4,3 citing paper(s); 1 distinct value(s); year = first report
+TACRED,LSTM + BERT uncased,lstm+bertuncased,2020,62.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,CNN w/ POS/NER,cnnw/pos/ner,2020,62.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Average,average,2020,62.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,PCNN,pcnn,2019,62.0,baseline (unverified),False,1,G94TBTWE,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"CNN + ELMo, masked","cnnelmo,masked",2020,61.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Bi-LSTM + ELMo,bilstmelmo,2020,61.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,GCN + ELMo,gcnelmo,2020,61.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,LSTM + ELMo,lstmelmo,2020,61.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Bi-LSTM + ELMo w/ POS/NER,bilstmelmow/pos/ner,2020,61.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,CNN-PE,cnnpe,2019,61.1,baseline (unverified),False,1,G94TBTWE,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,"LSTM, masked w/ POS/NER","lstm,maskedw/pos/ner",2020,60.8,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,CNN,cnn,2020,59.7,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACRED,"CNN, masked","cnn,masked",2020,59.5,baseline,True,2,A5YJ5WPQ;ZKXAYE88,3,2 citing paper(s); 1 distinct value(s); year = first report
+TACRED,CNN + ELMo,cnnelmo,2020,58.8,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,SDP-LSTM,sdp,2019,58.7,baseline,True,3,CTE6PHGE;G94TBTWE;KIH6ILEG,4,3 citing paper(s); 1 distinct value(s); year = first report
+TACRED,LR,lr,2019,58.45,baseline (unverified),False,0,CTE6PHGE;G94TBTWE,2,2 citing paper(s); 2 distinct value(s); year = first report
+TACRED,LSTM,lstm,2020,57.7,baseline (unverified),False,0,94WZDL7N;A5YJ5WPQ,2,2 citing paper(s); 2 distinct value(s); year = first report
+TACRED,"LSTM, masked","lstm,masked",2020,57.0,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Vanilla (code-002),vanilla,2023,43.7,baseline (unverified),False,1,Z887A96B,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACRED,Vanilla + Temp (code-002),vanillatemp,2023,39.8,baseline (unverified),False,1,Z887A96B,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACRED,BoE,boe,2020,39.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,Pattern,pattern,2019,36.8,baseline (unverified),False,1,G94TBTWE,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACRED,GPT-3,gpt3,2024,32.5,baseline (unverified),False,1,ZL77T2EN,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,TCohPrompt,tcohprompt,2024,84.0,own paper (checked in paper),False,1,QM8IAMWD,2,checked: ok; TACRED-Revisit column; micro-F1; cell 84.0 (+1.6) [TCohPrompt (2024) Table 2]
+TACREV,KnowPrompt,knowprompt,2022,82.4,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,PTR-[RoBERTa],ptr,2024,81.4,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,LUKE,luke,2020,80.6,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,GDPNet,gdpnet,2020,80.2,own paper (checked in paper),False,1,94WZDL7N,1,checked: ok; TACRED-Revisit test F1 [GDPNet (AAAI 2021) Table 5]
+TACREV,KnowBERT,know,2020,79.3,baseline (checked in paper),True,4,94WZDL7N;A5YJ5WPQ;QM8IAMWD;ZKXAYE88,4,checked: ok; Revised column [TACRED Revisited (ACL 2020) Table 5]
+TACREV,SpanBERT,spanbert,2020,78.0,baseline (checked in paper),True,4,94WZDL7N;A5YJ5WPQ;QM8IAMWD;ZKXAYE88,4,checked: ok; Revised column; also GDPNet Table 5 [TACRED Revisited (ACL 2020) Table 5]
+TACREV,RoBERTa,roberta,2024,76.0,baseline (unverified),False,1,QM8IAMWD,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,C-AGGCN,caggcn,2019,75.5,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,TRE,tre,2020,75.3,baseline (checked in paper),True,2,A5YJ5WPQ;ZKXAYE88,2,checked: ok; Revised column; original TACRED 67.4 [TACRED Revisited (ACL 2020) Table 5]
+TACREV,"S-Att. + BERT cased, masked","sattbertcased,masked",2020,75.0,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"GCN + BERT uncased, masked","gcnbertuncased,masked",2020,74.5,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,PA-LSTM,pa,2020,74.3,baseline (unverified),False,1,94WZDL7N,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"CNN + BERT cased, masked","cnnbertcased,masked",2020,74.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,S-Att. + ELMo,sattelmo,2020,74.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"Bi-LSTM + BERT cased, masked","bilstmbertcased,masked",2020,74.0,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"S-Att. + BERT uncased, masked","sattbertuncased,masked",2020,74.0,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"GCN + ELMo, masked w/ POS/NER","gcnelmo,maskedw/pos/ner",2020,73.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"GCN + BERT cased, masked","gcnbertcased,masked",2020,73.8,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"S-Att. + ELMo, masked","sattelmo,masked",2020,73.8,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"LSTM + BERT cased, masked","lstmbertcased,masked",2020,73.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"CNN + BERT uncased, masked","cnnbertuncased,masked",2020,73.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"GCN + ELMo, masked","gcnelmo,masked",2020,72.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"CNN + ELMo, masked w/ POS/NER","cnnelmo,maskedw/pos/ner",2020,72.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"Bi-LSTM + BERT uncased, masked","bilstmbertuncased,masked",2020,72.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"S-Att., masked","satt,masked",2020,72.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"LSTM + BERT uncased, masked","lstmbertuncased,masked",2020,72.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"LSTM + ELMo, masked","lstmelmo,masked",2020,72.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,LSTM + BERT cased,lstm+bertcased,2020,72.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,S-Att.,satt,2020,72.0,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACREV,"Bi-LSTM + ELMo, masked","bilstmelmo,masked",2020,71.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"GCN, masked w/ POS/NER","gcn,maskedw/pos/ner",2020,71.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,LSTM + BERT uncased,lstm+bertuncased,2020,71.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,CNN w/ POS/NER,cnnw/pos/ner,2020,71.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"LSTM + ELMo, masked w/ POS/NER","lstmelmo,maskedw/pos/ner",2020,71.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"Bi-LSTM + ELMo, masked w/ POS/NER","bilstmelmo,maskedw/pos/ner",2020,71.2,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,Bi-LSTM + ELMo,bilstmelmo,2020,71.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,Bi-LSTM,bi,2020,71.0,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACREV,"GCN, masked","gcn,masked",2020,70.7,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"CNN + ELMo, masked","cnnelmo,masked",2020,70.5,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,GCN,gcn,2019,70.5,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACREV,GCN + ELMo,gcnelmo,2020,70.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"Bi-LSTM, masked","bilstm,masked",2020,70.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,Bi-LSTM + ELMo w/ POS/NER,bilstmelmow/pos/ner,2020,70.3,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,LSTM + ELMo,lstmelmo,2020,70.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,Average,average,2020,70.1,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,CNN,cnn,2020,68.5,baseline (unverified),False,1,A5YJ5WPQ,3,1 citing paper(s); 3 distinct value(s); year = first report
+TACREV,"LSTM, masked w/ POS/NER","lstm,maskedw/pos/ner",2020,68.5,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,CNN + ELMo,cnnelmo,2020,67.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,"CNN, masked","cnn,masked",2020,66.5,baseline (checked in paper),True,2,A5YJ5WPQ;ZKXAYE88,3,checked: ok; Revised column [TACRED Revisited (ACL 2020) Table 5]
+TACREV,LSTM,lstm,2020,65.6,baseline (unverified),False,0,94WZDL7N;A5YJ5WPQ,2,2 citing paper(s); 2 distinct value(s); year = first report
+TACREV,"LSTM, masked","lstm,masked",2020,63.9,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+TACREV,BoE,boe,2020,42.4,baseline (unverified),False,1,A5YJ5WPQ,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,IPED,iped,2024,93.3,own paper (checked in paper),False,1,CW7AU8GY,2,checked: move; whole-span version [IPED 4.2]
+WebNLG-exact,TPLinker BERT,tplinker,2020,86.7,own paper (checked in paper),True,2,BS8TQIAM,2,checked: move; whole-span version [TPLinker (COLING 2020) 4.2]
+WebNLG-exact,ETLSpan,etlspan,2021,83.1,baseline (checked in paper),True,1,KIH6ILEG,1,"checked: ok; ETL-Span original not available locally; TPLinker reports 84.3/82.0/83.1 on WebNLG (whole-span, exact match) [TPLinker (COLING 2020) Table 2]"
+WebNLG-exact,RSAN,rsan,2020,82.1,own paper (checked in paper),True,2,QUUM5NQ7,1,checked: move; exactly matched [RSAN (IJCAI 2020)]
+WebNLG-exact,PMEIBERT,pmei,2021,81.8,own paper (checked in paper),False,1,44RHS6N2,2,checked: ok; exact match (bottom block); partial 92.0 [PMEI (2021) Table 3]
+WebNLG-exact,MTL,mtl,2021,78.55,baseline (unverified),False,0,44RHS6N2,2,1 citing paper(s); 2 distinct value(s); year = first report
+WebNLG-exact,RIN,rin,2020,77.0,own paper,True,2,EZWRWVF2,1,best of 1 test scores of the proposed model (Recurrent Interaction Network for Jointly Extracting Entitie)
+WebNLG-exact,MrMep,mrmep,2021,73.0,baseline (unverified),False,1,KIH6ILEG,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,HRL,hrl,2021,66.0,baseline,True,1,KIH6ILEG,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,CopyMLT-One,copymltone,2020,58.9,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,CopyMTL-One,copymtlone,2021,58.9,baseline,True,2,44RHS6N2;KIH6ILEG,2,2 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,CopyMLT-Mul,copymltmul,2020,56.4,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,CopyMTL-Mul,copymtlmul,2021,56.4,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,GraphRel2p,graphrel,2019,42.9,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,GraphRel1p,graphrel1p,2019,40.7,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-exact,NovelTagging,noveltagging,2021,28.3,baseline (unverified),False,1,44RHS6N2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,IPED,iped,2024,95.5,own paper (checked in paper),False,1,CW7AU8GY,1,checked: ok; WebNLG* partial [IPED 4.2]
+WebNLG-partial,ODRTE,odrte,2024,94.9,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,OneRel,onerel,2024,94.3,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,RelU-Net,relunet,2024,94.3,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,RFBFN,rfbfn,2024,94.0,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,GRTE,grte,2024,93.9,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,PFN BERT,pfn,2021,93.6,own paper (checked in paper),False,1,IGWPSIXS,2,checked: move; partial [PFN (EMNLP 2021)]
+WebNLG-partial,BiRTE,birte,2024,93.6,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,PRGC,prgc,2024,93.0,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,EmRel,emrel,2024,92.9,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,PMEIBERT,pmei,2021,92.0,own paper (checked in paper),False,1,44RHS6N2,2,"checked: ok; WebNLG of Zeng et al. 2018, partial match (heads of entities) section; exact match is 81.8; average of 3 runs [PMEI (AAAI 2021) Table 3]"
+WebNLG-partial,TPLinker BERT,tplinker,2020,91.9,own paper (checked in paper),True,3,BS8TQIAM,2,checked: ok; partial [TPLinker (COLING 2020)]
+WebNLG-partial,CasRel,casrel,2020,91.8,own paper (checked in paper),True,4,RQ4YQUDI,2,checked: move; partial (heads only) [CasRel (ACL 2020) 4.1]
+WebNLG-partial,MTL,mtl,2021,88.15,baseline (unverified),False,0,44RHS6N2,2,1 citing paper(s); 2 distinct value(s); year = first report
+WebNLG-partial,ETLSpan,etlspan,2020,87.6,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,RIN,rin,2020,87.3,own paper (checked in paper),False,1,EZWRWVF2,1,checked: ok; partial [RIN (EMNLP 2020) 5.1]
+WebNLG-partial,CopyRRL,copyrrl,2021,61.6,baseline (unverified),False,1,IGWPSIXS,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,OrderRL,orderrl,2020,61.6,baseline,True,2,44RHS6N2;EZWRWVF2,2,2 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,OrderCopyRE,ordercopyre,2020,61.6,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,GraphRel,graphrel,2019,42.9,baseline (checked in paper),True,5,BS8TQIAM;CW7AU8GY;EZWRWVF2;IGWPSIXS;KIH6ILEG,5,checked: ok; partial (head only) [GraphRel (ACL 2019)]
+WebNLG-partial,GraphRel 1p,graphrel1p,2019,40.7,baseline,True,2,EZWRWVF2;IGWPSIXS,2,2 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,MultiDecoder,copyr,2018,37.1,baseline,True,4,44RHS6N2;BS8TQIAM;EZWRWVF2;KIH6ILEG,4,4 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,OneDecoder,onedecoder,2018,30.5,baseline,True,2,44RHS6N2;EZWRWVF2,2,2 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,NovelTagging,noveltagging,2020,28.3,baseline (unverified),False,1,EZWRWVF2,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-partial,Tagging,tagging,2021,28.3,baseline,True,1,KIH6ILEG,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,TDEERBERT,tdeer,2021,93.1,own paper (checked in paper),False,1,RNKU3T4G,2,"checked: ok; WebNLG of Zeng et al. 2018; matching not stated (baseline numbers copied are the partial ones of CasRel/TPLinker, so likely partial) [TDEER (EMNLP 2021) Table 2]"
+WebNLG-unspecified,ODRTE,odrte,2024,92.5,baseline (unverified),False,1,CW7AU8GY,2,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,OneRel,onerel,2024,91.0,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,RFBFN,rfbfn,2024,90.4,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,GRTE,grte,2024,90.0,baseline (unverified),False,1,CW7AU8GY,2,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,BiRTE,birte,2024,89.3,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,EmRel,emrel,2024,88.7,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,PRGC,prgc,2024,88.5,baseline (unverified),False,1,CW7AU8GY,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,SGEP,sgep,2024,85.2,own paper (checked in paper),False,1,VLIXAT3X,2,checked: ok; follows ETL-Span evaluation; matching not stated [SGEP]
+WebNLG-unspecified,Li et al. [25],lietal,2024,84.2,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,CGT(UniLM),cgt,2020,83.4,own paper (checked in paper),False,1,L7VZM3JH,1,checked: ok; matching not stated [CGT (AAAI 2021)]
+WebNLG-unspecified,ETLSpan,etlspan,2020,82.9,baseline (unverified),False,1,BS8TQIAM;QUUM5NQ7;VLIXAT3X,3,3 citing paper(s); 3 distinct value(s); year = first report
+WebNLG-unspecified,WDec,wdec,2020,73.5,baseline (unverified),False,1,QUUM5NQ7,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,MrMep,mrmep,2020,73.0,baseline (unverified),False,1,L7VZM3JH,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,HADNet [59],hadnet,2024,69.2,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,MA-DCGCN [55],madcgcn,2024,66.3,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,ImprovingGCN [57],improvinggcn,2024,64.5,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,MAGCN [56],magcn,2024,63.1,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,OrderCopyRE [52],ordercopyre,2024,61.6,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,CopyRRL,copyrrl,2020,61.6,baseline,True,2,IGWPSIXS;RQ4YQUDI,3,2 citing paper(s); 2 distinct value(s); year = first report
+WebNLG-unspecified,OrderRL,orderrl,2020,61.6,baseline (unverified),False,1,QUUM5NQ7,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,OrderCopyR,ordercopyr,2021,61.6,baseline (unverified),False,1,RNKU3T4G,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,att-MLGCN [58],attmlgcn,2024,61.3,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,CopyMTL-One [48],copymtlone,2024,58.9,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,CopyMTL-Mul [48],copymtlmul,2024,56.4,baseline (unverified),False,1,VLIXAT3X,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,CopyMTL,copymtl,2020,56.4,baseline,True,2,L7VZM3JH;QUUM5NQ7,2,2 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,MultiHead,multihead,2020,55.7,baseline (unverified),False,1,BS8TQIAM,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,HRL,hrl,2020,53.8,baseline (unverified),False,1,L7VZM3JH,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,GraphRel2p,graphrel1p,2019,42.9,own paper,False,0,F9P5J7XT,2,best of 2 test scores of the proposed model (GraphRel: Modeling Text as Relational Graphs for Joint Entit)
+WebNLG-unspecified,PNDec,pndec,2020,37.5,baseline (unverified),False,1,L7VZM3JH,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,MultiDecoder,copyr,2018,37.1,own paper,True,6,KVNCQTXA,2,best of 2 test scores of the proposed model (Extracting Relational Facts by an End-to-End Neural Model wi)
+WebNLG-unspecified,"CopyRMultiDecoder (Zeng et al., 2018)",copyrmultidecoder,2020,37.1,baseline (unverified),False,1,RQ4YQUDI,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,"CopyROneDecoder (Zeng et al., 2018)",copyronedecoder,2020,30.5,baseline (unverified),False,1,RQ4YQUDI,1,1 citing paper(s); 1 distinct value(s); year = first report
+WebNLG-unspecified,NovelTagging,noveltagging,2018,28.3,baseline,True,8,BS8TQIAM;F9P5J7XT;IGWPSIXS;KVNCQTXA;QUUM5NQ7;RNKU3T4G;RQ4YQUDI;VLIXAT3X,8,8 citing paper(s); 1 distinct value(s); year = first report

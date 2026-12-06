@@ -1,0 +1,6147 @@
+{
+ "ZKXAYE88": {
+  "label": "Tacrev",
+  "year": 2020,
+  "ptm": [
+   "KnowBERT",
+   "SpanBERT",
+   "TRE"
+  ],
+  "backbone": [],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "50",
+   "30"
+  ],
+  "quotes": [
+   "We employ Adagrad as an optimizer, with an initial learning rate of 0.1 and run training for 50 epochs.",
+   "We employ Adagrad with an initial learning rate of 0.01, train for 30 epochs and gradually decrease the learning rate by a factor of 0.9, starting from the 15th epoch.",
+   "All annotators are educated in general linguistics, have extensive prior experience in annotating data for information extraction tasks, and are trained in applying the task guidelines in a trial annotation of 500 sentences selected from the development set.",
+   "text and argument information, we apply rewrit- ing to alter the instances belonging to a group and observe the impact on performance.",
+   "For the CNN we use 500 ﬁlters of sizes [2, 3, 4, 5] and apply l2 regularization with a coefﬁcient of 10−3 to all ﬁlter weights.",
+   "groups with lower than average error rate comprise examples that the given model performs especially well on. What is the error rate for different groups?"
+  ]
+ },
+ "BS8TQIAM": {
+  "label": "TPLinker",
+  "year": 2020,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [],
+  "cost_report": [],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "100"
+  ],
+  "quotes": [
+   "Actually, CasRelBERT and TPLinkerBERT both use BERT as the basic encoder, which is the most time-consuming part and takes up the most of model parameters, so the time cost of handshaking tagging is not signiﬁcant.",
+   "relation number of WebNLG and WebNLG⋆were miswritten as 246 in (Wei et al., 2020) and (Yu et al., 2020), which is the number of the original WebNLG dataset instead of the subsets they used.",
+   "TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking. nan",
+   "We use Tesla V100 to train the model for at most 100 epochs and choose the model with the best performance on the validation set to output results on the test set.",
+   "Paramsall denotes the number of parameters of the entire model. Propencoder is the proportion of encoder parameters in the total model parameters. Inference Time represents the the average time (ms) the model takes to process a sample.",
+   "In the inference phase, the decoding speed of TPLinkerBERT is almost 3.6 times as CasRelBERT .",
+   "Table 4: Comparison on Computational Efficiency. Paramsall denotes the number of parameters of the entire model. Propencoder is the proportion of encoder parameters in the total model parameters. Inference Time represents the the average time (ms) the model takes to process a sample.",
+   "Model NYT⋆ WebNLG⋆ Paramsall Propencoder Inference Time Paramsall Propencoder Inference Time CasRelBERT 107,719,680 99.96% 54.0 107,984,216 99.76% 76.8 TPLinkerBERT 109,602,962 98.82% 15.2 / 82.7† 110,281,220 98.21% 25.6 / 112.6†"
+  ]
+ },
+ "LGU8LGES": {
+  "label": "Liu",
+  "year": 2022,
+  "ptm": [
+   "T5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "A100"
+   },
+   {
+    "n": 2,
+    "type": "A100"
+   },
+   {
+    "n": 1,
+    "type": "A100"
+   },
+   {
+    "n": 2,
+    "type": "A100"
+   },
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "3",
+    "B"
+   ],
+   [
+    "11",
+    "B"
+   ],
+   [
+    "220",
+    "m"
+   ],
+   [
+    "770",
+    "m"
+   ],
+   [
+    "3",
+    "b"
+   ],
+   [
+    "11",
+    "b"
+   ],
+   [
+    "3",
+    "B"
+   ],
+   [
+    "3",
+    "B"
+   ],
+   [
+    "11",
+    "B"
+   ],
+   [
+    "3",
+    "B"
+   ],
+   [
+    "11",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "40",
+   "100"
+  ],
+  "quotes": [
+   "In our experiments, the {T5,T0,ﬂan-T5}-base, {T5,T0,ﬂan-T5}-large, {T5,T0,ﬂan-T5}-{3B,XL}, {T5,T0,ﬂan-T5}-{11B,XXL} have 220 million, 770 million, 3 billion, and 11 billion parameters respectively",
+   "One single A100-40GB GPU is used for training models that use {T5,T0,ﬂan-T5}-base and {T5,T0,ﬂan-T5}-large. Two A100-40GB GPUs are required to train models that use 3B or XL.",
+   "train 40 epochs on CoNLL-12 for coreference resolution with batch size 1. For end-to-end relation extraction on CoNLL-04 and ACE-05, we train 100 epochs with batch size 8.",
+   "This extra time cost can be partially compensated with larger batch sizes. How- ever, on document-level tasks, e.g., coreference res- olution, the number of decoding steps is too large to be compensated with parallelism.",
+   "Flatten- ing such a large amount of structured information",
+   "One single A100-40GB GPU is used for training models that use {T5,T0,ﬂan-T5}-base and {T5,T0,ﬂan-T5}-large. Two A100-40GB GPUs are required to train models that use 3B or XL. Six A100-80GB GPUs are required to train models that use 11B or XXL models.",
+   "It takes around 0.1 seconds for base-scale models and 1 second per updating step for {3B,11B,XXL} models."
+  ]
+ },
+ "Z887A96B": {
+  "label": "Zhang",
+  "year": 2023,
+  "ptm": [],
+  "backbone": [],
+  "regime": [],
+  "cost_report": [],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 2080 TI"
+   },
+   {
+    "n": 2,
+    "type": "RTX A6000"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "5",
+    "M"
+   ],
+   [
+    "80",
+    "M"
+   ],
+   [
+    "250",
+    "M"
+   ],
+   [
+    "780",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We use 8 NVIDIA GeForce RTX 2080 Ti and 2 NVIDIA RTX A6000 to conduct all the experiments. The total GPU hours used and the cost for OpenAI API are listed in Tab. 11.",
+   "Table 11: Total GPU Hours for open sources LMs and cost for using OpenAI API (all version included).",
+   "Num of Params Total GPU Total (Millions) Hours Cost RoBERTa-Large 354 284 - DeBERTa-XLarge 900 14 - BART-Large 406 2 - Pegasus-Large 568 50 - FLAN-T5 S 80 <1 - FLAN-T5 M 250 <1 - FLAN-T5 L 780 1 -",
+   "(80M), Base (250M), and Large (780M) on the full test set over four RE datasets. Tab.",
+   "We examine the capability of LLMs in identi- fying the relationship between entities in a sen- tence, i.e., relation extraction (RE), a funda- mental task in information extraction.",
+   "Total GPU Hours for open sources LMs and cost for using OpenAI API (all version included)."
+  ]
+ },
+ "LZUVLBND": {
+  "label": "GDSMRE",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "RoBERTa",
+   "spaCy"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The models were trained using a 24 GB RTX 3090 GPU over five epochs."
+  ]
+ },
+ "38YVNXFQ": {
+  "label": "Efeoglu",
+  "year": 2024,
+  "ptm": [
+   "FlanT5",
+   "LLaMA",
+   "Mistral",
+   "SentenceBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "In regard to hardware speciﬁcations, these language models have undergone evaluation utilizing a setup com-\nprising 4 GPUs, with each GPU boasting a memory capacity of 12 GB in the NVIDIA system."
+  ]
+ },
+ "VVJBIGI3": {
+  "label": "GLiREL",
+  "year": 2025,
+  "ptm": [
+   "DeBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "T4"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "467",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All experiments were\ncarried out using one NVIDIA Tesla T4 GPU.",
+   "GLiREL has 467M parameters in total.",
+   "The batch size was 8, with total number of\nsteps set to 20,000.",
+   "Our performance metric is sen-\ntences processed per second."
+  ]
+ },
+ "K6TIXUKZ": {
+  "label": "Zaratiana",
+  "year": 2024,
+  "ptm": [
+   "DeBERTa",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "70k",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "We train it for a maximum of 70k steps using AdamW (Loshchilov and Hutter 2017) optimizer."
+  ]
+ },
+ "JR928C2Y": {
+  "label": "Zhao",
+  "year": 2025,
+  "ptm": [
+   "Gemma",
+   "LLaMA",
+   "Phi",
+   "Qwen"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 2,
+    "type": "RTX A6000"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "70",
+    "b"
+   ],
+   [
+    "32",
+    "b"
+   ],
+   [
+    "27",
+    "b"
+   ],
+   [
+    "14",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We run our experiments on two Nvidia RTX A6000 GPU cards, costing approximately $13,000.",
+   "We endeavored to reduce the parameter size from 70 billion to 32 billion, 27 billion, 14 billion to assess the viability of cost reduction."
+  ]
+ },
+ "HCE4LTNT": {
+  "label": "AutoRE",
+  "year": 2024,
+  "ptm": [
+   "GLM",
+   "Mistral",
+   "Vicuna"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "InstructionTuning",
+   "PEFT"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "3Q3JPYIP": {
+  "label": "LLM-OREF",
+  "year": 2025,
+  "ptm": [
+   "LLaMA",
+   "Qwen"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "H100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All experiments are conducted on two",
+   "NVIDIA H100 (80GB)."
+  ]
+ },
+ "486ZVE7Y": {
+  "label": "GUIDEX",
+  "year": 2025,
+  "ptm": [
+   "LLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 4,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The data generation process was conducted on four NVIDIA A100 GPUs with 80GB of memory each, while model training was performed using two GPUs of the same type."
+  ]
+ },
+ "LEXA584T": {
+  "label": "BiodiViz",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "BiodivBERT",
+   "ELECTRA"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "This is due to the constraints of the NVIDIA® GeForce RTX™ 3060 graphics processor."
+  ]
+ },
+ "5QY6CNZR": {
+  "label": "DiffFSRE",
+  "year": 2024,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": 8,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The experiments are deployed on 8 Tesla V100 32 GB GPUs."
+  ]
+ },
+ "J6ERZQMC": {
+  "label": "PURE",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "MacBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "ﬁguration, we select an Intel(R) Xeon(R) Platinum 8350C",
+   "CPU, and an NVIDIA GeForce RTX 3090 GPU. We uti-"
+  ]
+ },
+ "3AGZHWHI": {
+  "label": "LEAP",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "GPT4",
+   "LLaMA",
+   "MedLLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "InstructionTuning",
+   "PEFT"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "7",
+    "b"
+   ],
+   [
+    "7",
+    "b"
+   ],
+   [
+    "13",
+    "b"
+   ],
+   [
+    "13",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We incorporated two models from the Llama 2 in our study: the Llama2-7b with 7 billion parameters, and the more expansive Llama2-13b with 13 billion parameters."
+  ]
+ },
+ "KVP8ISSW": {
+  "label": "Song",
+  "year": 2024,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "ContrastiveTraining",
+   "FromScratch"
+  ],
+  "cost_report": [
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "69.73",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "we analyzed the parameter numbers of the MLNRNN. Our method contains 69.73 M",
+   "their real-time runtime performance. The FLOPs for PARE [13] were 348.21 G, while for"
+  ]
+ },
+ "RVS2LNDZ": {
+  "label": "Evans",
+  "year": 2024,
+  "ptm": [
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "T4"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "executed on a T4 GPU. HuggingFace Transformers library facilitates the import of Pre-"
+  ]
+ },
+ "F74N5LGN": {
+  "label": "Metheniti",
+  "year": 2024,
+  "ptm": [
+   "DistilmBERT",
+   "XLMRoBERTa",
+   "mBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "GTX 1080TI"
+   }
+  ],
+  "hours": [
+   [
+    "1",
+    "hour"
+   ],
+   [
+    "2",
+    "hours"
+   ],
+   [
+    "2",
+    "hours"
+   ],
+   [
+    "10",
+    "minutes"
+   ]
+  ],
+  "params": [
+   [
+    "10",
+    "m"
+   ],
+   [
+    "177",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The fine-tuning process for these models, per epoch, was around 1 hour for DistilmBERT, 2 hours for mBERT, and 2 hours 10 minutes for XLM-RoBERTa, on a GPU cluster with 4 Nvidia Geforce GTX 1080TI graphics cards.",
+   "12 heads, and 177M parameters."
+  ]
+ },
+ "4ARX9UN2": {
+  "label": "Yuan",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "OFA",
+   "T5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "30"
+  ],
+  "quotes": [
+   "Our model undergoes\ntraining for 30 epochs, and we select the model with the highest\nmicro F1-score on the development set for evaluation on the test"
+  ]
+ },
+ "HLVGXYXY": {
+  "label": "Thomas",
+  "year": 2024,
+  "ptm": [
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "AYPVLJHH": {
+  "label": "Bhattarai",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "GPT4"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "TJUR6VQL": {
+  "label": "KHETTARI",
+  "year": 2025,
+  "ptm": [
+   "BioBERT",
+   "BioLinkBERT",
+   "BioMistral",
+   "LLaMA",
+   "Mistral",
+   "PubMedBERT",
+   "SciBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "InstructionTuning",
+   "NoTraining",
+   "PEFT"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "3",
+    "B"
+   ],
+   [
+    "24",
+    "M"
+   ],
+   [
+    "8",
+    "B"
+   ],
+   [
+    "50",
+    "M"
+   ],
+   [
+    "7",
+    "B"
+   ],
+   [
+    "95",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Llama 3.2-3B (24M) and Llama3 8B (50M) adapted well to the small MicrobioRel dataset, while Mistral 7B (95M) showed signs of overfitting and hallucination."
+  ]
+ },
+ "FVE2QLRY": {
+  "label": "Li",
+  "year": 2025,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A40"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "98.27",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The proposed model, along with several baseline models, is trained and tested using an NVIDIA A40 GPU.",
+   "The FLOPs of the proposed model are 134.62 GFLOPs, and the number of parameters is 98.27 M."
+  ]
+ },
+ "YA6KKHMI": {
+  "label": "Jia",
+  "year": 2024,
+  "ptm": [
+   "BioBERT",
+   "BlueBERT",
+   "PubMedBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A40"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The GPU is 4 * NVIDIA A40 (48GB), the deep learning framework is PyTorch 1.7.0, and the Python version is 3.6.12.",
+   "In addition to memory efficiency, SARE’s inference time is notably faster, completing in just 45 s compared to 120 s for GPT-4 and 110 s for Llama3."
+  ]
+ },
+ "R5ADR6E3": {
+  "label": "Liu",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "Qwen"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "1.8",
+    "B"
+   ],
+   [
+    "7",
+    "B"
+   ],
+   [
+    "14",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "To examine the impact of LLM size, we also employed the Qwen (Bai et al., 2023) series LLMs (1.8B, 7B, 14B) as alternative base models for evaluating our Self-Prompting methods.",
+   "Table 9: Average number of token usage (k) and cost ($) for a single relation samples generation"
+  ]
+ },
+ "8VEH3CZW": {
+  "label": "Le",
+  "year": 2024,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinualLearning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Computing infrastructure: Single NVIDIA A100 40GB."
+  ]
+ },
+ "5IG3GTG2": {
+  "label": "Kamaladdini",
+  "year": 2024,
+  "ptm": [
+   "GPT4"
+  ],
+  "backbone": [],
+  "regime": [],
+  "cost_report": [],
+  "llm_values": [
+   "NA"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "FPTFHHZ3": {
+  "label": "Wang",
+  "year": 2024,
+  "ptm": [
+   "CLEVE",
+   "FlanT5",
+   "GPT3.5"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The main experiments were conducted on a single GeForce RTX 3090 graphic card."
+  ]
+ },
+ "68L4FK23": {
+  "label": "Li",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "GPT4",
+   "LLaMA",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining",
+   "PEFT"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "A100"
+   },
+   {
+    "n": 4,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We train and evaluate the pre-classifier on a single NVIDIA A100 GPU during the RCP stage, and fine-tune LLMs on 4 NVIDIA A100 GPUs during the RC stage."
+  ]
+ },
+ "VLIXAT3X": {
+  "label": "Chen",
+  "year": 2024,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FromScratch"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Due to the varying complexity of the datasets, the number of Transformer layers was set to 5 for the dataset NYT and 10 for the dataset WebNLG, and then it was trained on a machine equipped with an RTX3050Ti graphics card.",
+   "Parall denotes the number of parameters of the entire model",
+   "InfTime represents the average time (ms) the model takes to process a sample"
+  ]
+ },
+ "PPPS86AE": {
+  "label": "Enayati",
+  "year": 2024,
+  "ptm": [
+   "GPT3",
+   "SciBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We used 1 GPU, Tesla V100-SXM2, for training.",
+   "practical testing, SDP generation took only 8.86 seconds"
+  ]
+ },
+ "IC3CYINY": {
+  "label": "Liu",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "200 ",
+    "iterations"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "We train and evaluate our model using one GeForce RTX 3090 GPU with about 24 GB of memory.",
+   "In our training phase, we set the number of iterations to 5000, and perform validation every 200 iterations."
+  ]
+ },
+ "24V57ZNG": {
+  "label": "Li",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "FasterRCNN",
+   "VGG16",
+   "YOLOv3"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All experiments were conducted on a server with one GPU (Tesla V100).",
+   "Training Time (min)"
+  ]
+ },
+ "5HTUXIQM": {
+  "label": "Shang",
+  "year": 2025,
+  "ptm": [
+   "JinaEmbeddingsV2",
+   "LLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "UBIVEBHV": {
+  "label": "Qi",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "GloVe",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly",
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We implemented all JMRL-enhanced models by Pytorch 2.0.0 on an NVIDIA A100 GPU2.",
+   "Table 11: Comparison on parameter sizes.",
+   "Figure 6: Comparison results on the inference time."
+  ]
+ },
+ "FU8RM7WC": {
+  "label": "Gong",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "GloVe",
+   "ResNet18",
+   "YOLO"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Carbon",
+   "GPUHours",
+   "Hardware"
+  ],
+  "llm_values": [
+   "Carbon",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [
+   [
+    "6",
+    "hours"
+   ]
+  ],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "GPU of 16G memory is needed for the training process.",
+   "Specifically, our model needs 5-6 hours of training on a single GPU card, which results in 0.25lbs of carbon dioxide emissions."
+  ]
+ },
+ "VDBQVHUM": {
+  "label": "Zhou",
+  "year": 2024,
+  "ptm": [
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "12"
+  ],
+  "quotes": [
+   "we train the SLM with 12 epochs using AdamW optimizer",
+   "REPAL, in contrast, even with GPT-4-0125-preview, costs around $3.7 for generating 30p30n"
+  ]
+ },
+ "JP9ZXDP6": {
+  "label": "Li",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "SentenceBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContrastiveTraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "KCJV4EVD": {
+  "label": "MAQInstruct",
+  "year": 2025,
+  "ptm": [
+   "GLM",
+   "LLaMA",
+   "Qwen"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "InstructionTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Implementation Details. MAQInstruct is conducted on a 4×A100-",
+   "the same base model, Llama2, while keeping the batch size and"
+  ]
+ },
+ "Z3CRIHLM": {
+  "label": "TacoERE",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining",
+   "ReinforcementLearning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Each training and testing process is running on two"
+  ]
+ },
+ "9KV3ZD4I": {
+  "label": "Le",
+  "year": 2024,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinualLearning",
+   "PEFT"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [
+   [
+    "7",
+    "hours"
+   ]
+  ],
+  "params": [
+   [
+    "114",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "gle NVIDIA A100 for all methods. We tune the hyper-",
+   "parisons. Our proposed model has in total 114M parameters.",
+   "took approximately 7 hours, while for the TACRED dataset,"
+  ]
+ },
+ "89HTBWR7": {
+  "label": "Batura",
+  "year": 2025,
+  "ptm": [
+   "BERT",
+   "E5",
+   "GPT4oMini",
+   "Gemini2.0Flash",
+   "LLaMA",
+   "RuBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "180 ",
+    "steps"
+   ]
+  ],
+  "epochs": [
+   "2"
+  ],
+  "quotes": [
+   "The experiments were conducted using a single NVIDIA Tesla A100 GPU with 80 GB of memory.",
+   "The training was conducted for 2 epochs, with a maximum of 180 steps per epoch."
+  ]
+ },
+ "U2ZRI9CP": {
+  "label": "Zhang",
+  "year": 2024,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "ContinualLearning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "HLYWSVN9": {
+  "label": "Adnan",
+  "year": 2024,
+  "ptm": [
+   "LayoutLMv3"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "357",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "using the LayoutLMv3 large model, which contains 357 million parameters and"
+  ]
+ },
+ "PHYATTNC": {
+  "label": "MedicalBERT",
+  "year": 2025,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [
+   [
+    "20",
+    "minutes"
+   ]
+  ],
+  "params": [
+   [
+    "20",
+    "m"
+   ]
+  ],
+  "steps": [
+   [
+    "450k",
+    "steps"
+   ],
+   [
+    "200k",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "450k steps on PubMed and 200k steps on MIMIC-III [40] on NVIDIA A100 GPUs with total warmup steps",
+   "15-20 minutes to fine-tune the model for sequence labeling and sequence classification tasks. For sequence"
+  ]
+ },
+ "EYRN53HP": {
+  "label": "RELATE",
+  "year": 2025,
+  "ptm": [
+   "BGEM3",
+   "MedGemma",
+   "NomicEmbedText",
+   "PubMedBERT",
+   "SapBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContrastiveTraining",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "27",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "10"
+  ],
+  "quotes": [
+   "Training was carried out for 10 epochs with a batch size of 256 and a learning rate of 2 × 10−5.",
+   "Since those two models had very similar performances, we only report results using MedGemma (27B) in this work."
+  ]
+ },
+ "4PNZHL3U": {
+  "label": "UOREX",
+  "year": 2025,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [
+   [
+    "8",
+    "hours"
+   ]
+  ],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We ran the training on NVIDIA A100 GPUs, al-",
+   "takes approximately 8 hours for TACRED and 14"
+  ]
+ },
+ "ZBGQMNX7": {
+  "label": "MatSciRE",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "BatteryBERT",
+   "MatBERT",
+   "MatSciBERT",
+   "RoBERTa",
+   "SciBERT",
+   "Word2Vec"
+  ],
+  "backbone": [
+   "EncoderOnly",
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "40",
+    "m"
+   ],
+   [
+    "5",
+    "m"
+   ],
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We experiment on NVIDIA Tesla K40m GPU with 12GB RAM, 6 Gbps clock cycle, and GDDR5 memory.",
+   "All methods took less than 4 GPU hours for training.",
+   "We use BERT-base uncased model with (L = 12, H = 768, A = 12, Total Parameters = 110M)."
+  ]
+ },
+ "8UZS8J6U": {
+  "label": "Pham",
+  "year": 2025,
+  "ptm": [
+   "BERT",
+   "LLM2Vec",
+   "LLaMA2",
+   "LLaMA3",
+   "Mistral"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinualLearning",
+   "ContrastiveTraining",
+   "FineTuning",
+   "PEFT"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   },
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "8",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All BERT-based experiments were performed on an NVIDIA RTX 3090 GPU with 24GB of memory, while experiments using the LLME backbone were conducted on an NVIDIA A100 GPU with 80GB of VRAM.",
+   "Average training time per epoch under different model ablations.",
+   "(a variant of a Llama-3 8B model)"
+  ]
+ },
+ "EQTMYXEE": {
+  "label": "He",
+  "year": 2024,
+  "ptm": [
+   "GatorTron",
+   "LLaMA3",
+   "MeLLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "InstructionTuning",
+   "PEFT"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "345",
+    "M"
+   ],
+   [
+    "8.9",
+    "B"
+   ],
+   [
+    "8",
+    "B"
+   ],
+   [
+    "13",
+    "B"
+   ],
+   [
+    "2",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We selected the GatorTron-Base (345M \nparameters), GatorTron-Large (8.9B parameters), LLaMA3-8B, and MeLLaMA-13B models to \ndevelop and evaluate a range of fine-tuning strategies on the 2012 i2b2 CTRE task."
+  ]
+ },
+ "FNNDSH7R": {
+  "label": "Kougia",
+  "year": 2024,
+  "ptm": [
+   "GPT3.5",
+   "Gemma",
+   "LLaMA2",
+   "Mixtral",
+   "PMCLLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "H100"
+   },
+   {
+    "n": 2,
+    "type": "H100"
+   }
+  ],
+  "hours": [
+   [
+    "7",
+    "days"
+   ]
+  ],
+  "params": [
+   [
+    "7",
+    "B"
+   ],
+   [
+    "70",
+    "B"
+   ],
+   [
+    "7",
+    "B"
+   ],
+   [
+    "13",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "For the open-\nsource models we used a single H100 GPU, and\nfor the rest two H100 GPUs.",
+   "The running times range from three hours\n(Gemma BatchQA) to 7 days (Llama CoT) (see\nmore details in Appendix A).",
+   "(GPT-3.5, Mixtral 8x7B, Llama2 70B, Gemma 7B,\nand PMC-LLaMA 13B)."
+  ]
+ },
+ "76WPJS3V": {
+  "label": "Zhang",
+  "year": 2024,
+  "ptm": [],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "EQEJXLXB": {
+  "label": "JTPRO",
+  "year": 2026,
+  "ptm": [
+   "GPT4",
+   "GPT5",
+   "o3mini"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "DZ2BRQA8": {
+  "label": "DuRE",
+  "year": 2024,
+  "ptm": [
+   "FlanT5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 4,
+    "type": "V100"
+   }
+  ],
+  "hours": [
+   [
+    "39.62",
+    "h"
+   ],
+   [
+    "34.54",
+    "h"
+   ]
+  ],
+  "params": [
+   [
+    "242.91",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The total number of training hours is around 39.62h for Re-DocRED and 34.54h for CDG(5%).",
+   "use four NVIDIA Tesla V100 nodes to train our model.",
+   "The number of parameters of our model is 242.91M."
+  ]
+ },
+ "UUHVZ8HY": {
+  "label": "Na",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "ReinforcementLearning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "2",
+   "10"
+  ],
+  "quotes": [
+   "Table 6: Number of parameters for each model.",
+   "We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.",
+   "we observed that REIC takes about 1.75 times as long as the ECRIM-IC inference time.",
+   "The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM."
+  ]
+ },
+ "NFLK7LR6": {
+  "label": "Tran",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "LLaMA",
+   "Mistral"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinualLearning",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "KBDBGLVZ": {
+  "label": "Kastor",
+  "year": 2025,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Carbon",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Carbon",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "V100"
+   }
+  ],
+  "hours": [
+   [
+    "10",
+    "minutes"
+   ]
+  ],
+  "params": [
+   [
+    "140",
+    "M"
+   ],
+   [
+    "10",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The models were finetuned on a single Tesla V100-SXM2-32GB GPU using the same configuration",
+   "For the pre-trained model, we chose BART-base (140M parameters).",
+   "Table 4. Training cost of fine-tuned models",
+   "they require less than 10 minutes of training and the CO2 footprint"
+  ]
+ },
+ "CW7AU8GY": {
+  "label": "IPED",
+  "year": 2024,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All experiments are conducted on a single GeForce RTX 3090 with default configuration.",
+   "To evaluate the computational efficiency of our IPED, we conduct further experiments with respect to Training Time, GPU Memory, Inference Time, and F1-score on NYT and WebNLG."
+  ]
+ },
+ "KDQU754Q": {
+  "label": "Jain",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "FromScratch"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "ACVC5PTI": {
+  "label": "GPTKB2.0",
+  "year": 2026,
+  "ptm": [
+   "GPT5"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "L3T33GNU": {
+  "label": "RE2-DocRED",
+  "year": 2026,
+  "ptm": [
+   "GPT4",
+   "LLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "70",
+    "B"
+   ],
+   [
+    "2024",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Both models are Q6_K-quantized and run via llama-cpp-python on an NVIDIA A100 GPU.",
+   "we pick Llama3.3-70B (MetaAI, 2024b) as the large LLM in our pipeline for prompt consistency."
+  ]
+ },
+ "CDJPDZ36": {
+  "label": "LLMpedia",
+  "year": 2026,
+  "ptm": [
+   "DeepSeekV3",
+   "GPT4",
+   "GPT5",
+   "LLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "H100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "671",
+    "B"
+   ],
+   [
+    "37",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "DeepSeek-V3-0324 (671B/37B MoE, 16×H100 on-prem)"
+  ]
+ },
+ "EUD3BBYX": {
+  "label": "Li",
+  "year": 2025,
+  "ptm": [
+   "LLaMA",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "PEFT"
+  ],
+  "cost_report": [
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "99H9XR95": {
+  "label": "LLMpedia",
+  "year": 2026,
+  "ptm": [
+   "DeepSeek",
+   "GPT4",
+   "GPT5",
+   "LLaMA"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "PYASTM64": {
+  "label": "S2ynRE",
+  "year": 2023,
+  "ptm": [
+   "BERT",
+   "GPT2",
+   "GPT3.5"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps",
+   "Params",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "100",
+    "m"
+   ],
+   [
+    "117",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All experiments are conducted on 40GB A100 machines.",
+   "For stage-one training, we set batch size to 64, learning rate to 3e-5, and ﬁx the training steps as 1500.",
+   "We test S2ynRE with a different scale LLM, i.e., GPT-Small with 117M parameters.",
+   "The synthesis efﬁciency is 24.05 instances per second before any ﬁltering."
+  ]
+ },
+ "DERMVLZK": {
+  "label": "TIJERE",
+  "year": 2026,
+  "ptm": [
+   "BERT",
+   "RoBERTa",
+   "SecureBERT",
+   "SecureBERT+"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "T4"
+   }
+  ],
+  "hours": [
+   [
+    "84",
+    "min"
+   ]
+  ],
+  "params": [
+   [
+    "84",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Table 4 lists the base model parameter settings and GPU information for these experiments.",
+   "NVIDIA Tesla T4",
+   "Execution Time: The models have execution times ranging from approximately 72 to 84 min."
+  ]
+ },
+ "JSD2N858": {
+  "label": "Meng",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "GPT3.5",
+   "GPT4",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "FWXAI2VX": {
+  "label": "Modarressi",
+  "year": 2024,
+  "ptm": [
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "To keep the number of training steps equal, we halve the number of epochs of training that we used in the other two experiments (30 →15)."
+  ]
+ },
+ "AHV25EAR": {
+  "label": "Zavarella",
+  "year": 2024,
+  "ptm": [
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "20"
+  ],
+  "quotes": [
+   "6We trained for 20 epochs with 0.1 dropout rate. Experiments were run on NVIDIA A100-SXM4-40GB GPU device."
+  ]
+ },
+ "MFY3VDY6": {
+  "label": "ReLiK",
+  "year": 2024,
+  "ptm": [
+   "BERT",
+   "DeBERTa",
+   "E5"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContrastiveTraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "RTX 4090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "40,000 ",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU.",
+   "We train every model on a single NVIDIA RTX",
+   "the encoder for a maximum of 40,000 steps using RAdam (Liu",
+   "number of parameters for each system."
+  ]
+ },
+ "L9IRLA7C": {
+  "label": "R1-RE",
+  "year": 2025,
+  "ptm": [
+   "LLaMA",
+   "Qwen"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "ReinforcementLearning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 8,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "7",
+    "B"
+   ],
+   [
+    "8",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "a cluster with eight NVIDIA A100 (80 GB) GPUs.",
+   "total_training_steps",
+   "to 7B and 8B-parameter models due to computa-"
+  ]
+ },
+ "BCCMRHG7": {
+  "label": "Tran",
+  "year": 2026,
+  "ptm": [
+   "GPT3.5",
+   "GPT4",
+   "Gemini"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [
+   [
+    "15",
+    "minutes"
+   ]
+  ],
+  "params": [
+   [
+    "3",
+    "M"
+   ],
+   [
+    "06",
+    "m"
+   ],
+   [
+    "15",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "5"
+  ],
+  "quotes": [
+   "a MacBook Pro with an Apple M3 Max chip.",
+   "is based on a GPT agent gpt-4o-2024-08-06 model, which has approximately 1.76 trillion parameters.",
+   "GPT-4o on 400 training samples for the ADE dataset for 5 epochs takes ≈15 minutes, with evaluation of"
+  ]
+ },
+ "QUAPGL3P": {
+  "label": "UNER",
+  "year": 2024,
+  "ptm": [
+   "Flair",
+   "spaCy"
+  ],
+  "backbone": [],
+  "regime": [],
+  "cost_report": [],
+  "llm_values": [
+   "NA"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "6R7X9E7K": {
+  "label": "GraphER",
+  "year": 2024,
+  "ptm": [
+   "ALBERT",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "plemented using PyTorch and trained on a server",
+   "equipped with A100 GPUs.",
+   "Training Steps"
+  ]
+ },
+ "8PMV2XA2": {
+  "label": "AREEJ",
+  "year": 2024,
+  "ptm": [
+   "GPT4",
+   "mBART"
+  ],
+  "backbone": [],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "16",
+    "b"
+   ],
+   [
+    "156140",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Model fine-tuning was executed on 1x NVIDIA",
+   "parameters used are .00005 learning rate, 5000",
+   "warm-up steps, 16 batch size, and 156140 max"
+  ]
+ },
+ "9EXLY7J6": {
+  "label": "Du",
+  "year": 2024,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "KZMYRNGX": {
+  "label": "Fan",
+  "year": 2025,
+  "ptm": [
+   "BERT",
+   "DeepSeek",
+   "GPT4",
+   "Qwen1.5",
+   "Qwen2",
+   "SikuBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "InstructionTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "7",
+    "B"
+   ],
+   [
+    "14",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "with a dual A800 GPU cluster and CUDA 12.2 acceleration",
+   "with parameter scales of 7B and 14B."
+  ]
+ },
+ "HW4HMSEY": {
+  "label": "Kastor2.0",
+  "year": 2025,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "140",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The models were finetuned on a single Nvidia Tesla V100 GPU using the same configuration:",
+   "We used the BART-base (140M parameters) pre-trained model."
+  ]
+ },
+ "HS9ZVCMV": {
+  "label": "Sainz",
+  "year": 2021,
+  "ptm": [
+   "DeBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "TITAN V"
+   },
+   {
+    "n": 4,
+    "type": "TITAN V"
+   }
+  ],
+  "hours": [
+   [
+    "1",
+    "h"
+   ],
+   [
+    "1.5",
+    "h"
+   ]
+  ],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We carried out all the experiments on a single Titan V (16GB) except for the fine-tuning of DeBERTa, that has been done on a cluster of 4 Titan V100 (32GB).",
+   "The average inference time for the zero and few-shot experiments is between 1h and 1.5h.",
+   "In the leftmost columns we report the number of parameters and the accuracy in MNLI."
+  ]
+ },
+ "WQPGDJU6": {
+  "label": "CorefBERT",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 8,
+    "type": "RTX 2080 TI"
+   }
+  ],
+  "hours": [
+   [
+    "1.5",
+    "days"
+   ],
+   [
+    "11",
+    "days"
+   ]
+  ],
+  "params": [],
+  "steps": [
+   [
+    "33k",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "The pre-training process consumes 1.5 days for base model and 11 days for large model with 8 RTX 2080 Ti GPUs in mixed precision.",
+   "The optimization runs 33k steps, where the learning rate is warmed-up over the ﬁrst 20% steps and then linearly decayed.",
+   "Table 13: Parameter number and the conﬁguration of CorefBERT.",
+   "Table 14 shows the task-speciﬁc average infer-"
+  ]
+ },
+ "TV9S9LUG": {
+  "label": "ClarET",
+  "year": 2022,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "ContinualLearning",
+   "ContinuedPretraining",
+   "ContrastiveTraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "200",
+    "M"
+   ],
+   [
+    "400",
+    "M"
+   ],
+   [
+    "770",
+    "M"
+   ],
+   [
+    "220",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Our continual pre-training only needs 90 GPU hours on 200M tokens, i.e., 0.13% of BART that consumes 70K hours on 2.2T tokens (see Appendix B.1).",
+   "The batch size and number of training steps are 1152 and 160k.",
+   "To answer, we show extra fine-tuning results on the five generation datasets in Table 7 to compare our ClarET (400M parameters) with T5-large (770M) and T5-base (220M)."
+  ]
+ },
+ "MA9UPT9Z": {
+  "label": "GenKGC",
+  "year": 2022,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "260",
+    "M"
+   ],
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The time under RTX 3090 is used to estimate the speed of training and inference given a single (entity,relation) pair on OpenBG500.",
+   "For the memory cost, TransE has to consume 260M parameters to store the entities and relations for OpenBG500 with more than 260k entities, while pre-trained models (BERT or BART) only utilize 110M parameters, which demonstrates the memory efficiency of our approach."
+  ]
+ },
+ "HTQYSA9L": {
+  "label": "PAIE",
+  "year": 2022,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "PEFT"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We train each large model on single NVIDIA-V100 GPU and each base model on a single NVIDIA-1080Ti GPU.",
+   "Table 7: Inference time (second) for different models on test set of ACE05, RAMS, WIKIEVENTS.",
+   "Table 9: Hyperparameters for PAIE"
+  ]
+ },
+ "XGYX5TND": {
+  "label": "REDSandT",
+  "year": 2021,
+  "ptm": [
+   "BERT",
+   "TransE"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [
+   [
+    "100",
+    "min"
+   ],
+   [
+    "3",
+    "min"
+   ]
+  ],
+  "params": [
+   [
+    "100",
+    "m"
+   ],
+   [
+    "3",
+    "m"
+   ],
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Experiments conducted on a PC with 32.00 GB RAM, Intel i7-7800X CPU@ 3.5GHz and NVIDIA’s GeForce GTX 1080 with 8GB.",
+   "Training time takes about 100min/epoch and 3min/epoch for the NYT-10 and GDS datasets, respectively.",
+   "For our experiments, we use the pre-trained bert-base-cased language model [18], which consists of 12 layers, 12 attention heads, and 110M parameters, with each layer being a bidi-rectional Transformer encoder [19]."
+  ]
+ },
+ "F9ZCQS2K": {
+  "label": "Tan",
+  "year": 2021,
+  "ptm": [
+   "ELMo",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly",
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "RTX 2080TI"
+   },
+   {
+    "n": 1,
+    "type": "RTX 2080 TI"
+   }
+  ],
+  "hours": [
+   [
+    "2",
+    "minutes"
+   ],
+   [
+    "4",
+    "minutes"
+   ],
+   [
+    "4",
+    "minutes"
+   ]
+  ],
+  "params": [
+   [
+    "2",
+    "m"
+   ],
+   [
+    "4",
+    "m"
+   ],
+   [
+    "4",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "20"
+  ],
+  "quotes": [
+   "The training time of the proposed TempRel HGRU (static RoBERTa) is about 2 minutes per epoch on the MATRES dataset (single Nvidia RTX 2080Ti GPU, batch_size=250).",
+   "With only 1.5k parame-ters and trained in about 4 minutes",
+   "Evaluation on the valida-tion set takes around 23 seconds.",
+   "takes about 4 minutes (single Nvidia RTX 2080 Ti, 20 epochs)."
+  ]
+ },
+ "FG6KPQ6Y": {
+  "label": "RECON",
+  "year": 2020,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "UGNNVVR3": {
+  "label": "SynthIE",
+  "year": 2023,
+  "ptm": [
+   "FlanT5",
+   "GPT3.5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 4,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "220",
+    "M"
+   ],
+   [
+    "770",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "45 wall-clock hours (160-180 GPU hours), and",
+   "441 GB of RAM, equipped with 4 Tesla V100-",
+   "decay of 0.05. We trained the models for 8000",
+   "it to finetune small models (220M and 770M",
+   "each inference run on REBEL took around 16 wall-"
+  ]
+ },
+ "IKI9FNCZ": {
+  "label": "MapRE",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContrastiveTraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 8,
+    "type": "V100"
+   }
+  ],
+  "hours": [
+   [
+    "6",
+    "hours"
+   ]
+  ],
+  "params": [],
+  "steps": [
+   [
+    "11,000 ",
+    "steps"
+   ],
+   [
+    "500 ",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "The pretraining is implemented with eight Tesla V100 32G GPUs, which will take about 6 hours for about 11,000 training steps with the ﬁrst 500 steps as the warmup steps."
+  ]
+ },
+ "RNKU3T4G": {
+  "label": "TDEER",
+  "year": 2021,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "InferenceTime"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We compare TDEER with baselines in computational complexity and inference time on the test set.",
+   "Inference time presents the average time BERT-based models take to process a sample."
+  ]
+ },
+ "CB6GCZG3": {
+  "label": "MTB",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "MTB"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "ContrastiveTraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [
+   [
+    "12",
+    "hours"
+   ]
+  ],
+  "params": [
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [
+   [
+    "500 ",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "We use four Nvidia 2080Ti GPUs to pre-train models.",
+   "Pre-training our model takes 3, 500 training steps and approximately 12 hours.",
+   "MTB and our con- trastive model have the same architecture as BERTBASE (Devlin et al., 2019), so they both hold 110M parameters approximately."
+  ]
+ },
+ "NUM26HEG": {
+  "label": "DocRED",
+  "year": 2019,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "NA"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "3, about 61.1% relation in- stances depend on complex reasoning skills other than pattern recognition to be extracted, which requires RE systems to step beyond recognizing simple patterns in a single sentence, and reason over global and complex information in a docu- ment."
+  ]
+ },
+ "RSSV6MY7": {
+  "label": "Wadhwa",
+  "year": 2023,
+  "ptm": [
+   "GPT3",
+   "FlanT5"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params",
+   "GPUHours"
+  ],
+  "llm_values": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 8000 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We perform all experiments with a single NVIDIA Quadro RTX 8000 with 64GB of RAM on an Intel Xeon E502680v4 (2.4GHz).",
+   "Table 4: Hyperparameters and compute time for the fully fine-tuned Flan models (corresponding to main results table 2)."
+  ]
+ },
+ "EGQ3DWPX": {
+  "label": "Ye",
+  "year": 2022,
+  "ptm": [
+   "ALBERT",
+   "BERT",
+   "RoBERTa",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "llm_values": [
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "In this section, we compare the models’ inference speed on an A100 GPU with a batch size of 32."
+  ]
+ },
+ "TSI5M66W": {
+  "label": "Brokman",
+  "year": 2024,
+  "ptm": [
+   "GPT2",
+   "BioGPT",
+   "BioMedLM",
+   "GPTNeo",
+   "BART",
+   "BioBART",
+   "InBoXBART",
+   "T5",
+   "SciFive",
+   "FlanT5"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We tackle these questions using existing LMs, testing across four datasets."
+  ]
+ },
+ "RSHSIG9S": {
+  "label": "Stranisci",
+  "year": 2024,
+  "ptm": [
+   "DeBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We train every model on a single NVIDIA® RTX 3090 graphic card with 24GB of VRAM. We use the default hyperparameters used in the original paper for ReLiK with Adam (Kingma and Ba, 2015) as optimizer.",
+   "We use the same default parameters as the original paper and train on top of DeBERTa-v3-large."
+  ]
+ },
+ "P7SEDC7F": {
+  "label": "Mealey",
+  "year": 2025,
+  "ptm": [
+   "ALBERT",
+   "BART",
+   "BERT",
+   "FlanT5",
+   "RoBERTa",
+   "SciBERT",
+   "T5",
+   "mT5"
+  ],
+  "backbone": [
+   "EncoderDecoder",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "NoTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "IMJXEQF2": {
+  "label": "SyntaxBart",
+  "year": 2025,
+  "ptm": [
+   "BART",
+   "T5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Carbon",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "0"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": []
+ },
+ "PQWZI288": {
+  "label": "EIDER",
+  "year": 2022,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "GTX 1080 TI"
+   },
+   {
+    "n": 1,
+    "type": "RTX A6000"
+   },
+   {
+    "n": null,
+    "type": "RTX A6000"
+   },
+   {
+    "n": null,
+    "type": "RTX A6000"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "139",
+    "M"
+   ],
+   [
+    "182",
+    "M"
+   ],
+   [
+    "933",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "30"
+  ],
+  "quotes": [
+   "Our BERTbase models are trained with one GTX 1080 Ti GPU and RoBERTalarge models with one RTX A6000 GPU.",
+   "We benchmark the time and memory usage of EIDER on an RTX A6000 GPU.",
+   "paired up with pre-trained language models. In this paper, we propose an evidence-enhanced DocRE framework EIDER, which efﬁciently ex- tracts evidence and effectively leverages the ex- tracted evidence to improve DocRE.",
+   "Datasets. We evaluate the effectiveness of EI- DER on three datasets: DocRED (Yao et al., 2019), CDR (Li et al., 2016) and GDA (Wu et al., 2019), where DocRED is the only dataset that provides ev- idence labels as part of the annotation.",
+   "How- ever, the extracted graph may omit some important information in the text. Complicated operations on the graphs may also hinder the model from captur- ing the text structure.",
+   "We use cased-BERTbase (Devlin et al., 2019) and RoBERTalarge as the base encoders",
+   "We perform early stopping based on the F1 score on the development set, with a maximum of 30 epochs.",
+   "ATLOP-BERTbase\n9,139 MB\n5.19 it/s\nE2GRE-BERTbase\n36,182 MB\n0.53 it/s\nEIDER-BERTbase\n10,933 MB\n4.92 it/s",
+   "We benchmark the time and memory usage of EIDER on an RTX A6000 GPU. Table 7 shows that our joint model incurs only ~5% training time and ~14% GPU memory overhead."
+  ]
+ },
+ "FFJA9FXH": {
+  "label": "DREEAM",
+  "year": 2023,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "V100"
+   },
+   {
+    "n": 1,
+    "type": "A100"
+   },
+   {
+    "n": 1,
+    "type": "V100"
+   },
+   {
+    "n": 1,
+    "type": "A100"
+   },
+   {
+    "n": 1,
+    "type": "V100"
+   },
+   {
+    "n": 1,
+    "type": "A100"
+   }
+  ],
+  "hours": [
+   [
+    "18",
+    "min"
+   ],
+   [
+    "18",
+    "min"
+   ],
+   [
+    "55",
+    "min"
+   ],
+   [
+    "12",
+    "min"
+   ],
+   [
+    "26",
+    "min"
+   ],
+   [
+    "29",
+    "min"
+   ]
+  ],
+  "params": [
+   [
+    "1977",
+    "M"
+   ],
+   [
+    "18",
+    "m"
+   ],
+   [
+    "18",
+    "m"
+   ],
+   [
+    "55",
+    "m"
+   ],
+   [
+    "12",
+    "m"
+   ],
+   [
+    "26",
+    "m"
+   ],
+   [
+    "29",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We train and evaluate DREEAM on a single Tesla V100 16GB GPU when utilizing BERTbase and on a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.",
+   "Table 4 summarizes the memory consumption and the number of trainable parameters when utilizing BERTbase as the PLM encoder for existing and proposed methods.",
+   "The average running time spent for our system at each training stage is shown in Table 8. Note that we employ a single Tesla V100 16GB GPU when utilizing BERTbase and a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.",
+   "The only exception is the number of epochs for training the student model, which is determined by a grid search from {2, 5, 8, 10}.",
+   "First, we propose DREEAM, a memory-efficient method to reduce the computa- tion cost of ER. Unlike existing approaches that train an evidence classifier for ER, DREEAM di- rectly supervises the attention to concentrate more on evidence than on others.",
+   "from λ ∈{0.05, 0.1, 0.2, 0.3}. We train and evalu- ate DREEAM on a single Tesla V100 16GB GPU when utilizing BERTbase and on a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.",
+   "1977 Method Memory Trainable (GiB) Params. (M) (a) without ER Module ATLOP (Zhou et al., 2021) 10.8 115.4 SSAN (Xu et al., 2021a) 6.9 113.5 KD-DocRE (Tan et al., 2022a) 15.2 200.1 (b) with ER Module EIDER (Xie et al., 2022) 43.1 120.2 SAIS (Xiao et al., 2022) 46.2 118.0 DREEAM (proposed) 11.8 115.4 Table 4: Memory consumption and the number of train- able parameters of DREEAM and existing methods.",
+   "Table 4: Memory consumption and the number of trainable parameters of DREEAM and existing methods.",
+   "Phase BERTbase RoBERTalarge Train (teacher) 1h18min 1h18min Train (student) 2h55min 6h12min Finetune (student) 26min 29min",
+   "Table 8: Runtime for each training stage."
+  ]
+ },
+ "9EIUB54G": {
+  "label": "LUKE",
+  "year": 2020,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "ContinuedPretraining"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 16,
+    "type": "V100"
+   },
+   {
+    "n": 16,
+    "type": "V100"
+   },
+   {
+    "n": 8,
+    "type": "V100"
+   }
+  ],
+  "hours": [
+   [
+    "30",
+    "days"
+   ]
+  ],
+  "params": [
+   [
+    "483",
+    "M"
+   ],
+   [
+    "355",
+    "M"
+   ],
+   [
+    "128",
+    "M"
+   ]
+  ],
+  "steps": [
+   [
+    "200K",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "The total number of parameters is approximately 483 M, consisting of 355 M in RoBERTa and 128 M in our entity embeddings.",
+   "The model is trained via iterations over Wikipedia pages in a random order for 200K steps.",
+   "We run the pretraining on NVIDIA's PyTorch Docker container 19.02 hosted on a server with two Intel Xeon Platinum 8168 CPUs and 16 NVIDIA Tesla V100 GPUs.",
+   "15% Dropout 0.1 Weight decay 0.01 Gradient clipping none Adam β1 0.9 Adam β2 0.999 Adam ϵ 1e-6 Table 10: Hyper-parameters used for the extra pretrain- ing of RoBERTa on our Wikipedia corpus.",
+   "This line of work is related to ours because our pretraining task also enhances the model using information in the KB. Unlike the CWRs mentioned above, LUKE uses an improved transformer architecture with an entity-aware self-attention mechanism that is designed to effectively solve entity-related tasks.",
+   "Furthermore, if entity annotation is available in the task, the model can compute en- tity representations based on the rich entity-centric information encoded in the corresponding entity embeddings.",
+   "Because LUKE handles two types of tokens (i.e., words and entities), we assume that it is beneﬁcial to use the information of target token types when computing the attention scores (eij).",
+   "We run the pretraining on NVIDIA’s PyTorch Docker container 19.02 hosted on a server with two Intel Xeon Platinum 8168 CPUs and 16 NVIDIA Tesla V100 GPUs.",
+   "The training takes approximately 30 days.",
+   "We conduct the experiments using NVIDIA’s PyTorch Docker container 19.02 hosted on a server with two Intel Xeon E5-2698 v4 CPUs and eight V100 GPUs."
+  ]
+ },
+ "LTXYGLL6": {
+  "label": "SIRE",
+  "year": 2021,
+  "ptm": [
+   "BERT",
+   "BioBERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "2019",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "In our SIRE implementation, we use 3 layers of GCN, use ReLU as our activation function, and set the dropout rate to 0.3, learning rate to 0.001. We train SIRE using AdamW (Loshchilov and Hutter, 2019) as optimizer with weight decay 0.0001 and implement SIRE under PyTorch (Paszke et al., 2017) and DGL (Wang et al., 2019b) frameworks.",
+   "(2020) propose the hierarchical in- ference networks HIN-GloVe and HIN-BERT, which make full use of multi-granularity inference information including entity level, sentence level, and document level to infer relations.",
+   "put representation of the special marker [CLS]. Representing.",
+   "This shows context information (top K words for intra, evidence sentences for inter) is important for both intra- and inter-sentential relation representation.",
+   "SIRE-GloVe uses GloVe (100d, Pennington et al., 2014) and BiLSTM (512d, Schuster and Paliwal, 1997) as word embedding and encoder, respectively. SIRE-BERT use BERT-base (Devlin et al., 2019) as encoder on DocRED",
+   "For LSTM, sSi is the hidden state of the last time step; for BERT, sSi is the output representation of the special marker [CLS].",
+   "In our SIRE implementation, we use 3 layers of GCN, use ReLU as our activation function, and set the dropout rate to 0.3, learning rate to 0.001."
+  ]
+ },
+ "G7SF5CT2": {
+  "label": "GenIE",
+  "year": 2022,
+  "ptm": [
+   "BART"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": 4,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "5k",
+    "steps"
+   ],
+   [
+    "10k",
+    "steps"
+   ],
+   [
+    "50k",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "For training we used a single machine with 24 Intel(R) Xeon(R) CPU E5-2690 v4 @ 2.60GHz processor cores and 441 GB of RAM, equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (R) 100,000 5,000 384 0.1 0.01 18.5 GPU days",
+   "GenIE (W) 60,000 1,000 32 0.1 0.01 0.5 GPU days",
+   "Indeed, when starting from GENRE, 3-5k steps are sufficient for competitive performance; starting from a PLM necessitates 5-10k steps; while a random initialization requires 40-50k steps for competitive performance.",
+   "0.0 0.2 0.4 0.6 0.8 1.0 F1 GenIE (REBEL) SotA Pipeline (R) Figure 2: Impact of the number of relation occurrences. Relations are bucketed based on their number of occurrences; bucket 2i contains relations occurring between 2i and 2i+1 times.",
+   "Our resulting model, GenIE, performs Generative Information Extraction and combines the advan- tages of a known schema with an autoregressive formulation.",
+   "GenIE (W) 60,000 1,000 32 0.1 0.01 0.5 GPU days / GenIE (R) 100,000 5,000 384 0.1 0.01 18.5 GPU days"
+  ]
+ },
+ "U3EPVFBC": {
+  "label": "REBEL",
+  "year": 2021,
+  "ptm": [
+   "BART",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "FineTuning"
+  ],
+  "cost_report": [],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [
+   [
+    "8",
+    "min"
+   ]
+  ],
+  "params": [
+   [
+    "406",
+    "M"
+   ],
+   [
+    "8",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "6"
+  ],
+  "quotes": [
+   "Experiments were performed using a single NVIDIA 3090 GPU with 64GB of RAM and Intel® Core™i9-10900KF CPU.",
+   "The number of parameters for REBEL is the same as for BART-large, 406M parameters, with a negligible increase from the newly added tokens.",
+   "We fine-tune REBEL (using BART-large as the base model) on the silver dataset for 6 epochs.",
+   "Max epochs Learning Rate Warm-up Weight Decay Batch size Time per epoch CONLL04 33 10−5 10% 0.01 32 30 sec NYT 42 2.5 · 10−5 10% 0.1 24 8 min",
+   "a multi-dataset approach as in Paolini et al. (2021), including both RE and RC datasets, and seeing if it retains or improves performance.",
+   "We do not include any entity-type information. The output is treated as in previous tasks, and we do not force the decoding of the given entities, as we ﬁnd it is sufﬁcient to mark them in the input.",
+   "By training both tasks simultaneously, the model beneﬁts from the information bias between the tasks as in multi-task setups (Caruana, 1998), improving performance on the end-to-end RE task."
+  ]
+ },
+ "XQWYVFIL": {
+  "label": "BERT-GT",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderDecoder",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "NSP",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Besides, we evaluate the computational costs and effects of different hyper parameters (see our Supplementary Materials).",
+   "text. 4.2 Datasets The n-ary datasets involve 6,987 drug-gene-mutation (ternary) relation instances and 6,087 drug- mutation (binary) relation instances, and each instance is categorized into one of the five classes: “resistance,” “response,” “resistance or nonresponse,” “sensitivity,” and “none.” Following Peng, et al.",
+   "ty”, “response”, “resistance,” and “none” positive and nega- tive (no relation) Number of instances resistance or nonresponse: 1479 dgm and 1259 dm instances; sensitivity: 1149 dgm and 1044 dm in- stances; response: 488 dgm and 501 dm instanc- es; resistance: 292 dgm and 327 instances; none: 3582 dgm and 2956 dm instances; 3116 positive pairs; 13477 negative pairs Size of dataset set A total of …",
+   "Because the self-attention mechanism of the Transformer can efficiently utilize the information from the whole input text, we consider that BERT can be used to classify cross-sentence relations as well.",
+   "To automatically extract information from biomedical literature, existing biomedical text-mining approaches typically formulate the problem as a cross-sentence n-ary relation-extraction task that detects relations among n entities across multiple sentences, and use either a graph neural network (GNN) with long short-term memory (LSTM) or an attention mechanism.",
+   "The Transformer is the same as BERT’s Transformer, and we take it from BERT, which allows BERT-GT to reuse the pre-trained weights from Lee, et al. (2019)."
+  ]
+ },
+ "2ZHQ5DPN": {
+  "label": "A-GCN + BERT",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   },
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "0.1",
+    "B"
+   ],
+   [
+    "109",
+    "M"
+   ],
+   [
+    "109",
+    "M"
+   ],
+   [
+    "335",
+    "M"
+   ],
+   [
+    "335",
+    "M"
+   ],
+   [
+    "109",
+    "M"
+   ],
+   [
+    "109",
+    "M"
+   ],
+   [
+    "109",
+    "M"
+   ],
+   [
+    "109",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Table 7 reports the number of trainable parameters and the inference speed (sentences per second) of the baseline (i.e., BERT, BERT + GAT and BERT + GCN) and our models (i.e., BERT + A-GCN) on ACE2005 and SemEval datasets.",
+   "Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second) of these models on the test sets of both datasets.",
+   "This observation conﬁrms that our approach is able to leverage dependency information and capture long-distance word-word relations to improve RE.",
+   "hyper-parameter setting is highlighted in boldface. Hyper-parameters Values Learning Rate 5e −6, 1e −5, 2e −5, 3e −5 Warmup Rate 0.06, 0.1 Dropout Rate 0.1 Batch Size 16, 32, 64, 128 Table 6: The hyper-parameters tested in tuning our models.",
+   "3.3 Implementation Following Soares et al. (2019), we insert four spe- cial tokens (i.e., “<e1>”, “</e1>”, “<e2>”, and “</e2>”) into the input sentence to mark the bound- ary11 of the two entities to be investigated, which allows the encoder to distinguish the position of en- tities during encoding and thus improves model per- formance.",
+   "Table 7 reports the number of trainable parameters and the inference speed (sentences per second) of the baseline (i.e., BERT, BERT + GAT and BERT + GCN) and our models (i.e., BERT + A-GCN) on ACE2005 and SemEval datasets. All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Models ACE2005 SemEval Para. Speed Para. Speed BERT-base 109M 27.7 109M 54.7",
+   "Models ACE2005 SemEval Para. Speed Para. Speed BERT-large 335M 8.9 335M 17.1",
+   "BERT-base 109M 27.7 109M 54.7",
+   "Para.\nSpeed\nPara.\nSpeed\nBERT-base\n109M\n27.7\n109M\n54.7"
+  ]
+ },
+ "8JGMJCAQ": {
+  "label": "DeepStruct",
+  "year": 2022,
+  "ptm": [
+   "GLM"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0",
+   "Carbon",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "llm_values": [
+   "0",
+   "Carbon",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "A100"
+   }
+  ],
+  "hours": [],
+  "params": [
+   [
+    "100",
+    "m"
+   ],
+   [
+    "110",
+    "M"
+   ],
+   [
+    "220",
+    "M"
+   ],
+   [
+    "2",
+    "B"
+   ],
+   [
+    "10",
+    "B"
+   ],
+   [
+    "80.6",
+    "M"
+   ],
+   [
+    "110",
+    "M"
+   ],
+   [
+    "220",
+    "M"
+   ],
+   [
+    "2",
+    "B"
+   ],
+   [
+    "10",
+    "B"
+   ],
+   [
+    "80.6",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [
+   "3"
+  ],
+  "quotes": [
+   "prediction tasks. Compared to GPT-3, GLM is a bidirectional model and is able to perform autore- gressive generation.",
+   "hotel internet; not given) ([User]; hotel name; not given) ([User]; hotel parking; yes) ([User]; hotel price range; cheap) ([User]; hotel stars; not given) ([User]; hotel type; hotel) Intent Detection ATIS id atis: Please give me a list of all the flights between Dallas and Baltimore and their cost.",
+   "We study the performance of this approach on 28 datasets, spanning 10 structure prediction tasks including open information extraction, joint entity and relation extraction, named entity recognition, relation classification, semantic role labeling, event extraction, coreference resolution, factual probe, intent detection, and dialogue state tracking.",
+   "ing corpora. To mitigate this, we integrate multiple structure prediction datasets into the pretraining corpora, and train our method on the mixture of the datasets.",
+   "We conduct the pretraining on 8 NVIDIA DGX-A100 machines using an Adam optimizer with a 5e-6 learning rate and 0.1 weight decay.",
+   "In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B 2.",
+   "We train the model with batch size 4 per GPU for 3 epochs and use the checkpoint of the last iteration.",
+   "We adopt the pretrained LMs from the (Du et al., 2021), whose energy cost and carbon footprint during pretraining were 80.6 MWh and 4.6 tCO2e, respectively. Additionally, the structure pretraining takes less than 5% gradient-steps of the number of pretraining steps of LMs, and thus the estimated auxiliary cost for energy is comparatively smaller.",
+   "Additionally, the structure pretraining takes less than 5% gradient-steps of the number of pretraining steps of LMs, and thus the estimated auxiliary cost for energy is comparatively smaller.",
+   "In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B",
+   "We adopt the pretrained LMs from the (Du et al., 2021), whose energy cost and carbon footprint during pretraining were 80.6 MWh and 4.6 tCO2e, respectively."
+  ]
+ },
+ "UQ8QE377": {
+  "label": "Eberts",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "Params"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "ful when identifying entities. We present a model for joint entity and relation extraction that utilizes the Transformer network BERT as its core.",
+   "• To train the relation classiﬁer, we use ground truth relations as positive samples, and draw Nr negative samples from those entity pairs Sgt×Sgt that are not labeled with any relation.",
+   "Span-based Joint Entity and Relation Extraction with Transformer Pre-training nan",
+   "tity and relation classiﬁer with a rate of 0.1 (both according to [8]), a batch size of B=2, and width embeddings w of 25 dimensions.",
+   "coding represents infrequent words (such as treehouse) by common subwords (tree and house) and is utilized in BERT to limit the vo- cabulary size and to map out-of-vocabulary words.",
+   "An interesting direction for future work is to learn the relevant context with respect to the entity candidates, and to incorporate precomputed syntactical information into SpERT.",
+   "using 12 layers, 768-dimensional embeddings, 12 heads per layer, resulting in a total 110M parameters.",
+   "For most of our experiments we use the BERTBASE (cased) model5 as a sentence encoder, pre-trained on English language [8]."
+  ]
+ },
+ "6DIZR8ZU": {
+  "label": "GPT-RE",
+  "year": 2023,
+  "ptm": [
+   "BERT",
+   "GPT3",
+   "SciBERT"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "NoTraining"
+  ],
+  "cost_report": [
+   "Hardware"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [
+   {
+    "n": 2,
+    "type": "RTX3090 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "edge, GPT-RE is the first GPT-3 ICL research that significantly outperforms the fine-tuning baseline on three datasets and achieves SOTA on Semeval and SciERC.",
+   "Consider- ing the importance of entity information in RE, we propose reconstructing the context by incorporat- ing entity pair information.",
+   "We used 2 NVIDIA RTX3090 for training."
+  ]
+ },
+ "5MXZR6AX": {
+  "label": "ReRe",
+  "year": 2021,
+  "ptm": [
+   "BERT",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "FromScratch"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "As is widely acknowledged, information extraction tasks are highly imbalanced in class labels (Chowdhury and Lavelli, 2012; Lin et al., 2018; Li et al., 2020).",
+   "P y is the summation of 1’s in labels, of using which our intention is to represent the information a positive sample conveys. tion, for example, the overlapping one (Wei et al., 2020)."
+  ]
+ },
+ "VTB8EMJS": {
+  "label": "EType",
+  "year": 2020,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "10",
+    "B"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Since our models outperform other methods, we conclude that entity type information alone con- stitutes a better bias than the biases employed by existing ML models.",
+   "We list the hyper-parameters of different models in Table 4.",
+   "Parameter\nLs\nLs + Ld\nOptimiser\nAdaGrad\nNumber of epochs\n10\nBatch size\n100\nL2 regularisation\n1e-7\nFeature dimension\n10"
+  ]
+ },
+ "4L3JJWCP": {
+  "label": "DISTRE",
+  "year": 2019,
+  "ptm": [
+   "GPT"
+  ],
+  "backbone": [
+   "DecoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "3"
+  ],
+  "quotes": [
+   "Because of its generic architecture, DISTRE allows for inte- gration of additional contextual information, e.g. background knowledge about entities and rela- tions, which could also prove useful to further im- prove performance.",
+   "In contrast to RESIDE, which uses explic- itly provided side information and linguistic fea- tures, our approach only utilizes features implic- itly captured in pre-trained language representa- tions.",
+   "We selected the GPT as our language model be- cause of its ﬁne-tuning efﬁciency and reasonable hardware requirements, compared to e.g.",
+   "The model consists of L = 12 decoder blocks with 12 attention heads and 768 dimensional states, and a feed-forward layer of 3072 dimensional states.",
+   "We selected the GPT as our language model because of its fine-tuning efficiency and reasonable hardware requirements, compared to e.g. LSTM-based language models (Ruder and Howard, 2018; Peters et al., 2018) or BERT (Devlin et al., 2018).",
+   "We trained the model for 3 epochs and applied residual and attention dropout with a rate of 0.1, and classifier dropout with a rate of 0.2."
+  ]
+ },
+ "2BLA8TGP": {
+  "label": "Shang",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "0.004",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Piece-wise max-pooling is used to capture the structural information of sentences. After convolution layer, each fea- ture map Mi is divided into three parts { Mi1, Mi2, Mi3 } by the position of two entities.",
+   "(2) Deleting noisy sentences can indeed eliminate their inﬂuence, but ignores the useful information contained in noisy sentences.",
+   "Setting Number Kernel size 3 Feature maps 230 Word embedding dimension 50 Position embedding dimension 5 Pre-train learning rate 0.4 Clustering learning rate 0.004 Model learning rate 0.1 Threshold φ 0.1 Dropout 0.5 Coefﬁcient λ 0.6"
+  ]
+ },
+ "57JQI755": {
+  "label": "PA",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "As out of vocabulary (OOV) word is common for entity, we also augment word repre- sentation with character-level information.",
+   "For instance, LSTM-CRF only predicts about 300 samples and consumes 2s on Wiki-KBP test set, while our model decodes about 7000 tag sequences and takes about 50s.",
+   "In this way, the running time of our model reduces to 16s."
+  ]
+ },
+ "62ETFNBN": {
+  "label": "BERTEM+MTB",
+  "year": 2019,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "1",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "From the results, it is clear that adding posi- tional information in the input is critical for the model to learn useful relation representations.",
+   "• Number of steps: 1 million",
+   "• Transformer Architecture: 24 layers, 1024 hidden size, 16 heads\n• Weight Initialization: BERTLARGE",
+   "24 layers, 1024 hidden size, 16 heads"
+  ]
+ },
+ "4NDZSBGA": {
+  "label": "GAIN-BERT, GAIN-GloVe, GAIN-BERT-large",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "2019",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We create two separate graphs of different levels to capture long-distance document-aware in- teractions and entity path inference information, respectively.",
+   "GAIN-GloVe uses GloVe (100d) and BiLSTM (256d) as word embedding and encoder. GAIN-BERTbase and GAIN-BERTlarge use BERTbase and BERTlarge as encoder respectively and the learning rate is set to 1e−5.",
+   "We train GAIN using AdamW (Loshchilov and Hutter, 2019) as optimizer with weight decay 0.0001 and implement GAIN under PyTorch (Paszke et al., 2017) and DGL (Wang et al., 2019b)."
+  ]
+ },
+ "IGWPSIXS": {
+  "label": "PFN",
+  "year": 2021,
+  "ptm": [
+   "ALBERT",
+   "BERT",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "100"
+  ],
+  "quotes": [
+   "Besides, as entity type information is not annotated in these datasets, we set the type of all entities to a single label \"NONE\", so entity type would not be predicted in our model.",
+   "that global representation alone is enough in capturing semantics of future context. Encoding Scheme We replace our partition ﬁlter encoder with two LSTM variants to examine the effectiveness of our encoder.",
+   "This guarantees that in forward message passing, some information is discarded to ensure that message is not overloaded, which is similar to the forgetting mechanism in LSTM.",
+   "We use Adam (Kingma and Ba, 2015) to optimize our model parameters and train our model for 100 epochs."
+  ]
+ },
+ "7UZRCBHT": {
+  "label": "DocuNet",
+  "year": 2021,
+  "ptm": [
+   "BERT",
+   "RoBERTa",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [
+   {
+    "n": 1,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The U-shaped segmentation structure can promote the information exchange between entity pairs in the receptive ﬁeld analogy to implicit reasoning.",
+   "teractions between chemical and disease concepts. • GDA [Wu et al., 2019] is a dataset in the biomedical domain, which consists of 23,353 training samples.",
+   "We used cased BERT-base, or RoBERTa-large as the encoder on DocRED and SciBERT-base [Beltagy et al., 2019] on CDR and GDA.",
+   "We trained on one NVIDIA V100 16GB GPU and evaluated our model with Ign F1, and F1 following [Yao et al., 2019]."
+  ]
+ },
+ "6KRE9Y2H": {
+  "label": "PNDec",
+  "year": 2020,
+  "ptm": [
+   "Word2Vec"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "27",
+    "m"
+   ],
+   [
+    "24.5",
+    "m"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "used a Cartesian product of entity tags and relation tags to encode the entity and relation information together. This model does not work when tuples have overlapping entities.",
+   "The difference between the F1 scores of WordDecoding and PtrNetDecoding on NYT24 is marginally higher than NYT29, since WordDecoding has more trainable parameters (about 27 million) than PtrNetDecoding (about 24.5 million) and NYT24 has very high tuple overlap.",
+   "We also observe that PtrNetDecoding is more than two times faster and takes one-third of the GPU memory of WordDecoding during training and inference.",
+   "The costly softmax operation and the higher number of decoding time steps significantly increase the training and inference time for WordDecoding."
+  ]
+ },
+ "F9P5J7XT": {
+  "label": "GraphRel",
+  "year": 2019,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "We be- lieve that this word-pair-based relation represen- tation provides GraphRel with the information it needs to learn to extract relations.",
+   "Instead, in this paper, we propose propa- gating entity and relation information on a word graph with automatically learned linkage by ap- plying 2nd-phase GCN on top of the LSTM-GCN encoder.",
+   "We use bi-LSTM with 256 units and 2-layer bi-GCN with 256 feature size in 1st-phase. For the 2nd-phase, the relation-weighted bi-GCN is 1-layer, also with a feature size of 256."
+  ]
+ },
+ "T5SJTTLN": {
+  "label": "Ye",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "300,000 ",
+    "steps"
+   ],
+   [
+    "100,000 ",
+    "steps"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "one bag. Then, we tie up every n bags that share the same relation label into a group.",
+   "To describe the position information of two enti- ties, the position features (PFs) proposed in (Zeng et al., 2014) are also adopted in our work.",
+   "The pre-trained model with only intra-bag attentions converged within 300,000 steps in our experiments.",
+   "The learning rate was decayed to one tenth every 100,000 steps."
+  ]
+ },
+ "5MAZUD5Z": {
+  "label": "CopyMTL",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "NovelTagging uses sequence labeling to as- sign one label to each word, which contains both entity and relation information.",
+   "The hidden number of LSTM was set to 1000. The max number of decoded triplets was 5.",
+   "The embedding dimension was 100, and we used the same pretrained embeddings3. Adam (Kingma and Ba 2014) was used to optimize the neural networks and the learning rate was 0.001."
+  ]
+ },
+ "G94TBTWE": {
+  "label": "SA-LSTM+D",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "30"
+  ],
+  "quotes": [
+   "Beyond Word Attention: Using Segment Attention in Neural Relation Extraction Bowen Yu1,2 , Zhenyu Zhang1,2 , Tingwen Liu1 ∗, Bin Wang3 , Sujian Li4 and Quangang Li1 1Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China 2School of Cyber Security, University of Chinese Academy of Sciences, Beijing, China 3Xiaomi AI Lab, Xiaomi Inc., Beijing, China 4Key Laboratory of …",
+   "(2) When we remove the position embedding and only use word embedding as input, the score drops by 3.3%, which indicates that it is important to let segment attention aware of position information.",
+   "Based on the observation that information pertinent to relations is usually contained within segments (continuous words in a sentence), it is possible to make use of this phenomenon for better extraction.",
+   "The model is trained using stochastic gradient descent for 30 epochs with the initial learning rate of 1 and the weight decay of 0.5."
+  ]
+ },
+ "GXCD2KWI": {
+  "label": "Walk-based",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "This has two advan- tages: (i) the computational cost is reduced as this computation is repeated based on the number of sentences instead of the number of pairs, (ii) we can share the sequence layer among the pairs of a sentence.",
+   "We use a batchsize of 10 sentences and fix the pair representation dimensionality to 100."
+  ]
+ },
+ "4TUHXV23": {
+  "label": "PURE",
+  "year": 2020,
+  "ptm": [
+   "ALBERT",
+   "BERT",
+   "SciBERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "(3) We only incorporate cross-sentence information by ex- tending the input with additional context (as they did) and we do not employ any graph propagation layers and beam search.4 As a result, our model is much simpler.",
+   "We evaluate our approach in two settings: single-sentence and cross-sentence depending on whether cross-sentence context is used or not. ♣: These models leverage cross- sentence information. †: These models are trained with additional data (e.g., coreference).",
+   "The speed is measured on a single NVIDIA GeForce 2080 Ti GPU with a batch size of 32.",
+   "By re-using a large part of computations, we are able to make predictions on the full ACE05 test set (2k sentences) in less than 10 seconds on a single GPU.",
+   "Through a series of careful examinations, we validate the importance of learning distinct contextual representations for entities and relations, fusing entity information early in the relation model, and incorporating global context."
+  ]
+ },
+ "9W4JGJVB": {
+  "label": "HeterGSAN",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "After performing L hop reasonings, there is a sequence of annotations {s1 n, s2 n, · · · , sL n} to encode relation information in the input document.",
+   "Following settings of (Nan et al. 2020)'s work, we used the GloVe embedding (100d) and BiLSTM (128d) as word embedding and encoder. The hop number L of the encoder was set to 2. The learning rate was set to 1e-4 and we trained the model using Adam as the optimizer.",
+   "When the classification performance reached a peak at iteration 24K, the proposed model achieved a balance between classification and reconstruction scores. Therefore, we use the trained model at iteration 24K in Table 1."
+  ]
+ },
+ "CTE6PHGE": {
+  "label": "AGGCN",
+  "year": 2019,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "However, how to effectively make use of relevant infor- mation while ignoring irrelevant information from the dependency trees remains a challeng- ing research question.",
+   "(Santoro et al., 2017; Lee et al., 2017): hfinal = FFNN([hsent; he1; ...hei]) (8) where hfinal will be taken as inputs to a logistic regression classiﬁer to make a prediction.",
+   "Therefore, no additional computational overhead is involved."
+  ]
+ },
+ "AJURR4MN": {
+  "label": "GP-GNN",
+  "year": 2019,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "(2) to propagate information among nodes where the initial embeddings of nodes and number of layers are further speciﬁed as follows.",
+   "hyper-parameters settings",
+   "We select the best parameters for the validation set. We select non-linear activation functions between relu and tanh, and select dn among {2, 4, 8, 12, 16}."
+  ]
+ },
+ "J858WCXJ": {
+  "label": "Span-level",
+  "year": 2019,
+  "ptm": [
+   "ELMo",
+   "Senna"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [
+   [
+    "100 ",
+    "iterations"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "model: entity type information per span and rela- tion type information per ordered (selected) span pair. Both are provided via CrossEntropy Loss on Equations 1 and 2 respectively.",
+   "and highway connections. All Multi Layer Per- ceptrons (MLP) has two hidden layers with 500 dimensions, each followed by ReLU activation.",
+   "Our stacked bi-LSTMs (Section 3.1) has 3 layers with 200-dimensional hidden states and highway connections. All Multi Layer Perceptrons (MLP) has two hidden layers with 500 dimensions, each followed by ReLU activation.",
+   "In terms of number of free parameters; Contextual Word Embeddings use the most (100's of millions), followed by Word Embeddings (10's of millions) and finally Character Embeddings use by far the least (10's of thousands).",
+   "Learning is done with Adam (Kingma and Ba, 2015) with default parameters. The learning rate is annealed by 1% every 100 iterations. Minibatch Size is 1. Early Stopping of 20 evaluations on the dev set is used."
+  ]
+ },
+ "GSP8HNNM": {
+  "label": "MRC4ERE++",
+  "year": 2020,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "The reason is that natural language can provide more semantic information. But the pseudo-questions lack auxiliary words that contain struc- tural information of entities so that it is difﬁcult for models to understand."
+  ]
+ },
+ "87MYXZGQ": {
+  "label": "MetaSRE",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "10",
+    "b"
+   ]
+  ],
+  "steps": [
+   [
+    "10 ",
+    "iterations"
+   ]
+  ],
+  "epochs": [],
+  "quotes": [
+   "(2019) to enhance the position information of entities. For each sentence X = [x1, .., xT ], four reserved tokens [E1start], [E1end], [E2start], [E2end] are inserted to indicate entities’ start and end positions: X = \u0002 x1, ..., [E1start], xi, ..., xj−1, [E1end], ...,[E2start], xk, ..., xl−1, [E2end], ..., xT \u0003 .",
+   "For all models that use unlabeled data in an incremental way, we follow the setting by Li and Qian (2020) and ﬁx the increased amount of unlabeled data as 10% per iteration for a fair comparison, which means the unlabeled dataset will be exhausted after 10 iterations.",
+   "Unla- beled data are divided into 10 batches."
+  ]
+ },
+ "EZWRWVF2": {
+  "label": "RIN",
+  "year": 2020,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "V100"
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Here, A and B are related tasks, and S is the shared information of the two tasks. The directed edges deﬁne the information ﬂow.",
+   "The results suggest that RIN is able to leverage information from the RC module to correctly identify entities in the ER module.",
+   "We implement our model using PyTorch on a Linux machine with a GPU device NVIDIA V100 NVLINK 32GB.",
+   "Hyper-parameter settings of RIN on the datasets (K: number of interaction layers, d: dropout rate for input embeddings, η: learning rate, bs: batch size.)"
+  ]
+ },
+ "GRMX8AMY": {
+  "label": "GCN",
+  "year": 2019,
+  "ptm": [
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Those observations demonstrate the effectiveness of our “GCN” for capturing information on multi- ple entity types and relation types from a sentence.",
+   "Our word embeddings is initialized with 100-dimensional glove (Pennington et al., 2014) word embeddings. The dimensionality of the hidden units and node embedding are set to 128. For all CNN in our network, the kernel sizes are 2 and 3, and the output channels are 25.",
+   "We optimize our model using Adadelta (Zeiler, 2012) with gradient clipping. The network is regularized with dropout. Within a fixed number of epochs, we select the model according to the best relation performance on development sets"
+  ]
+ },
+ "PGFQ4DEF": {
+  "label": "HRERE",
+  "year": 2019,
+  "ptm": [
+   "ComplEx",
+   "GloVe"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Recently, many methods have been proposed to use information from KBs to facilitate relation ex- traction. Sorokin and Gurevych (2017) consid- ered other relations in the sentential context while predicting the target relation.",
+   "velopment set. With the well-tuned hyperparam- eter setting, we run each model ﬁve times on the whole training set and report the average P@N.",
+   "we set the iteration number over all the training data as 30."
+  ]
+ },
+ "UCZTV6KI": {
+  "label": "Jia",
+  "year": 2019,
+  "ptm": [
+   "Word2Vec"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "For example, the dramatic drop in genome sequencing cost has created unprecedented oppor- tunities for tailoring cancer treatment to a tumor’s genetic composition (Bahcall, 2015)."
+  ]
+ },
+ "79EZCFJZ": {
+  "label": "Table-Sequence",
+  "year": 2020,
+  "ptm": [
+   "ALBERT",
+   "BERT",
+   "ELMo",
+   "RoBERTa"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "2.2",
+    "M"
+   ],
+   [
+    "1.9",
+    "M"
+   ],
+   [
+    "2.2",
+    "M"
+   ],
+   [
+    "3.2",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "As a result, it performs much worse than the ones exploiting the context, conﬁrming the importance to leverage the context information.",
+   "By exploiting the interrelation between NER and RE, it achieves better performance compared with models without such information.",
+   "Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders",
+   "Finally, although it does not 1713 # Layers Shared Non-shared # params NER RE # params NER RE L = 1 2.2M 89.2 66.0 1.9M 89.2 66.0 L = 2 2.2M 89.5 67.0 3.2M",
+   "Table 4: The performance on ACE05 with different number of layers. Pre-trained word embeddings and language models are not counted to the number of parameters.",
+   "Besides, the tested pre-trained language models are shown as follows:"
+  ]
+ },
+ "Y6CYWDLI": {
+  "label": "RelationPrompt",
+  "year": 2022,
+  "ptm": [
+   "BART",
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderDecoder",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "124",
+    "M"
+   ],
+   [
+    "140",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Lastly, ZS-BERT (Chen and Li, 2021) generates sentence representations that are condi- tioned on the provided entity pair information, and performs nearest neighbor search over embeddings of the candidate relation descriptions.",
+   "training by providing the entity pair information in the prompt. In Table 4, we observe consistent im- provements compared to the prior state-of-the-art method ZS-BERT (Chen and Li, 2021).",
+   "For the relation generator, we ﬁne-tune the pre-trained GPT-2 (Radford et al., 2019) which has 124M parameters. For the relation extractor, we ﬁne-tune the pre-trained BART (Lewis et al., 2020) which has 140M parameters."
+  ]
+ },
+ "EV4JAK9V": {
+  "label": "UIE",
+  "year": 2022,
+  "ptm": [
+   "T5"
+  ],
+  "backbone": [
+   "EncoderDecoder"
+  ],
+  "regime": [
+   "ContinuedPretraining",
+   "InstructionTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "To this end, we pro- pose structural schema instructor (SSI), a schema- based prompt mechanism that controls which kinds of information need to be spotted and associated.",
+   "We initialize UIE-base and UIE-large with T5-v1.1-base and T5-v1.1-large (Raffel et al., 2020), and the model architectures are shown in Table 7.",
+   "More results of UIE-base and the details of evaluation metric are shown in the appendix."
+  ]
+ },
+ "ED95Y6G2": {
+  "label": "Trisedya",
+  "year": 2019,
+  "ptm": [
+   "Transe"
+  ],
+  "backbone": [
+   "DecoderOnly",
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "TrainingSteps"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "20",
+   "40"
+  ],
+  "quotes": [
+   "2 Related Work 2.1 Open Information Extraction Banko et al. (2007) introduced the paradigm of Open Information Extraction (Open IE) and pro- posed a pipeline that consists of three stages: learner, extractor, and assessor.",
+   "This paradigm is known as Open Information Extraction (Open IE) (Banko et al., 2007; Corro and Gemulla, 2013; Gashteovski et al., 2017).",
+   "In our experiments, the models that use the pre-trained embeddings converge in 20 epochs on average, while the models that do not use the pre-trained embeddings converge in 30 −40 epochs.",
+   "We use grid search to ﬁnd the best hyperparameters for the networks. We use 512 hidden units for both the encoder and the decoder. We use 64 dimensions of pre-trained word and entity embeddings (see Section 3.3). We use a 0.5 dropout rate for regularization on both the encoder and the decoder. We use Adam (Kingma and Ba, 2015) with a learning rate of 0.0002."
+  ]
+ },
+ "S3DINC5K": {
+  "label": "CopyRRL",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "EncoderDecoder",
+   "NonTransformer"
+  ],
+  "regime": [
+   "ReinforcementLearning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Given a 372 group of triplets, annotators are asked to write a sentence which contains the information of all triplets in this group.",
+   "The cell unit number is set to 1000; The embedding dimension is set to 100; The batch size is 100; The maximum time step T is 15, that is, we will extract 5 triplets for each sentence;",
+   "For the NLL training, the learning rate in both dataset is 0.001. For the RL training, we first pre-train the model with NLL training (pretrain model achieves 80%-90% of the best NLL training performance), then training the model with RL. The RL learning rate is 0.0005."
+  ]
+ },
+ "RQ4YQUDI": {
+  "label": "CasRel",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "3.1",
+    "B"
+   ],
+   [
+    "3.1",
+    "B"
+   ],
+   [
+    "110",
+    "M"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "3.1 BERT Encoder The encoder module extracts feature information xj from sentence xj, which will feed into subse-",
+   "3.1 BERT Encoder The encoder module extracts feature information xj from sentence xj, which will feed into subse- quent tagging modules2.",
+   "The pre-trained BERT model we used is [BERT-Base, Cased]5,which contains 110M parameters."
+  ]
+ },
+ "ZJ75ZR24": {
+  "label": "CoDL",
+  "year": 2019,
+  "ptm": [
+   "None"
+  ],
+  "backbone": [
+   "NonTransformer"
+  ],
+  "regime": [
+   "FromScratch",
+   "SelfTraining"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [
+   [
+    "6",
+    "b"
+   ]
+  ],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "With a structured instance in- stead, Line 6 becomes slower to solve, but it can provide valuable information so that the percep- tron learner is able to look further at other labels rather than an isolated pair.",
+   "This distinction empha- sizes that vague is a consequence of lack of back- ground/contextual information, rather than a con- crete relation type to be trained on.",
+   "the optimization problem (2) can still be efﬁciently solved using off-the-shelf ILP packages such as GUROBI",
+   "The Illinois-SL package (Chang et al., 2010) was used in our experiments for its structured perceptron component."
+  ]
+ },
+ "FCHJL5IX": {
+  "label": "ZS-BERT",
+  "year": 2021,
+  "ptm": [
+   "Sentencebert"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "As for the hyperparameters and conﬁguration of ZS-BERT, we use Adam (Kingma and Ba, 2014) as the optimizer, in which the initial learning rate is 5e −6, the hidden layer size is 768, the dimension of input sentence embedding and attribute vector is 1024, the batch size is 4, γ = 7.5, and α = 0.4."
+  ]
+ },
+ "DRF29YUT": {
+  "label": "UNIRE",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "InferenceTime",
+   "Params",
+   "TrainingSteps"
+  ],
+  "gpus": [
+   {
+    "n": null,
+    "type": "RTX 8000 "
+   }
+  ],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [
+   "200",
+   "300"
+  ],
+  "quotes": [
+   "We argue that this setting may hinder the information interaction between entities and relations. In this work, we propose to eliminate the different treatment on the two sub-tasks' label spaces.",
+   "It demon- strates that the structural information incorpo- rated by both losses is useful for this task. • Comparing with the “Default”, the perfor-",
+   "We perform all experiments on an Intel(R) Xeon(R) W-3175X CPU and a NVIDIA Quadro RTX 8000 GPU.",
+   "our model achieves competitive accuracy with the best extractor, and is faster.",
+   "We train our model with a maximum of 200 epochs (300 epochs for SciERC) and employ an early stop strategy.",
+   "Meanwhile, our new joint model is fast on decoding (10x faster than the exact pipeline implementation, and comparable to an approximate pipeline, which attains lower performance). It also has a more compact parameter set: the shared encoder uses only half the number of parameters comparing with the separate encoder (Zhong and Chen, 2020).",
+   "Table 5: Comparison of accuracy and efﬁciency on ACE05 and SciERC test sets with different context window sizes."
+  ]
+ },
+ "BB2IB652": {
+  "label": "JEREX",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "To do so, a multi-task approach is followed that builds upon coreference resolution and gathers relevant signals via multi-instance learning with multi-level representations combining global entity and local mention information.",
+   "We use BERTBASE (cased)3 for document encoding, an attention-based language model pre-trained on English text (Devlin et al., 2019).",
+   "We set the size of meta embeddings (ws, wc, we, wr ds, wr′ dt) to 25 and the number of epochs to 20."
+  ]
+ },
+ "YQHLC8MD": {
+  "label": "LSR",
+  "year": 2020,
+  "ptm": [
+   "BERT",
+   "GloVe"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "structural information on a large document-level graph. With the help of dense connections, we are able to train a deeper model, allowing richer lo- cal and non-local information to be captured for learning a better graph representation."
+  ]
+ },
+ "J6YUMN6B": {
+  "label": "GLRE",
+  "year": 2020,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "(2019) interpreted words as nodes and constructed edges according to syntactic dependencies and sequential information. However, there is yet a big gap between word rep- resentations and relation prediction.",
+   "Furthermore, all relations in a document implic- itly indicate the topic information of the document, such as “director” and “character” often appear in movies."
+  ]
+ },
+ "AZHE8Q6T": {
+  "label": "TriMF",
+  "year": 2021,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning",
+   "FromScratch"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "Moreover, without any human annotations, our model can enhance relation trigger information in a sentence through a trigger sensor module, which improves the model performance and makes model predictions with better interpretation.",
+   "These noises fur- ther corrupt the semantic information of the pre-trained BERT [10] through the gradient descent. We therefore divide the model training procedure into two stages.",
+   "After that, the word sequence encoding is fed into the Syntactic-Semantic Graph Weighted Fusion module to fuse semantic and syntactic information at the word-level."
+  ]
+ },
+ "APRM2UYC": {
+  "label": "DyGIE++",
+  "year": 2019,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "1 Introduction Many information extraction tasks – including named entity recognition, relation extraction, event extraction, and coreference resolution – can beneﬁt from incorporating global context across sentences or from non-local dependencies among phrases.",
+   "procedure is trained end-to-end, with the model learning simultaneously how to identify important links between spans and how to share information between those spans.",
+   "Entity, Relation, and Event Extraction with Contextualized Span Representations. nan"
+  ]
+ },
+ "8FNAUDAU": {
+  "label": "Entity-Aware BERT",
+  "year": 2019,
+  "ptm": [
+   "BERT"
+  ],
+  "backbone": [
+   "EncoderOnly"
+  ],
+  "regime": [
+   "FineTuning"
+  ],
+  "cost_report": [
+   "0"
+  ],
+  "llm_values": [
+   "0",
+   "GPUHours",
+   "Hardware",
+   "Params"
+  ],
+  "gpus": [],
+  "hours": [],
+  "params": [],
+  "steps": [],
+  "epochs": [],
+  "quotes": [
+   "3.2 Entity-Aware Self-Attention based on Relative Distance This section describes how we encode multiple- relations information into the model.",
+   "For BERTSP with entity indica- tors on inputs, it is expected to perform slightly better in the single-relation setting, because of the mixture of information from multiple pairs."
+  ]
+ }
+}

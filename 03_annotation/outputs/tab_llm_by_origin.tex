@@ -1,0 +1,27 @@
+\begin{table}[ht!]
+\centering
+\scriptsize
+\caption{Expert review of the model proposals by origin of the paper: papers added by the revision (annotated from scratch) and papers of the first version (V6 codes migrated, remaining V7 dimensions completed). Change: mean MASI distance between proposal and final code. New dims: share of proposals on dimensions introduced by V7. Bulk: share of decisions recorded in bulk operations (more than 60 per minute). Model families with fewer than 20 proposals are counted in the totals only.}
+\label{tab:llm_by_origin}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Papers / model} & \textbf{Papers} & \textbf{Proposals} & \textbf{Accepted} & \textbf{Corrected} & \textbf{Change} & \textbf{New dims} & \textbf{Bulk} \\
+\midrule
+\textit{New papers} & 132 & 3,278 & 96.0\% & 3.9\% & 0.03 & 26\% & 80\% \\
+\quad Claude Opus 5.5 & 100 & 1,700 & 99.8\% & 0.0\% & 0.00 & 18\% & 73\% \\
+\quad DeepSeek V4.1 Flash & 44 & 1,264 & 99.6\% & 0.4\% & 0.00 & 34\% & 93\% \\
+\quad DeepSeek V4.1 Flash + GLiNER2 & 6 & 275 & 55.3\% & 44.7\% & 0.31 & 36\% & 64\% \\
+\quad GLiNER2 & 2 & 29 & 96.6\% & 0.0\% & 0.00 & 38\% & 86\% \\
+\midrule
+\textit{First-version papers} & 173 & 3,564 & 63.9\% & 35.8\% & 0.25 & 47\% & 73\% \\
+\quad DeepSeek V4.1 Flash + GLiNER2 & 84 & 2,046 & 42.0\% & 57.9\% & 0.40 & 52\% & 78\% \\
+\quad Claude Opus 5.5 & 63 & 756 & 99.7\% & 0.3\% & 0.00 & 41\% & 62\% \\
+\quad DeepSeek V4.1 Flash & 109 & 738 & 87.7\% & 12.2\% & 0.08 & 42\% & 70\% \\
+\midrule
+\textit{Outside the release} & 18 & 283 & 84.8\% & 13.4\% & 0.10 & 49\% & 70\% \\
+\quad DeepSeek V4.1 Flash & 11 & 120 & 99.2\% & 0.8\% & 0.00 & 41\% & 84\% \\
+\quad DeepSeek V4.1 Flash + GLiNER2 & 5 & 106 & 63.2\% & 33.0\% & 0.24 & 56\% & 70\% \\
+\quad Claude Opus 5.5 & 6 & 49 & 98.0\% & 2.0\% & 0.01 & 53\% & 45\% \\
+\bottomrule
+\end{tabular}
+\end{table}

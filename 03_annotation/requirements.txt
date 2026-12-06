@@ -1,0 +1,1 @@
+matplotlib==3.9.2  # only for 08_figures.py; the analyses (01-07) need the standard library only

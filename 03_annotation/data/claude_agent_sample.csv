@@ -1,0 +1,441 @@
+type,key,tag,human,model,exact,overlap,jaccard,confidence,rationale
+models,5MXZR6AX,ARCHI_COMPONENT,LSTM,PointerNetwork|MLPHead,0,0,0.0,medium,Answer-pointer span extractor plus sigmoid linear classification heads on top of BERT.
+models,5MXZR6AX,ARTEFACT_AVAILABILITY,Code|Data,Data,0,1,0.5,low,"Paper says it provides the SKE21/NYT21 data, but the footnote URL is a placeholder ('download url.'); no code link given."
+models,5MXZR6AX,BACKBONE_FAMILY,EncoderOnly,EncoderOnly,1,1,1.0,high,BERT/RoBERTa encoders do the extraction.
+models,5MXZR6AX,COST_REPORT,0,0,1,1,1.0,high,"No training time, hardware or parameter counts reported."
+models,5MXZR6AX,DATASET_CREATED,NYT21|SKE21,NYT21|SKE21,1,1,1.0,high,Two manually re-annotated test sets are introduced.
+models,5MXZR6AX,DATASET_EVAL,NYT|NYT10|NYT11|Ske19,NYT10HRL|NYT11HRL|NYT21|SKE21,0,0,0.0,high,Scores reported on four datasets (NYT10-HRL and NYT11-HRL written without hyphen).
+models,5MXZR6AX,DATASET_SPLIT,Random,ManualTest,0,0,0.0,medium,Distantly supervised training sets with manually annotated test sets (official HRL splits otherwise).
+models,5MXZR6AX,DATASET_TRAIN,NYT10HRL|NYT11HRL|SKE2019,NYT10HRL|NYT11HRL|SKE2019,1,1,1.0,medium,"Models trained on NYT10-HRL, NYT11-HRL and SKE2019 train sets (NYT21/SKE21 are test-only)."
+models,5MXZR6AX,DATATYPE_PROP,String,Date|Number,0,0,0.0,low,"Not stated; NYT relations are entity-only, but SKE2019 (DuIE) schema includes date and numeric objects (outside knowledge)."
+models,5MXZR6AX,DECODING,NA,NA,1,1,1.0,high,Non-generative span/classification model.
+models,5MXZR6AX,DERIVED_FROM,NYT11-HRL|SKE2019,NA,0,0,0.0,medium,"Applies to D only; paper typed M (note: NYT21 relabels NYT11-HRL test set, SKE21 relabels SKE2019 test)."
+models,5MXZR6AX,DOMAIN,Biomedical|Encyclopedic,News|Encyclopedic,0,1,0.333,low,"NYT is news; SKE2019 Chinese text is Baidu Baike/feeds (outside knowledge, Encyclopedic)."
+models,5MXZR6AX,EVAL_METRIC,Accuracy|HumanEval|MacroF1|MicroF1|Precision|Recall,MicroF1|Precision|Recall,0,1,0.5,high,Micro P/R/F1 (plus PR curves).
+models,5MXZR6AX,EVAL_SETTING,Supervised,Supervised,1,1,1.0,high,Standard supervised train/test evaluation.
+models,5MXZR6AX,GRANULARITY,Sentence,Sentence,1,1,1.0,high,Sentence-level triple extraction.
+models,5MXZR6AX,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported.
+models,5MXZR6AX,INPUT,Text,Text,1,1,1.0,high,Raw sentence only; entities are extracted by the model.
+models,5MXZR6AX,KB_SOURCE,Wikidata,NA,0,0,0.0,high,"KB_SOURCE not applicable to M (NYT aligned with Freebase, SKE with BaiduBaike)."
+models,5MXZR6AX,LANG,Chinese|English,English|Chinese,1,1,1.0,high,English NYT and Chinese SKE.
+models,5MXZR6AX,LANG_ORIGIN,Native,Native,1,1,1.0,high,No translated data.
+models,5MXZR6AX,LINEARISATION,Na,NA,1,1,1.0,high,Non-generative model.
+models,5MXZR6AX,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,LINEARISATION is NA. [Nothing reported: grid default 0.]
+models,5MXZR6AX,LLM_ROLE,None,None,1,1,1.0,high,No large generative model used.
+models,5MXZR6AX,LOSS_UPDATE,1,1,1,1,1.0,high,Multi-label collective PU loss (cPU) with class weights instead of plain cross-entropy.
+models,5MXZR6AX,MANUAL_ANNOTATION,Partial,Partial,1,1,1.0,high,Authors manually re-annotated the test sets only.
+models,5MXZR6AX,MATCH_CRITERION,Boundaries,HeadOnly,0,0,0.0,medium,Main results use partial match (last token of entity); exact match also reported.
+models,5MXZR6AX,MODEL,CasRel|CoType|CopyR|HRL|KBMatch|MultiR|NovelTagging|SPTree|TPLinker,MultiR|SPTree|NovelTagging|CoType|CopyR|HRL|CasRel|TPLinker,0,1,0.889,high,Compared systems in Table 3 (proposed system is RERE).
+models,5MXZR6AX,NB_DATASET,4,4,1,1,1.0,high,"NYT10-HRL, NYT11-HRL, NYT21, SKE21 (Table 3)."
+models,5MXZR6AX,NB_DOC,NSP,NSP,1,1,1.0,medium,No document counts given.
+models,5MXZR6AX,NB_ENTITY,NSP,NSP,1,1,1.0,medium,No unique entity counts given.
+models,5MXZR6AX,NB_ENTITY_TYPE,1e9,NSP,0,0,0.0,medium,Entity types not described.
+models,5MXZR6AX,NB_REL_TYPE,Nsp,1e1,0,0,0.0,medium,"Table 2: |R|=31, 11 and 51 for NYT10-HRL, NYT11-HRL, SKE (Table 1: 23 NYT, 49 SKE original) -> all 10-99."
+models,5MXZR6AX,NB_SENT,1e5,1e5,1,1,1.0,medium,"SKE2019 216,386 sentences (+NYT 56,196, NYT11 train 53,395); largest/total in 1e5."
+models,5MXZR6AX,NB_TRIPLES,1e5,1e5,1,1,1.0,medium,"NYT 88,253 and SKE 409,767 distant triples -> 1e5 range (total 498,020)."
+models,5MXZR6AX,NEGATIVE_EXAMPLES,0,ImplicitPairs,0,0,0.0,medium,No explicit NA label (NA sentences removed); unlabelled relations/spans treated as (PU-weighted) negatives.
+models,5MXZR6AX,NOREL_EXCLUDED,1,NSP,0,0,0.0,medium,"End-to-end triple F1, NA sentences removed; no statement about no_relation in scoring."
+models,5MXZR6AX,OBJECT_GROUNDING,Nsp,String,0,0,0.0,high,"Entities output as text spans, no KB linking."
+models,5MXZR6AX,PRETRAIN_OVERLAP_RISK,High,NSP,0,0,0.0,low,"NYT news (LDC, low for BERT) mixed with SKE Baidu text (possibly in Chinese RoBERTa pretraining); not judged by paper."
+models,5MXZR6AX,PTM,BERT|RoBERTa,BERT|RoBERTa,1,1,1.0,high,Pre-trained BERT and RoBERTa.
+models,5MXZR6AX,RELATION_GROUNDING,String,KBID,0,0,0.0,low,NYT relation labels are Freebase relation paths (outside knowledge); SKE labels are plain strings.
+models,5MXZR6AX,SELECTION_METHOD,KBAlignment|Random,NA,0,0,0.0,high,Applies to D only.
+models,5MXZR6AX,SUPERVISION_SOURCE,DistantSupervision|Manual,DistantSupervision|Manual,1,1,1.0,high,"Distantly supervised training data, manually labelled test sets."
+models,5MXZR6AX,TASK,NER|RC,RE|RC|RI,0,1,0.25,high,"End-to-end triple extraction from sentences (RE implies RC, RI)."
+models,5MXZR6AX,TEXT_SOURCE,NYT|SKE2019,NA,0,0,0.0,high,"Applies to S, D only."
+models,5MXZR6AX,TRAINING_REGIME,FineTuning|FromScratch,FineTuning|FromScratch,1,1,1.0,medium,BERT fine-tuned; LSTM ablation trained from scratch.
+models,5MXZR6AX,VERSION_UNSTATED,0,0,1,1,1.0,high,Dataset versions (HRL preprocessing) explicitly specified.
+models,Y6CYWDLI,ARCHI_COMPONENT,EntityMarkers,,0,0,0.0,medium,Plain GPT-2 generator and BART seq2seq extractor; no task-specific component on top of the backbones (Triplet Search Decoding is a decoding method).
+models,Y6CYWDLI,ARTEFACT_AVAILABILITY,Code|Data,Code|Data,1,1,1.0,high,Code and data released on GitHub.
+models,Y6CYWDLI,BACKBONE_FAMILY,EncoderDecoder|EncoderOnly,EncoderDecoder,0,1,0.5,high,The extractor is BART; GPT-2 only generates training data (see LLM_ROLE).
+models,Y6CYWDLI,BASE_SYSTEM,TableSequence,None,0,0,0.0,high,No fine-tuned IE system reused as a component; TableSequence is only a baseline.
+models,Y6CYWDLI,COST_REPORT,0,Hardware|Params,0,0,0.0,high,"Hardware (single V100 32GB) and parameter counts (124M, 140M) reported; no time."
+models,Y6CYWDLI,DATASET_CREATED,ZeroRTE,ZeroRTE,1,1,1.0,medium,Releases the ZeroRTE benchmark (re-split FewRel and Wiki-ZSL); new value proposed: ZeroRTE.
+models,Y6CYWDLI,DATASET_EVAL,FewRel|WikiZSL,FewRel|WikiZSL,1,1,1.0,high,Scores reported on FewRel and Wiki-ZSL unseen-label test sets.
+models,Y6CYWDLI,DATASET_SPLIT,Random,ByRelation,0,0,0.0,high,Disjoint relation label sets between splits.
+models,Y6CYWDLI,DATASET_TRAIN,FewRel|WikiZSL,FewRel|WikiZSL,1,1,1.0,high,Models are trained on seen-relation parts of FewRel and Wiki-ZSL (plus synthetic data).
+models,Y6CYWDLI,DATATYPE_PROP,String,None,0,0,0.0,low,Outputs are entity-entity triplets; no literal datatypes discussed.
+models,Y6CYWDLI,DECODING,Greedy|Sampling,Greedy,0,1,0.5,medium,Extractor uses greedy decoding plus a custom branching Triplet Search Decoding (new value proposed: TripletSearch); generator uses top-k sampling.
+models,Y6CYWDLI,DERIVED_FROM,FewRel|Wiki-ZSL,NA,0,0,0.0,high,Model paper; DERIVED_FROM applies to D only.
+models,Y6CYWDLI,DOMAIN,Encyclopedic,Encyclopedic,1,1,1.0,high,Both evaluation datasets are Wikipedia sentences.
+models,Y6CYWDLI,EVAL_METRIC,Accuracy|MacroF1|MicroF1|Precision|Recall,MicroF1|Precision|Recall|Accuracy|MacroF1,1,1,1.0,high,"Micro F1/P/R for multi-triplet, Accuracy for single triplet, Macro F1 for ZeroRC."
+models,Y6CYWDLI,EVAL_SETTING,ZeroShot,ZeroShot,1,1,1.0,high,"Test relations unseen in training (m = 5, 10, 15)."
+models,Y6CYWDLI,GRANULARITY,Sentence,Sentence,1,1,1.0,high,Sentence-level extraction.
+models,Y6CYWDLI,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported.
+models,Y6CYWDLI,INPUT,Text,Text|GoldEntities,0,1,0.5,high,Text only for ZeroRTE; gold entity pair given for ZeroRC.
+models,Y6CYWDLI,LANG,English,English,1,1,1.0,medium,FewRel and Wiki-ZSL are English Wikipedia data (examples in English); language not stated explicitly.
+models,Y6CYWDLI,LANG_ORIGIN,Native,Native,1,1,1.0,high,Native English text.
+models,Y6CYWDLI,LINEARISATION,KeyValue,KeyValue,1,1,1.0,high,Triplets serialised as labelled key: value fields.
+models,Y6CYWDLI,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Each output sequence encodes one full triplet; nothing factorised.
+models,Y6CYWDLI,LLM_ROLE,DataGenerator,DataGenerator,1,1,1.0,high,Decoder-only GPT-2 generates synthetic training samples for unseen relations.
+models,Y6CYWDLI,LOSS_UPDATE,0,0,1,1,1.0,high,Standard LM and seq2seq objectives.
+models,Y6CYWDLI,MANUAL_ANNOTATION,0,0,1,1,1.0,high,The paper annotates no data itself.
+models,Y6CYWDLI,MATCH_CRITERION,Strict,NSP,0,0,0.0,medium,How predicted triplets are matched to gold is not stated.
+models,Y6CYWDLI,MODEL,CIM|R-BERT|TableSequence|ZS-BERT,RelationPrompt|TableSequence|RBERT|CIM|ZSBERT,0,1,0.8,high,Proposed RelationPrompt and named baselines (NoGen ablation omitted).
+models,Y6CYWDLI,NB_DATASET,2,2,1,1,1.0,high,FewRel and Wiki-ZSL.
+models,Y6CYWDLI,NB_DOC,NA,NA,1,1,1.0,medium,Sentence-level datasets without a document unit.
+models,Y6CYWDLI,NB_ENTITY,1e4,1e4,1,1,1.0,medium,"77,623 (Wiki-ZSL) and 72,954 (FewRel) entities; each dataset 1e4."
+models,Y6CYWDLI,NB_REL_TYPE,1E1|1E2,1e2,0,1,0.5,medium,"113 relations in Wiki-ZSL (1e2), 80 in FewRel (1e1); larger dataset reported; test uses m = 5/10/15 unseen."
+models,Y6CYWDLI,NB_SENT,1e4,1e4,1,1,1.0,medium,"94,383 (Wiki-ZSL) and 56,000 (FewRel) samples; each 1e4."
+models,Y6CYWDLI,NB_TRIPLES,1e5,1e4,0,0,0.0,low,"Each sample has one labelled triplet: 94,383 and 56,000 relation instances; each 1e4."
+models,Y6CYWDLI,NEGATIVE_EXAMPLES,0,0,1,1,1.0,medium,No no_relation label or negative pairs used.
+models,Y6CYWDLI,NOREL_EXCLUDED,NSP,NSP,1,1,1.0,medium,No no_relation class in the datasets; not stated.
+models,Y6CYWDLI,OBJECT_GROUNDING,String,String,1,1,1.0,high,Entities are output as surface strings.
+models,Y6CYWDLI,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,medium,"Evaluation text is Wikipedia, part of BART's pre-training corpus."
+models,Y6CYWDLI,PTM,BART|BERT,GPT2|BART,0,1,0.333,high,GPT-2 generator and BART extractor initialised from pre-trained weights.
+models,Y6CYWDLI,RELATION_GROUNDING,String,LabelLinked,0,0,0.0,low,Model outputs Wikidata property labels (e.g. Military Rank) that map to Wikidata properties.
+models,Y6CYWDLI,SELECTION_METHOD,KBAlignment|Random,NA,0,0,0.0,high,Model paper; SELECTION_METHOD applies to D only.
+models,Y6CYWDLI,SUPERVISION_SOURCE,Synthetic,Manual|DistantSupervision|Synthetic,0,1,0.333,medium,"FewRel manual, Wiki-ZSL distant, plus generated synthetic training data."
+models,Y6CYWDLI,TASK,RC,RE|RC|RI,0,1,0.333,high,"End-to-end triplet extraction (RE, implying RC and RI) plus zero-shot relation classification."
+models,Y6CYWDLI,TEXT_SOURCE,Other|Wikipedia,NA,0,0,0.0,high,Model paper; TEXT_SOURCE is NA for M.
+models,Y6CYWDLI,TRAINING_REGIME,FineTuning,FineTuning,1,1,1.0,high,Full fine-tuning of GPT-2 and BART.
+models,Y6CYWDLI,VERSION_UNSTATED,1,0,0,0,0.0,medium,"FewRel (Han et al., 2018, i.e. 1.0) and Wiki-ZSL cited with their original versions."
+models,G7SF5CT2,ARCHI_COMPONENT,MLPHead|RuleSystem,,0,0,0.0,medium,GenIE is a plain BART seq2seq model with constrained decoding; no listed task-specific component is added.
+models,G7SF5CT2,ARTEFACT_AVAILABILITY,Code|Data|Weights,Code|Weights|Data,1,1,1.0,high,"Data, models and code released at github.com/epfl-dlab/GenIE."
+models,G7SF5CT2,BACKBONE_FAMILY,EncoderDecoder,EncoderDecoder,1,1,1.0,high,BART encoder-decoder.
+models,G7SF5CT2,BASE_SYSTEM,GENRE|REBEL,GENRE,0,1,0.5,medium,The GenIE-GENRE variant is initialised from the GENRE entity linker (ablation); main GenIE is randomly initialised.
+models,G7SF5CT2,COST_REPORT,GPUHours|Hardware|TrainingSteps,GPUHours|Hardware|TrainingSteps,1,1,1.0,high,Table 4 gives max steps and training time in GPU days; hardware described; no parameter count.
+models,G7SF5CT2,DATASET_EVAL,FewRel|Geonre|REBEL|Wiki-NRE,REBEL|WikiNRE|GeoNRE|FewRel,1,1,1.0,high,"Scores reported on REBEL, Wiki-NRE, Geo-NRE and FewRel (Table 1)."
+models,G7SF5CT2,DATASET_SPLIT,Random,Predefined,0,0,0.0,medium,"Mostly original splits, some random; released."
+models,G7SF5CT2,DATASET_TRAIN,REBEL|REBEL+Wiki-NRE|Wiki-NRE,REBEL|WikiNRE,0,1,0.667,high,Trained on REBEL and/or Wiki-NRE.
+models,G7SF5CT2,DATATYPE_PROP,None,None,1,1,1.0,high,Only entity objects; literals excluded.
+models,G7SF5CT2,DECODING,BeamSearch|ConstrainedKB,BeamSearch|ConstrainedKB,1,1,1.0,high,Constrained beam search with KB-derived prefix tries.
+models,G7SF5CT2,DOMAIN,Encyclopedic|Web,Encyclopedic|Web,1,1,1.0,medium,Wikipedia datasets plus Geo-NRE user reviews.
+models,G7SF5CT2,EVAL_METRIC,MacroF1|MicroF1|Precision|Recall,MicroF1|MacroF1|Precision|Recall,1,1,1.0,high,Micro and macro P/R/F1.
+models,G7SF5CT2,EVAL_SETTING,CrossDomain|FewShot|Supervised,Supervised|CrossDomain,0,1,0.667,medium,"Supervised training; Geo-NRE (user reviews) and FewRel are test-only, out-of-domain evaluations."
+models,G7SF5CT2,GRANULARITY,Sentence,Sentence,1,1,1.0,medium,Sentence-aligned triples.
+models,G7SF5CT2,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported.
+models,G7SF5CT2,INPUT,Text,Text,1,1,1.0,high,Raw text only.
+models,G7SF5CT2,KB_SOURCE,Wikidata,NA,0,0,0.0,high,KB_SOURCE is not applicable to model papers (Wikidata is the target KB).
+models,G7SF5CT2,LANG,English,English,1,1,1.0,high,English data.
+models,G7SF5CT2,LANG_ORIGIN,Native,Native,1,1,1.0,high,No translated data.
+models,G7SF5CT2,LINEARISATION,"<S,P,O>",SynthIETags,0,0,0.0,medium,"Per-triplet special-token markup (sub/rel/obj/et), the format later reused by SynthIE; new value proposed: GenIETags."
+models,G7SF5CT2,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Every triplet is written in full.
+models,G7SF5CT2,LLM_ROLE,Extractor,None,0,0,0.0,medium,BART-sized encoder-decoder; no large generative model used.
+models,G7SF5CT2,LOSS_UPDATE,0,0,1,1,1.0,high,Standard cross-entropy with label smoothing.
+models,G7SF5CT2,MANUAL_ANNOTATION,0,0,1,1,1.0,medium,The paper re-annotates REBEL with textual identifiers automatically; no human annotation.
+models,G7SF5CT2,MATCH_CRITERION,KBID,KBID,1,1,1.0,medium,"Triples compared as linked KB entities/relations (unique Wikidata names), not spans."
+models,G7SF5CT2,MODEL,REBEL|ReGen|SetGenNet,GenIE|SetGenNet,0,1,0.25,high,GenIE vs SetGenNet plus an unnamed SotA pipeline.
+models,G7SF5CT2,NB_DATASET,4,4,1,1,1.0,high,"REBEL, Wiki-NRE, Geo-NRE, FewRel."
+models,G7SF5CT2,NB_DOC,1e6,1e6,1,1,1.0,low,"Main dataset REBEL: 1,899,331+104,960+105,516 = 2,109,807 documents (Wiki-NRE 254,135)."
+models,G7SF5CT2,NB_ENTITY,1E2|1E4|1E5|1E6,1e6,0,1,0.25,low,"REBEL: 1,498,143 unique entities (Wiki-NRE 278,204)."
+models,G7SF5CT2,NB_ENTITY_TYPE,1e9,NA,0,0,0.0,medium,No entity type annotation is used or predicted in cIE.
+models,G7SF5CT2,NB_REL_TYPE,1E1|1E2,1e2,0,1,0.5,medium,"857 relations (REBEL schema); Wiki-NRE 157, Geo-NRE 11, FewRel 80."
+models,G7SF5CT2,NB_SENT,1e6,NSP,0,0,0.0,low,Only document/datapoint counts given.
+models,G7SF5CT2,NB_TRIPLES,1e6,1e6,1,1,1.0,low,"REBEL: 5,147,836+284,268+284,936 = 5,717,040 triplets."
+models,G7SF5CT2,NEGATIVE_EXAMPLES,0,0,1,1,1.0,medium,Generative set extraction with no explicit negatives.
+models,G7SF5CT2,NOREL_EXCLUDED,NSP,NSP,1,1,1.0,medium,No no_relation label discussed.
+models,G7SF5CT2,OBJECT_GROUNDING,LabelLinked,LabelLinked,1,1,1.0,high,Output entities are unique Wikipedia titles mapped to QIDs.
+models,G7SF5CT2,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,medium,Wikipedia evaluation text with BART/GENRE initialisations pre-trained on Wikipedia.
+models,G7SF5CT2,PTM,BART,BART,1,1,1.0,medium,BART architecture; pre-trained BART weights used in the GenIE-PLM variant (main GenIE starts from random init).
+models,G7SF5CT2,RELATION_GROUNDING,LabelLinked,LabelLinked,1,1,1.0,high,Relations output as Wikidata labels mapped to PIDs.
+models,G7SF5CT2,SELECTION_METHOD,KBAlignment|NA|QualityFilter,NA,0,1,0.333,high,Dataset-only dimension; not applicable to a model paper.
+models,G7SF5CT2,SUPERVISION_SOURCE,Crowdsourced|DistantSupervision|ModelPredicted,DistantSupervision|Manual,0,1,0.25,medium,REBEL/Wiki-NRE/Geo-NRE are distantly aligned; FewRel human-annotated.
+models,G7SF5CT2,TASK,RE,RE|RC|RI|EL,0,1,0.25,medium,End-to-end closed IE: triples with KB-linked entities (RE + EL).
+models,G7SF5CT2,TEXT_SOURCE,Wikipedia,NA,0,0,0.0,high,TEXT_SOURCE is NA for model papers.
+models,G7SF5CT2,TRAINING_REGIME,Finetuning,FromScratch|FineTuning,0,1,0.5,high,Main model trained from random init; ablations fine-tune BART/GENRE.
+models,G7SF5CT2,VERSION_UNSTATED,1,0,0,0,0.0,medium,No versioned dataset family left ambiguous.
+datasets,LDVQHAAU,ARTEFACT_AVAILABILITY,Code|Data,Code|Data,1,1,1.0,high,Evaluation scripts and data released at github.com/Spico197/NYT-H.
+datasets,LDVQHAAU,BASE_SYSTEM,ATT-BLSTM|CNN|CNN+ATT|CNN+ONE|CR-CNN|PCNN|PCNN+ATT|PCNN+ONE,None,0,0,0.0,high,"No IE system was used to build the dataset; baselines (CNN, PCNN, etc.) are only evaluated on it."
+datasets,LDVQHAAU,DATASET_CREATED,NYT-H,NYTH,1,1,1.0,high,The paper introduces NYT-H.
+datasets,LDVQHAAU,DATASET_SPLIT,Random,ManualTest,0,0,0.0,high,"Training set distantly supervised, test set manually annotated."
+datasets,LDVQHAAU,DATATYPE_PROP,String,None,0,0,0.0,medium,All 21 Freebase relations link two entities; no literal objects.
+datasets,LDVQHAAU,DERIVED_FROM,NYT10,NYT10,1,1,1.0,high,"NYT-H is built from NYT10 (deduplicated, re-split, test relabelled)."
+datasets,LDVQHAAU,DOMAIN,News,News,1,1,1.0,high,Text is New York Times news (inherited from NYT10).
+datasets,LDVQHAAU,ENTITY_OFFSETS,0,0,1,1,1.0,low,The paper does not describe entity position encoding; default 0 applied (entities appear as strings in NYT10-style data).
+datasets,LDVQHAAU,GRANULARITY,Sentence,Sentence,1,1,1.0,medium,"Each instance is a single sentence; bags group sentences of the same entity pair, not documents."
+datasets,LDVQHAAU,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported (only inter-annotator kappa 0.753).
+datasets,LDVQHAAU,KB_SOURCE,Freebase,Freebase,1,1,1.0,medium,Labels come from NYT10's Freebase alignment; relation names are Freebase paths.
+datasets,LDVQHAAU,LANG,English,English,1,1,1.0,high,NYT-H is listed among English RE datasets.
+datasets,LDVQHAAU,LANG_ORIGIN,Native,Native,1,1,1.0,high,Native English news text.
+datasets,LDVQHAAU,LICENSE,CC-BY-4.0,NSP,0,0,0.0,medium,"The CC BY 4.0 notice applies to the paper, not the data; no data licence stated."
+datasets,LDVQHAAU,LINEARISATION,"(s,p,o)",NA,0,0,0.0,high,Dataset paper (applies to M only).
+datasets,LDVQHAAU,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Dataset paper (applies to M only). [Nothing reported: grid default 0.]
+datasets,LDVQHAAU,MANUAL_ANNOTATION,Full,Partial,0,0,0.0,high,Only the test set is human-annotated; train set is distant supervision.
+datasets,LDVQHAAU,MODEL,ATT-BLSTM|CNN|CNN+ATT|CNN+ONE|CR-CNN|PCNN|PCNN+ATT|PCNN+ONE,NA,0,0,0.0,high,Dataset paper; MODEL applies to S and M only.
+datasets,LDVQHAAU,NB_DATASET,1,NA,0,0,0.0,high,Dataset paper; NB_DATASET applies to S and M only.
+datasets,LDVQHAAU,NB_DOC,Nsp,NA,0,0,0.0,medium,"Release is organised in sentences and entity-pair bags, no document unit."
+datasets,LDVQHAAU,NB_ENTITY,Nsp,1e4,0,0,0.0,medium,"Table 3 reports 69,063 entities (#Ent.) for NYT-H."
+datasets,LDVQHAAU,NB_ENTITY_TYPE,Nsp,NSP,1,1,1.0,low,No entity type inventory is described for NYT-H.
+datasets,LDVQHAAU,NB_REL_TYPE,1E1,1e1,1,1,1.0,high,21 relation types excluding NA.
+datasets,LDVQHAAU,NB_SENT,1E4,1e5,0,0,0.0,medium,"667,806 instances (320,668 unique sentences) in all splits; both in 1e5."
+datasets,LDVQHAAU,NB_TRIPLES,Nsp,1e5,0,0,0.0,medium,"Non-NA instances: 107,093 train + 9,955 test = 117,048 (Table 3 gives 377,393 triples incl. NA pairs); both 1e5."
+datasets,LDVQHAAU,NEGATIVE_EXAMPLES,ExplicitLabel,ExplicitLabel,1,1,1.0,high,An explicit NA relation label/set is released.
+datasets,LDVQHAAU,NER_TOOL,Stanfordner,None,0,0,0.0,low,"Paper does not say how entities were detected (inherited from NYT10, whose original construction used an NER tagger); default None applied."
+datasets,LDVQHAAU,NESTED_ENTITIES,0,0,1,1,1.0,medium,Only head/tail entity pairs; no nested mentions annotated.
+datasets,LDVQHAAU,OBJECT_GROUNDING,String,KBID,0,0,0.0,low,Paper does not show the format; outside knowledge: NYT10/NYT-H entities carry Freebase mids (m.xxx) without namespace.
+datasets,LDVQHAAU,PRETRAIN_OVERLAP_RISK,High,Low,0,0,0.0,low,"Text is licensed NYT corpus news, not Wikipedia or web crawl."
+datasets,LDVQHAAU,PTM,GloVe,None,0,0,0.0,medium,No pre-trained model used to build the dataset (GloVe only used by baselines in experiments).
+datasets,LDVQHAAU,RELATION_GROUNDING,String,KBID,0,0,0.0,medium,Relation labels are Freebase relation paths without namespace.
+datasets,LDVQHAAU,SELECTION_METHOD,KBAlignment|QualityFilter|Random,KBAlignment|Random,0,1,0.667,medium,Sentences come from KB alignment (NYT10); extra test bags are randomly sampled.
+datasets,LDVQHAAU,SUPERVISION_SOURCE,DistantSupervision|Manual,DistantSupervision|Manual,1,1,1.0,high,"DS labels for training, manual labels for test."
+datasets,LDVQHAAU,TAGGING_SCHEME,NSP,NSP,1,1,1.0,low,Mention encoding in the release is not described.
+datasets,LDVQHAAU,TASK,Re|Ri,RC|RI,0,1,0.333,high,Entity pairs are given and classified into 21 relations or NA (bag/sentence-level RC with negatives).
+datasets,LDVQHAAU,TEXT_SOURCE,Nyt,NYT,1,1,1.0,high,Text inherited from NYT10 (New York Times).
+datasets,6BE59RUX,ARTEFACT_AVAILABILITY,Code|Data,Data|Code,1,1,1.0,high,Data and baseline code released at https://github.com/thunlp/CodRED.
+datasets,6BE59RUX,BASE_SYSTEM,BERT-basedREModel(DocRED),None,0,0,0.0,medium,No fine-tuned/classical IE system reused; NER is a BERT model the authors fine-tuned themselves (PTM).
+datasets,6BE59RUX,DATASET_CREATED,CodRED,CodRED,1,1,1.0,high,Paper introduces CodRED.
+datasets,6BE59RUX,DATASET_SPLIT,Random,Random,1,1,1.0,medium,Random split of entity-pair components avoiding entity-name overlap per relation; new value proposed: ByEntity.
+datasets,6BE59RUX,DATATYPE_PROP,None,None,1,1,1.0,medium,Relations hold between linked named entities only (object properties).
+datasets,6BE59RUX,DERIVED_FROM,DocRED,NA,0,0,0.0,medium,"Built from Wikipedia+Wikidata, not from an existing RE dataset (DocRED only used to train the NER tool)."
+datasets,6BE59RUX,DOMAIN,Encyclopedic,Encyclopedic,1,1,1.0,high,Wikipedia articles.
+datasets,6BE59RUX,ENTITY_OFFSETS,0,Char,0,0,0.0,low,"Mention positions are used/marked; offset unit not stated in paper (guess from release, unverified)."
+datasets,6BE59RUX,GRANULARITY,CrossDocument,CrossDocument,1,1,1.0,high,Cross-document RE dataset.
+datasets,6BE59RUX,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported.
+datasets,6BE59RUX,KB_SOURCE,Wikidata,Wikidata,1,1,1.0,high,Candidate triples aligned with Wikidata.
+datasets,6BE59RUX,LANG,English,English,1,1,1.0,high,English Wikipedia.
+datasets,6BE59RUX,LANG_ORIGIN,Native,Native,1,1,1.0,high,Native English text.
+datasets,6BE59RUX,LICENSE,CC-BY-SA-3.0,NSP,0,0,0.0,low,"Only source licences stated (CC-BY-SA-3.0 Wikipedia, CC0 Wikidata), not the dataset's own licence."
+datasets,6BE59RUX,LINEARISATION,NA,NA,1,1,1.0,high,Applies to M only.
+datasets,6BE59RUX,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Applies to M only. [Nothing reported: grid default 0.]
+datasets,6BE59RUX,MANUAL_ANNOTATION,Full,Full,1,1,1.0,medium,All positive facts/paths human-verified; adversarial NA pairs are generated automatically.
+datasets,6BE59RUX,NB_DATASET,1,NA,0,0,0.0,high,"Applies to S, M only."
+datasets,6BE59RUX,NB_DOC,1E6,NSP,0,0,0.0,low,"Number of documents in the closed-setting dataset not given; open-setting corpus has 5,882,234 documents (would be 1e6)."
+datasets,6BE59RUX,NB_ENTITY,Nsp,NSP,1,1,1.0,medium,No unique entity count given.
+datasets,6BE59RUX,NB_ENTITY_TYPE,Nsp,1e0,0,0,0.0,low,"Entity types from a DocRED-trained NER (DocRED has 6 types, outside knowledge); count not stated."
+datasets,6BE59RUX,NB_REL_TYPE,1E2,1e2,1,1,1.0,high,276 relation types.
+datasets,6BE59RUX,NB_SENT,1E5,NA,0,0,0.0,medium,"Document/cross-document dataset with no sentence count (30,504 entity-pair facts incl. NA, 210,812 text paths)."
+datasets,6BE59RUX,NB_TRIPLES,1E3,1e3,1,1,1.0,high,"4,755 positive relational facts (NA excluded)."
+datasets,6BE59RUX,NEGATIVE_EXAMPLES,ExplicitLabel,ExplicitLabel,1,1,1.0,high,"Explicit NA label, including adversarial NA pairs."
+datasets,6BE59RUX,NER_TOOL,Manual,None,0,0,0.0,low,"Custom BERT NER fine-tuned on DocRED plus name/alias matching to Wikidata; not in list, new value proposed: BERTNER."
+datasets,6BE59RUX,NESTED_ENTITIES,0,0,1,1,1.0,medium,No nested mentions described.
+datasets,6BE59RUX,OBJECT_GROUNDING,KBID,KBID,1,1,1.0,medium,Entities linked to Wikidata IDs (form in release not verified).
+datasets,6BE59RUX,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,high,Wikipedia text.
+datasets,6BE59RUX,PTM,BERT,BERT,1,1,1.0,high,BERT used for NER and adversarial NA generation when building the dataset.
+datasets,6BE59RUX,RELATION_GROUNDING,String,KBID,0,0,0.0,medium,Relations are Wikidata properties identified by P-IDs (Tables 9-14).
+datasets,6BE59RUX,SELECTION_METHOD,ChallengeSampling|KBAlignment|TopicFilter,KBAlignment|QualityFilter|ChallengeSampling,0,1,0.5,medium,"Popular-page filter, Wikidata alignment, adversarial hard NA sampling."
+datasets,6BE59RUX,SUPERVISION_SOURCE,Crowdsourced|DistantSupervision|Manual|ModelPredicted,Crowdsourced|DistantSupervision,0,1,0.5,medium,DS candidates verified by crowdworkers; NA pairs from KB absence.
+datasets,6BE59RUX,TAGGING_SCHEME,BIO,Span,0,0,0.0,low,"Not stated; mentions located by positions (entity markers), offsets assumed."
+datasets,6BE59RUX,TASK,Ner|Reasoning|Retrieval|Ri,RC|RI|EvidenceExtraction,0,1,0.167,medium,"Entity pair given, relation incl. NA predicted; evidence sentences annotated (document retrieval in open setting not a listed task)."
+datasets,6BE59RUX,TEXT_SOURCE,Wikipedia,Wikipedia,1,1,1.0,high,Wikipedia articles.
+datasets,8S7RZAVX,ARTEFACT_AVAILABILITY,Code|Data,Data|Code,1,1,1.0,high,Dataset and baseline code released at https://github.com/diffbot/knowledge-net (test set released without annotations).
+datasets,8S7RZAVX,BASE_SYSTEM,BERT|DiffbotEntityLinker|HuggingFaceCoreference|spaCy,None,0,0,0.0,medium,No fine-tuned or classical IE system is reused to build the dataset; spaCy/Diffbot linker are only used in the baselines.
+datasets,8S7RZAVX,DATASET_CREATED,KnowledgeNet,KnowledgeNet,1,1,1.0,high,The paper introduces the KnowledgeNet dataset.
+datasets,8S7RZAVX,DATASET_SPLIT,Random,ByDocument,0,0,0.0,medium,Splits are made at document level (round-robin folds of documents).
+datasets,8S7RZAVX,DATATYPE_PROP,Date,Date,1,1,1.0,high,"DATE OF BIRTH, DATE OF DEATH and DATE FOUNDED have date literal objects; other objects are entities."
+datasets,8S7RZAVX,DERIVED_FROM,T-REx,NA,0,0,0.0,medium,Built from scratch by new annotation; T-REx alignments only used to fetch candidate sentences.
+datasets,8S7RZAVX,DOMAIN,Encyclopedic,Encyclopedic|Web,0,1,0.5,high,Wikipedia abstracts plus web biographical texts.
+datasets,8S7RZAVX,ENTITY_OFFSETS,0,Char,0,0,0.0,low,"Text spans are annotated; character offsets in the JSON release are from outside knowledge of the repository, not stated in the paper."
+datasets,8S7RZAVX,GRANULARITY,Both,Sentence,0,0,0.0,medium,"Facts are annotated per sentence (pronouns resolved via the document for linking only), although Table 1 claims cross-sentence facts."
+datasets,8S7RZAVX,HUMAN_BASELINE,1,1,1,1,1.0,high,Human F1 0.88 (text evaluation) and 0.82 (link evaluation).
+datasets,8S7RZAVX,KB_SOURCE,Diffbotkg|Wikidata,Wikidata,0,1,0.5,high,Facts and entity links refer to Wikidata.
+datasets,8S7RZAVX,LANG,English,English,1,1,1.0,medium,English text (language not stated explicitly; all examples English).
+datasets,8S7RZAVX,LANG_ORIGIN,Native,Native,1,1,1.0,high,No translation involved.
+datasets,8S7RZAVX,LINEARISATION,NA,NA,1,1,1.0,high,Dataset paper.
+datasets,8S7RZAVX,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Dataset paper. [Nothing reported: grid default 0.]
+datasets,8S7RZAVX,MANUAL_ANNOTATION,Full,Full,1,1,1.0,high,"Mentions, facts and links are all annotated by at least two human annotators."
+datasets,8S7RZAVX,NB_DATASET,1,NA,0,0,0.0,high,Not applicable to dataset papers.
+datasets,8S7RZAVX,NB_DOC,1E3,1e3,1,1,1.0,high,"4,991 documents."
+datasets,8S7RZAVX,NB_ENTITY,1E4,NSP,0,0,0.0,medium,"Only mention counts given (13,453 mentions linked in Step 4), no unique entity count."
+datasets,8S7RZAVX,NB_ENTITY_TYPE,1E1,1e0,0,0,0.0,medium,"4 types: person, organization, location, date."
+datasets,8S7RZAVX,NB_MODEL,NA,NA,1,1,1.0,high,Not applicable to dataset papers.
+datasets,8S7RZAVX,NB_REL_TYPE,1E1,1e1,1,1,1.0,high,15 properties.
+datasets,8S7RZAVX,NB_SENT,1E3,1e3,1,1,1.0,high,"9,073 sentences (5,423 relevant)."
+datasets,8S7RZAVX,NB_TRIPLES,1E4,1e4,1,1,1.0,high,"13,425 facts."
+datasets,8S7RZAVX,NEGATIVE_EXAMPLES,ExplicitLabel,ImplicitPairs,0,0,0.0,medium,Exhaustive annotation means unannotated mention pairs act as negatives; no explicit no_relation label.
+datasets,8S7RZAVX,NER_TOOL,Manual|None,Manual,0,1,0.5,high,Entity names highlighted by annotators (pronouns via a gazetteer).
+datasets,8S7RZAVX,NESTED_ENTITIES,0,0,1,1,1.0,medium,No nested mentions reported.
+datasets,8S7RZAVX,OBJECT_GROUNDING,IRI,IRI,1,1,1.0,low,"Entities linked to Wikidata (52% of facts fully linked); full IRIs in the release is from outside knowledge, paper shows Wikidata URLs."
+datasets,8S7RZAVX,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,high,Text from Wikipedia and the web.
+datasets,8S7RZAVX,PTM,BERT|GloVe,None,0,0,0.0,medium,No pre-trained model used to build the dataset (BERT only in Baseline 5).
+datasets,8S7RZAVX,RELATION_GROUNDING,String,LabelLinked,0,0,0.0,low,Properties are names (e.g. SPOUSE) corresponding to Wikidata properties (spouse P26 in Fig. 2); release format not verified.
+datasets,8S7RZAVX,SELECTION_METHOD,KBAlignment|TopicFilter,KBAlignment|TopicFilter,1,1,1.0,medium,KB-aligned sentences plus keyword-based sentence selection (closest value TopicFilter; new value proposed: KeywordFilter).
+datasets,8S7RZAVX,SUPERVISION_SOURCE,Manual,Manual,1,1,1.0,high,Labels produced by human annotators.
+datasets,8S7RZAVX,TAGGING_SCHEME,BIO,Span,0,0,0.0,medium,Mentions encoded as text spans.
+datasets,8S7RZAVX,TASK,Cr|El|Ner|Re|Ri,RE|RC|RI|MD|EL,0,1,0.429,medium,"End-to-end extraction with gold mention spans and Wikidata links (RE implies RC, RI, MD)."
+datasets,8S7RZAVX,TEXT_SOURCE,Wikipedia,Wikipedia|Web,0,1,0.5,high,Wikipedia abstracts and web texts.
+surveys,PX4BEAFB,ARCHI_COMPONENT,CNN|RNN,RuleSystem|SVM|CNN|PCNN|RNN|GCN|Attention|PositionEmbedding|EntityEmbedding|PrototypeNetwork,0,1,0.2,medium,"Patterns, SVM kernels, CNN/PCNN/RNN/GNN/attention NRE, position and entity embeddings, prototypical few-shot models; GNN resolved to GCN (Zhang et al. 2018 C-GCN)."
+surveys,PX4BEAFB,BACKBONE_FAMILY,EncoderOnly|NonTransformer,NonTransformer|EncoderOnly,1,1,1.0,high,Reviews CNN/RNN-based NRE and BERT-based models.
+surveys,PX4BEAFB,COVERAGE_END,2020,2020,1,1,1.0,medium,"No method section; most recent cited work in text is 2020 (Li et al., 2020)."
+surveys,PX4BEAFB,COVERAGE_START,1995,1995,1,1,1.0,medium,No method section; earliest cited surveyed works are from 1995 (Huffman; Soderland et al.).
+surveys,PX4BEAFB,DATASET_EVAL,FewRel|MUC|NYT10|TACRED|WIki-distant|Wiki80,NYT10|WikiDistant|Wiki80|TACRED|SemEval2010Task8|FewRel|DocRED|MUC|ACE2005|KBP37,0,1,0.6,high,Datasets reviewed or with reported results.
+surveys,PX4BEAFB,DATASET_MODEL_INTERACTION,Experimental,Experimental,1,1,1.0,medium,Runs cross-dataset experiments (NYT-10 vs Wiki-Distant; entity-name vs context across four benchmarks; few-shot similar relations).
+surveys,PX4BEAFB,DOMAIN,None,Encyclopedic|News,0,0,0.0,medium,"Datasets covered are mainly Wikipedia-based and news (NYT, ACE)."
+surveys,PX4BEAFB,EVAL_METRIC,AUCPR|Accuracy|MicroF1,MicroF1|AUCPR|Accuracy,1,1,1.0,medium,"Accuracy, F1 (TACRED micro-F1 convention) and PR AUC reported."
+surveys,PX4BEAFB,GRANULARITY,Both,Both,1,1,1.0,medium,Covers sentence-level RE and document-level RE (dedicated section).
+surveys,PX4BEAFB,KB_SOURCE,Wikidata,NA,0,0,0.0,medium,"Survey does not focus on a single KB source (Wikidata, KGs mentioned in general)."
+surveys,PX4BEAFB,KEY_FINDINGS,SeeNote,"Neural RE methods have greatly improved results on standard benchmarks, but they still work in a simplified supervised, sentence-level, closed-relation setting. Progress needs more (distantly supervised) data, efficient few-shot learning for long-tail relations, document-level context and open-domain relation discovery; experiments show models rely heavily on entity names and that few-shot evaluation overestimates progress, calling for fine-grained datasets targeting specific problems.",0,0,0.0,high,Summarises the four directions and two challenges.
+surveys,PX4BEAFB,LANG,English,English,1,1,1.0,medium,All datasets covered are English; language not stated explicitly (multilingual corpora only mentioned in passing).
+surveys,PX4BEAFB,MANUAL_ANNOTATION,0,0,1,1,1.0,high,Survey; MANUAL_ANNOTATION is NA for S. [Nothing reported: grid default 0.]
+surveys,PX4BEAFB,MODEL,BERT-PAIR|PCNN-ATT|PCNN-ONE|Proto(CNN),PCNNONE|PCNNATT|BERTPAIR|ProtoCNN,1,1,1.0,medium,"Named systems evaluated: PCNN-ONE, PCNN-ATT, BERT-PAIR, Proto (CNN); most reviewed works are cited by author only."
+surveys,PX4BEAFB,NB_DATASET,10,10,1,1,1.0,medium,"MUC, ACE-2005, SemEval-2010 Task 8, KBP37, TACRED, NYT-10, FewRel, DocRED, Wiki-Distant, Wiki80."
+surveys,PX4BEAFB,NB_MODEL,1E0,1e2,0,0,0.0,low,Approximate count of cited RE methods across Sections 2-3 is about 100-120 (no explicit count).
+surveys,PX4BEAFB,PTM,BERT,BERT|Word2Vec,0,1,0.5,medium,BERT evaluated; word embeddings (word2vec) reviewed as NRE inputs.
+surveys,PX4BEAFB,REPORTS,CodeAvailability|EvaluationCritique,EvaluationCritique,0,1,0.5,medium,Critiques few-shot evaluation protocol and benchmark design.
+surveys,PX4BEAFB,SURVEY_METHODOLOGY,None,None,1,1,1.0,high,"No search protocol, queries or selection criteria reported."
+surveys,PX4BEAFB,SURVEY_TYPE,Experimental|Qualitative|ResultsCompilation,Qualitative|ResultsCompilation|Experimental,1,1,1.0,high,"Qualitative review, compiled SemEval SOTA scores, and own experiments (Tables 2-3, Figure 6)."
+surveys,PX4BEAFB,SW_COVERAGE,Mention,Mention,1,1,1.0,medium,KGs and Wikidata mentioned only in passing.
+surveys,PX4BEAFB,TASK,RI,RC|RI|OpenRE,0,1,0.333,medium,"Focus on relation classification with N/A, plus Open IE/relation discovery."
+surveys,PX4BEAFB,TEXT_SOURCE,NYT|Wikipedia,NA,0,0,0.0,medium,Survey does not focus on a single text source.
+surveys,CJ9K9DK2,ARCHI_COMPONENT,BiLSTM|CNN|GAN|GRU|LSTM|RNN|RuleSystem,BiLSTM|LSTM|GRU|Attention|CNN|GAN|PointerNetwork,0,1,0.556,medium,Components of reviewed models; copy mechanism mapped to PointerNetwork (closest value).
+surveys,CJ9K9DK2,BACKBONE_FAMILY,EncoderDecoder|EncoderOnly|NonTransformer,NonTransformer|EncoderOnly,0,1,0.667,medium,"RNN/LSTM-based models (RnnOIE, NOIE, Logician, SpanOIE) and BERT-encoder models (Multi2OIE, OpenIE6, MacroIE, IMoJIE)."
+surveys,CJ9K9DK2,COVERAGE_END,2021,2021,1,1,1.0,medium,"No method section; most recent surveyed works are from 2021 (MacroIE, Adversarial-OIE, DocOIE) per in-text citations (the 2022 citation is a NER reference)."
+surveys,CJ9K9DK2,COVERAGE_START,2018,2018,1,1,1.0,low,No method section; earliest surveyed neural OpenIE works are from 2018 (rule-based ClausIE 2013 only included in the table for comparison).
+surveys,CJ9K9DK2,DATASET_EVAL,CaRB|OIE2016,OIE2016|CaRB,1,1,1.0,high,Results compiled on OIE2016 and CaRB.
+surveys,CJ9K9DK2,DATASET_MODEL_INTERACTION,Analytical,Analytical,1,1,1.0,medium,"Discusses, with compiled results, how benchmark annotation and training-data bootstrapping affect model rankings."
+surveys,CJ9K9DK2,DOMAIN,General,News|Encyclopedic,0,0,0.0,high,Reviewed benchmarks cover news and encyclopedic text.
+surveys,CJ9K9DK2,EVAL_METRIC,AUCPR|MicroF1|Precision|Recall,MicroF1|AUCPR,0,1,0.5,high,F1 (read as micro) and PR-AUC.
+surveys,CJ9K9DK2,GRANULARITY,Sentence,Sentence,1,1,1.0,high,Sentence-level OpenIE.
+surveys,CJ9K9DK2,KEY_FINDINGS,SeeNote,"Neural OpenIE models are either tagging-based (token, span, graph) or generative; generative models are more flexible but slower and prone to redundancy and unfaithful extractions. Because benchmarks (OIE2016, CaRB) and matching scorers differ, no model is conclusively best, and neural systems only marginally beat rule-based ones on CaRB, likely limited by training data bootstrapped from rule-based systems. Future work should go beyond sentences, English and text, be more focused, and unify IE tasks.",0,0,0.0,high,Summarises the discussion and future-direction sections.
+surveys,CJ9K9DK2,LANG,English,English|Chinese,0,1,0.5,medium,Mainly English resources; Logician is reviewed on a Chinese benchmark.
+surveys,CJ9K9DK2,MANUAL_ANNOTATION,Nsp,0,0,0,0.0,high,Not applicable to surveys. [Nothing reported: grid default 0.]
+surveys,CJ9K9DK2,MODEL,Adversarial-OIE|ClausIE|DocOIE|IMOJIE|Logician|MacroIE|Multi2OIE|NOIE|NeurON|OpenCeres|OpenIE4|OpenIE5|OpenIE6|RnnOIE|SenseOIE|SpanOIE|StanfordOIE|UKG,RnnOIE|SenseOIE|Multi2OIE|OpenIE6|SpanOIE|MacroIE|NOIE|Logician|IMoJIE|AdversarialOIE|ClausIE|OpenIE4,0,1,0.667,high,"Systems reviewed in Section 2 and Table 1 (ClausIE, OpenIE4 as rule-based references)."
+surveys,CJ9K9DK2,NB_DATASET,2,2,1,1,1.0,medium,OIE2016 and CaRB described in detail (DocOIE dataset and QA-SRL only mentioned).
+surveys,CJ9K9DK2,NB_MODEL,1E1,1e1,1,1,1.0,high,"About 14 models reviewed (10 neural systems + 2 calibration methods + 2 rule-based in Table 1, plus Logician and Adversarial-OIE)."
+surveys,CJ9K9DK2,PTM,BERT,BERT,1,1,1.0,medium,BERT is the PLM named for reviewed models.
+surveys,CJ9K9DK2,REPORTS,EvaluationCritique,EvaluationCritique,1,1,1.0,high,Discusses scorer leniency and annotation-specification problems of benchmarks.
+surveys,CJ9K9DK2,SURVEY_METHODOLOGY,None,None,1,1,1.0,high,No search protocol or selection criteria reported.
+surveys,CJ9K9DK2,SURVEY_TYPE,Qualitative,Qualitative|ResultsCompilation,0,1,0.5,high,Taxonomy plus compiled results table; no own experiments.
+surveys,CJ9K9DK2,SW_COVERAGE,Mention,Mention,1,1,1.0,medium,Only passing mentions of ontology schemas and KB alignment.
+surveys,CJ9K9DK2,TASK,RC,RE|RC|RI|OpenRE|NaryRE,0,1,0.2,medium,"End-to-end extraction with free-text predicates (OpenRE, RE with implied RC/RI) and n-ary tuples (NaryRE)."
+surveys,CJ9K9DK2,TEXT_SOURCE,NYT|Web|Wikipedia,NA,0,0,0.0,medium,Survey does not focus on a single text source (benchmarks mix WSJ news and Wikipedia).
+surveys,KHBIVBUH,ARCHI_COMPONENT,BiLSTM|CNN|LSTM,CNN|PCNN|RNN|LSTM|BiLSTM|Attention|GCN|PrototypeNetwork|PointerNetwork,0,1,0.333,medium,Components of reviewed approaches; copy mechanism mapped to PointerNetwork.
+surveys,KHBIVBUH,BACKBONE_FAMILY,DecoderOnly|EncoderOnly|NonTransformer,NonTransformer|EncoderOnly,0,1,0.667,medium,"CNN/RNN models and BERT-based RE; GPT-2/3 only described as general PTMs, not as RE extractors."
+surveys,KHBIVBUH,COVERAGE_END,2020,2020,1,1,1.0,low,No method section and reference list removed; latest cited work GPT-3 (2020) from outside knowledge.
+surveys,KHBIVBUH,COVERAGE_START,2005,2009,0,0,0.0,low,"Reference list removed; earliest surveyed RE work appears to be Mintz et al. 2009 (distant supervision), from outside knowledge."
+surveys,KHBIVBUH,DATASET_EVAL,ACE2005|DocRED|FewRel|NYT|SemEval2010Task8|TACRED|WebNLG|Wiki80,SemEval2010Task8|NYT10|FewRel|Wiki80|TACRED|ACE2005|WebNLG2017|DocRED,0,1,0.6,medium,Seven datasets in Sec. 5.1 plus DocRED (Sec. 2.3); WebNLG is the CopyRE-processed 2017 version.
+surveys,KHBIVBUH,DATASET_MODEL_INTERACTION,Mention,Mention,1,1,1.0,medium,Only passing remarks on how dataset noise/imbalance affects models.
+surveys,KHBIVBUH,DOMAIN,Encyclopedic|News,News|Encyclopedic,1,1,1.0,low,"Reviewed resources are mainly news (NYT, TACRED, ACE) and Wikipedia (FewRel, Wiki80, DocRED)."
+surveys,KHBIVBUH,EVAL_METRIC,Accuracy|MicroF1|PAtN|Precision|Recall,Precision|Recall|MicroF1|PAtN|Accuracy,1,1,1.0,medium,"F1 (assumed micro) on SemEval, P@N/mean precision on NYT, accuracy on FewRel."
+surveys,KHBIVBUH,GRANULARITY,Both,Both,1,1,1.0,medium,"Reviews sentence-level, bag-level and document-level RE as separate settings."
+surveys,KHBIVBUH,KB_SOURCE,DBpedia|Freebase|Wikidata,NA,0,0,0.0,medium,"Survey does not focus on a single KB (Freebase, DBpedia, Wikidata all mentioned)."
+surveys,KHBIVBUH,KEY_FINDINGS,SeeNote,"Distant supervision provides abundant training data but introduces label noise and lacks explicit negatives, motivating multi-instance and attention-based denoising; joint end-to-end extraction handles overlapping triples better than pipelines. Pretrained language models such as BERT bring clear gains over conventional CNN/RNN models, while few-shot and document-level RE remain open problems.",0,0,0.0,high,Summarised from the conclusion.
+surveys,KHBIVBUH,LANG,Multi,English|Chinese|Arabic,0,0,0.0,low,Mostly English resources; ACE2005 adds Chinese and Arabic.
+surveys,KHBIVBUH,MANUAL_ANNOTATION,Nsp,0,0,0,0.0,high,Not applicable to surveys. [Nothing reported: grid default 0.]
+surveys,KHBIVBUH,MODEL,CaiEtAl.[32]|GaoEtAl.[49]|GraphRel[53]|HanEtAl.[38]|JiEtAl.[37]|LinEtAl.[9]|SantosEtAl.[15]|SoaresEtAl.[26]|WangEtAl.[40]|WeiEtAl.[21]|WuAndHe[25]|YeAndLing[50]|ZengEtAl.[14]|ZengEtAl.[36]|ZhaoEtAl.[27]|ZhouEtAl.[20],GraphRel|CasRel|CopyRE|PCNN|PCNNATT|MTB|RBERT|CRCNN|AttBLSTM,0,0,0.0,low,"Only GraphRel is named in the text; other system names (CasRel, CopyRE, PCNN, PCNN+ATT, MTB, R-BERT, CR-CNN, Att-BLSTM) identified from descriptions via outside knowledge."
+surveys,KHBIVBUH,NB_DATASET,8,8,1,1,1.0,medium,"Sec. 5.1 describes 7 datasets (SemEval-2010 T8, NYT10, FewRel, Wiki80, TACRED, ACE2005, WebNLG) plus DocRED in Sec. 2.3."
+surveys,KHBIVBUH,NB_MODEL,1E1,1e1,1,1,1.0,medium,"Tables 2-4 list 19 distinct methods (10+7+3, Soares twice); about 30 reviewed overall, still 10-99."
+surveys,KHBIVBUH,PTM,BERT|GPT2|GPT3|TransformerXL,BERT|GPT2|GPT3|TransformerXL,1,1,1.0,medium,Pretrained models reviewed in Sec. 3.1.2; new value proposed: TransformerXL.
+surveys,KHBIVBUH,REPORTS,EvaluationCritique,EvaluationCritique,1,1,1.0,medium,Discusses flaws of held-out evaluation and recall for distant supervision.
+surveys,KHBIVBUH,SURVEY_METHODOLOGY,None,None,1,1,1.0,high,"No search protocol, queries or criteria reported."
+surveys,KHBIVBUH,SURVEY_TYPE,Qualitative,Qualitative|ResultsCompilation,0,1,0.5,high,Taxonomy plus tables of scores taken from the literature.
+surveys,KHBIVBUH,SW_COVERAGE,Mention,Mention,1,1,1.0,medium,KGs and semantic web mentioned in passing; no dedicated section on SW standards.
+surveys,KHBIVBUH,TASK,RI,RC|RI|RE,0,1,0.333,medium,Covers relation classification (incl. no_relation/NOTA) and joint end-to-end extraction.
+surveys,KHBIVBUH,TEXT_SOURCE,LDC|NYT|Other|Wikipedia,NA,0,0,0.0,medium,Survey does not focus on one text source.
+benchmark,3Q45YLH8,ARCHI_COMPONENT,EntityEmbedding|EntityMarkers|MLPHead,EntityMarkers|MLPHead,0,1,0.667,high,Entity markers + classification head on DeBERTa (and the replicated SOTA systems).
+benchmark,3Q45YLH8,ARTEFACT_AVAILABILITY,0,Code|Data,0,0,0.0,high,Splits (sample IDs) and code at https://github.com/kleines-gespenst/re_cross_dataset.
+benchmark,3Q45YLH8,BACKBONE_FAMILY,DecoderOnly|EncoderOnly,EncoderOnly|DecoderOnly,1,1,1.0,high,DeBERTa (encoder) and LLaMA 3.1 (decoder); replicated SOTA systems are encoder-based.
+benchmark,3Q45YLH8,COST_REPORT,0,Hardware|Params,0,0,0.0,high,GPU types and parameter counts given; no training time.
+benchmark,3Q45YLH8,DATASET_TRAIN,Biographical|NYT|TACRED-RE,TACREV|TACRED|NYT10|Biographical,0,1,0.167,medium,TACRED-RE = TACRED Revisited (Alt et al. 2020) -> TACREV; NYT is the 24-relation Riedel-based version from ReQuest/CoType (mapped to NYT10); biographical subsets used for adaptation.
+benchmark,3Q45YLH8,DATATYPE_PROP,Date,Date|Number|String,0,1,0.333,medium,"Dates (birthdate, per:date_of_birth), numbers (per:age) and string literals (per:title, per:charges) among objects."
+benchmark,3Q45YLH8,DECODING,Sampling,Sampling,1,1,1.0,medium,LLaMA prompting with temperature 0.1 and nucleus sampling 0.9 (Table 21).
+benchmark,3Q45YLH8,DOMAIN,Encyclopedic|News,News|Encyclopedic,1,1,1.0,high,"News (TACRED-RE, NYT) and Wikipedia (Biographical); TACRED also has web text (2-value cap)."
+benchmark,3Q45YLH8,ENTITY_OFFSETS,0,Token,0,0,0.0,low,Released splits use inline entity markers; source TACRED gives token indices (outside knowledge).
+benchmark,3Q45YLH8,EVAL_METRIC,MacroF1|MicroF1|Precision|Recall,MacroF1|MicroF1|Precision|Recall,1,1,1.0,high,Macro/micro F1 plus per-class P/R/F1 tables.
+benchmark,3Q45YLH8,EVAL_SETTING,CrossDomain|FewShot|InContextLearning|Supervised|ZeroShot,Supervised|ZeroShot|FewShot|InContextLearning|CrossDomain,1,1,1.0,medium,"Fine-tuned, zero-shot and 5-shot ICL (5 demonstrations), plus cross-dataset (OOD) evaluation."
+benchmark,3Q45YLH8,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported.
+benchmark,3Q45YLH8,INPUT,GoldEntities|Text,Text|GoldEntities,1,1,1.0,high,Sentence with marked gold head/tail entities.
+benchmark,3Q45YLH8,KB_SOURCE,Freebase|Wikidata,Freebase|Wikidata,1,1,1.0,high,"NYT aligned with Freebase, Biographical with Pantheon/Wikidata; TACRED has no KB."
+benchmark,3Q45YLH8,LANG_ORIGIN,Native,Native,1,1,1.0,high,English native datasets.
+benchmark,3Q45YLH8,LICENSE,LDC,LDC,1,1,1.0,medium,TACRED-RE is LDC-licensed; licence of the released splits not stated.
+benchmark,3Q45YLH8,LINEARISATION,p,NA,0,0,0.0,medium,"LLaMA generates a single relation label, not serialised triples."
+benchmark,3Q45YLH8,LINEARISATION_FACTORISED,0,0,1,1,1.0,medium,LINEARISATION is NA. [Nothing reported: grid default 0.]
+benchmark,3Q45YLH8,LLM_ROLE,Extractor,Extractor,1,1,1.0,high,LLaMA 3.1 8B is fine-tuned/prompted to predict the evaluated relation labels.
+benchmark,3Q45YLH8,LOSS_UPDATE,0,0,1,1,1.0,high,Standard cross-entropy for both models.
+benchmark,3Q45YLH8,MANUAL_ANNOTATION,Partial,Partial,1,1,1.0,low,"Paper annotates no data itself; of the datasets used, TACRED-RE is manually annotated while NYT and Biographical are automatic."
+benchmark,3Q45YLH8,MODEL,ReLiK,ReLiK|ImprovedBaseline|BERTEM,0,1,0.333,medium,"Replicated SOTA systems: ReLiK, Zhou & Chen 2022 improved baseline (typed markers), Plum et al. 2022 BERT entity-marker model (names normalised by annotator)."
+benchmark,3Q45YLH8,NB_DATASET,3,4,0,0,0.0,medium,"TACRED-RE (TACREV), NYT, Biographical, plus TACRED in Appendix Table 13."
+benchmark,3Q45YLH8,NB_ENTITY,NSP,NSP,1,1,1.0,medium,No unique entity counts.
+benchmark,3Q45YLH8,NB_MODEL,NA,1e0,0,0,0.0,high,"5 models: DeBERTa-v3, LLaMA 3.1 8B, ReLiK, Zhou & Chen 2022, Plum et al. 2022."
+benchmark,3Q45YLH8,NB_TRIPLES,1e4,1e4,1,1,1.0,medium,"Released balanced subsets: 12,801 (TACRED-RE) + 5,068 (NYT) + 10,000 (Biographical) = 27,869 positive instances."
+benchmark,3Q45YLH8,NEGATIVE_EXAMPLES,ExplicitLabel,ExplicitLabel,1,1,1.0,high,no_relation / None / Other labels used as negative class.
+benchmark,3Q45YLH8,NER_TOOL,CoreNLP|SpaCy,SpaCy|CoreNLP,1,1,1.0,medium,NER tools of the Biographical dataset; other datasets' tools not stated.
+benchmark,3Q45YLH8,NESTED_ENTITIES,0,0,1,1,1.0,medium,Two non-nested entities per sample.
+benchmark,3Q45YLH8,NOREL_EXCLUDED,0,0,1,1,1.0,medium,None class is a row included in macro/micro averages (micro P=R=F1).
+benchmark,3Q45YLH8,OBJECT_GROUNDING,String,String,1,1,1.0,high,Entities are text spans.
+benchmark,3Q45YLH8,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,medium,"Biographical is Wikipedia text, in DeBERTa/LLaMA pre-training data; TACRED (LDC) lower risk."
+benchmark,3Q45YLH8,PTM,BERT|DeBERTa|LLaMA|RoBERTa,DeBERTa|LLaMA|RoBERTa|BERT,1,1,1.0,high,"DeBERTa-v3-large, LLaMA 3.1 8B Instruct; RoBERTa and BERT in replicated systems."
+benchmark,3Q45YLH8,RELATION_GROUNDING,String,KBID,0,0,0.0,low,"NYT labels are Freebase relation paths (KB identifiers, outside knowledge); TACRED/Biographical labels are plain strings."
+benchmark,3Q45YLH8,REPORTS,0,LLMExtraction|EvaluationCritique|Reproducibility,0,0,0.0,medium,"LLaMA as extractor, critique of benchmarks/evaluation, replication study."
+benchmark,3Q45YLH8,SELECTION_METHOD,NA,TopicFilter|Random,0,0,0.0,medium,Released splits: biographical-relation filtering plus random downsampling.
+benchmark,3Q45YLH8,SUPERVISION_SOURCE,DistantSupervision|Manual,Crowdsourced|Manual|DistantSupervision,0,1,0.667,medium,TACRED-RE crowdsourced + expert re-annotation; NYT and Biographical KB-aligned.
+benchmark,3Q45YLH8,SURVEY_TYPE,NA,Experimental,0,0,0.0,high,Runs its own experiments and replications.
+benchmark,3Q45YLH8,TASK,RC|RI,RC|RI,1,1,1.0,high,"Relation classification with gold entities, including no_relation/None class."
+benchmark,3Q45YLH8,TEXT_SOURCE,NYT|Web|Wikipedia,NYT|Wikipedia|LDC,0,1,0.5,high,"NYT articles, Wikipedia, TACRED newswire/web (LDC)."
+benchmark,3Q45YLH8,VERSION_UNSTATED,0,0,1,1,1.0,medium,"Versions identified (TACRED-RE by citation; NYT via ReQuest repo link, 24 relations)."
+benchmark,8YYYVJ75,ARTEFACT_AVAILABILITY,Code,Code,1,1,1.0,high,Code released at https://github.com/pat-jj/GenRES.
+benchmark,8YYYVJ75,COST_REPORT,Hardware,Hardware,1,1,1.0,medium,Only the hardware (8 A100) is reported; model sizes appear in names but no cost accounting.
+benchmark,8YYYVJ75,DATASET_EVAL,CDR|DocRED|NYT10m|TACRED|Wiki20m|Wiki80,CDR|DocRED|NYT10m|Wiki20m|TACRED|Wiki80,1,1,1.0,high,Six datasets evaluated (sampled test sets).
+benchmark,8YYYVJ75,DATASET_MODEL_INTERACTION,NA,Experimental,0,0,0.0,medium,"Cross-dataset experiments at three granularity levels, with discussion of how relation/entity type inventories of datasets affect GRE."
+benchmark,8YYYVJ75,DATASET_SPLIT,Random,Random,1,1,1.0,medium,Evaluation sets are random samples (200/500/800) of the datasets' test sets.
+benchmark,8YYYVJ75,DATASET_TRAIN,CDR|DocRED|NYT10m|TACRED|Wiki20m|Wiki80,NA,0,0,0.0,medium,LLMs are only prompted; no extraction model is trained (LDA topic models only are fit on the datasets).
+benchmark,8YYYVJ75,DATATYPE_PROP,Date,String,0,0,0.0,low,"Open GRE outputs free-text arguments (e.g. dates such as ""June 16, 1928"" as plain strings); no typed literals."
+benchmark,8YYYVJ75,DOMAIN,Biomedical|News,General,0,0,0.0,medium,"Datasets span biomedical (CDR), encyclopedic (DocRED, Wiki20m, Wiki80) and news (NYT10m, TACRED) text; more than 2 domains."
+benchmark,8YYYVJ75,ENTITY_OFFSETS,0,0,1,1,1.0,low,Dataset-only dimension; no dataset released and outputs/gold are compared as strings. [Nothing reported: grid default 0.]
+benchmark,8YYYVJ75,EVAL_METRIC,HumanEval|MicroF1|Precision|Recall,Precision|Recall|MicroF1|HumanEval,1,1,1.0,medium,"P/R/F1 (plain F1 read as micro), GenRES sub-scores (no allowed value) and human Elo evaluation."
+benchmark,8YYYVJ75,EVAL_SETTING,FewShot|InContextLearning|ZeroShot,InContextLearning,0,1,0.333,medium,"LLMs prompted with demonstrations, no weight updates."
+benchmark,8YYYVJ75,GRANULARITY,Both,Both,1,1,1.0,high,"Separate document-level, bag-level and sentence-level evaluations."
+benchmark,8YYYVJ75,HUMAN_BASELINE,1,0,0,0,0.0,medium,Human evaluation judges model outputs (Elo); ground-truth triples are scored but no human performance on the task is reported.
+benchmark,8YYYVJ75,INPUT,EntityTypes|GoldEntities|RelationDescriptions|Text,Text|GoldEntities|EntityTypes,0,1,0.75,medium,"Open GRE uses text only; closed GRE adds gold entity pairs, semi-open adds entity types."
+benchmark,8YYYVJ75,KB_SOURCE,NA,Wikidata,0,0,0.0,low,DocRED and Wiki80 are Wikidata-aligned (NYT10m Freebase alignment not stated in paper).
+benchmark,8YYYVJ75,LANG,English,English,1,1,1.0,medium,All six datasets are English (not explicitly stated).
+benchmark,8YYYVJ75,LANG_ORIGIN,Native,Native,1,1,1.0,high,No translated data.
+benchmark,8YYYVJ75,LINEARISATION,JSON,"(s,p,o)",0,0,0.0,medium,"Triples generated as bracketed [s, r, o] lists (JSON-parsable arrays)."
+benchmark,8YYYVJ75,LINEARISATION_FACTORISED,0,0,1,1,1.0,high,Each triple repeats its subject.
+benchmark,8YYYVJ75,LOSS_UPDATE,0,0,1,1,1.0,medium,No training.
+benchmark,8YYYVJ75,MANUAL_ANNOTATION,Partial,0,0,0,0.0,medium,Paper creates no gold labels; human annotators only rank outputs pairwise.
+benchmark,8YYYVJ75,MATCH_CRITERION,SetOfStrings,SetOfStrings,1,1,1.0,medium,"Triples compared as strings (exact match for P/R/F1, embedding soft match for CS), no positions."
+benchmark,8YYYVJ75,NB_DATASET,6,6,1,1,1.0,high,"CDR, DocRED, NYT10m, Wiki20m, TACRED, Wiki80."
+benchmark,8YYYVJ75,NB_DOC,1e3,1e2,0,0,0.0,low,"400 documents evaluated (200 each from CDR and DocRED); full datasets have 1,500 and 5,053 documents."
+benchmark,8YYYVJ75,NB_REL_TYPE,1e1,NA,0,0,0.0,low,Main setting is open GRE with free-text relations; no fixed inventory evaluated.
+benchmark,8YYYVJ75,NEGATIVE_EXAMPLES,0,0,1,1,1.0,medium,No negatives used in generative evaluation.
+benchmark,8YYYVJ75,NER_TOOL,NA,NA,1,1,1.0,medium,Dataset-only dimension; no dataset built.
+benchmark,8YYYVJ75,NESTED_ENTITIES,0,0,1,1,1.0,medium,Dataset-only dimension; no dataset built. [Nothing reported: grid default 0.]
+benchmark,8YYYVJ75,NOREL_EXCLUDED,NSP,NSP,1,1,1.0,medium,Not stated.
+benchmark,8YYYVJ75,OBJECT_GROUNDING,String,String,1,1,1.0,high,Entities output as surface strings.
+benchmark,8YYYVJ75,PRETRAIN_OVERLAP_RISK,High,High,1,1,1.0,medium,"Several evaluation sets are Wikipedia text, standard LLM pre-training data; not checked."
+benchmark,8YYYVJ75,RELATION_GROUNDING,String,String,1,1,1.0,high,"Free-text relation phrases, no KB mapping."
+benchmark,8YYYVJ75,REPORTS,0,LLMExtraction|EvaluationCritique,0,0,0.0,high,Evaluates decoder LLMs as extractors and critiques P/R metrics and gold annotations.
+benchmark,8YYYVJ75,SELECTION_METHOD,NA,Random|QualityFilter,0,0,0.0,medium,"Random sampling of test sets, plus a quality filter for Wiki20m."
+benchmark,8YYYVJ75,SUPERVISION_SOURCE,Manual,Manual,1,1,1.0,medium,Gold triples of the evaluation sets are human-annotated.
+benchmark,8YYYVJ75,SURVEY_TYPE,NA,Experimental,0,0,0.0,high,Runs its own experiments with 14 LLMs.
+benchmark,8YYYVJ75,SW_COVERAGE,NA,Mention,0,0,0.0,medium,Only passing mentions of knowledge graphs.
+benchmark,8YYYVJ75,TRAINING_REGIME,NoTraining,NoTraining,1,1,1.0,medium,All 14 LLMs are used via prompting only.
+benchmark,8YYYVJ75,VERSION_UNSTATED,0,0,1,1,1.0,medium,"Dataset versions are explicit (NYT10m, Wiki20m, original DocRED/TACRED with citations)."
+benchmark,KYJPBY3Y,ARCHI_COMPONENT,EntityMarkers,,0,0,0.0,low,Compared systems are instruction-tuned LLaMA and fine-tuned BERT; no task-specific component is described.
+benchmark,KYJPBY3Y,ARTEFACT_AVAILABILITY,Code|Data,Code|Data|Weights,0,1,0.667,medium,Code and (partial) data on GitHub; fine-tuned models shipped in the Kiwi package (kiwi.clinicalnlp.org).
+benchmark,KYJPBY3Y,BACKBONE_FAMILY,DecoderOnly|EncoderOnly,DecoderOnly|EncoderOnly,1,1,1.0,high,LLaMA (decoder-only) vs BERT (encoder-only).
+benchmark,KYJPBY3Y,COST_REPORT,Carbon|GPUHours|Hardware|InferenceTime|Params|TrainingSteps,GPUHours|Hardware|Carbon|InferenceTime|Params,0,1,0.833,high,"GPU hours, A100 hardware, kWh/CO2, inference time per note, and model sizes reported."
+benchmark,KYJPBY3Y,DATASET_CREATED,NSP,KiwiClinicalIE,0,0,0.0,low,"The paper releases an unnamed annotated corpus (UTP, MTSamples, MIMIC-III, i2b2 notes); name proposed after the Kiwi system."
+benchmark,KYJPBY3Y,DATASET_MODEL_INTERACTION,NA,Experimental,0,0,0.0,high,Cross-dataset and low-resource experiments.
+benchmark,KYJPBY3Y,DATASET_SPLIT,ByDomain,ByDocument,0,0,0.0,low,"Train/test split by notes per source, with i2b2 held out as a cross-institution test; split procedure not stated."
+benchmark,KYJPBY3Y,DATASET_TRAIN,MIMIC-III|MTSamples|UTP,UTP|MTSamples|MIMICIII,1,1,1.0,medium,"Fine-tuned on the UTP, MTSamples and MIMIC-III training notes."
+benchmark,KYJPBY3Y,DECODING,Greedy,Greedy,1,1,1.0,medium,Temperature 0 = greedy decoding for LLaMA.
+benchmark,KYJPBY3Y,DOMAIN,Biomedical,Biomedical,1,1,1.0,high,Clinical notes.
+benchmark,KYJPBY3Y,ENTITY_OFFSETS,Char,Char,1,1,1.0,low,Entity offsets released; character offsets assumed (unit not stated).
+benchmark,KYJPBY3Y,EVAL_METRIC,MicroF1|Precision|Recall,Precision|Recall|MicroF1,1,1,1.0,high,P/R/F1 (F1 assumed micro).
+benchmark,KYJPBY3Y,EVAL_SETTING,CrossDomain|Supervised,Supervised|CrossDomain,1,1,1.0,medium,Supervised fine-tuning plus cross-institution test on unseen i2b2.
+benchmark,KYJPBY3Y,GRANULARITY,Sentence,Sentence,1,1,1.0,high,Sentence-level IE.
+benchmark,KYJPBY3Y,HUMAN_BASELINE,0,0,1,1,1.0,high,No human performance reported (only a 7.5% annotation error rate).
+benchmark,KYJPBY3Y,INPUT,GoldEntities|Text,Text|GoldEntities,1,1,1.0,medium,For RE the main entity is marked in the input; modifiers must be found.
+benchmark,KYJPBY3Y,KB_SOURCE,None,None,1,1,1.0,high,"Manual annotation, no KB."
+benchmark,KYJPBY3Y,LANG,English,English,1,1,1.0,medium,US English clinical notes (language implied).
+benchmark,KYJPBY3Y,LANG_ORIGIN,Native,Native,1,1,1.0,high,No translation.
+benchmark,KYJPBY3Y,LINEARISATION_FACTORISED,0,0,1,1,1.0,low,Output is inline span markup of the input sentence rather than a factorised triple list.
+benchmark,KYJPBY3Y,LOSS_UPDATE,0,0,1,1,1.0,medium,Standard LM / classification losses.
+benchmark,KYJPBY3Y,MANUAL_ANNOTATION,Full,Full,1,1,1.0,medium,Corpus manually annotated by the authors' team.
+benchmark,KYJPBY3Y,MATCH_CRITERION,Strict,Strict,1,1,1.0,high,Main results use exact match (relaxed also reported).
+benchmark,KYJPBY3Y,NB_DATASET,4,4,1,1,1.0,high,"UTP, MTSamples, MIMIC-III, i2b2."
+benchmark,KYJPBY3Y,NB_DOC,1e3,1e3,1,1,1.0,high,"1,588 notes."
+benchmark,KYJPBY3Y,NB_ENTITY,NSP,NSP,1,1,1.0,medium,"Only mention counts given: 191,036 main-entity mentions plus 232,991 modifier mentions (Table 1)."
+benchmark,KYJPBY3Y,NB_ENTITY_TYPE,1e1,1e1,1,1,1.0,medium,4 main entity types + 16 modifier types = 20.
+benchmark,KYJPBY3Y,NB_REL_TYPE,1e1,1e1,1,1,1.0,high,21 relation types.
+benchmark,KYJPBY3Y,NB_SENT,NSP,NSP,1,1,1.0,medium,Sentence count not reported.
+benchmark,KYJPBY3Y,NB_TRIPLES,1e5,1e5,1,1,1.0,medium,"Sum of main-modifier combinations in Table 1 = 232,991."
+benchmark,KYJPBY3Y,NEGATIVE_EXAMPLES,0,0,1,1,1.0,low,No negative/no-relation handling described.
+benchmark,KYJPBY3Y,NER_TOOL,Manual,Manual,1,1,1.0,medium,Entities annotated by humans.
+benchmark,KYJPBY3Y,NESTED_ENTITIES,0,0,1,1,1.0,low,Not stated.
+benchmark,KYJPBY3Y,NOREL_EXCLUDED,NSP,NSP,1,1,1.0,medium,Not stated.
+benchmark,KYJPBY3Y,OBJECT_GROUNDING,String,String,1,1,1.0,high,Text spans with no KB mapping.
+benchmark,KYJPBY3Y,PRETRAIN_OVERLAP_RISK,Low,Low,1,1,1.0,medium,"Mostly private/credentialed clinical notes (UTP, MIMIC-III, i2b2); MTSamples is public web text."
+benchmark,KYJPBY3Y,PTM,BERT|LLaMA,LLaMA|PubMedBERT|BioClinicalBERT,0,1,0.25,high,"LLaMA-2/3, BiomedBERT (=PubMedBERT), BioClinicalBERT; new value proposed: BioClinicalBERT."
+benchmark,KYJPBY3Y,REPORTS,0,Cost|LLMExtraction|CodeAvailability,0,0,0.0,medium,"Reports cost/energy, evaluates decoder-only LLMs as extractors, releases code."
+benchmark,KYJPBY3Y,SELECTION_METHOD,NSP,NSP,1,1,1.0,medium,How notes were sampled from each source is not stated.
+benchmark,KYJPBY3Y,SURVEY_METHODOLOGY,NA,None,0,0,0.0,high,Benchmark study; no SLR protocol.
+benchmark,KYJPBY3Y,SURVEY_TYPE,NA,Experimental,0,0,0.0,high,Runs its own experiments.
+benchmark,KYJPBY3Y,SW_COVERAGE,NA,None,0,0,0.0,high,No Semantic Web content.
+benchmark,KYJPBY3Y,TAGGING_SCHEME,Span,Span,1,1,1.0,low,Released annotations are offset-based spans.
+benchmark,KYJPBY3Y,TASK,NER|RC|RE|RI,NER|RE|RC|RI,1,1,1.0,medium,NER plus RE where modifiers must be detected and linked to the given main entity.
+benchmark,KYJPBY3Y,TEXT_SOURCE,Other,Other,1,1,1.0,medium,"Clinical notes (UTP EHR, MTSamples, MIMIC-III, i2b2)."
+benchmark,KYJPBY3Y,TRAINING_REGIME,FineTuning|InstructionTuning|PEFT,PEFT|InstructionTuning|FineTuning,1,1,1.0,high,QLoRA instruction tuning of LLaMA; full fine-tuning of BERT.
+benchmark,KYJPBY3Y,VERSION_UNSTATED,0,0,1,1,1.0,high,No versioned RE dataset family used.

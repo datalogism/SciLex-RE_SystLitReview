@@ -1,0 +1,46 @@
+Saturation index S (alpha = 0.5, k = 5) vs benchmark properties, 23 RE configurations (Table 13).
+Spearman rho, permutation p (20,000 shuffles); in brackets: FewRel counted once (20 configurations).
+
+age (years since release)    vs S    : rho = +0.14 (p = 0.518)   [+0.15, p = 0.532]
+age (years since release)    vs S_k3 : rho = -0.04 (p = 0.837)   [-0.03, p = 0.896]
+log test size                vs S    : rho = -0.48 (p = 0.023)   [-0.37, p = 0.103]
+log test size                vs S_k3 : rho = -0.31 (p = 0.142)   [-0.25, p = 0.292]
+number of systems m          vs S    : rho = +0.46 (p = 0.029)   [+0.29, p = 0.223]
+number of systems m          vs S_k3 : rho = +0.35 (p = 0.099)   [+0.22, p = 0.363]
+log relation types           vs S    : rho = -0.27 (p = 0.212)   [-0.29, p = 0.222]
+log relation types           vs S_k3 : rho = -0.26 (p = 0.222)   [-0.29, p = 0.212]
+adoption (papers)            vs S    : rho = -0.21 (p = 0.336)   [+0.08, p = 0.724]
+adoption (papers)            vs S_k3 : rho = -0.13 (p = 0.544)   [+0.02, p = 0.927]
+best score s1                vs S    : rho = -0.68 (p = 0.000)   [-0.53, p = 0.018]
+best score s1                vs S_k3 : rho = -0.49 (p = 0.017)   [-0.45, p = 0.047]
+
+S by test_labels:
+  expert             n=10  mean S = 0.67  median = 0.79  S >= 0.7: 6/10  mean age = 13.2 y
+  automatic          n= 4  mean S = 0.59  median = 0.58  S >= 0.7: 2/4  mean age = 8.4 y
+  crowd              n= 9  mean S = 0.31  median = 0.08  S >= 0.7: 2/9  mean age = 8.8 y
+
+S by output_format:
+  end-to-end         n= 4  mean S = 0.80  median = 0.79  S >= 0.7: 3/4  mean age = 16.9 y
+  document facts     n= 5  mean S = 0.71  median = 0.82  S >= 0.7: 3/5  mean age = 7.9 y
+  classification     n= 4  mean S = 0.52  median = 0.49  S >= 0.7: 2/4  mean age = 12.7 y
+  triples            n= 6  mean S = 0.52  median = 0.52  S >= 0.7: 2/6  mean age = 8.6 y
+  few-shot accuracy  n= 4  mean S = 0.00  median = 0.00  S >= 0.7: 0/4  mean age = 8.9 y
+
+S by granularity:
+  document           n= 7  mean S = 0.68  median = 0.82  S >= 0.7: 4/7  mean age = 8.3 y
+  sentence           n=16  mean S = 0.45  median = 0.52  S >= 0.7: 6/16  mean age = 11.7 y
+
+S by domain:
+  web                n= 1  mean S = 0.99  median = 0.99  S >= 0.7: 1/1  mean age = 16.9 y
+  scientific         n= 1  mean S = 0.96  median = 0.96  S >= 0.7: 1/1  mean age = 8.9 y
+  news               n= 7  mean S = 0.67  median = 0.73  S >= 0.7: 5/7  mean age = 12.5 y
+  biomedical         n= 5  mean S = 0.55  median = 0.65  S >= 0.7: 2/5  mean age = 11.5 y
+  encyclopedic       n= 9  mean S = 0.28  median = 0.08  S >= 0.7: 1/9  mean age = 8.2 y
+
+S by documented_correction:
+  True               n= 6  mean S = 0.61  median = 0.61  S >= 0.7: 3/6  mean age = 8.6 y
+  False              n=17  mean S = 0.49  median = 0.63  S >= 0.7: 7/17  mean age = 11.4 y
+
+S by wikipedia_text:
+  False              n=16  mean S = 0.63  median = 0.72  S >= 0.7: 9/16  mean age = 11.8 y
+  True               n= 7  mean S = 0.26  median = 0.00  S >= 0.7: 1/7  mean age = 8.0 y

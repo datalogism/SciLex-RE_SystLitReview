@@ -1,0 +1,13 @@
+config,dataset,version,setting,metric,matching,n,m,m_unverified,m_alt,k,best,s1,sk,S,S_k3,S_alpha1,S_verified,ceiling,ceiling_estimated,headroom,two_se1,plateau_year,status,status_k3,status_alpha1,status_verified
+NYT24-exact,NYT,"Zeng et al. 2018 (NYT24, NYT-Multi in Table 9)",supervised,micro-F1 on triples,exact entity boundaries,8616.0,17,0,17,5,DeepStruct,0.937,0.918,0.7792,0.9011,0.0,,1.0,False,0.063,0.0504,2022,stagnant,stagnant,discriminative,
+NYT24-partial,NYT,"Zeng et al. 2018 (NYT*, last word of entities)",supervised,micro-F1 on triples,partial (last token),8110.0,6,0,6,5,CasRelBERT,0.896,0.587,0.0,0.0001,0.0,,1.0,False,0.104,0.0643,2020,discriminative,discriminative,discriminative,
+NYT29,NYT,"Takanobu et al. 2019 (NYT10-HRL, NYT29)",supervised,micro-F1 on triples,exact,5859.0,8,0,8,5,ReRe,0.7395,0.643,0.1848,0.4404,0.0,,1.0,False,0.2605,0.1003,2021,discriminative,watch,discriminative,
+NYT11-HRL,NYT,Takanobu et al. 2019 (NYT11-HRL),supervised,micro-F1 on triples,exact,370.0,1,0,1,,,,,,,,,,,,,,insufficient,,,
+WebNLG-exact,WebNLG,Zeng et al. 2018 RE split,supervised,micro-F1 on triples,exact entity boundaries,1607.0,6,0,6,5,TPLinkerLSTM,0.864,0.66,0.0076,0.8443,0.0,,1.0,False,0.136,0.1083,2020,discriminative,stagnant,discriminative,
+WebNLG-partial,WebNLG,Zeng et al. 2018 RE split (WebNLG*),supervised,micro-F1 on triples,partial (last token),1591.0,9,0,9,5,PFN,0.936,0.918,0.9088,0.992,0.0221,,1.0,False,0.064,0.0775,2020,saturated,saturated,discriminative,
+TACRED,TACRED,original (Zhang et al. 2017),supervised,micro-F1 excluding no_relation,given entities,3325.0,16,0,16,5,DeepStruct,0.768,0.708,0.5832,0.7731,0.0,,1.0,False,0.232,0.1112,2020,watch,stagnant,discriminative,
+Re-TACRED,TACRED,Re-TACRED (Stoica et al. 2021),supervised,micro-F1 excluding no_relation,given entities,,1,0,1,,,,,,,,,,,,,,insufficient,,,
+SemEval2010T8,SemEval-2010 Task 8,official,supervised,"official macro-F1 (9 relations, direction, excluding Other)",given entities,2717.0,11,0,11,5,KnowPrompt,0.902,0.875,0.8252,0.9722,0.0,,1.0,False,0.098,0.0824,2019,stagnant,stagnant,discriminative,
+DocRED,DocRED,original (Yao et al. 2019),human-annotated training data only,F1 on test (leaderboard),given entities,12101.0,13,0,13,5,EIDER,0.6479,0.625,0.8827,0.9549,0.0,,1.0,False,0.3521,0.0911,2021,stagnant,stagnant,discriminative,
+DocRED-DS,DocRED,original,with distantly supervised training data,F1 on test (leaderboard),given entities,,2,0,2,,,,,,,,,,,,,,insufficient,,,
+DocRED-e2e,DocRED,original,end-to-end (entities predicted),"micro-F1, strict",exact mentions,,2,0,2,,,,,,,,,,,,,,insufficient,,,

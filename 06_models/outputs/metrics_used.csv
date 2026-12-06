@@ -1,0 +1,18 @@
+family,discussed_in_7_1,papers_records,examples
+Micro / relation F1,True,158,ENT F1 | F1 | F1 + | F1 - | Micro F1 | micro-F1
+Precision,True,103,P | Prec. | Precision | Precision (PRC) | Weighted Precision | precision
+Recall,True,101,Entity Recall | R | Recall | Recall (REC) | Weighted Recall | recall
+Accuracy,False,34,Acc. | Accuracy | Ceiling Accuracy | Stage 1 Accuracy | accuracy | accuracy decrease
+Ign F1 (DocRED),True,26,Ign AUC | Ign F1 | Ign-F1 | IgnF1 | Ign_F1 | RE Ign F1
+Macro-F1,True,18,Macro F1 | Macro P | Macro-F1 | Macro-Precision | Macro-Recall | macro avg
+Precision@N (P@N),False,11,Mean P@N(s) | P@100 | P@1000 | P@N | P@N(s) | P@N(s) (%)
+AUC / AUC-PR,True,9,AUC
+"Cost / speed (time, memory, throughput)",False,8,InfTime | Infer. Time (1/8) | Speed | Speed (sent/s) | Time | Training Time
+Exact match (EM),False,4,EM | Exact Match (a@1) | KILT-EM
+Hits@k / MRR / MR,True,3,Hits@1 | Hits@10 | Hits@3 | MRR
+BLEU / ROUGE / METEOR / chrF,True,3,BLEU | BLEU NLTK | BLEU-2 | METEOR | Rouge-L | chrF++
+Human evaluation,False,1,Human | Human score
+Hallucination / faithfulness / consistency,False,1,Consistency (CONS)
+BERTScore / embedding similarity,False,0,
+Calibration / uncertainty (ECE),False,0,
+Forgetting / continual (BWT),False,0,

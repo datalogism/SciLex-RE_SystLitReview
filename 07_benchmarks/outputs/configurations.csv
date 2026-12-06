@@ -1,0 +1,13 @@
+config,dataset,version,setting,metric,matching,n_test,unit
+NYT24-exact,NYT,"Zeng et al. 2018 (NYT24, NYT-Multi in Table 9)",supervised,micro-F1 on triples,exact entity boundaries,8616,"triples (5,000 sentences; PRGC Table 2)"
+NYT24-partial,NYT,"Zeng et al. 2018 (NYT*, last word of entities)",supervised,micro-F1 on triples,partial (last token),8110,"triples (5,000 sentences; PRGC Table 2)"
+NYT29,NYT,"Takanobu et al. 2019 (NYT10-HRL, NYT29)",supervised,micro-F1 on triples,exact,5859,"triples (4,006 sentences; Nayak & Ng 2020 Table 2)"
+NYT11-HRL,NYT,Takanobu et al. 2019 (NYT11-HRL),supervised,micro-F1 on triples,exact,370,triples (369 sentences; Takanobu et al. 2019 Table 1)
+WebNLG-exact,WebNLG,Zeng et al. 2018 RE split,supervised,micro-F1 on triples,exact entity boundaries,1607,triples (703 sentences; PRGC Table 2)
+WebNLG-partial,WebNLG,Zeng et al. 2018 RE split (WebNLG*),supervised,micro-F1 on triples,partial (last token),1591,triples (703 sentences; PRGC Table 2)
+TACRED,TACRED,original (Zhang et al. 2017),supervised,micro-F1 excluding no_relation,given entities,3325,"positive test instances (15,509 minus 12,184 negatives; TACREV Table 1)"
+Re-TACRED,TACRED,Re-TACRED (Stoica et al. 2021),supervised,micro-F1 excluding no_relation,given entities,,?
+SemEval2010T8,SemEval-2010 Task 8,official,supervised,"official macro-F1 (9 relations, direction, excluding Other)",given entities,2717,test instances
+DocRED,DocRED,original (Yao et al. 2019),human-annotated training data only,F1 on test (leaderboard),given entities,12101,"facts (1,000 documents; DocRED Table 3)"
+DocRED-DS,DocRED,original,with distantly supervised training data,F1 on test (leaderboard),given entities,,facts (test labels hidden)
+DocRED-e2e,DocRED,original,end-to-end (entities predicted),"micro-F1, strict",exact mentions,,facts

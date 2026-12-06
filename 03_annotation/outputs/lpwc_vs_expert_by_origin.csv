@@ -1,0 +1,9 @@
+dimension,origin,lpwc_assertions,confirmed,rate
+CODE,new,5,4,0.8
+CODE,v1,73,62,0.849
+DATASET_EVAL,new,3,3,1.0
+DATASET_EVAL,v1,84,75,0.893
+PTM,new,10,5,0.5
+PTM,v1,10,7,0.7
+TASK,new,10,8,0.8
+TASK,v1,90,67,0.744

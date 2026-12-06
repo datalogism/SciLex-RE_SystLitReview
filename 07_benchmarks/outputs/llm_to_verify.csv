@@ -1,0 +1,94 @@
+config,class,system,setting,metric,score,paper_key,paper_title,paper_year
+ACE2005,fine-tuned,DEEPSTRUCT,SFT,Micro-F1,86.9,DCPQS64K,Large language models for generative information extraction: a survey,2024
+ACE2005,fine-tuned,DeepStruct,multi-task w/ finetune,F1,86.9,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+ACE2005,fine-tuned,InstructUIE,SFT,Micro-F1,86.66,DCPQS64K,Large language models for generative information extraction: a survey,2024
+ACE2005,in-context,GPT-NER,ICL,Micro-F1,73.59,DCPQS64K,Large language models for generative information extraction: a survey,2024
+ACE2005,in-context,GPT-RE_FT,PURE retriever,Micro-F1,68.73,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+ACE2005,in-context,DeepStruct,zero-shot,F1,28.1,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+ADE,fine-tuned,YAYI-UIE,SFT,relation strict Micro-F1,84.41,DCPQS64K,Large language models for generative information extraction: a survey,2024
+ADE,fine-tuned,DeepStruct,Relation,F1,83.8,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+ADE,fine-tuned,DeepStruct,Relation,F1,83.6,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+ADE,in-context,DeepStruct,zero-shot,Relation F1,10.6,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+ADE,in-context,GPT-3 175B,zero-shot,Relation F1,1.3,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+BioRED,fine-tuned,GPT4,,F1,46.8,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+BioRED,fine-tuned,GPT-3.5,,F1,42.8,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+BioRED,fine-tuned,LLaMA2-7B-Chat,,F1,24.9,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+CDR,fine-tuned,MedLLaMA_13B EAT,LEAP method 2,Micro F1,95.13,3AGZHWHI,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,2024
+CDR,fine-tuned,Llama2-13b EAT,LEAP method 2,Micro F1,94.7,3AGZHWHI,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,2024
+CDR,fine-tuned,MedLLaMA_13B,Instruction tuning,Micro F1,92.7,3AGZHWHI,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,2024
+CDR,in-context,Llama2-7b,Zero-shot,Micro F1,89.93,3AGZHWHI,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,2024
+CDR,in-context,LLaMA2-7B-Chat,Chain-of-Thought,F1,82.3,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+CDR,in-context,LLaMA2-7B-Chat,Vanilla Prompt,F1,82.1,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+ChemProt,fine-tuned,GPT3 (SDPnn),low-resource,F1,52.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+ChemProt,fine-tuned,GPT3 (fixed),low-resource,F1,51.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+ChemProt,fine-tuned,GPT3 (random),low-resource,F1,47.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+CoNLL04,fine-tuned,YAYI-UIE,SFT,relation strict Micro-F1,79.73,DCPQS64K,Large language models for generative information extraction: a survey,2024
+CoNLL04,fine-tuned,InstructUIE,SFT,relation strict Micro-F1,78.48,DCPQS64K,Large language models for generative information extraction: a survey,2024
+CoNLL04,fine-tuned,DeepStruct,Relation,F1,78.3,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+CoNLL04,in-context,DeepStruct,zero-shot,Relation F1,25.8,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+CoNLL04,in-context,DeepStruct 220M zero-shot,,Rel. F1,22.9,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+CoNLL04,in-context,GPT-3 175B,zero-shot,Relation F1,18.1,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+DDI,fine-tuned,GPT3 (SDPnn),low-resource,F1,50.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+DDI,fine-tuned,GPT3 (random),low-resource,F1,43.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+DDI,fine-tuned,GPT3 (fixed),low-resource,F1,40.0,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024
+DocRED,fine-tuned,DocuNet (Context-based),,F1,61.83,7UZRCBHT,Document-level Relation Extraction as Semantic Segmentation,2021
+DocRED,fine-tuned,LMRC LLaMA3-8B-Instruct,,F1,60.84,68L4FK23,LLM With Relation Classifier for Document-Level Relation Extraction,2024
+DocRED,fine-tuned,LMRC LLaMA3.1-8B-Instruct,,F1,60.69,68L4FK23,LLM With Relation Classifier for Document-Level Relation Extraction,2024
+DocRED,in-context,ChatGPT,5-shot,F1,28.89,UBIVEBHV,End-to-end Learning of Logical Rules for Enhancing Document-level Relation Extraction,2024
+DocRED,in-context,0-shot GPT-4,,F1,15.58,68L4FK23,LLM With Relation Classifier for Document-Level Relation Extraction,2024
+GDA,fine-tuned,LLaMA2-7B-Chat,Iteration-of-REsummary,F1,84.5,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+GDA,fine-tuned,LLaMA2-7B-Chat,Iteration-of-REsummary,F1,80.7,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+GDA,fine-tuned,LLaMA2-7B-Chat,Intra-,F1,76.7,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+GDA,in-context,LLaMA2-7B-Chat,Chain-of-Thought,F1,80.1,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+GDA,in-context,LLaMA2-7B-Chat,Vanilla Prompt,F1,77.2,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+GDA,in-context,LLaMA2-7B-Chat,Chain-of-Thought,F1,76.4,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025
+NYT24-exact,fine-tuned,InstructUIE,SFT,relation strict Micro-F1,90.47,DCPQS64K,Large language models for generative information extraction: a survey,2024
+NYT24-exact,fine-tuned,YAYI-UIE,SFT,relation strict Micro-F1,89.97,DCPQS64K,Large language models for generative information extraction: a survey,2024
+Re-DocRED,fine-tuned,DuRE,Flan-T5-base,F1,76.84,DZ2BRQA8,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,2024
+Re-DocRED,fine-tuned,LMRC-LLaMA2-13B-Chat,,F1,74.63,VVJBIGI3,GLiREL - Generalist Model for Zero-Shot Relation Extraction,2025
+Re-DocRED,fine-tuned,LMRC-LLaMA2-7B-Chat,,F1,72.92,VVJBIGI3,GLiREL - Generalist Model for Zero-Shot Relation Extraction,2025
+Re-DocRED,in-context,GPT-4 Turbo,3-shot in-context learning,F1,32.41,JSD2N858,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,2024
+Re-DocRED,in-context,GPT-4 Turbo,1-shot in-context learning,F1,28.35,JSD2N858,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,2024
+Re-DocRED,in-context,GPT-3.5 Turbo,3-shot in-context learning,F1,16.0,JSD2N858,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,2024
+Re-TACRED,fine-tuned,QA4RE,text-davinci-003,F1,61.2,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+Re-TACRED,fine-tuned,NLI4RE,text-davinci-003,F1,36.8,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+Re-TACRED,in-context,Llama2-7b,simple query,F1,94.0,38YVNXFQ,Retrieval-Augmented Generation-Based Relation Extraction,2024
+Re-TACRED,in-context,Flan T5-XL,RAG4RE,F1,87.7,38YVNXFQ,Retrieval-Augmented Generation-Based Relation Extraction,2024
+Re-TACRED,in-context,Distill-RE (Llama-70B),32-shot,micro-F1,84.4,J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026
+SciERC,fine-tuned,InstructUIE,SFT,relation strict Micro-F1,45.15,DCPQS64K,Large language models for generative information extraction: a survey,2024
+SciERC,fine-tuned,YAYI-UIE,SFT,relation strict Micro-F1,40.94,DCPQS64K,Large language models for generative information extraction: a survey,2024
+SciERC,fine-tuned,GPT-Random,,Micro-F1,17.92,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SciERC,in-context,GPT-RE_FT,PURE retriever,Micro-F1,69.0,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SciERC,in-context,GPT-RE_SimCSE,SimCSE retriever,Micro-F1,26.46,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SciERC,in-context,GPT-Sent,SimCSE retriever,Micro-F1,20.96,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SemEval2010T8,fine-tuned,GPT-Random,,Micro-F1,70.04,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SemEval2010T8,fine-tuned,QA4RE,text-davinci-003,F1,43.3,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+SemEval2010T8,fine-tuned,NLI4RE,text-davinci-003,F1,22.4,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+SemEval2010T8,in-context,GPT-RE,ICL,Micro-F1,91.9,DCPQS64K,Large language models for generative information extraction: a survey,2024
+SemEval2010T8,in-context,GPT-RE_FT,PURE retriever,Micro-F1,91.9,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+SemEval2010T8,in-context,GPT-RE_FT* + Reasoning,PURE retriever,Micro-F1,91.82,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023
+TACRED,fine-tuned,DeepStruct,,F1,76.8,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025
+TACRED,fine-tuned,DeepStruct,multi-task,F1,74.9,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+TACRED,fine-tuned,QA4RE,text-davinci-003,F1,59.4,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+TACRED,in-context,Flan T5-XL,RAG4RE,F1,88.8,38YVNXFQ,Retrieval-Augmented Generation-Based Relation Extraction,2024
+TACRED,in-context,Distill-RE (Llama-70B),32-shot,micro-F1,83.1,J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026
+TACRED,in-context,Distill-RE (Llama-70B),16-shot,micro-F1,82.8,J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026
+TACREV,fine-tuned,QA4RE,text-davinci-003,F1,59.4,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+TACREV,fine-tuned,NLI4RE,text-davinci-003,F1,39.2,Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023
+TACREV,in-context,Flan T5-XL,RAG4RE,F1,92.4,38YVNXFQ,Retrieval-Augmented Generation-Based Relation Extraction,2024
+TACREV,in-context,Distill-RE (Llama-70B),32-shot,micro-F1,87.1,J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026
+TACREV,in-context,Distill-RE (Llama-70B),16-shot,micro-F1,87.0,J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026
+ADE,,Few-Shot In-Context Prompting GPT-3,12-shot in-context,,82.7,3Q3JPYIP,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,2025
+CoNLL04,,Few-Shot In-Context Prompting GPT-3,12-shot in-context,,76.5,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023
+NYT24-exact,,Few-Shot In-Context Prompting GPT-3,20-shot in-context,,68.5,3Q3JPYIP,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,2025
+CoNLL04,,Flan T5 (Large) + GPT-3-generated CoT,full fine-tuning on gold labels + GPT-3 CoT explanations,,80.76,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023
+ADE,,Flan T5 (Large) + GPT-3-generated CoT,full fine-tuning + GPT-3 CoT,,92.17,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023
+NYT24-exact,,Flan T5 (Large) + GPT-3-generated CoT,full fine-tuning + GPT-3 CoT (CoT for 25k of 56k),,95.23,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023
+CoNLL04,,Vanilla Fine-Tune Flan-T5-Large,full fine-tuning,,75.3,BKBZYRUX,Enhancing biomedical relation extraction with directionality,2025
+CDR,,BioGPT,full fine-tuning,,29.85,TSI5M66W,How important is domain-specific language model pretraining and instruction finetuning for biomedical relation extraction?,2024
+ChemProt,,BioMedLM,full fine-tuning,,17.1,3Q3JPYIP,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,2025
+DDI,,GPT-2-XL,full fine-tuning,,24.3,I59QF9CS,A Benchmark for End-to-End Zero-Shot Biomedical Relation Extraction with LLMs: Experiments with OpenAI Models,2025
+TACRED,,LLaMA w/ RE4,LoRA instruction tuning with retrieved demonstrations (15-shot ICL at inference),,77.2,ZL77T2EN,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",2024
+SemEval2010T8,,GPT-3,few-shot in-context (cited from GPT-RE),,70.1,ZL77T2EN,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",2024
+TACRED,,GPT-RE,retrieval-augmented in-context (cited),,72.1,I59QF9CS,A Benchmark for End-to-End Zero-Shot Biomedical Relation Extraction with LLMs: Experiments with OpenAI Models,2025
+TACRED,,GPT-3,few-shot in-context (cited),,32.5,3Q3JPYIP,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,2025

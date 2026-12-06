@@ -1,0 +1,24 @@
+config,S,S_k3,status,age_years,release_year,n_test,m,test_labels,output_format,granularity,domain,documented_correction,language,s1,plateau,n_relation_types,wikipedia_text,adoption,source
+NYT24-exact,0.748,0.889,stagnant,8.9,2018,8616,16,automatic,triples,sentence,news,True,English,0.9523,2023,24,False,21,Zeng et al. 2018 split of Riedel et al. 2010 (distant supervision); NYT-H audit
+NYT24-partial,0.412,0.853,watch,8.9,2018,8110,14,automatic,triples,sentence,news,True,English,0.9390000000000001,2024,24,False,21,idem
+NYT29,0.38,0.956,watch,7.9,2019,5859,10,automatic,triples,sentence,news,True,English,0.745,2020,29,False,8,"Takanobu et al. 2019 (NYT10 of Riedel et al., distant supervision)"
+NYT11-HRL,0.86,0.892,stagnant,7.9,2019,370,9,expert,triples,sentence,news,False,English,0.593,2020,12,False,4,"test set of Hoffmann et al. 2011, manually annotated"
+WebNLG-exact,0.081,0.128,discriminative,8.9,2018,1607,8,crowd,triples,sentence,encyclopedic,False,English,0.9329999999999999,2024,216,False,13,Gardent et al. 2017: crowd-written texts verbalising DBpedia triples; RE split Zeng et al. 2018
+WebNLG-partial,0.63,0.658,watch,8.9,2018,1591,12,crowd,triples,sentence,encyclopedic,False,English,0.955,2024,171,False,13,idem
+TACRED,0.702,0.799,stagnant,9.9,2017,3325,23,crowd,classification,sentence,news,True,English,0.772,2022,41,False,29,"Zhang et al. 2017, Mechanical Turk; TACREV, Re-TACRED"
+SemEval2010T8,0.988,0.99,stagnant,16.9,2010,2717,16,expert,classification,sentence,web,False,English,0.8985,2019,9,False,15,"Hendrickx et al. 2010, annotated by the organisers"
+ChemProt,0.288,0.565,discriminative,9.9,2017,3458,5,expert,classification,document,biomedical,False,English,0.828,2024,5,False,8,"BioCreative VI (Krallinger et al. 2017), expert curators"
+DDI,0.104,0.265,discriminative,13.9,2013,979,6,expert,classification,sentence,biomedical,False,English,0.92,2024,4,False,4,"Segura-Bedmar et al. 2013, expert annotators"
+DocRED,0.527,0.71,watch,7.9,2019,12101,39,crowd,document facts,document,encyclopedic,True,English,0.6851,2024,96,True,25,"Yao et al. 2019, annotators checking recommended candidates; Re-DocRED"
+DocRED-DS,0.881,0.93,stagnant,7.9,2019,12101,4,crowd,document facts,document,encyclopedic,True,English,0.6753,2024,96,True,25,same test set as DocRED
+Re-DocRED,0.428,0.613,watch,4.9,2022,17450,7,expert,document facts,document,encyclopedic,False,English,0.8203,2024,96,True,6,"Tan et al. 2022, re-annotation by the authors' annotators"
+CDR,0.882,0.922,stagnant,10.9,2016,1066,11,expert,document facts,document,biomedical,False,English,0.726,2020,1,False,14,"Li et al. 2016, MeSH indexers / curators"
+GDA,0.817,0.971,stagnant,7.9,2019,1502,6,automatic,document facts,document,biomedical,False,English,0.853,2020,1,False,10,"Wu et al. 2019, aligned with DisGeNET (distant supervision)"
+ACE2005,0.732,0.841,stagnant,20.9,2006,1151,14,expert,end-to-end,sentence,news,False,English,0.73,2022,6,False,16,"LDC 2006 (ACE 2005), LDC annotators"
+CoNLL04,0.841,0.899,stagnant,22.9,2004,422,14,expert,end-to-end,sentence,news,False,English,0.8076000000000001,2021,5,False,8,Roth & Yih 2004
+SciERC,0.959,0.973,stagnant,8.9,2018,974,11,expert,end-to-end,document,scientific,False,English,0.532,2020,7,False,12,"Luan et al. 2018, domain-expert annotators"
+ADE,0.653,0.828,watch,14.9,2012,6821,9,expert,end-to-end,sentence,biomedical,False,English,0.8320000000000001,2021,1,False,11,Gurulingappa et al. 2012
+FewRel-5w1s,0.0,0.522,discriminative,8.9,2018,10000,8,crowd,few-shot accuracy,sentence,encyclopedic,False,English,0.9634999999999999,2024,20,True,25,"Han et al. 2018, distant candidates checked by annotators"
+FewRel-5w5s,0.003,0.889,discriminative,8.9,2018,10000,8,crowd,few-shot accuracy,sentence,encyclopedic,False,English,0.9786,2021,20,True,25,idem
+FewRel-10w1s,0.0,0.05,discriminative,8.9,2018,10000,4,crowd,few-shot accuracy,sentence,encyclopedic,False,English,0.9564,2024,20,True,25,idem
+FewRel-10w5s,0.0,0.585,discriminative,8.9,2018,10000,4,crowd,few-shot accuracy,sentence,encyclopedic,False,English,0.9647,2024,20,True,25,idem

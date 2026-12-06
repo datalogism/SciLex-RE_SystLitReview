@@ -1,0 +1,318 @@
+### WQPGDJU6 | 2020 | CorefBERT | ptm=['BERT'] | regime=['FineTuning'] | report=[]
+  - The pre-training process consumes 1.5 days for base model and 11 days for large model with 8 RTX 2080 Ti GPUs in mixed precision.
+  - The optimization runs 33k steps, where the learning rate is warmed-up over the ﬁrst 20% steps and then linearly decayed.
+  - Table 13: Parameter number and the conﬁguration of CorefBERT.
+  - Table 14 shows the task-speciﬁc average infer-
+### 9EIUB54G | 2020 | LUKE | ptm=['BERT', 'T5'] | regime=['ContinuedPretraining'] | report=[]
+  - The total number of parameters is approximately 483 M, consisting of 355 M in RoBERTa and 128 M in our entity embeddings.
+  - The model is trained via iterations over Wikipedia pages in a random order for 200K steps.
+  - We run the pretraining on NVIDIA's PyTorch Docker container 19.02 hosted on a server with two Intel Xeon Platinum 8168 CPUs and 16 NVIDIA Tesla V100 GPUs.
+  - 15% Dropout 0.1 Weight decay 0.01 Gradient clipping none Adam β1 0.9 Adam β2 0.999 Adam ϵ 1e-6 Table 10: Hyper-parameters used for the extra pretrain- ing of RoBERTa on our Wikipedia corpus.
+  - This line of work is related to ours because our pretraining task also enhances the model using information in the KB. Unlike the CWRs mentioned above, LUKE uses an improved transformer architecture with an entity-aware self-attention mechanism that is designed to effectively solve entity-related tasks.
+  - Furthermore, if entity annotation is available in the task, the model can compute en- tity representations based on the rich entity-centric information encoded in the corresponding entity embeddings.
+  - Because LUKE handles two types of tokens (i.e., words and entities), we assume that it is beneﬁcial to use the information of target token types when computing the attention scores (eij).
+  - We run the pretraining on NVIDIA’s PyTorch Docker container 19.02 hosted on a server with two Intel Xeon Platinum 8168 CPUs and 16 NVIDIA Tesla V100 GPUs.
+  - The training takes approximately 30 days.
+  - We conduct the experiments using NVIDIA’s PyTorch Docker container 19.02 hosted on a server with two Intel Xeon E5-2698 v4 CPUs and eight V100 GPUs.
+### CB6GCZG3 | 2020 | MTB | ptm=['BERT', 'MTB'] | regime=['ContinuedPretraining', 'ContrastiveTraining', 'FineTuning'] | report=['GPUHours', 'Hardware', 'Params', 'TrainingSteps']
+  - We use four Nvidia 2080Ti GPUs to pre-train models.
+  - Pre-training our model takes 3, 500 training steps and approximately 12 hours.
+  - MTB and our con- trastive model have the same architecture as BERTBASE (Devlin et al., 2019), so they both hold 110M parameters approximately.
+### EZWRWVF2 | 2020 | RIN | ptm=['GloVe'] | regime=['FineTuning'] | report=['0']
+  - Here, A and B are related tasks, and S is the shared information of the two tasks. The directed edges deﬁne the information ﬂow.
+  - The results suggest that RIN is able to leverage information from the RC module to correctly identify entities in the ER module.
+  - We implement our model using PyTorch on a Linux machine with a GPU device NVIDIA V100 NVLINK 32GB.
+  - Hyper-parameter settings of RIN on the datasets (K: number of interaction layers, d: dropout rate for input embeddings, η: learning rate, bs: batch size.)
+### BS8TQIAM | 2020 | TPLinker | ptm=['BERT'] | regime=[] | report=[]
+  - Actually, CasRelBERT and TPLinkerBERT both use BERT as the basic encoder, which is the most time-consuming part and takes up the most of model parameters, so the time cost of handshaking tagging is not signiﬁcant.
+  - relation number of WebNLG and WebNLG⋆were miswritten as 246 in (Wei et al., 2020) and (Yu et al., 2020), which is the number of the original WebNLG dataset instead of the subsets they used.
+  - TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking. nan
+  - We use Tesla V100 to train the model for at most 100 epochs and choose the model with the best performance on the validation set to output results on the test set.
+  - Paramsall denotes the number of parameters of the entire model. Propencoder is the proportion of encoder parameters in the total model parameters. Inference Time represents the the average time (ms) the model takes to process a sample.
+  - In the inference phase, the decoding speed of TPLinkerBERT is almost 3.6 times as CasRelBERT .
+  - Table 4: Comparison on Computational Efficiency. Paramsall denotes the number of parameters of the entire model. Propencoder is the proportion of encoder parameters in the total model parameters. Inference Time represents the the average time (ms) the model takes to process a sample.
+  - Model NYT⋆ WebNLG⋆ Paramsall Propencoder Inference Time Paramsall Propencoder Inference Time CasRelBERT 107,719,680 99.96% 54.0 107,984,216 99.76% 76.8 TPLinkerBERT 109,602,962 98.82% 15.2 / 82.7† 110,281,220 98.21% 25.6 / 112.6†
+### 2ZHQ5DPN | 2021 | A-GCN + BERT | ptm=['BERT'] | regime=['FineTuning'] | report=['Hardware', 'InferenceTime', 'Params']
+  - All models are performed on an NVIDIA Tesla V100 GPU.
+  - Table 7 reports the number of trainable parameters and the inference speed (sentences per second) of the baseline (i.e., BERT, BERT + GAT and BERT + GCN) and our models (i.e., BERT + A-GCN) on ACE2005 and SemEval datasets.
+  - Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second) of these models on the test sets of both datasets.
+  - This observation conﬁrms that our approach is able to leverage dependency information and capture long-distance word-word relations to improve RE.
+  - hyper-parameter setting is highlighted in boldface. Hyper-parameters Values Learning Rate 5e −6, 1e −5, 2e −5, 3e −5 Warmup Rate 0.06, 0.1 Dropout Rate 0.1 Batch Size 16, 32, 64, 128 Table 6: The hyper-parameters tested in tuning our models.
+  - 3.3 Implementation Following Soares et al. (2019), we insert four spe- cial tokens (i.e., “<e1>”, “</e1>”, “<e2>”, and “</e2>”) into the input sentence to mark the bound- ary11 of the two entities to be investigated, which allows the encoder to distinguish the position of en- tities during encoding and thus improves model per- f
+  - Table 7 reports the number of trainable parameters and the inference speed (sentences per second) of the baseline (i.e., BERT, BERT + GAT and BERT + GCN) and our models (i.e., BERT + A-GCN) on ACE2005 and SemEval datasets. All models are performed on an NVIDIA Tesla V100 GPU.
+  - Models ACE2005 SemEval Para. Speed Para. Speed BERT-base 109M 27.7 109M 54.7
+  - Models ACE2005 SemEval Para. Speed Para. Speed BERT-large 335M 8.9 335M 17.1
+  - BERT-base 109M 27.7 109M 54.7
+  - Para.
+Speed
+Para.
+Speed
+BERT-base
+109M
+27.7
+109M
+54.7
+### 7UZRCBHT | 2021 | DocuNet | ptm=['BERT', 'RoBERTa', 'SciBERT'] | regime=['FineTuning'] | report=['0']
+  - The U-shaped segmentation structure can promote the information exchange between entity pairs in the receptive ﬁeld analogy to implicit reasoning.
+  - teractions between chemical and disease concepts. • GDA [Wu et al., 2019] is a dataset in the biomedical domain, which consists of 23,353 training samples.
+  - We used cased BERT-base, or RoBERTa-large as the encoder on DocRED and SciBERT-base [Beltagy et al., 2019] on CDR and GDA.
+  - We trained on one NVIDIA V100 16GB GPU and evaluated our model with Ign F1, and F1 following [Yao et al., 2019].
+### IKI9FNCZ | 2021 | Dong | ptm=['BERT'] | regime=['ContrastiveTraining', 'FineTuning'] | report=['GPUHours', 'Hardware', 'TrainingSteps']
+  - The pretraining is implemented with eight Tesla V100 32G GPUs, which will take about 6 hours for about 11,000 training steps with the ﬁrst 500 steps as the warmup steps.
+### U3EPVFBC | 2021 | REBEL | ptm=['BART', 'RoBERTa'] | regime=['ContinuedPretraining', 'FineTuning'] | report=[]
+  - Experiments were performed using a single NVIDIA 3090 GPU with 64GB of RAM and Intel® Core™i9-10900KF CPU.
+  - The number of parameters for REBEL is the same as for BART-large, 406M parameters, with a negligible increase from the newly added tokens.
+  - We fine-tune REBEL (using BART-large as the base model) on the silver dataset for 6 epochs.
+  - Max epochs Learning Rate Warm-up Weight Decay Batch size Time per epoch CONLL04 33 10−5 10% 0.01 32 30 sec NYT 42 2.5 · 10−5 10% 0.1 24 8 min
+  - a multi-dataset approach as in Paolini et al. (2021), including both RE and RC datasets, and seeing if it retains or improves performance.
+  - We do not include any entity-type information. The output is treated as in previous tasks, and we do not force the decoding of the given entities, as we ﬁnd it is sufﬁcient to mark them in the input.
+  - By training both tasks simultaneously, the model beneﬁts from the information bias between the tasks as in multi-task setups (Caruana, 1998), improving performance on the end-to-end RE task.
+### XGYX5TND | 2021 | REDSandT | ptm=['BERT', 'TransE'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware', 'Params']
+  - Experiments conducted on a PC with 32.00 GB RAM, Intel i7-7800X CPU@ 3.5GHz and NVIDIA’s GeForce GTX 1080 with 8GB.
+  - Training time takes about 100min/epoch and 3min/epoch for the NYT-10 and GDS datasets, respectively.
+  - For our experiments, we use the pre-trained bert-base-cased language model [18], which consists of 12 layers, 12 attention heads, and 110M parameters, with each layer being a bidi-rectional Transformer encoder [19].
+### HS9ZVCMV | 2021 | Sainz | ptm=['ALBERT', 'RoBERTa', 'DeBERTa', 'BART'] | regime=['FineTuning'] | report=[]
+  - We carried out all the experiments on a single Titan V (16GB) except for the fine-tuning of DeBERTa, that has been done on a cluster of 4 Titan V100 (32GB).
+  - The average inference time for the zero and few-shot experiments is between 1h and 1.5h.
+  - In the leftmost columns we report the number of parameters and the accuracy in MNLI.
+### F9ZCQS2K | 2021 | Tan | ptm=['ELMo', 'RoBERTa'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware', 'InferenceTime', 'Params', 'TrainingSteps']
+  - The training time of the proposed TempRel HGRU (static RoBERTa) is about 2 minutes per epoch on the MATRES dataset (single Nvidia RTX 2080Ti GPU, batch_size=250).
+  - With only 1.5k parame-ters and trained in about 4 minutes
+  - Evaluation on the valida-tion set takes around 23 seconds.
+  - takes about 4 minutes (single Nvidia RTX 2080 Ti, 20 epochs).
+### DRF29YUT | 2021 | UNIRE | ptm=['BERT'] | regime=['FineTuning'] | report=['0']
+  - We argue that this setting may hinder the information interaction between entities and relations. In this work, we propose to eliminate the different treatment on the two sub-tasks' label spaces.
+  - It demon- strates that the structural information incorpo- rated by both losses is useful for this task. • Comparing with the “Default”, the perfor-
+  - We perform all experiments on an Intel(R) Xeon(R) W-3175X CPU and a NVIDIA Quadro RTX 8000 GPU.
+  - our model achieves competitive accuracy with the best extractor, and is faster.
+  - We train our model with a maximum of 200 epochs (300 epochs for SciERC) and employ an early stop strategy.
+  - Meanwhile, our new joint model is fast on decoding (10x faster than the exact pipeline implementation, and comparable to an approximate pipeline, which attains lower performance). It also has a more compact parameter set: the shared encoder uses only half the number of parameters comparing with the separate encoder (Zhong and Ch
+  - Table 5: Comparison of accuracy and efﬁciency on ACE05 and SciERC test sets with different context window sizes.
+### 8JGMJCAQ | 2022 | DeepStruct | ptm=['GLM'] | regime=['ContinuedPretraining', 'FineTuning'] | report=['0', 'Carbon', 'GPUHours', 'Hardware', 'Params', 'TrainingSteps']
+  - prediction tasks. Compared to GPT-3, GLM is a bidirectional model and is able to perform autore- gressive generation.
+  - hotel internet; not given) ([User]; hotel name; not given) ([User]; hotel parking; yes) ([User]; hotel price range; cheap) ([User]; hotel stars; not given) ([User]; hotel type; hotel) Intent Detection ATIS id atis: Please give me a list of all the flights between Dallas and Baltimore and their cost.
+  - We study the performance of this approach on 28 datasets, spanning 10 structure prediction tasks including open information extraction, joint entity and relation extraction, named entity recognition, relation classification, semantic role labeling, event extraction, coreference resolution, factual probe, intent detection, and di
+  - ing corpora. To mitigate this, we integrate multiple structure prediction datasets into the pretraining corpora, and train our method on the mixture of the datasets.
+  - We conduct the pretraining on 8 NVIDIA DGX-A100 machines using an Adam optimizer with a 5e-6 learning rate and 0.1 weight decay.
+  - In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B 2.
+  - We train the model with batch size 4 per GPU for 3 epochs and use the checkpoint of the last iteration.
+  - We adopt the pretrained LMs from the (Du et al., 2021), whose energy cost and carbon footprint during pretraining were 80.6 MWh and 4.6 tCO2e, respectively. Additionally, the structure pretraining takes less than 5% gradient-steps of the number of pretraining steps of LMs, and thus the estimated auxiliary cost for energy is comp
+  - Additionally, the structure pretraining takes less than 5% gradient-steps of the number of pretraining steps of LMs, and thus the estimated auxiliary cost for energy is comparatively smaller.
+  - In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B
+  - We adopt the pretrained LMs from the (Du et al., 2021), whose energy cost and carbon footprint during pretraining were 80.6 MWh and 4.6 tCO2e, respectively.
+### PQWZI288 | 2022 | EIDER | ptm=['BERT', 'RoBERTa'] | regime=['FineTuning'] | report=['Hardware']
+  - Our BERTbase models are trained with one GTX 1080 Ti GPU and RoBERTalarge models with one RTX A6000 GPU.
+  - We benchmark the time and memory usage of EIDER on an RTX A6000 GPU.
+  - paired up with pre-trained language models. In this paper, we propose an evidence-enhanced DocRE framework EIDER, which efﬁciently ex- tracts evidence and effectively leverages the ex- tracted evidence to improve DocRE.
+  - Datasets. We evaluate the effectiveness of EI- DER on three datasets: DocRED (Yao et al., 2019), CDR (Li et al., 2016) and GDA (Wu et al., 2019), where DocRED is the only dataset that provides ev- idence labels as part of the annotation.
+  - How- ever, the extracted graph may omit some important information in the text. Complicated operations on the graphs may also hinder the model from captur- ing the text structure.
+  - We use cased-BERTbase (Devlin et al., 2019) and RoBERTalarge as the base encoders
+  - We perform early stopping based on the F1 score on the development set, with a maximum of 30 epochs.
+  - ATLOP-BERTbase
+9,139 MB
+5.19 it/s
+E2GRE-BERTbase
+36,182 MB
+0.53 it/s
+EIDER-BERTbase
+10,933 MB
+4.92 it/s
+  - We benchmark the time and memory usage of EIDER on an RTX A6000 GPU. Table 7 shows that our joint model incurs only ~5% training time and ~14% GPU memory overhead.
+### G7SF5CT2 | 2022 | GenIE | ptm=['BART'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware', 'TrainingSteps']
+  - For training we used a single machine with 24 Intel(R) Xeon(R) CPU E5-2690 v4 @ 2.60GHz processor cores and 441 GB of RAM, equipped with 4 Tesla V100-PCIE-16GB GPUs.
+  - GenIE (R) 100,000 5,000 384 0.1 0.01 18.5 GPU days
+  - GenIE (W) 60,000 1,000 32 0.1 0.01 0.5 GPU days
+  - Indeed, when starting from GENRE, 3-5k steps are sufficient for competitive performance; starting from a PLM necessitates 5-10k steps; while a random initialization requires 40-50k steps for competitive performance.
+  - 0.0 0.2 0.4 0.6 0.8 1.0 F1 GenIE (REBEL) SotA Pipeline (R) Figure 2: Impact of the number of relation occurrences. Relations are bucketed based on their number of occurrences; bucket 2i contains relations occurring between 2i and 2i+1 times.
+  - Our resulting model, GenIE, performs Generative Information Extraction and combines the advan- tages of a known schema with an autoregressive formulation.
+  - GenIE (W) 60,000 1,000 32 0.1 0.01 0.5 GPU days / GenIE (R) 100,000 5,000 384 0.1 0.01 18.5 GPU days
+### MA9UPT9Z | 2022 | GenKGC | ptm=['BART'] | regime=['FineTuning'] | report=['Hardware', 'InferenceTime', 'Params']
+  - The time under RTX 3090 is used to estimate the speed of training and inference given a single (entity,relation) pair on OpenBG500.
+  - For the memory cost, TransE has to consume 260M parameters to store the entities and relations for OpenBG500 with more than 260k entities, while pre-trained models (BERT or BART) only utilize 110M parameters, which demonstrates the memory efficiency of our approach.
+### LGU8LGES | 2022 | Liu | ptm=['T5'] | regime=['FineTuning'] | report=[]
+  - In our experiments, the {T5,T0,ﬂan-T5}-base, {T5,T0,ﬂan-T5}-large, {T5,T0,ﬂan-T5}-{3B,XL}, {T5,T0,ﬂan-T5}-{11B,XXL} have 220 million, 770 million, 3 billion, and 11 billion parameters respectively
+  - One single A100-40GB GPU is used for training models that use {T5,T0,ﬂan-T5}-base and {T5,T0,ﬂan-T5}-large. Two A100-40GB GPUs are required to train models that use 3B or XL.
+  - train 40 epochs on CoNLL-12 for coreference resolution with batch size 1. For end-to-end relation extraction on CoNLL-04 and ACE-05, we train 100 epochs with batch size 8.
+  - This extra time cost can be partially compensated with larger batch sizes. How- ever, on document-level tasks, e.g., coreference res- olution, the number of decoding steps is too large to be compensated with parallelism.
+  - Flatten- ing such a large amount of structured information
+  - One single A100-40GB GPU is used for training models that use {T5,T0,ﬂan-T5}-base and {T5,T0,ﬂan-T5}-large. Two A100-40GB GPUs are required to train models that use 3B or XL. Six A100-80GB GPUs are required to train models that use 11B or XXL models.
+  - It takes around 0.1 seconds for base-scale models and 1 second per updating step for {3B,11B,XXL} models.
+### HTQYSA9L | 2022 | PAIE | ptm=['BART'] | regime=['PEFT'] | report=['Hardware', 'InferenceTime', 'TrainingSteps']
+  - We train each large model on single NVIDIA-V100 GPU and each base model on a single NVIDIA-1080Ti GPU.
+  - Table 7: Inference time (second) for different models on test set of ACE05, RAMS, WIKIEVENTS.
+  - Table 9: Hyperparameters for PAIE
+### EGQ3DWPX | 2022 | Ye | ptm=['T5'] | regime=[] | report=[]
+  - In this section, we compare the models’ inference speed on an A100 GPU with a batch size of 32.
+### FFJA9FXH | 2023 | DREEAM | ptm=['BERT', 'RoBERTa'] | regime=['FineTuning', 'SelfTraining'] | report=['GPUHours', 'Hardware', 'Params']
+  - We train and evaluate DREEAM on a single Tesla V100 16GB GPU when utilizing BERTbase and on a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.
+  - Table 4 summarizes the memory consumption and the number of trainable parameters when utilizing BERTbase as the PLM encoder for existing and proposed methods.
+  - The average running time spent for our system at each training stage is shown in Table 8. Note that we employ a single Tesla V100 16GB GPU when utilizing BERTbase and a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.
+  - The only exception is the number of epochs for training the student model, which is determined by a grid search from {2, 5, 8, 10}.
+  - First, we propose DREEAM, a memory-efficient method to reduce the computa- tion cost of ER. Unlike existing approaches that train an evidence classifier for ER, DREEAM di- rectly supervises the attention to concentrate more on evidence than on others.
+  - from λ ∈{0.05, 0.1, 0.2, 0.3}. We train and evalu- ate DREEAM on a single Tesla V100 16GB GPU when utilizing BERTbase and on a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge.
+  - 1977 Method Memory Trainable (GiB) Params. (M) (a) without ER Module ATLOP (Zhou et al., 2021) 10.8 115.4 SSAN (Xu et al., 2021a) 6.9 113.5 KD-DocRE (Tan et al., 2022a) 15.2 200.1 (b) with ER Module EIDER (Xie et al., 2022) 43.1 120.2 SAIS (Xiao et al., 2022) 46.2 118.0 DREEAM (proposed) 11.8 115.4 Table 4: Memory consumption an
+  - Table 4: Memory consumption and the number of trainable parameters of DREEAM and existing methods.
+  - Phase BERTbase RoBERTalarge Train (teacher) 1h18min 1h18min Train (student) 2h55min 6h12min Finetune (student) 26min 29min
+  - Table 8: Runtime for each training stage.
+### 6DIZR8ZU | 2023 | GPT-RE | ptm=['BERT', 'GPT3', 'SciBERT'] | regime=['FineTuning', 'NoTraining'] | report=['Hardware']
+  - edge, GPT-RE is the first GPT-3 ICL research that significantly outperforms the fine-tuning baseline on three datasets and achieves SOTA on Semeval and SciERC.
+  - Consider- ing the importance of entity information in RE, we propose reconstructing the context by incorporat- ing entity pair information.
+  - We used 2 NVIDIA RTX3090 for training.
+### PYASTM64 | 2023 | S2ynRE | ptm=[] | regime=[] | report=[]
+  - All experiments are conducted on 40GB A100 machines.
+  - For stage-one training, we set batch size to 64, learning rate to 3e-5, and ﬁx the training steps as 1500.
+  - We test S2ynRE with a different scale LLM, i.e., GPT-Small with 117M parameters.
+  - The synthesis efﬁciency is 24.05 instances per second before any ﬁltering.
+### UGNNVVR3 | 2023 | SynthIE | ptm=['FlanT5', 'GPT3.5'] | regime=['FineTuning'] | report=[]
+  - 45 wall-clock hours (160-180 GPU hours), and
+  - 441 GB of RAM, equipped with 4 Tesla V100-
+  - decay of 0.05. We trained the models for 8000
+  - it to finetune small models (220M and 770M
+  - each inference run on REBEL took around 16 wall-
+### RSSV6MY7 | 2023 | Wadhwa | ptm=[] | regime=[] | report=[]
+  - We perform all experiments with a single NVIDIA Quadro RTX 8000 with 64GB of RAM on an Intel Xeon E502680v4 (2.4GHz).
+  - Table 4: Hyperparameters and compute time for the fully fine-tuned Flan models (corresponding to main results table 2).
+### Z887A96B | 2023 | Zhang | ptm=[] | regime=[] | report=[]
+  - We use 8 NVIDIA GeForce RTX 2080 Ti and 2 NVIDIA RTX A6000 to conduct all the experiments. The total GPU hours used and the cost for OpenAI API are listed in Tab. 11.
+  - Table 11: Total GPU Hours for open sources LMs and cost for using OpenAI API (all version included).
+  - Num of Params Total GPU Total (Millions) Hours Cost RoBERTa-Large 354 284 - DeBERTa-XLarge 900 14 - BART-Large 406 2 - Pegasus-Large 568 50 - FLAN-T5 S 80 <1 - FLAN-T5 M 250 <1 - FLAN-T5 L 780 1 -
+  - (80M), Base (250M), and Large (780M) on the full test set over four RE datasets. Tab.
+  - We examine the capability of LLMs in identi- fying the relationship between entities in a sen- tence, i.e., relation extraction (RE), a funda- mental task in information extraction.
+  - Total GPU Hours for open sources LMs and cost for using OpenAI API (all version included).
+### 5QY6CNZR | 2024 | Chen | ptm=['BERT'] | regime=['FineTuning'] | report=['Hardware']
+  - The experiments are deployed on 8 Tesla V100 32 GB GPUs.
+### J6ERZQMC | 2024 | Cui | ptm=['BERT', 'MacBERT'] | regime=['FineTuning'] | report=['Hardware']
+  - ﬁguration, we select an Intel(R) Xeon(R) Platinum 8350C
+  - CPU, and an NVIDIA GeForce RTX 3090 GPU. We uti-
+### DZ2BRQA8 | 2024 | DuRE | ptm=['FlanT5'] | regime=['FineTuning', 'SelfTraining'] | report=['GPUHours', 'Hardware', 'Params']
+  - The total number of training hours is around 39.62h for Re-DocRED and 34.54h for CDG(5%).
+  - use four NVIDIA Tesla V100 nodes to train our model.
+  - The number of parameters of our model is 242.91M.
+### PPPS86AE | 2024 | Enayati | ptm=['GPT3', 'SciBERT'] | regime=['FineTuning', 'NoTraining', 'SelfTraining'] | report=['Hardware', 'InferenceTime']
+  - We used 1 GPU, Tesla V100-SXM2, for training.
+  - practical testing, SDP generation took only 8.86 seconds
+### RVS2LNDZ | 2024 | Evans | ptm=['SciBERT'] | regime=['FineTuning'] | report=['Hardware']
+  - executed on a T4 GPU. HuggingFace Transformers library facilitates the import of Pre-
+### LZUVLBND | 2024 | GDSMRE | ptm=['BERT', 'RoBERTa', 'spaCy'] | regime=['FineTuning'] | report=['Hardware', 'TrainingSteps']
+  - The models were trained using a 24 GB RTX 3090 GPU over five epochs.
+### FU8RM7WC | 2024 | Gong | ptm=['BERT', 'GloVe', 'ResNet18', 'YOLO'] | regime=['FineTuning'] | report=['Carbon', 'GPUHours', 'Hardware']
+  - GPU of 16G memory is needed for the training process.
+  - Specifically, our model needs 5-6 hours of training on a single GPU card, which results in 0.25lbs of carbon dioxide emissions.
+### CW7AU8GY | 2024 | IPED | ptm=['BERT'] | regime=['FineTuning'] | report=['Hardware', 'InferenceTime']
+  - All experiments are conducted on a single GeForce RTX 3090 with default configuration.
+  - To evaluate the computational efficiency of our IPED, we conduct further experiments with respect to Training Time, GPU Memory, Inference Time, and F1-score on NYT and WebNLG.
+### YA6KKHMI | 2024 | Jia | ptm=['BioBERT', 'BlueBERT', 'PubMedBERT'] | regime=['FineTuning'] | report=['Hardware', 'InferenceTime']
+  - The GPU is 4 * NVIDIA A40 (48GB), the deep learning framework is PyTorch 1.7.0, and the Python version is 3.6.12.
+  - In addition to memory efficiency, SARE’s inference time is notably faster, completing in just 45 s compared to 120 s for GPT-4 and 110 s for Llama3.
+### FNNDSH7R | 2024 | Kougia | ptm=['GPT3.5', 'Gemma', 'LLaMA2', 'Mixtral', 'PMCLLaMA'] | regime=['NoTraining'] | report=['Hardware', 'InferenceTime', 'Params']
+  - For the open-
+source models we used a single H100 GPU, and
+for the rest two H100 GPUs.
+  - The running times range from three hours
+(Gemma BatchQA) to 7 days (Llama CoT) (see
+more details in Appendix A).
+  - (GPT-3.5, Mixtral 8x7B, Llama2 70B, Gemma 7B,
+and PMC-LLaMA 13B).
+### 8VEH3CZW | 2024 | Le | ptm=['BERT'] | regime=['ContinualLearning'] | report=['Hardware']
+  - Computing infrastructure: Single NVIDIA A100 40GB.
+### 9KV3ZD4I | 2024 | Le | ptm=['BERT'] | regime=['ContinualLearning', 'PEFT'] | report=['GPUHours', 'Hardware', 'Params']
+  - gle NVIDIA A100 for all methods. We tune the hyper-
+  - parisons. Our proposed model has in total 114M parameters.
+  - took approximately 7 hours, while for the TACRED dataset,
+### 68L4FK23 | 2024 | Li | ptm=['GPT3.5', 'GPT4', 'LLaMA', 'RoBERTa'] | regime=['FineTuning', 'NoTraining', 'PEFT'] | report=['Hardware']
+  - We train and evaluate the pre-classifier on a single NVIDIA A100 GPU during the RCP stage, and fine-tune LLMs on 4 NVIDIA A100 GPUs during the RC stage.
+### 24V57ZNG | 2024 | Li | ptm=['BERT', 'FasterRCNN', 'VGG16', 'YOLOv3'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware']
+  - All experiments were conducted on a server with one GPU (Tesla V100).
+  - Training Time (min)
+### IC3CYINY | 2024 | Liu | ptm=['BERT', 'RoBERTa'] | regime=['FineTuning'] | report=['Hardware', 'TrainingSteps']
+  - We train and evaluate our model using one GeForce RTX 3090 GPU with about 24 GB of memory.
+  - In our training phase, we set the number of iterations to 5000, and perform validation every 200 iterations.
+### F74N5LGN | 2024 | Metheniti | ptm=['DistilmBERT', 'XLMRoBERTa', 'mBERT'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware', 'Params']
+  - The fine-tuning process for these models, per epoch, was around 1 hour for DistilmBERT, 2 hours for mBERT, and 2 hours 10 minutes for XLM-RoBERTa, on a GPU cluster with 4 Nvidia Geforce GTX 1080TI graphics cards.
+  - 12 heads, and 177M parameters.
+### UUHVZ8HY | 2024 | Na | ptm=['BERT', 'RoBERTa'] | regime=['FineTuning', 'ReinforcementLearning'] | report=['Hardware', 'InferenceTime', 'Params', 'TrainingSteps']
+  - Table 6: Number of parameters for each model.
+  - We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.
+  - we observed that REIC takes about 1.75 times as long as the ECRIM-IC inference time.
+  - The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM.
+### MFY3VDY6 | 2024 | Orlando | ptm=[] | regime=[] | report=[]
+  - Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU.
+  - We train every model on a single NVIDIA RTX
+  - the encoder for a maximum of 40,000 steps using RAdam (Liu
+  - number of parameters for each system.
+### UBIVEBHV | 2024 | Qi | ptm=['BERT', 'GloVe', 'RoBERTa'] | regime=['FineTuning'] | report=['Hardware', 'InferenceTime', 'Params', 'TrainingSteps']
+  - We implemented all JMRL-enhanced models by Pytorch 2.0.0 on an NVIDIA A100 GPU2.
+  - Table 11: Comparison on parameter sizes.
+  - Figure 6: Comparison results on the inference time.
+### RSHSIG9S | 2024 | Stranisci | ptm=['DeBERTa'] | regime=['ContinuedPretraining', 'FineTuning'] | report=['Hardware', 'Params']
+  - We train every model on a single NVIDIA® RTX 3090 graphic card with 24GB of VRAM. We use the default hyperparameters used in the original paper for ReLiK with Adam (Kingma and Ba, 2015) as optimizer.
+  - We use the same default parameters as the original paper and train on top of DeBERTa-v3-large.
+### FPTFHHZ3 | 2024 | Wang | ptm=['CLEVE', 'FlanT5', 'GPT3.5'] | regime=['FineTuning', 'NoTraining'] | report=['Hardware']
+  - The main experiments were conducted on a single GeForce RTX 3090 graphic card.
+### 6R7X9E7K | 2024 | Zaratiana | ptm=[] | regime=[] | report=[]
+  - plemented using PyTorch and trained on a server
+  - equipped with A100 GPUs.
+  - Training Steps
+### AHV25EAR | 2024 | Zavarella | ptm=[] | regime=[] | report=[]
+  - 6We trained for 20 epochs with 0.1 dropout rate. Experiments were run on NVIDIA A100-SXM4-40GB GPU device.
+### 89HTBWR7 | 2025 | Batura | ptm=['BERT', 'E5', 'GPT4oMini', 'Gemini2.0Flash', 'LLaMA', 'RuBERT'] | regime=['FineTuning'] | report=['Hardware', 'Params', 'TrainingSteps']
+  - The experiments were conducted using a single NVIDIA Tesla A100 GPU with 80 GB of memory.
+  - The training was conducted for 2 epochs, with a maximum of 180 steps per epoch.
+### VVJBIGI3 | 2025 | Boylan | ptm=['T5'] | regime=[] | report=[]
+  - All experiments were
+carried out using one NVIDIA Tesla T4 GPU.
+  - GLiREL has 467M parameters in total.
+  - The batch size was 8, with total number of
+steps set to 20,000.
+  - Our performance metric is sen-
+tences processed per second.
+### L9IRLA7C | 2025 | Dai | ptm=[] | regime=[] | report=[]
+  - a cluster with eight NVIDIA A100 (80 GB) GPUs.
+  - total_training_steps
+  - to 7B and 8B-parameter models due to computa-
+### 486ZVE7Y | 2025 | GUIDEX | ptm=['LLaMA', 'T5'] | regime=[] | report=[]
+  - The data generation process was conducted on four NVIDIA A100 GPUs with 80GB of memory each, while model training was performed using two GPUs of the same type.
+### KBDBGLVZ | 2025 | Kastor | ptm=['BART'] | regime=['FineTuning'] | report=['Carbon', 'GPUHours', 'Hardware', 'Params']
+  - The models were finetuned on a single Tesla V100-SXM2-32GB GPU using the same configuration
+  - For the pre-trained model, we chose BART-base (140M parameters).
+  - Table 4. Training cost of fine-tuned models
+  - they require less than 10 minutes of training and the CO2 footprint
+### HW4HMSEY | 2025 | Kastor2.0 | ptm=['BART'] | regime=['FineTuning'] | report=['Hardware', 'Params']
+  - The models were finetuned on a single Nvidia Tesla V100 GPU using the same configuration:
+  - We used the BART-base (140M parameters) pre-trained model.
+### FVE2QLRY | 2025 | Li | ptm=['BERT'] | regime=['FineTuning'] | report=['Hardware', 'Params']
+  - The proposed model, along with several baseline models, is trained and tested using an NVIDIA A40 GPU.
+  - The FLOPs of the proposed model are 134.62 GFLOPs, and the number of parameters is 98.27 M.
+### PHYATTNC | 2025 | MedicalBERT | ptm=['BERT'] | regime=['ContinuedPretraining', 'FineTuning'] | report=['GPUHours', 'Hardware', 'TrainingSteps']
+  - 450k steps on PubMed and 200k steps on MIMIC-III [40] on NVIDIA A100 GPUs with total warmup steps
+  - 15-20 minutes to fine-tune the model for sequence labeling and sequence classification tasks. For sequence
+### 8UZS8J6U | 2025 | Pham | ptm=['BERT', 'LLM2Vec', 'LLaMA2', 'LLaMA3', 'Mistral'] | regime=['ContinualLearning', 'ContrastiveTraining', 'FineTuning', 'PEFT'] | report=['GPUHours', 'Hardware', 'Params']
+  - All BERT-based experiments were performed on an NVIDIA RTX 3090 GPU with 24GB of memory, while experiments using the LLME backbone were conducted on an NVIDIA A100 GPU with 80GB of VRAM.
+  - Average training time per epoch under different model ablations.
+  - (a variant of a Llama-3 8B model)
+### 3Q3JPYIP | 2025 | Tu | ptm=['BERT', 'GPT3'] | regime=[] | report=[]
+  - All experiments are conducted on two
+  - NVIDIA H100 (80GB).
+### 4PNZHL3U | 2025 | UOREX | ptm=['BERT'] | regime=['FineTuning', 'SelfTraining'] | report=['GPUHours', 'Hardware']
+  - We ran the training on NVIDIA A100 GPUs, al-
+  - takes approximately 8 hours for TACRED and 14
+### KCJV4EVD | 2025 | Xu | ptm=['GLM', 'LLaMA', 'Qwen'] | regime=['InstructionTuning'] | report=['Hardware', 'InferenceTime']
+  - Implementation Details. MAQInstruct is conducted on a 4×A100-
+  - the same base model, Llama2, while keeping the batch size and
+### JR928C2Y | 2025 | Zhao | ptm=['GPT4'] | regime=[] | report=[]
+  - We run our experiments on two Nvidia RTX A6000 GPU cards, costing approximately $13,000.
+  - We endeavored to reduce the parameter size from 70 billion to 32 billion, 27 billion, 14 billion to assess the viability of cost reduction.
+### CDJPDZ36 | 2026 | LLMpedia | ptm=[] | regime=[] | report=[]
+  - DeepSeek-V3-0324 (671B/37B MoE, 16×H100 on-prem)
+### L3T33GNU | 2026 | RE2-DocRED | ptm=[] | regime=[] | report=[]
+  - Both models are Q6_K-quantized and run via llama-cpp-python on an NVIDIA A100 GPU.
+  - we pick Llama3.3-70B (MetaAI, 2024b) as the large LLM in our pipeline for prompt consistency.
+### DERMVLZK | 2026 | TIJERE | ptm=['BERT', 'RoBERTa', 'SecureBERT', 'SecureBERT+'] | regime=['FineTuning'] | report=['GPUHours', 'Hardware']
+  - Table 4 lists the base model parameter settings and GPU information for these experiments.
+  - NVIDIA Tesla T4
+  - Execution Time: The models have execution times ranging from approximately 72 to 84 min.
+### BCCMRHG7 | 2026 | Tran | ptm=['GPT3.5', 'GPT4', 'Gemini'] | regime=['FineTuning', 'NoTraining'] | report=['Hardware', 'InferenceTime', 'Params']
+  - a MacBook Pro with an Apple M3 Max chip.
+  - is based on a GPT agent gpt-4o-2024-08-06 model, which has approximately 1.76 trillion parameters.
+  - GPT-4o on 400 training samples for the ADE dataset for 5 epochs takes ≈15 minutes, with evaluation of
+66

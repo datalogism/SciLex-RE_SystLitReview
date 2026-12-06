@@ -1,0 +1,4 @@
+subset,dimensions,median_alpha,good,tentative,moderate,fair,poor,lowest
+surveys,12,0.461,3,0,5,2,2,LANG (-0.03); BENCHMARKTYPE (0.17); ARCHI (0.29); DOMAIN (0.39)
+datasets,26,0.466,8,1,5,2,10,SYNTHGENERATION_BIN (-0.14); NBTYPEENTITY (0.00); OBJECTPROPERTIES_BIN (0.00); COSTEVAL_BIN (0.00)
+models,22,0.454,4,2,7,5,4,DATASETSPLIT (-0.08); DATATYPEPROP (-0.08); NBDATASET (-0.04); OBJECTPROPERTIES_BIN (0.19)

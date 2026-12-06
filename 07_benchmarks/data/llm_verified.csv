@@ -1,0 +1,45 @@
+config,system,llm,size,architecture,setting_class,score,comparable,protocol_note,source
+TACRED,Distill-RE,LLaMA-3-70B-Instruct,70B,decoder-only,fine-tuned,83.1,no,LoRA on 32 examples per relation; its micro-F1 counts no_relation (accuracy-like; about 40 points above the standard metric),Distill-RE
+TACRED,RAG4RE,Flan-T5-XL,3B,encoder-decoder,in-context,86.6,no,retrieval-augmented prompting (one retrieved training example); no_relation handling not stated,RAG4RE
+TACRED,DeepStruct,GLM,10B,GLM (autoregressive blank infilling),fine-tuned,76.8,yes,multi-task structure pretraining then fine-tuning on the full training set,DeepStruct (Findings ACL 2022)
+TACREV,Distill-RE,LLaMA-3-70B-Instruct,70B,decoder-only,fine-tuned,87.1,no,LoRA on 32 examples per relation,Distill-RE
+TACREV,RAG4RE,Flan-T5-XL,3B,encoder-decoder,in-context,88.3,no,retrieval-augmented prompting; no_relation handling not stated,RAG4RE
+Re-TACRED,Distill-RE,LLaMA-3-70B-Instruct,70B,decoder-only,fine-tuned,84.4,no,LoRA on 32 examples per relation,Distill-RE
+Re-TACRED,RAG4RE,Flan-T5-XL,3B,encoder-decoder,in-context,73.3,no,retrieval-augmented prompting,RAG4RE
+SemEval2010T8,GPT-RE,text-davinci-003 (GPT-3.5),175B,decoder-only,in-context,91.9,no,25 retrieved demonstrations; micro-F1 (not the official macro-F1),GPT-RE (EMNLP 2023)
+DocRED,LMRC,LLaMA-3-8B-Instruct,8B,decoder-only,fine-tuned,60.84,yes,LoRA relation classifier with a RoBERTa pre-classifier; full training set; test,LMRC
+DocRED,GPT-4,GPT-4,API,decoder-only,in-context,15.58,yes,zero-shot (cited from Zhu et al. 2024),LMRC
+Re-DocRED,LMRC,LLaMA-2-13B-Chat,13B,decoder-only,fine-tuned,74.63,yes,LoRA with a RoBERTa pre-classifier; full training set,LMRC
+Re-DocRED,GPT-3.5 Turbo,GPT-3.5 Turbo,API,decoder-only,in-context,16.0,yes,3-shot in-context,source paper of the row (verify_llm.csv)
+CDR,LLaMA-2-7B (LoRA),LLaMA-2-7B-Chat,7B,decoder-only,fine-tuned,78.6,no,LoRA on 487 ChatGPT-generated synthetic examples (not the CDR training set),arXiv 2501.05155
+CDR,GPT-4,GPT-4,API,decoder-only,in-context,80.0,no,prompted baseline reported by another paper; prompt and shots not described,arXiv 2501.05155
+GDA,LLaMA-2-7B (LoRA),LLaMA-2-7B-Chat,7B,decoder-only,fine-tuned,80.7,no,LoRA on 487 synthetic examples,arXiv 2501.05155
+GDA,LLaMA-2-7B,LLaMA-2-7B-Chat,7B,decoder-only,in-context,69.4,yes,base model prompted without fine-tuning,arXiv 2501.05155
+BioRED,GPT-4,GPT-4,API,decoder-only,in-context,46.8,no,prompted baseline; shots not specified,source paper of the row
+ChemProt,GPT-3,GPT-3 (davinci),175B,decoder-only,in-context,52.0,no,retrieved demonstrations; 200-example test subsample,source paper of the row
+ChemProt,LEAP,MedLLaMA-13B,13B,decoder-only,fine-tuned,95.13,no,LoRA plus a learned soft prompt; micro-F1; protocol differs from BLUE,LEAP
+DDI,GPT-3,GPT-3 (davinci),175B,decoder-only,in-context,50.0,no,retrieved demonstrations; 200-example test subsample,source paper of the row
+DDI,LEAP,MedLLaMA-13B,13B,decoder-only,fine-tuned,94.29,no,own train/validation/test split,LEAP
+ADE,YAYI-UIE,Baichuan2-13B,13B,decoder-only,fine-tuned,84.41,no,multi-dataset instruction tuning; value from a survey table only; fold protocol not stated,survey Table 2
+ADE,GPT-3 (zero-shot),GPT-3 (davinci),175B,decoder-only,in-context,1.3,yes,zero-shot,DeepStruct (Findings ACL 2022) table
+ADE,DeepStruct,GLM,10B,GLM (autoregressive blank infilling),fine-tuned,83.8,no,first split only (not the 10-fold average),DeepStruct
+CoNLL04,YAYI-UIE,Baichuan2-13B,13B,decoder-only,fine-tuned,79.73,yes,multi-dataset instruction tuning (value from a survey table),survey Table 2
+CoNLL04,GPT-3 (zero-shot),GPT-3 (davinci),175B,decoder-only,in-context,18.1,yes,zero-shot,DeepStruct (Findings ACL 2022) table
+CoNLL04,DeepStruct,GLM,10B,GLM (autoregressive blank infilling),fine-tuned,78.3,yes,multi-task then fine-tuning,DeepStruct
+CoNLL04,InstructUIE,Flan-T5-XXL,11B,encoder-decoder,fine-tuned,78.48,yes,instruction tuning (value from a survey table),survey Table 2
+NYT24-exact,YAYI-UIE,Baichuan2-13B,13B,decoder-only,fine-tuned,89.97,no,instruction tuning; NYT split and matching not stated (survey table),survey Table 2
+NYT24-exact,InstructUIE,Flan-T5-XXL,11B,encoder-decoder,fine-tuned,90.47,no,instruction tuning; NYT split and matching not stated (survey table),survey Table 2
+SciERC,YAYI-UIE,Baichuan2-13B,13B,decoder-only,fine-tuned,40.94,no,instruction tuning; strict vs boundaries not stated (survey table),survey Table 2
+SciERC,InstructUIE,Flan-T5-XXL,11B,encoder-decoder,fine-tuned,45.15,no,instruction tuning; strict vs boundaries not stated (survey table),survey Table 2
+ACE2005,DeepStruct,GLM,10B,GLM (autoregressive blank infilling),fine-tuned,66.8,yes,multi-task then fine-tuning; relation F1,DeepStruct
+ACE2005,DeepStruct (zero-shot),GLM,10B,GLM (autoregressive blank infilling),in-context,5.3,yes,zero-shot relation F1,DeepStruct
+CDR,GPT-3.5 (fine-tuned),GPT-3.5 (OpenAI fine-tuning API),API,decoder-only,fine-tuned,70.0,yes,fine-tuned through the OpenAI API on the BC5CDR training set; official document-level F1 on the full test set,BioREDirect (arXiv 2501.14079) Table 3
+CDR,Llama 3.2-11B (zero-shot),Llama-3.2-11B,11B,decoder-only,in-context,43.6,yes,zero-shot prompting; official BC5CDR test set and metric,BioREDirect (arXiv 2501.14079) Table 3
+BioRED,GPT-3.5 (fine-tuned),GPT-3.5 (OpenAI fine-tuning API),API,decoder-only,fine-tuned,50.01,no,"BioCreative VIII test set (400 new abstracts; training = original train+dev), not the original BioRED test set; relation-type (RT) F1 with given entities (entity-pair F1 70.18)",BioREDirect (arXiv 2501.14079) Table 2
+BioRED,GPT-4 (zero-shot),GPT-4,API,decoder-only,in-context,20.85,no,"BioCreative VIII test set, not the original BioRED test set; zero-shot result cited from Islamaj et al. 2024; RT F1 (entity-pair F1 42.93)",BioREDirect (arXiv 2501.14079) Table 2
+ADE,GPT-OSS-120B (zero-shot),GPT-OSS-120B,120B (MoE),decoder-only,in-context,72.5,no,zero-shot; ADE evaluated without the 10-fold protocol (paper notes no official split); own lenient matching (extracted mention may match any gold mention); micro P/R/F1,Brokman et al. 2025 (arXiv 2504.04083) Table 2
+ADE,GPT-3 (few-shot),text-davinci-002 (GPT-3),175B,decoder-only,in-context,82.66,no,12 random training shots; ostensible FPs/FNs re-judged by crowd workers (lenient vs strict matching); micro-F1; fold protocol not stated,Wadhwa et al. (ACL 2023) Table 2
+CoNLL04,GPT-3 (few-shot + CoT),text-davinci-002 (GPT-3),175B,decoder-only,in-context,78.18,no,12 shots with hand-written CoT explanations; ostensible FPs/FNs re-judged by crowd workers (lenient vs strict matching); micro-F1,Wadhwa et al. (ACL 2023) Table 2
+NYT24-exact,GPT-3 (few-shot),text-davinci-002 (GPT-3),175B,decoder-only,in-context,61.79,no,20 shots; NYT of Zeng et al. 2018 (24 relations); entity types also required; human re-judgement policy for the NYT GPT-3 outputs not stated (crowd judged Flan-T5 outputs on NYT); 10.6% invalid outputs,Wadhwa et al. (ACL 2023) Table 2
+SemEval2010T8,RE4 (LLaMA-7B),LLaMA-7B,7B,decoder-only,fine-tuned,92.1,no,LoRA instruction tuning on the full training set with 30 retrieved demonstrations; micro-F1 excluding Other (not the official macro-F1); mean of 3 seeds,RE4 (IJCAI 2024) Table 2
+TACRED,RE4 (LLaMA-7B),LLaMA-7B,7B,decoder-only,fine-tuned,77.2,yes,"LoRA instruction tuning on the full training set, 15 retrieved demonstrations at inference; micro-F1 excluding no_relation; full test set; mean of 3 seeds",RE4 (IJCAI 2024) Table 2

@@ -1,0 +1,93 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data_core.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Célian Ringwald"
+  },
+  "text": {
+    "more": "",
+    "intro": "The 372 papers of the review and the 1,383 citations between them; ForceAtlas2 layout (LinLog). Node size: citations received from review papers. Papers linked to no other review paper (61) are in the grid below. green: models, orange: datasets, purple: benchmarks, blue: surveys. Other views: index.html?config=config.json (backbone), index.html?config=config_full.json (full network).",
+    "title": "Citation Network SciLEx RE (review papers only)"
+  },
+  "legend": {
+    "edgeLabel": "Cite",
+    "colorLabel": "Type of paper",
+    "nodeLabel": "Papers"
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": "typeofpaper",
+    "hoverBehavior": "dim"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": false,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "line",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#fff",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 5,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 12
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.8,
+      "minEdgeSize": 0.4,
+      "minNodeSize": 1.5,
+      "maxNodeSize": 14
+    },
+    "mouseProperties": {
+      "maxRatio": 40,
+      "minRatio": 0.5
+    }
+  },
+  "groups": [
+    {
+      "key": "survey",
+      "name": "Surveys",
+      "color": "rgb(0,183,218)"
+    },
+    {
+      "key": "model",
+      "name": "Models / methods",
+      "color": "rgb(104,173,54)"
+    },
+    {
+      "key": "dataset",
+      "name": "Datasets",
+      "color": "rgb(255,116,62)"
+    },
+    {
+      "key": "benchmark",
+      "name": "Benchmarks",
+      "color": "rgb(152,78,163)"
+    }
+  ],
+  "sizeOptions": [
+    {
+      "key": "default",
+      "name": "Default (review papers larger)"
+    },
+    {
+      "key": "In-Degree",
+      "name": "Citations (all sources)"
+    },
+    {
+      "key": "Cited by review papers",
+      "name": "Citations within the review corpus"
+    },
+    {
+      "key": "PageRank",
+      "name": "PageRank"
+    }
+  ]
+}

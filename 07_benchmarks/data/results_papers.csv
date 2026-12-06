@@ -1,0 +1,260 @@
+paper_key,year,title,collections
+24V57ZNG,2024,Variational Multi-Modal Hypergraph Attention Network for Multi-Modal Relation Extraction,Model or Method
+296AX68Y,2003,Introduction to the CoNLL-2003 Shared Task: Language-Independent Named Entity Recognition,Dataset
+2BLLCIED,2022,A Dataset for Hyper-Relational Extraction and a Cube-Filling Approach,Dataset
+2Q8IXBWI,2022,An Exploration of Prompt-Based Zero-Shot Relation Extraction Method,Benchmark
+2QXHLS6Z,2025,A Trustworthy Dataset for APT Intelligence with an Auto-Annotation Framework,Dataset
+2ZHQ5DPN,2021,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks,Model or Method
+3222N6S7,2022,BioRED: a rich biomedical relation extraction dataset,Dataset;Not annotated (C3)
+38YVNXFQ,2024,Retrieval-Augmented Generation-Based Relation Extraction,Model or Method;Not annotated (C3)
+3AGZHWHI,2024,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,Model or Method
+3BXFPS97,2022,A Survey on Knowledge-Enhanced Pre-trained Language Models,Benchmark
+3GCL8CIN,2019,Learning Dual Retrieval Module for Semi-supervised Relation Extraction,Model or Method
+3JH6LN54,2020,GenWiki: A Dataset of 1.3 Million Content-Sharing Text and Graphs for Unsupervised Graph-to-Text Generation,Dataset
+3PPZP3RF,2025,A survey on cutting-edge relation extraction techniques based on language models,Review or State of the art
+3Q3JPYIP,2025,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,Model or Method;Not annotated (C3)
+3Q45YLH8,2025,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE,Agreement sample (C2);Benchmark
+44RHS6N2,2021,Progressive Multi-task Learning with Controlled Information Flow for Joint Entity and Relation Extraction.,Model or Method
+486ZVE7Y,2025,GUIDEX: Guided Synthetic Data Generation for Zero-Shot Information Extraction,Model or Method;Not annotated (C3)
+4ARX9UN2,2024,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cross-modal Prompt Model,Model or Method
+4L3JJWCP,2019,Fine-tuning Pre-Trained Transformer Language Models to Distantly Supervised Relation Extraction,Model or Method
+4NDZSBGA,2020,Double Graph Based Reasoning for Document-level Relation Extraction,Model or Method
+4PNZHL3U,2025,UOREX: Towards Uncertainty-Aware Open Relation Extraction,Model or Method
+4TUHXV23,2020,A Frustratingly Easy Approach for Entity and Relation Extraction,Model or Method
+4V8WW8YL,2024,MASSIVE Multilingual Abstract Meaning Representation: A Dataset and Baselines for Hallucination Detection,Dataset
+4ZTC677B,2017,Position-aware Attention and Supervised Data Improve Slot Filling,Dataset;Not annotated (C3)
+57JQI755,2019,Joint extraction of entities and overlapping relations using position-attentive sequence labeling,Model or Method
+5HTUXIQM,2025,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,Model or Method
+5IMJV57T,2024,MaintIE: A Fine-Grained Annotation Schema and Benchmark for Information Extraction from Maintenance Short Texts,Benchmark;Not annotated (C3)
+5MXZR6AX,2021,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,Agreement sample (C2);Model or Method
+5N394HKI,2026,When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation,Benchmark;Not annotated (C3)
+5QY6CNZR,2024,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,Model or Method
+62ETFNBN,2019,Matching the Blanks: Distributional Similarity for Relation Learning,Model or Method
+68L4FK23,2024,LLM With Relation Classifier for Document-Level Relation Extraction,Model or Method
+6BE59RUX,2021,CodRED: A Cross-Document Relation Extraction Dataset for Acquiring Knowledge in the Wild,Agreement sample (C2);Dataset
+6D7DYW95,2022,Exploring Text Representations for Generative Temporal Relation Extraction,Model or Method
+6DIZR8ZU,2023,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,Model or Method
+6ELFUQFC,2021,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,Model or Method
+6GXJ4PX3,2019,A Constituency Parsing Tree based Method for Relation Extraction from Abstracts of Scholarly Publications,Model or Method
+6KRE9Y2H,2020,Effective Modeling of Encoder-Decoder Architecture for Joint Entity and Relation Extraction,Model or Method
+6PSH2XD2,2025,Uncertainty-Aware Active Meta-Learning for Few-Shot Text Classification,Model or Method
+6R7X9E7K,2024,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,Model or Method;Not annotated (C3)
+6ZSVI67W,2019,Sentence Embedding Alignment for Lifelong Relation Extraction,Dataset
+76WPJS3V,2024,Prompt Tuning for Few-shot Relation Extraction via Modeling Global and Local Graphs,Model or Method
+77BRGY97,2021,Multi-view Inference for Relation Extraction with Uncertain Knowledge.,Model or Method
+79EZCFJZ,2020,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders,Model or Method
+7F6LMXCA,2021,Injecting Knowledge Base Information into End-to-End Joint Entity and Relation Extraction and Coreference Resolution.,Model or Method
+7FZ3597B,2021,REBEL: Relation Extraction By End-to-end Language generation,Dataset
+7LGH753B,2025,FREDC: A Few-Shot Relation Extraction Dataset for Chinese,Dataset;Review or State of the art
+7PH952XK,2024,Distantly Supervised Relation Extraction Based on Residual Attention and Self Learning,Model or Method
+7UZRCBHT,2021,Document-level Relation Extraction as Semantic Segmentation,Model or Method
+7X3UKQHL,2022,CrossRE: A Cross-Domain Dataset for Relation Extraction,Dataset
+82IAII7J,2009,SemEval-2010 task 8: multi-way classification of semantic relations between pairs of nominals,Dataset
+89HTBWR7,2025,Information Extraction from Multi-Domain Scientific Documents: Methods and Insights,Model or Method
+8AEQCNMI,2019,A BERT-based Universal Model for Both Within- and Cross-sentence Clinical Temporal Relation Extraction,Model or Method
+8FNAUDAU,2019,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,Model or Method
+8JGMJCAQ,2022,DeepStruct: Pretraining of Language Models for Structure Prediction,Model or Method
+8S7RZAVX,2019,KnowledgeNet: A Benchmark Dataset for Knowledge Base Population,Agreement sample (C2);Dataset
+8UZS8J6U,2025,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,Model or Method
+8VEH3CZW,2024,Continual Relation Extraction via Sequential Multi-Task Learning,Model or Method
+8YYYVJ75,2024,GenRES: Rethinking Evaluation for Generative Relation Extraction in the Era of Large Language Models,Agreement sample (C2);Benchmark
+94WZDL7N,2020,GDPNet: Refining Latent Multi-View Graph for Relation Extraction.,Model or Method
+9EIUB54G,2020,LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention,Model or Method
+9HBQXG7V,2017,Context-Aware Representations for Knowledge Base Relation Extraction,Dataset
+9J8SNVLX,2022,Few-Shot Document-Level Relation Extraction,Dataset
+9KEDLAIQ,2024,PolyNERE: A Novel Ontology and Corpus for Named Entity Recognition and Relation Extraction in Polymer Science Domain,Dataset;Review or State of the art
+9KV3ZD4I,2024,Adaptive Prompting for Continual Relation Extraction: A Within-Task Variance Perspective,Model or Method
+9PSH3MML,2021,Knowledge Graph Based Synthetic Corpus Generation for Knowledge-Enhanced Language Model Pre-training,Dataset
+9TWLL53D,2020,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,Model or Method
+9W4JGJVB,2020,Document-Level Relation Extraction with Reconstruction,Model or Method
+9ZUX9X9B,2021,Document-Level Event Argument Extraction by Conditional Generation,Model or Method
+A5YJ5WPQ,2020,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,Dataset
+AC7DVF32,2024,Towards Better Multi-task Learning: A Framework for Optimizing Dataset Combinations in Large Language Models,Benchmark;Model or Method
+AHV25EAR,2024,A Few-Shot Approach for Relation Extraction Domain Adaptation using Large Language Models,Model or Method;Not annotated (C3)
+AJURR4MN,2019,Graph Neural Networks with Generated Parameters for Relation Extraction,Model or Method
+APRM2UYC,2019,"Entity, Relation, and Event Extraction with Contextualized Span Representations.",Model or Method
+AQCVD2BD,2009,Distant supervision for relation extraction without labeled data,Model or Method
+AYPVLJHH,2024,Document-level Clinical Entity and Relation extraction via Knowledge Base-Guided Generation,Model or Method
+AZHE8Q6T,2021,A Trigger-Sense Memory Flow Framework for Joint Entity and Relation Extraction,Model or Method
+B6SZC3GW,2020,Modeling Dense Cross-Modal Interactions for Joint Entity-Relation Extraction,Model or Method
+BB2IB652,2021,An End-to-end Model for Entity-level Relation Extraction using Multi-instance Learning,Model or Method
+BCCMRHG7,2026,An LLM + ASP Workflow for Joint Entity-Relation Extraction,Model or Method;Review or State of the art
+BDCWEM32,2019,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,Benchmark
+BEGQMKW5,2019,Neural Relation Extraction for Knowledge Base Enrichment,Dataset
+BKBZYRUX,2025,Enhancing biomedical relation extraction with directionality,Dataset;Model or Method;Review or State of the art
+BS8TQIAM,2020,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,Model or Method
+BVFH4JQ4,2024,Towards Realistic Few-Shot Relation Extraction: A New Meta Dataset and Evaluation,Dataset
+BXZFX3CA,2019,Attention Neural Model for Temporal Relation Extraction,Model or Method
+CB6GCZG3,2020,Learning from Context or Names? An Empirical Study on Neural Relation Extraction,Model or Method
+CCIH2YYG,2023,Infusing Hierarchical Guidance into Prompt Tuning: A Parameter-Efficient Framework for Multi-level Implicit Discourse Relation Recognition,Model or Method
+CH6VXDNJ,2021,CIL: Contrastive Instance Learning Framework for Distantly Supervised Relation Extraction.,Model or Method
+CJ9K9DK2,2022,A Survey on Neural Open Information Extraction: Current Status and   Future Directions,Agreement sample (C2);Review or State of the art
+CK7EQN8M,2020,WNUT-2020 Task 1 Overview: Extracting Entities and Relations from Wet Lab Protocols,Dataset
+CTE6PHGE,2019,Attention Guided Graph Convolutional Networks for Relation Extraction,Model or Method
+CTRE5RZC,2019,COMET: Commonsense Transformers for Automatic Knowledge Graph Construction,Model or Method
+CU47Z9GW,2018,Constructing Datasets for Multi-hop Reading Comprehension Across Documents,Dataset;Not annotated (C3)
+CVVLLV2E,2021,ReGen: Reinforcement Learning for Text and Knowledge Base Generation using Pretrained Language Models,Model or Method
+CW7AU8GY,2024,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,Model or Method
+D3Q46JF2,2021,Learning Logic Rules for Document-Level Relation Extraction.,Model or Method
+DCPQS64K,2024,Large language models for generative information extraction: a survey,Review or State of the art
+DRF29YUT,2021,UniRE: A Unified Label Space for Entity Relation Extraction,Model or Method
+DX9YBYQX,2018,SemEval-2018 Task 7: Semantic Relation Extraction and Classification in Scientific Papers,Dataset
+DZ2BRQA8,2024,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,Model or Method
+ED95Y6G2,2019,Neural Relation Extraction for Knowledge Base Enrichment,Model or Method
+EGQ3DWPX,2022,Packed Levitated Marker for Entity and Relation Extraction,Model or Method;Not annotated (C3)
+EMUQ98JA,2021,Discriminative Reasoning for Document-level Relation Extraction.,Model or Method
+EQEJXLXB,2026,JTPRO: A Joint Tool-Prompt Reflective Optimization Framework for Language Agents,Model or Method
+ETH4Z466,2020,"The 2020 Bilingual, Bi-Directional WebNLG+ Shared Task: Overview and Evaluation Results (WebNLG+ 2020)",Dataset
+EUD3BBYX,2025,Generating Diverse Training Samples for Relation Extraction with Large Language Models,Model or Method
+EV4JAK9V,2022,Unified Structure Generation for Universal Information Extraction,Model or Method
+EX3TTA6L,2020,SciREX: A Challenge Dataset for Document-Level Information Extraction,Dataset
+EYRN53HP,2025,RELATE: Relation Extraction in Biomedical Abstracts with LLMs and Ontology Constraints,Model or Method
+EZWRWVF2,2020,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,Model or Method
+F74N5LGN,2024,Feature-augmented model for multilingual discourse relation classification,Model or Method
+F9P5J7XT,2019,GraphRel: Modeling Text as Relational Graphs for Joint Entity and Relation Extraction,Model or Method
+F9ZCQS2K,2021,Extracting Event Temporal Relations via Hyperbolic Geometry,Model or Method
+FCHJL5IX,2021,ZS-BERT: Towards Zero-Shot Relation Extraction with Attribute Representation Learning,Model or Method
+FD2WPTU7,2021,Utilizing Relative Event Time to Enhance Event-Event Temporal Relation Extraction,Model or Method
+FFJA9FXH,2023,DREEAM: Guiding Attention with Evidence for Improving Document-Level Relation Extraction,Model or Method
+FG6KPQ6Y,2020,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Network,Model or Method
+FMJIITCL,2022,Biographical: A Semi-Supervised Relation Extraction Dataset,Dataset
+FNNDSH7R,2024,Analysing zero-shot temporal relation extraction on clinical notes using temporal consistency,Model or Method
+FPTFHHZ3,2024,Document-level Causal Relation Extraction with Knowledge-guided Binary Question Answering,Model or Method
+FU8RM7WC,2024,Few-Shot Relation Extraction with Hybrid Visual Evidence,Model or Method
+FVE2QLRY,2025,An Entity-Relation Extraction Method Based on the Mixture-of-Experts Model and Dependency Parsing,Model or Method
+FWXAI2VX,2024,Consistent Document-Level Relation Extraction via Counterfactuals,Model or Method;Not annotated (C3)
+G7SF5CT2,2022,GenIE: Generative Information Extraction,Agreement sample (C2);Model or Method
+G94TBTWE,2019,Beyond Word Attention: Using Segment Attention in Neural Relation Extraction,Model or Method
+GRMX8AMY,2019,Joint Type Inference on Entities and Relations via Graph Convolutional Networks,Model or Method
+GSP8HNNM,2020,Asking Effective and Diverse Questions: A Machine Reading Comprehension based Framework for Joint Entity-Relation Extraction,Model or Method
+GXCD2KWI,2019,A Walk-based Model on Entity Graphs for Relation Extraction,Model or Method
+GXJVEQUK,2024,CO-Fun: A German Dataset on Company Outsourcing in Fund Prospectuses for Named Entity Recognition and Relation Extraction,Dataset;Review or State of the art
+HCE4LTNT,2024,AutoRE: Document-Level Relation Extraction with Large Language Models,Model or Method;Not annotated (C3)
+HLVGXYXY,2024,One-shot relation retrieval in news archives: adapting N-way K-shot relation classification for efficient knowledge extraction,Model or Method
+HLYWSVN9,2024,A LayoutLMv3-Based Model for Enhanced Relation Extraction in Visually-Rich Documents,Model or Method
+HS9ZVCMV,2021,Label Verbalization and Entailment for Effective Zero and Few-Shot Relation Extraction.,Model or Method
+HTQYSA9L,2022,Prompt for Extraction? PAIE: Prompting Argument Interaction for Event Argument Extraction,Model or Method
+I59QF9CS,2025,A Benchmark for End-to-End Zero-Shot Biomedical Relation Extraction with LLMs: Experiments with OpenAI Models,Benchmark;Not annotated (C3)
+IC3CYINY,2024,Domain-aware and Co-adaptive Feature Transformation for Domain Adaption Few-shot Relation Extraction,Model or Method
+IGWPSIXS,2021,A Partition Filter Network for Joint Entity and Relation Extraction,Model or Method
+IKI9FNCZ,2021,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,Model or Method
+ILTZ7IUU,2024,A Comprehensive Survey on Document-Level Information Extraction,Review or State of the art
+J3RAFH3Z,2026,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,Model or Method
+J6YUMN6B,2020,Global-to-Local Neural Networks for Document-Level Relation Extraction,Model or Method
+J858WCXJ,2019,Span-Level Model for Relation Extraction,Model or Method
+JF9WF8AK,2020,KILT: a Benchmark for Knowledge Intensive Language Tasks,Benchmark
+JP9ZXDP6,2024,Enhancing zero-shot relation extraction with a dual contrastive learning framework and a cross-attention module,Model or Method
+JR928C2Y,2025,Zero-Shot Document-Level Biomedical Relation Extraction via Scenario-based Prompt Design in Two-Stage with LLM,Model or Method;Not annotated (C3)
+JSD2N858,2024,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,Model or Method;Not annotated (C3)
+JWL2WADR,2020,Document-Level Relation Extraction with Adaptive Thresholding and Localized Context Pooling,Model or Method
+JYDBKKGZ,2025,Automatic Prompt Optimization for Knowledge Graph Construction: Insights from an Empirical Study,Benchmark
+K4674E8Z,2018,"Multi-Task Identification of Entities, Relations, and Coreference for Scientific Knowledge Graph Construction",Dataset
+K6TIXUKZ,2024,An Autoregressive Text-to-Graph Framework for Joint Entity and Relation Extraction,Model or Method;Not annotated (C3)
+KBDBGLVZ,2025,Kastor: Fine-Tuned Small Language Models for Shape-Based Active Relation Extraction,Model or Method
+KCCRKLFP,2023,DocRED-FE: A Document-Level Fine-Grained Entity And Relation Extraction Dataset,Dataset
+KCJV4EVD,2025,MAQInstruct: Instruction-based Unified Event Relation Extraction,Model or Method
+KDQU754Q,2024,Revisiting Document-Level Relation Extraction with Context-Guided Link Prediction,Model or Method
+KHBIVBUH,2021,Neural relation extraction: a review,Agreement sample (C2);Review or State of the art
+KIH6ILEG,2021,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,Review or State of the art
+KVNCQTXA,2018,Extracting Relational Facts by an End-to-End Neural Model with Copy Mechanism,Dataset
+KVP8ISSW,2024,Improving Distantly Supervised Relation Extraction with Multi-Level Noise Reduction,Model or Method
+KYJPBY3Y,2026,Information extraction from clinical notes: are we ready to switch to large language models?,Agreement sample (C2);Benchmark
+L3KUZULS,2021,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,Model or Method
+L3T33GNU,2026,Re2-DocRED: Revisiting Revisited-DocRED for Joint Entity and Relation Extraction,Dataset;Model or Method
+L4P2L3SH,2019,Sentence Embedding Alignment for Lifelong Relation Extraction,Model or Method
+L77WIUIK,2024,The overview of the BioRED (Biomedical Relation Extraction Dataset) track at BioCreative VIII,Not annotated (C3);Review or State of the art
+L7VZM3JH,2020,Contrastive Triple Extraction with Generative Transformer.,Model or Method
+L9IRLA7C,2025,R1-RE: Cross-Domain Relation Extraction with RLVR,Model or Method;Not annotated (C3)
+LDVQHAAU,2020,Towards Accurate and Consistent Evaluation: A Dataset for Distantly-Supervised Relation Extraction.,Agreement sample (C2);Dataset
+LEFZIZGN,2020,MICK: A Meta-Learning Framework for Few-shot Relation Classification with Small Training Data,Model or Method
+LGU8LGES,2022,Autoregressive Structured Prediction with Language Models,Model or Method
+LH5GL8FX,2020,ZeroShotCeres: Zero-Shot Relation Extraction from Semi-Structured Webpages.,Model or Method
+LTXYGLL6,2021,SIRE: Separate Intra- and Inter-sentential Reasoning for Document-level Relation Extraction,Model or Method
+LY2GIBDH,2020,CASIE: Extracting Cybersecurity Event Information from Text,Dataset
+LZUVLBND,2024,Guided Distant Supervision for Multilingual Relation Extraction Data: Adapting to a New Language,Dataset;Model or Method;Review or State of the art
+M2HVLRDA,2014,HiEve: A Corpus for Extracting Event Hierarchies from News Stories,Dataset
+MA9UPT9Z,2022,From Discrimination to Generation: Knowledge Graph Completion with Generative Transformer,Model or Method
+MFY3VDY6,2024,"ReLiK: Retrieve and LinK, Fast and Accurate Entity Linking and Relation Extraction on an Academic Budget",Model or Method;Not annotated (C3)
+MZZ4Q8NY,2021,Document-Level Event Argument Extraction by Conditional Generation,Dataset
+N2KVEF4I,2013,"SemEval-2013 Task 1: TempEval-3: Evaluating Time Expressions, Events, and Temporal Relations",Dataset
+NF6HAWLI,2018,FewRel: A Large-Scale Supervised Few-Shot Relation Classification Dataset with State-of-the-Art Evaluation,Dataset
+NFLK7LR6,2024,Preserving Generalization of Language models in Few-shot Continual Relation Extraction,Model or Method
+NUM26HEG,2019,DocRED: A Large-Scale Document-Level Relation Extraction Dataset,Model or Method
+P5ZLNV29,2024,"EnzChemRED, a rich enzyme chemistry relation extraction dataset",Dataset;Review or State of the art
+P63NXF48,2021,Temporal Relation Extraction in Clinical Texts,Benchmark;Review or State of the art
+P7SEDC7F,2025,Trusted Knowledge Extraction for Operations and Maintenance Intelligence,Benchmark;Model or Method
+PG4RWSTE,2025,WebNLG-IT: Construction of an aligned RDF-Italian corpus through Machine Translation techniques,Dataset
+PGFQ4DEF,2019,Connecting Language and Knowledge with Heterogeneous Representations for Neural Relation Extraction,Model or Method
+PHYATTNC,2025,MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model,Model or Method
+PKAQGKWN,2019,Bootstrapping Generators from Noisy Data,Dataset
+PPPS86AE,2024,Leveraging shortest dependency paths in low-resource biomedical relation extraction,Model or Method
+PQWPZKHW,2019,Meta-Learning Improves Lifelong Relation Extraction,Model or Method
+PQWZI288,2022,Eider: Empowering Document-level Relation Extraction with Efficient Evidence Extraction and Inference-stage Fusion.,Model or Method
+PX4BEAFB,2020,"More Data, More Relations, More Context and More Openness: A Review and Outlook for Relation Extraction",Agreement sample (C2);Review or State of the art
+PYASTM64,2023,S2ynRE: Two-stage Self-training with Synthetic data for Low-resource Relation Extraction,Model or Method
+Q6VS9ZBZ,2024,FIRE: A Dataset for Financial Relation Extraction,Dataset
+QIN6FV65,2026,Adapting WebNLG to DBpedia Evolution for Evaluating LLM-based Triple Extraction,Dataset;Model or Method
+QM8IAMWD,2024,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,Model or Method
+QP34XXX3,2021,HacRED: A Large-Scale Relation Extraction Dataset Toward Hard Cases in Practical Applications,Dataset
+QUUM5NQ7,2020,A Relation-Specific Attention Network for Joint Entity and Relation Extraction,Model or Method
+R5ADR6E3,2024,Unleashing the Power of Large Language Models in Zero-shot Relation Extraction via Self-Prompting,Model or Method
+RH6HV3B5,2019,DocRED: A Large-Scale Document-Level Relation Extraction Dataset,Dataset
+RNKU3T4G,2021,TDEER: An Efficient Translating Decoding Schema for Joint Extraction of Entities and Relations.,Model or Method
+RQ4YQUDI,2020,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction,Model or Method
+RR2JIJW7,2022,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study,Benchmark
+RSHSIG9S,2024,Dissecting Biases in Relation Extraction: A Cross-Dataset Analysis on People’s Gender and Origin,Benchmark;Model or Method;Review or State of the art
+RSSV6MY7,2023,Revisiting Relation Extraction in the era of Large Language Models,Model or Method
+RSUHPF6S,2026,A Domain-Specific Curated Benchmark for Entity and Document-Level Relation Extraction,Benchmark;Not annotated (C3)
+S3DINC5K,2019,Learning the Extraction Order of Multiple Relational Facts in a Sentence with Reinforcement Learning,Model or Method
+SE89IIXL,2019,FewRel 2.0: Towards More Challenging Few-Shot Relation Classification,Dataset
+SJP4SZ5K,2022,KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction,Model or Method
+SUDG37BT,2022,Generative Knowledge Graph Construction: A Review,Review or State of the art
+SUVF83ZP,2022,Selecting Optimal Context Sentences for Event-Event Relation Extraction.,Model or Method
+SYERSNEZ,2021,Revisiting Few-shot Relation Classification: Evaluation Data and Classification Schemes,Dataset
+T5LZL8NI,2016,SemEval-2016 Task 12: Clinical TempEval,Dataset
+T5SJTTLN,2019,Distant Supervision Relation Extraction with Intra-Bag and Inter-Bag Attentions,Model or Method
+T7JXWKC8,2022,Revisiting DocRED -- Addressing the False Negative Problem in Relation Extraction,Dataset
+TAC2IXCZ,2024,"SciER: An Entity and Relation Extraction Dataset for Datasets, Methods, and Tasks in Scientific Documents",Dataset;Not annotated (C3)
+TCFQ4CKD,2017,Cross-Sentence N-ary Relation Extraction with Graph LSTMs,Dataset
+TCLZCW43,2019,"X-WikiRE: A Large, Multilingual Resource for Relation Extraction as Machine Comprehension",Dataset
+TJUR6VQL,2025,Summarization for Generative Relation Extraction in the Microbiome Domain,Model or Method
+TSI5M66W,2024,How important is domain-specific language model pretraining and instruction finetuning for biomedical relation extraction?,Benchmark;Model or Method;Review or State of the art
+TV9S9LUG,2022,ClarET: Pre-training a Correlation-Aware Context-To-Event Transformer for Event-Centric Generation and Classification,Model or Method
+TX3ENUAM,2022,DORE: Document Ordered Relation Extraction based on Generative Framework,Model or Method
+TZMSBRP7,2021,DWIE: An entity-centric dataset for multi-task document-level information extraction,Dataset;Not annotated (C3)
+U2ZRI9CP,2024,Improving Continual Few-shot Relation Extraction through Relational Knowledge Distillation and Prototype Augmentation,Model or Method
+U3EPVFBC,2021,REBEL: Relation Extraction By End-to-end Language generation,Model or Method
+UBIVEBHV,2024,End-to-end Learning of Logical Rules for Enhancing Document-level Relation Extraction,Model or Method
+UCZTV6KI,2019,Document-Level N-ary Relation Extraction with Multiscale Representation Learning,Model or Method
+UGNNVVR3,2023,Exploiting Asymmetry for Synthetic Training Data Generation: SynthIE and the Case of Information Extraction,Model or Method
+UQ8QE377,2020,Span-based Joint Entity and Relation Extraction with Transformer Pre-training,Model or Method;Not annotated (C3)
+UUHVZ8HY,2024,Reward-based Input Construction for Cross-document Relation Extraction,Model or Method
+VDBQVHUM,2024,Grasping the Essentials: Tailoring Large Language Models for Zero-Shot Relation Extraction,Model or Method
+VLIXAT3X,2024,Relation Semantic Guidance and Entity Position Location for Relation Extraction,Model or Method
+VNGKTIWW,2025,"Few-Shot, No Problem: Descriptive Continual Relation Extraction",Benchmark
+VSAVPIBS,2021,Structured Prediction as Translation between Augmented Natural Languages,Model or Method
+VSKIA7VB,2022,What do You Mean by Relation Extraction? A Survey on Datasets and Study on Scientific Relation Classification,Benchmark;Review or State of the art
+VTB8EMJS,2020,Revisiting Unsupervised Relation Extraction,Model or Method
+VVJBIGI3,2025,GLiREL - Generalist Model for Zero-Shot Relation Extraction,Model or Method;Not annotated (C3)
+VX6Z9J3X,2021,ZS-BERT: Towards Zero-Shot Relation Extraction with Attribute Representation Learning,Dataset
+W8INATCW,2024,Are LLMs Good Annotators for Discourse-level Event Relation Extraction?,Benchmark
+WQPGDJU6,2020,Coreferential Reasoning Learning for Language Representation,Model or Method
+XBZS6JHH,2017,Creating Training Corpora for NLG Micro-Planners,Dataset
+XGYX5TND,2021,Improving Distantly-Supervised Relation Extraction Through BERT-Based Label and Instance Embeddings,Model or Method
+XQWYVFIL,2021,BERT-GT: Cross-sentence n-ary relation extraction with BERT and Graph Transformer,Model or Method
+Y6CYWDLI,2022,RelationPrompt: Leveraging Prompts to Generate Synthetic Data for Zero-Shot Relation Triplet Extraction,Agreement sample (C2);Model or Method
+Y6SRC6D9,2019,BioRelEx 1.0: Biological Relation Extraction Benchmark,Dataset
+YA6KKHMI,2024,Biomedical relation extraction method based on ensemble learning and attention mechanism,Model or Method
+YHEJ5U7L,2021,MRN: A Locally and Globally Mention-Based Reasoning Network for Document-Level Relation Extraction.,Model or Method
+YLQ22L9F,2025,Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion,Benchmark
+YQHLC8MD,2020,Reasoning with Latent Structure Refinement for Document-Level Relation Extraction,Model or Method
+YYTHYUKL,2021,Curriculum-Meta Learning for Order-Robust Continual Relation Extraction.,Model or Method
+Z3CRIHLM,2024,TacoERE: Cluster-aware Compression for Event Relation Extraction,Model or Method
+Z887A96B,2023,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,Model or Method
+Z9V99IYQ,2023,RED$^{\rm FM}$: a Filtered and Multilingual Relation Extraction Dataset,Dataset
+ZASPSKQC,2021,WikiGraphs: A Wikipedia Text - Knowledge Graph Paired Dataset,Dataset
+ZAZAAYEN,2021,Re-TACRED: Addressing Shortcomings of the TACRED Dataset,Dataset
+ZBGQMNX7,2024,MatSciRE: Leveraging Pointer Networks to Automate Entity and Relation Extraction for Material Science Knowledge-base Construction,Model or Method
+ZJ75ZR24,2019,A Structured Learning Approach to Temporal Relation Extraction,Model or Method
+ZKXAYE88,2020,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,Model or Method
+ZL77T2EN,2024,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",Review or State of the art

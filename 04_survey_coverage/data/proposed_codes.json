@@ -1,0 +1,152 @@
+{
+ "_about": "V7 codes PROPOSED for the surveys not yet coded in Zotero, read from their full text (LLM reading, 2026-11-18), pending validation by the expert. Used by 02_survey_dimensions.py only for surveys without codes in the release; rows using them are marked * in the table. Once validated, add the tags in Zotero and remove the entry.",
+ "52UUQ6ML": {
+  "source": "full text, ACL Anthology PDF",
+  "SURVEY_TYPE": [
+   "Qualitative"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "PartialSLR"
+  ],
+  "COVERAGE_START": [
+   "2012"
+  ],
+  "COVERAGE_END": [
+   "2021"
+  ],
+  "TASK": [
+   "RE",
+   "NER",
+   "EL",
+   "QA",
+   "Other"
+  ],
+  "SW_COVERAGE": [
+   "Section"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "notes": "Systematic mapping study (507 papers). Protocol, query, 6 databases, criteria reported; selection flow only 746 -> 507 (borderline FullSLR)."
+ },
+ "5DAANEKT": {
+  "source": "full text, arXiv 2306.02051v3 (ACM CSUR version of record)",
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "COVERAGE_START": [],
+  "COVERAGE_END": [],
+  "TASK": [
+   "RE",
+   "RC"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "LLMExtraction",
+   "Cost"
+  ],
+  "notes": "No method section (selection on significance and diversity). Tables 2 and 7 compile F1 from other papers. Coverage not stated (references 2002-2024). OpenRE only as a future direction."
+ },
+ "T8ZJ73VR": {
+  "source": "full text, Semantic Web journal accepted manuscript (swj3894)",
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "PartialSLR"
+  ],
+  "COVERAGE_START": [
+   "2013"
+  ],
+  "COVERAGE_END": [
+   "2023"
+  ],
+  "TASK": [
+   "RE",
+   "NER",
+   "EL",
+   "OpenRE"
+  ],
+  "SW_COVERAGE": [
+   "Central"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "EvaluationCritique",
+   "Reproducibility"
+  ],
+  "notes": "Protocol (Budgen & Brereton), queries, 6 sources, IC/EC reported; selection flow only 150 -> 15 without stage counts (borderline FullSLR). Table 9 compiles scores of the 15 approaches."
+ },
+ "N5NLIBHM": {
+  "source": "full text, Springer open-access PDF (AI Review 58:34, online Dec 2024)",
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "COVERAGE_START": [],
+  "COVERAGE_END": [],
+  "TASK": [
+   "RE",
+   "RC",
+   "RI",
+   "OpenRE",
+   "NaryRE",
+   "EventExtraction"
+  ],
+  "SW_COVERAGE": [
+   "Mention"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "0"
+  ],
+  "notes": "No search protocol; Tables 5-8 compile scores (about 71 models) from other papers. Period not stated (references 1976-2024)."
+ },
+ "LLNGKF6M": {
+  "source": "full text, ACM open-access HTML (ACM CSUR 58(2), art. 40)",
+  "SURVEY_TYPE": [
+   "Qualitative",
+   "ResultsCompilation"
+  ],
+  "SURVEY_METHODOLOGY": [
+   "None"
+  ],
+  "COVERAGE_START": [],
+  "COVERAGE_END": [],
+  "TASK": [
+   "RC",
+   "RE"
+  ],
+  "SW_COVERAGE": [
+   "Section"
+  ],
+  "DATASET_MODEL_INTERACTION": [
+   "Mention"
+  ],
+  "REPORTS": [
+   "Cost",
+   "LLMExtraction"
+  ],
+  "notes": "No search protocol. Tables 6-9 compile FewRel/TACRED/TACREV/SemEval scores from other papers. KG integration has its own (future-direction) subsection 6.2. Period not stated (prompt-based methods 2021-2024)."
+ }
+}

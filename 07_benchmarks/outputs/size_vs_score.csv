@@ -1,0 +1,214 @@
+config,family,system,params,architecture,backbone,score,gap,source
+ACE2005,End-to-end F1,PL-Marker (ALBERT),223000000.0,encoder-only,albert-xxlarge-v1 (ACE04/05); scibert-scivocab-uncased (SciERC); bert-base-uncased also on ACE,73.0,0.0,backbone size
+ACE2005,End-to-end F1,ATG,110000000.0,encoder-decoder / GLM,SciBERT (SciERC); DeBERTa-v3 (size not stated) for CoNLL04/ACE05,68.7,-4.3,backbone size
+ACE2005,End-to-end F1,GraphER,223000000.0,encoder-only,"albert-xxlarge-v1 (ACE05, CoNLL04); scibert_scivocab_uncased (SciERC)",68.4,-4.6,backbone size
+ACE2005,End-to-end F1,TableSequence,223000000.0,encoder-only,ALBERT-xxlarge-v1 + GloVe + table/sequence encoders,67.6,-5.4,backbone size
+ACE2005,End-to-end F1,DeepStruct,10000000000.0,encoder-decoder / GLM,GLM-10B,66.8,-6.2,stated
+ACE2005,End-to-end F1,PFN,223000000.0,encoder-only,ALBERT-xxlarge-v1 (ADE best); bert-base-cased (NYT/WebNLG); SciBERT (SciERC),66.8,-6.2,backbone size
+ACE2005,End-to-end F1,TriMF,110000000.0,encoder-only,"BERT (base size, 768-d; variant not named) / SciBERT on SciERC",66.49,-6.51,backbone size
+ACE2005,End-to-end F1,UniRE (ALBERT XXLARGE),223000000.0,encoder-only,ALBERT-xxlarge-v1 (ACE05); SciBERT on SciERC,66.0,-7.0,backbone size
+ACE2005,End-to-end F1,SPTree,30000000.0,no pre-trained model,"word2vec (200d, Wikipedia) + BiLSTM + tree-LSTM",65.3,-7.7,estimate
+ACE2005,End-to-end F1,Structured Prediction as Translation between Augmented Natural Languages,220000000.0,encoder-decoder / GLM,T5-base,63.7,-9.3,stated
+ACE2005,End-to-end F1,DyGIE++,110000000.0,encoder-only,BERT-base,63.4,-9.6,backbone size
+ACE2005,End-to-end F1,No walks l = 1,30000000.0,no pre-trained model,"pre-trained 200d word embeddings + BiLSTM, walk-based entity graph",62.7,-10.3,estimate
+ACE2005,End-to-end F1,MRC4ERE++,110000000.0,encoder-only,BERT-base (cased),62.1,-10.9,backbone size
+ACE2005,End-to-end F1,GCN (dynamic + hard),30000000.0,no pre-trained model,GloVe (100d) + BiLSTM + GCN,59.1,-13.9,estimate
+ADE,End-to-end F1,PFN,223000000.0,encoder-only,ALBERT-xxlarge-v1 (ADE best); bert-base-cased (NYT/WebNLG); SciBERT (SciERC),83.2,0.0,backbone size
+ADE,End-to-end F1,CMAN,30000000.0,no pre-trained model,word embeddings + char-BiLSTM + ELMo (1024d) + BiLSTM-enhanced self/label attention units (d=128),81.14,-2.06,estimate
+ADE,End-to-end F1,Structured Prediction as Translation between Augmented Natural Languages,220000000.0,encoder-decoder / GLM,T5-base,80.6,-2.6,stated
+ADE,End-to-end F1,TableSequence,223000000.0,encoder-only,ALBERT-xxlarge-v1 + GloVe + table/sequence encoders,80.1,-3.1,backbone size
+ADE,End-to-end F1,SpERT,110000000.0,encoder-only,"bert-base-cased (CoNLL04, ADE); SciBERT cased (SciERC)",79.24,-3.96,stated
+ADE,End-to-end F1,Multi-head + AT,30000000.0,no pre-trained model,"word2vec + char-BiLSTM + BiLSTM + CRF, adversarial training",75.5,-7.7,estimate
+ADE,End-to-end F1,Multi-head,30000000.0,no pre-trained model,word2vec + char-BiLSTM + BiLSTM + CRF,74.6,-8.6,estimate
+ADE,End-to-end F1,BiLSTM + SDP,30000000.0,no pre-trained model,Pre-trained biomedical word embeddings (200d) + char-CNN + BiLSTM over shortest dependency path,71.4,-11.8,estimate
+CDR,Document F1,DORE-BioBART large,406000000.0,encoder-decoder / GLM,BioBART-large,72.6,0.0,backbone size
+CDR,Document F1,BioREDirect (Ours),110000000.0,encoder-only,BioREx pre-trained model (PubMedBERT-base further trained on 9 biomedical RE datasets) + soft prompts + multi-task heads,71.4,-1.2,backbone size
+CDR,Document F1,SciBERT-ATLOP,110000000.0,encoder-only,SciBERT (cased),69.4,-3.2,backbone size
+CDR,Document F1,SSAN Biaffine,110000000.0,encoder-only,SciBERT,68.7,-3.9,backbone size
+CDR,Document F1,GLRE,110000000.0,encoder-only,BERT-base-uncased (DocRED); BioBERT-Base v1.1 (CDR),68.6,-4.0,backbone size
+CDR,Document F1,BERT-GT,110000000.0,encoder-only,"BlueBERT (PubMed, base) + Graph Transformer",65.99,-6.61,backbone size
+CDR,Document F1,MRN,30000000.0,no pre-trained model,GloVe (DocRED) / PubMed word2vec (CDR) / random (GDA) embeddings + BiLSTM + mention-based reasoning,65.9,-6.7,estimate
+CDR,Document F1,LSR,30000000.0,no pre-trained model,GloVe + BiLSTM (BERT-base uncased variant on DocRED),64.8,-7.8,estimate
+CDR,Document F1,EoG,30000000.0,no pre-trained model,PubMed word2vec embeddings + BiLSTM + edge-oriented graph,63.6,-9.0,estimate
+CDR,Document F1,BRAN,30000000.0,no pre-trained model,"Transformer encoder (self-attention + convolutions) trained from scratch, BPE embeddings (no pre-trained LM)",62.1,-10.5,estimate
+ChemProt,Classification F1,SARE,330000000.0,encoder-only,"Stacking ensemble of BioBERT + BlueBERT + PubMedBERT (each base, 12 layers, 768 hidden) + attention",82.8,0.0,estimate
+ChemProt,Classification F1,PubMedBERT+CLEK,110000000.0,encoder-only,PubMedBERT (base),78.7,-4.1,backbone size
+ChemProt,Classification F1,PubMedBERT,110000000.0,encoder-only,"PubMedBERT (BERT-base, uncased, trained from scratch on PubMed)",77.24,-5.56,backbone size
+ChemProt,Classification F1,BioBERT,110000000.0,encoder-only,"BioBERT (initialized from BERT-base-cased, pre-trained on PubMed/PMC)",76.46,-6.34,backbone size
+ChemProt,Classification F1,Our BERT Large (P),340000000.0,encoder-only,"BERT-large, continued pre-training on PubMed abstracts (BlueBERT-Large P)",74.4,-8.4,backbone size
+CoNLL04,End-to-end F1,Flan T5 (Large) + GPT-3-generated CoT,780000000.0,encoder-decoder / GLM,Flan-T5-large (fine-tuned on CoT explanations generated by GPT-3 text-davinci-002),80.76,0.0,backbone size
+CoNLL04,End-to-end F1,DeepStruct,10000000000.0,encoder-decoder / GLM,GLM-10B,78.3,-2.46,stated
+CoNLL04,End-to-end F1,GraphER + Edge features,223000000.0,encoder-only,"albert-xxlarge-v1 (ACE05, CoNLL04); scibert_scivocab_uncased (SciERC)",76.6,-4.16,backbone size
+CoNLL04,End-to-end F1,ASP + l,3000000000.0,encoder-decoder / GLM,T0-3B,76.3,-4.46,stated
+CoNLL04,End-to-end F1,REBELpre-training,406000000.0,encoder-decoder / GLM,BART-large,75.4,-5.36,backbone size
+CoNLL04,End-to-end F1,ReLiK-L,467000000.0,encoder-only,DeBERTa-v3-large reader + E5-small retriever,75.0,-5.76,stated
+CoNLL04,End-to-end F1,TableSequence,223000000.0,encoder-only,ALBERT-xxlarge-v1 + GloVe + table/sequence encoders,73.6,-7.16,backbone size
+CoNLL04,End-to-end F1,CMAN,30000000.0,no pre-trained model,word embeddings + char-BiLSTM + ELMo (1024d) + BiLSTM-enhanced self/label attention units (d=128),72.97,-7.79,estimate
+CoNLL04,End-to-end F1,SpERT,110000000.0,encoder-only,"bert-base-cased (CoNLL04, ADE); SciBERT cased (SciERC)",72.87,-7.89,stated
+CoNLL04,End-to-end F1,TriMF,110000000.0,encoder-only,"BERT (base size, 768-d; variant not named) / SciBERT on SciERC",72.35,-8.41,backbone size
+CoNLL04,End-to-end F1,MRC4ERE++,110000000.0,encoder-only,BERT-base (cased),71.9,-8.86,backbone size
+CoNLL04,End-to-end F1,Structured Prediction as Translation between Augmented Natural Languages,220000000.0,encoder-decoder / GLM,T5-base,71.4,-9.36,stated
+CoNLL04,End-to-end F1,Multi-head + AT,30000000.0,no pre-trained model,"word2vec + char-BiLSTM + BiLSTM + CRF, adversarial training",62.0,-18.76,estimate
+DDI,Classification F1,SARE,330000000.0,encoder-only,"Stacking ensemble of BioBERT + BlueBERT + PubMedBERT (each base, 12 layers, 768 hidden) + attention",92.0,0.0,estimate
+DDI,Classification F1,PubMedBERT+CLEK,110000000.0,encoder-only,PubMedBERT (base),82.9,-9.1,backbone size
+DDI,Classification F1,PubMedBERT,110000000.0,encoder-only,"PubMedBERT (BERT-base, uncased, trained from scratch on PubMed)",82.36,-9.64,backbone size
+DDI,Classification F1,Our BERT Large (P),340000000.0,encoder-only,"BERT-large, continued pre-training on PubMed abstracts (BlueBERT-Large P)",79.9,-12.1,backbone size
+DDI,Classification F1,BioBERT,110000000.0,encoder-only,"BioBERT (initialized from BERT-base-cased, pre-trained on PubMed/PMC)",78.8,-13.2,backbone size
+DDI,Classification F1,MedicalBERT,340000000.0,encoder-only,"BERT-large (initialized from original BERT-large weights) further pre-trained on PubMed + MIMIC-III, custom biomedical vocabulary",76.89,-15.11,backbone size
+DocRED,Document F1,DocRE-CLiP,110000000.0,encoder-only,"BERT-base-uncased (+ GloVe 100d / BiLSTM reasoning module, R-GCN)",68.51,0.0,backbone size
+DocRED,Document F1,SAIS,355000000.0,encoder-only,RoBERTa-large (DocRED best); BERT-base cased also; SciBERT cased for CDR/GDA,65.11,-3.4,backbone size
+DocRED,Document F1,EIDER-RoBERTa large,355000000.0,encoder-only,RoBERTa-large,64.79,-3.72,backbone size
+DocRED,Document F1,DocuNet-RoBERTa large,355000000.0,encoder-only,RoBERTa-large,64.55,-3.96,backbone size
+DocRED,Document F1,RoBERTa-ATLOP LARGE,355000000.0,encoder-only,RoBERTa-large,63.4,-5.11,backbone size
+DocRED,Document F1,GAIN-BERT large,340000000.0,encoder-only,BERT-large,62.76,-5.75,backbone size
+DocRED,Document F1,DocuNet-RoBERTa large + EVRT,355000000.0,encoder-only,RoBERTa-large,62.46,-6.05,backbone size
+DocRED,Document F1,SIRE-BERT,110000000.0,encoder-only,BERT-base (DocRED),62.05,-6.46,backbone size
+DocRED,Document F1,MRN+BERT,30000000.0,no pre-trained model,GloVe (DocRED) / PubMed word2vec (CDR) / random (GDA) embeddings + BiLSTM + mention-based reasoning,61.74,-6.77,estimate
+DocRED,Document F1,ATLOP + LogiRE,110000000.0,encoder-only,ATLOP with bert-base-cased + LogiRE rule generator (small autoregressive model),61.45,-7.06,backbone size
+DocRED,Document F1,DRN +BERT base,110000000.0,encoder-only,BERT-base-uncased,61.37,-7.14,backbone size
+DocRED,Document F1,ATLOP,355000000.0,encoder-only,BERT-base-cased / RoBERTa-large (DocRED); SciBERT (CDR/GDA),61.3,-7.21,backbone size
+DocRED,Document F1,LMRC LLaMA3-8B-Instruct,8400000000.0,decoder-only (LLM),LLaMA-3-8B-Instruct (LoRA) + RoBERTa-large pre-classifier,60.84,-7.67,backbone size
+DocRED,Document F1,ERICA BERT DocRED (Entity Marker),110000000.0,encoder-only,bert-base-uncased,60.8,-7.71,backbone size
+DocRED,Document F1,(MRC),110000000.0,encoder-only,BERT-base (cased),60.4,-8.11,backbone size
+DocRED,Document F1,MIUK (three-view),110000000.0,encoder-only,uncased BERT-base (shared for context and entity/concept descriptions) + ProBase uncertain KG,59.99,-8.52,backbone size
+DocRED,Document F1,BERT+LSR,110000000.0,encoder-only,BERT-base-uncased,59.05,-9.46,backbone size
+DocRED,Document F1,GLRE,110000000.0,encoder-only,BERT-base-uncased (DocRED); BioBERT-Base v1.1 (CDR),59.0,-9.51,backbone size
+DocRED,Document F1,LSR,30000000.0,no pre-trained model,GloVe + BiLSTM (BERT-base uncased variant on DocRED),59.0,-9.51,estimate
+DocRED,Document F1,GEDA-BERT base,110000000.0,encoder-only,BERT-base + graph-enhanced dual attention,55.7,-12.81,backbone size
+DocRED,Document F1,EoG,30000000.0,no pre-trained model,PubMed word2vec embeddings + BiLSTM + edge-oriented graph,51.8,-16.71,estimate
+DocRED,Document F1,ContextAware,30000000.0,no pre-trained model,GloVe + BiLSTM (+ context-aware attention),50.7,-17.81,estimate
+DocRED,Document F1,JMRL-GAIN,110000000.0,encoder-only,BERT-base (GAIN-BERTbase) + rule reasoning module,49.58,-18.93,backbone size
+DocRED-DS,Document F1,DREEAM,355000000.0,encoder-only,RoBERTa-large,67.53,0.0,backbone size
+DocRED-DS,Document F1,KD-Rb-l,355000000.0,encoder-only,RoBERTa-large,67.28,-0.25,backbone size
+DocRED-DS,Document F1,DREEAM +Refiner,8400000000.0,decoder-only (LLM),"DREEAM (RoBERTa-large) SLM + LLaMA3-8B refiner (inference only, no fine-tuning)",65.82,-1.71,estimate
+DocRED-DS,Document F1,DORE + negative sampling diagonal + distant,770000000.0,encoder-decoder / GLM,T5-large,65.26,-2.27,backbone size
+FewRel-10w1s,Few-shot accuracy,DiffFSRE,110000000.0,encoder-only,BERT (variant not stated; 768-d suggests base) + 12-layer 768-d Pre-LN Transformer diffusion denoiser,95.64,0.0,backbone size
+FewRel-10w1s,Few-shot accuracy,MapRE,110000000.0,encoder-only,BERT-base (context + relation encoders),93.18,-2.46,backbone size
+FewRel-10w1s,Few-shot accuracy,BERTEM+MTB,340000000.0,encoder-only,BERT-large,89.2,-6.44,backbone size
+FewRel-10w1s,Few-shot accuracy,Prototypical Network (CNN),30000000.0,no pre-trained model,word + position embeddings + CNN encoder,56.44,-39.2,estimate
+FewRel-10w5s,Few-shot accuracy,DiffFSRE,110000000.0,encoder-only,BERT (variant not stated; 768-d suggests base) + 12-layer 768-d Pre-LN Transformer diffusion denoiser,96.47,0.0,backbone size
+FewRel-10w5s,Few-shot accuracy,MapRE,110000000.0,encoder-only,BERT-base (context + relation encoders),95.64,-0.83,backbone size
+FewRel-10w5s,Few-shot accuracy,BERTEM+MTB,340000000.0,encoder-only,BERT-large,94.3,-2.17,backbone size
+FewRel-10w5s,Few-shot accuracy,Prototypical Network (CNN),30000000.0,no pre-trained model,word + position embeddings + CNN encoder,75.55,-20.92,estimate
+FewRel-5w1s,Few-shot accuracy,DiffFSRE,110000000.0,encoder-only,BERT (variant not stated; 768-d suggests base) + 12-layer 768-d Pre-LN Transformer diffusion denoiser,96.35,0.0,backbone size
+FewRel-5w1s,Few-shot accuracy,MapRE,110000000.0,encoder-only,BERT-base (context + relation encoders),95.73,-0.62,backbone size
+FewRel-5w1s,Few-shot accuracy,BERTEM+MTB,340000000.0,encoder-only,BERT-large,93.9,-2.45,backbone size
+FewRel-5w1s,Few-shot accuracy,BERT-PAIR,110000000.0,encoder-only,BERT (variant not stated; base assumed),88.32,-8.03,backbone size
+FewRel-5w1s,Few-shot accuracy,Proto (BERT),110000000.0,encoder-only,BERT (base; variant not specified),80.68,-15.67,backbone size
+FewRel-5w1s,Few-shot accuracy,Proto-ADV (BERT),110000000.0,encoder-only,BERT (base; variant not specified) + adversarial domain discriminator,73.35,-23.0,backbone size
+FewRel-5w1s,Few-shot accuracy,Prototypical Network (CNN),30000000.0,no pre-trained model,word + position embeddings + CNN encoder,69.2,-27.15,estimate
+FewRel-5w5s,Few-shot accuracy,DiffFSRE,110000000.0,encoder-only,BERT (variant not stated; 768-d suggests base) + 12-layer 768-d Pre-LN Transformer diffusion denoiser,97.86,0.0,backbone size
+FewRel-5w5s,Few-shot accuracy,MapRE,110000000.0,encoder-only,BERT-base (context + relation encoders),97.84,-0.02,backbone size
+FewRel-5w5s,Few-shot accuracy,BERTEM+MTB,340000000.0,encoder-only,BERT-large,97.1,-0.76,backbone size
+FewRel-5w5s,Few-shot accuracy,BERT-PAIR,110000000.0,encoder-only,BERT (variant not stated; base assumed),93.22,-4.64,backbone size
+FewRel-5w5s,Few-shot accuracy,Proto (BERT),110000000.0,encoder-only,BERT (base; variant not specified),89.6,-8.26,backbone size
+FewRel-5w5s,Few-shot accuracy,Prototypical Network (CNN),30000000.0,no pre-trained model,word + position embeddings + CNN encoder,84.79,-13.07,estimate
+FewRel-5w5s,Few-shot accuracy,Proto-ADV (CNN),110000000.0,encoder-only,BERT (base; variant not specified) + adversarial domain discriminator,84.63,-13.23,backbone size
+GDA,Document F1,DORE-BioBART large,406000000.0,encoder-decoder / GLM,BioBART-large,85.3,0.0,backbone size
+GDA,Document F1,SSAN Biaffine,110000000.0,encoder-only,SciBERT,83.9,-1.4,backbone size
+GDA,Document F1,SciBERT-ATLOP,110000000.0,encoder-only,SciBERT (cased),83.9,-1.4,backbone size
+GDA,Document F1,MRN,30000000.0,no pre-trained model,GloVe (DocRED) / PubMed word2vec (CDR) / random (GDA) embeddings + BiLSTM + mention-based reasoning,82.9,-2.4,estimate
+GDA,Document F1,EoG,30000000.0,no pre-trained model,PubMed word2vec embeddings + BiLSTM + edge-oriented graph,81.5,-3.8,estimate
+GDA,Document F1,LSR,30000000.0,no pre-trained model,GloVe + BiLSTM (BERT-base uncased variant on DocRED),79.6,-5.7,estimate
+NYT11-HRL,Triple F1,TDEERBERT,110000000.0,encoder-only,Cased BERT-base,59.3,0.0,backbone size
+NYT11-HRL,Triple F1,ReRe,110000000.0,encoder-only,"BERT (English; size not specified, presumably base)",56.23,-3.07,backbone size
+NYT11-HRL,Triple F1,CasRel,110000000.0,encoder-only,BERT-base-cased,53.9,-5.4,stated
+NYT11-HRL,Triple F1,HRL,30000000.0,no pre-trained model,"GloVe (300d) + BiLSTM, hierarchical RL policy",53.8,-5.5,estimate
+NYT11-HRL,Triple F1,SPTree,30000000.0,no pre-trained model,"word2vec (200d, Wikipedia) + BiLSTM + tree-LSTM",53.1,-6.2,estimate
+NYT11-HRL,Triple F1,NovelTagging,30000000.0,no pre-trained model,"word2vec (300d, trained on NYT) + BiLSTM encoder + LSTM decoder",47.9,-11.4,estimate
+NYT11-HRL,Triple F1,CoType,30000000.0,no pre-trained model,"Joint embedding of entity/relation mentions with KB distant supervision (text features, no neural LM)",43.0,-16.3,estimate
+NYT11-HRL,Triple F1,CopyR,30000000.0,no pre-trained model,"Seq2seq LSTM with copy mechanism (100d embeddings, 1000 units)",42.1,-17.2,estimate
+NYT24-exact,Triple F1,Flan T5 (Large) + GPT-3-generated CoT,780000000.0,encoder-decoder / GLM,Flan-T5-large (fine-tuned on CoT explanations generated by GPT-3 text-davinci-002),95.23,0.0,backbone size
+NYT24-exact,Triple F1,ReLiK-L,467000000.0,encoder-only,DeBERTa-v3-large reader + E5-small retriever,95.0,-0.23,stated
+NYT24-exact,Triple F1,IPED,110000000.0,encoder-only,bert-base-cased,94.1,-1.13,backbone size
+NYT24-exact,Triple F1,DeepStruct,10000000000.0,encoder-decoder / GLM,GLM-10B,93.7,-1.53,stated
+NYT24-exact,Triple F1,REBELpre-training,406000000.0,encoder-decoder / GLM,BART-large,93.4,-1.83,backbone size
+NYT24-exact,Triple F1,TPLinker BERT,109600000.0,encoder-only,bert-base-cased,92.0,-3.23,stated
+NYT24-exact,Triple F1,TANL,220000000.0,encoder-decoder / GLM,T5-base,90.8,-4.43,stated
+NYT24-exact,Triple F1,PMEIBERT,110000000.0,encoder-only,BERT (size not stated; base assumed) as embedding layer,88.7,-6.53,backbone size
+NYT24-exact,Triple F1,RIN,30000000.0,no pre-trained model,GloVe 100d + POS + BiLSTM + GRU,84.7,-10.53,estimate
+NYT24-exact,Triple F1,RSAN,30000000.0,no pre-trained model,randomly initialized word/POS/char-CNN embeddings + BiLSTM,84.6,-10.63,estimate
+NYT24-exact,Triple F1,HRL,30000000.0,no pre-trained model,"GloVe (300d) + BiLSTM, hierarchical RL policy",77.6,-17.63,estimate
+NYT24-exact,Triple F1,CopyMTL Mul,30000000.0,no pre-trained model,"BiLSTM encoder + LSTM decoders (MultiDecoder), 100d pre-trained word embeddings, 1000 hidden units, copy mechanism + entity tagging",72.0,-23.23,estimate
+NYT24-partial,Triple F1,IPED,110000000.0,encoder-only,bert-base-cased,93.9,0.0,backbone size
+NYT24-partial,Triple F1,OneRel,110000000.0,encoder-only,bert-base-cased,92.8,-1.1,backbone size
+NYT24-partial,Triple F1,PFN,223000000.0,encoder-only,ALBERT-xxlarge-v1 (ADE best); bert-base-cased (NYT/WebNLG); SciBERT (SciERC),92.4,-1.5,backbone size
+NYT24-partial,Triple F1,TPLinker BERT,109600000.0,encoder-only,bert-base-cased,91.9,-2.0,stated
+NYT24-partial,Triple F1,PMEIBERT,110000000.0,encoder-only,BERT (size not stated; base assumed) as embedding layer,90.1,-3.8,backbone size
+NYT24-partial,Triple F1,CasRel BERT,110000000.0,encoder-only,BERT-base-cased,89.6,-4.3,stated
+NYT24-partial,Triple F1,RIN,30000000.0,no pre-trained model,GloVe 100d + POS + BiLSTM + GRU,87.3,-6.6,estimate
+NYT24-partial,Triple F1,CopyRRL,30000000.0,no pre-trained model,"Seq2seq GRU with copy mechanism + RL (100d embeddings, 1000 units)",72.1,-21.8,estimate
+NYT24-partial,Triple F1,OrderRL,30000000.0,no pre-trained model,Seq2seq RNN with copy mechanism + reinforcement learning of extraction order,72.1,-21.8,estimate
+NYT24-partial,Triple F1,GraphR,30000000.0,no pre-trained model,GloVe (300d) + POS embeddings + BiLSTM + GCN,61.9,-32.0,estimate
+NYT24-partial,Triple F1,GraphRel 1p,30000000.0,no pre-trained model,GloVe (300d) + POS embeddings + BiLSTM + GCN,60.0,-33.9,estimate
+NYT24-partial,Triple F1,CopyR,30000000.0,no pre-trained model,"Seq2seq LSTM with copy mechanism (100d embeddings, 1000 units)",58.7,-35.2,estimate
+NYT24-partial,Triple F1,OneDecoder,30000000.0,no pre-trained model,"Seq2seq (bi-RNN encoder + single shared decoder) with copy mechanism, 100d embeddings, 1000 units (CopyRE)",56.0,-37.9,estimate
+NYT29,Triple F1,PMEIBERT,110000000.0,encoder-only,BERT (size not stated; base assumed) as embedding layer,74.5,0.0,backbone size
+NYT29,Triple F1,ReRe,110000000.0,encoder-only,"BERT (English; size not specified, presumably base)",73.95,-0.55,backbone size
+NYT29,Triple F1,CasRel,110000000.0,encoder-only,BERT-base-cased,73.0,-1.5,stated
+NYT29,Triple F1,HRL,30000000.0,no pre-trained model,"GloVe (300d) + BiLSTM, hierarchical RL policy",64.4,-10.1,estimate
+NYT29,Triple F1,SPTree,30000000.0,no pre-trained model,"word2vec (200d, Wikipedia) + BiLSTM + tree-LSTM",52.2,-22.3,estimate
+NYT29,Triple F1,CopyR,30000000.0,no pre-trained model,"Seq2seq LSTM with copy mechanism (100d embeddings, 1000 units)",50.4,-24.1,estimate
+NYT29,Triple F1,NovelTagging,30000000.0,no pre-trained model,"word2vec (300d, trained on NYT) + BiLSTM encoder + LSTM decoder",46.4,-28.1,estimate
+Re-DocRED,Document F1,AA +Refiner,8400000000.0,decoder-only (LLM),"DREEAM (RoBERTa-large) SLM + LLaMA3-8B refiner (inference only, no fine-tuning)",82.03,0.0,estimate
+Re-DocRED,Document F1,DocRE-CLiP,110000000.0,encoder-only,"BERT-base-uncased (+ GloVe 100d / BiLSTM reasoning module, R-GCN)",81.55,-0.48,backbone size
+Re-DocRED,Document F1,JMRL-DREEAM,355000000.0,encoder-only,RoBERTa-large (DREEAM),78.61,-3.42,backbone size
+Re-DocRED,Document F1,ATLOP,355000000.0,encoder-only,BERT-base-cased / RoBERTa-large (DocRED); SciBERT (CDR/GDA),77.56,-4.47,backbone size
+Re-DocRED,Document F1,NCRL-RoBERTa large + EVRT,355000000.0,encoder-only,RoBERTa-large,77.48,-4.55,backbone size
+Re-DocRED,Document F1,DuRE,250000000.0,encoder-decoder / GLM,Flan-T5-base (encoder shared by ATLOP classifier and T5 generator),76.84,-5.19,backbone size
+Re-DocRED,Document F1,GLiREL (+ predicted coref clusters),467000000.0,encoder-only,DeBERTa-v3-large,25.08,-56.95,stated
+SciERC,End-to-end F1,PL-Marker (BERT/SciBERT),223000000.0,encoder-only,albert-xxlarge-v1 (ACE04/05); scibert-scivocab-uncased (SciERC); bert-base-uncased also on ACE,53.2,0.0,backbone size
+SciERC,End-to-end F1,TriMF,110000000.0,encoder-only,"BERT (base size, 768-d; variant not named) / SciBERT on SciERC",52.44,-0.76,backbone size
+SciERC,End-to-end F1,ATG,110000000.0,encoder-decoder / GLM,SciBERT (SciERC); DeBERTa-v3 (size not stated) for CoNLL04/ACE05,51.1,-2.1,backbone size
+SciERC,End-to-end F1,SpERT (using SciBERT),110000000.0,encoder-only,"bert-base-cased (CoNLL04, ADE); SciBERT cased (SciERC)",50.84,-2.36,stated
+SciERC,End-to-end F1,GraphER,223000000.0,encoder-only,"albert-xxlarge-v1 (ACE05, CoNLL04); scibert_scivocab_uncased (SciERC)",50.6,-2.6,backbone size
+SciERC,End-to-end F1,PURE,110000000.0,encoder-only,SciBERT (scibert-scivocab-uncased) on SciERC,48.2,-5.0,backbone size
+SciERC,End-to-end F1,DyGIE++ (mean),110000000.0,encoder-only,SciBERT (SciERC); BERT-base elsewhere,46.2,-7.0,backbone size
+SciERC,End-to-end F1,SciERC,30000000.0,no pre-trained model,ELMo + word/char embeddings + BiLSTM span model (SciIE),39.3,-13.9,estimate
+SciERC,End-to-end F1,PFN,223000000.0,encoder-only,ALBERT-xxlarge-v1 (ADE best); bert-base-cased (NYT/WebNLG); SciBERT (SciERC),38.4,-14.8,backbone size
+SciERC,End-to-end F1,UniRE (SciBERT),223000000.0,encoder-only,ALBERT-xxlarge-v1 (ACE05); SciBERT on SciERC,36.9,-16.3,backbone size
+SemEval2010T8,Classification F1,A-GCN (BERT) (L + G),340000000.0,encoder-only,BERT-large (uncased),89.85,0.0,backbone size
+SemEval2010T8,Classification F1,"BERTEM+MTB (entity markers, entity start)",340000000.0,encoder-only,BERT-large,89.5,-0.35,backbone size
+SemEval2010T8,Classification F1,Wu and He [25],110000000.0,encoder-only,bert-base-uncased,89.25,-0.6,backbone size
+SemEval2010T8,Classification F1,ERICA RoBERTa,110000000.0,encoder-only,bert-base-uncased,89.2,-0.65,backbone size
+SemEval2010T8,Classification F1,BERT EM,340000000.0,encoder-only,BERT-large,89.2,-0.65,backbone size
+SemEval2010T8,Classification F1,Entity-Aware BERT SP,110000000.0,encoder-only,BERT (variant not stated; base assumed),89.0,-0.85,backbone size
+SemEval2010T8,Classification F1,C-AGGCN,30000000.0,no pre-trained model,GloVe + BiLSTM + attention-guided GCN,85.7,-4.15,estimate
+SemEval2010T8,Classification F1,SPTree,30000000.0,no pre-trained model,"word2vec (200d, Wikipedia) + BiLSTM + tree-LSTM",84.4,-5.45,estimate
+TACRED,Classification F1,LLaMA w/ RE4,7000000000.0,decoder-only (LLM),LLaMA-7B (LoRA instruction tuning; same LLM for recalling and reasoning),77.2,0.0,stated
+TACRED,Classification F1,DeepStruct,10000000000.0,encoder-decoder / GLM,GLM-10B,76.8,-0.4,stated
+TACRED,Classification F1,TCohPrompt,355000000.0,encoder-only,"Masked LM, variant not stated (RoBERTa-large inferred, as in the compared KnowPrompt/PTR)",73.4,-3.8,backbone size
+TACRED,Classification F1,LUKE,483000000.0,encoder-only,LUKE-large (RoBERTa-large + entity embeddings),72.7,-4.5,stated
+TACRED,Classification F1,KnowPrompt,355000000.0,encoder-only,RoBERTa-large,72.4,-4.8,backbone size
+TACRED,Classification F1,"BERTEM+MTB (entity markers, entity start)",340000000.0,encoder-only,BERT-large,71.5,-5.7,backbone size
+TACRED,Classification F1,KnowBERT,523000000.0,encoder-only,BERT-base (KnowBert-W+W: Wikipedia+WordNet KAR),71.5,-5.7,stated
+TACRED,Classification F1,SpanBERT,340000000.0,encoder-only,SpanBERT-large,70.8,-6.4,backbone size
+TACRED,Classification F1,GDPNet,340000000.0,encoder-only,"SpanBERT (size not stated; SpanBERT TACRED setup, i.e. large)",70.5,-6.7,backbone size
+TACRED,Classification F1,BERT EM,340000000.0,encoder-only,BERT-large,70.1,-7.1,backbone size
+TACRED,Classification F1,ERICA RoBERTa,110000000.0,encoder-only,bert-base-uncased,69.8,-7.4,backbone size
+TACRED,Classification F1,C-AGGCN,30000000.0,no pre-trained model,GloVe + BiLSTM + attention-guided GCN,69.0,-8.2,estimate
+TACRED,Classification F1,SA-LSTM+D,30000000.0,no pre-trained model,GloVe + position/POS/NER embeddings + BiLSTM + segment attention (CRF),67.6,-9.6,estimate
+TACRED,Classification F1,TRE,117000000.0,decoder-only (LLM),"OpenAI GPT (GPT-1, 12-layer unidirectional Transformer) fine-tuned for RE",67.4,-9.8,backbone size
+TACRED,Classification F1,GCN,30000000.0,no pre-trained model,GloVe (100d) + BiLSTM + GCN,64.0,-13.2,estimate
+TACRED,Classification F1,"CNN, masked",30000000.0,no pre-trained model,"Single-layer CNN with max-pooling, 300d GloVe embeddings, entity masking (500 filters, sizes 2-5)",59.5,-17.7,estimate
+WebNLG-exact,Triple F1,IPED,110000000.0,encoder-only,bert-base-cased,93.3,0.0,backbone size
+WebNLG-exact,Triple F1,TPLinker BERT,109600000.0,encoder-only,bert-base-cased,86.7,-6.6,stated
+WebNLG-exact,Triple F1,RSAN,30000000.0,no pre-trained model,randomly initialized word/POS/char-CNN embeddings + BiLSTM,82.1,-11.2,estimate
+WebNLG-exact,Triple F1,PMEIBERT,110000000.0,encoder-only,BERT (size not stated; base assumed) as embedding layer,81.8,-11.5,backbone size
+WebNLG-exact,Triple F1,RIN,30000000.0,no pre-trained model,GloVe 100d + POS + BiLSTM + GRU,77.0,-16.3,estimate
+WebNLG-exact,Triple F1,HRL,30000000.0,no pre-trained model,"GloVe (300d) + BiLSTM, hierarchical RL policy",66.0,-27.3,estimate
+WebNLG-exact,Triple F1,CopyMTL-One,30000000.0,no pre-trained model,"BiLSTM encoder + single shared LSTM decoder (OneDecoder), 100d pre-trained word embeddings, 1000 hidden units, copy mechanism + entity tagging",58.9,-34.4,estimate
+WebNLG-partial,Triple F1,IPED,110000000.0,encoder-only,bert-base-cased,95.5,0.0,backbone size
+WebNLG-partial,Triple F1,PFN BERT,223000000.0,encoder-only,ALBERT-xxlarge-v1 (ADE best); bert-base-cased (NYT/WebNLG); SciBERT (SciERC),93.6,-1.9,backbone size
+WebNLG-partial,Triple F1,PMEIBERT,110000000.0,encoder-only,BERT (size not stated; base assumed) as embedding layer,92.0,-3.5,backbone size
+WebNLG-partial,Triple F1,TPLinker BERT,109600000.0,encoder-only,bert-base-cased,91.9,-3.6,stated
+WebNLG-partial,Triple F1,CasRel,110000000.0,encoder-only,BERT-base-cased,91.8,-3.7,stated
+WebNLG-partial,Triple F1,RIN,30000000.0,no pre-trained model,GloVe 100d + POS + BiLSTM + GRU,87.3,-8.2,estimate
+WebNLG-partial,Triple F1,OrderRL,30000000.0,no pre-trained model,Seq2seq RNN with copy mechanism + reinforcement learning of extraction order,61.6,-33.9,estimate
+WebNLG-partial,Triple F1,GraphRel,30000000.0,no pre-trained model,GloVe (300d) + POS embeddings + BiLSTM + GCN,42.9,-52.6,estimate
+WebNLG-partial,Triple F1,GraphRel 1p,30000000.0,no pre-trained model,GloVe (300d) + POS embeddings + BiLSTM + GCN,40.7,-54.8,estimate
+WebNLG-partial,Triple F1,MultiDecoder,30000000.0,no pre-trained model,"Seq2seq LSTM with copy mechanism (100d embeddings, 1000 units)",37.1,-58.4,estimate
+WebNLG-partial,Triple F1,OneDecoder,30000000.0,no pre-trained model,"Seq2seq (bi-RNN encoder + single shared decoder) with copy mechanism, 100d embeddings, 1000 units (CopyRE)",30.5,-65.0,estimate
+DocRED,Document F1,LMRC,8000000000.0,decoder-only (LLM),LLaMA-3-8B-Instruct,60.84,-7.67,stated
+Re-DocRED,Document F1,LMRC,13000000000.0,decoder-only (LLM),LLaMA-2-13B-Chat,74.63,-7.4,stated
+CoNLL04,End-to-end F1,YAYI-UIE,13000000000.0,decoder-only (LLM),Baichuan2-13B,79.73,-1.03,stated

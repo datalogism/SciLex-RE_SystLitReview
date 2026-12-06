@@ -1,0 +1,32 @@
+{
+ "papers_in_review": 380,
+ "papers_with_citation_data": 354,
+ "nodes": 25734,
+ "edges": 47514,
+ "core_nodes": 372,
+ "neighbour_nodes": 25362,
+ "density": 0.0001433556829089356,
+ "average_degree": 3.68897178829564,
+ "modularity": 0.6534055932318108,
+ "communities": 56,
+ "communities_with_10_plus_nodes": 25,
+ "giant_component_nodes": 25695,
+ "diameter_giant_component_approx": 8,
+ "average_clustering": 0.08453844879580989,
+ "core_by_type": {
+  "survey": 51,
+  "benchmark": 36,
+  "model": 232,
+  "dataset": 93
+ },
+ "core_by_origin": {
+  "added by the revision": 180,
+  "first version": 192
+ },
+ "backbone_nodes": 7313,
+ "backbone_edges": 29074,
+ "excluded": {
+  "10.48550/arxiv.2511.03610": "the review itself (preprint of the first version)",
+  "https://github.com/datalogism/12shadesofrdfsyntax": "12ShadesOfRDF GitHub repository (software item, Zotero MAUIPPK9)"
+ }
+}

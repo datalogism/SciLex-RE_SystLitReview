@@ -1,0 +1,16 @@
+250 pairs, 10 papers; median gap +5.67; micro > macro in 202, equal in 12, below in 36
+  Wikidata           n=  5  median +46.46  range [+43.0, +54.9]  papers 1
+  ChemProt           n= 12  median +21.33  range [+2.5, +23.5]  papers 1
+  JMERE              n=  7  median +18.09  range [+16.8, +19.4]  papers 1
+  TACREV             n= 12  median +12.47  range [+0.7, +25.6]  papers 1
+  CMeIE              n= 12  median +9.66  range [+1.5, +20.5]  papers 1
+  DialogRE           n= 12  median +9.30  range [+0.0, +21.2]  papers 1
+  GutBrainIE         n= 20  median +9.06  range [+4.8, +25.6]  papers 1
+  SemEval-2010 T8    n= 36  median +6.61  range [-0.5, +27.2]  papers 1
+  Wiki80             n= 12  median +4.03  range [+0.1, +8.7]  papers 1
+  SemEval-2018 T7    n=  6  median +3.40  range [+1.7, +6.1]  papers 1
+  CoNLL04            n= 16  median +1.77  range [-3.6, +6.8]  papers 2
+  DuIE2.0            n= 12  median +1.58  range [+0.1, +4.5]  papers 1
+  SciERC             n= 50  median +1.04  range [-2.2, +44.6]  papers 2
+  ADE                n= 16  median +0.00  range [-0.5, +10.1]  papers 2
+  FIGER              n=  7  median -3.14  range [-3.8, -2.8]  papers 1

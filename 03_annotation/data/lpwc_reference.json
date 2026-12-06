@@ -1,0 +1,3438 @@
+{
+ "25V2HHKM": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "relation"
+  ]
+ },
+ "282LTCTF": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/utilizing-relative-event-time-to-enhance/github.com/wenhycs/emnlp2021-utilizing-relative-event-time-to-enhance-event-event-temporal-relation-extraction"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/wenhycs/emnlp2021-utilizing-relative-event-time-to-enhance-event-event-temporal-relation-extraction"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "temporal-relation-extraction",
+   "temporal-relation-classification",
+   "relation"
+  ]
+ },
+ "2A8Y8IEH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/what-do-you-mean-by-relation-extraction-a/github.com/kaleidophon/deep-significance"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/kaleidophon/deep-significance"
+  ],
+  "task": [
+   "relation-extraction",
+   "classification-1",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "2C962CQ6": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/biorelex-10-biological-relation-extraction/github.com/yerevann/biorelex"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/yerevann/biorelex"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "32V484DP": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "focus"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "36QW3H6C": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "knowledge-graphs",
+   "text-classification",
+   "cg",
+   "text-classification-1",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "relation"
+  ]
+ },
+ "38ZX8UUI": {
+  "dataset": [
+   "SemEval-2010 Task-8",
+   "Re-TACRED",
+   "TACRED",
+   "TACRED-Revisited"
+  ],
+  "found": true,
+  "method": [
+   "fail"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/aligning-instruction-tasks-unlocks-large/github.com/osu-nlp-group/qa4re"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/osu-nlp-group/qa4re"
+  ],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "instruction-following",
+   "relation"
+  ]
+ },
+ "3A8Z6JLP": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "reading-comprehension",
+   "representation-learning",
+   "sentence",
+   "relation"
+  ]
+ },
+ "3AUKE7AX": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/re-tacred-addressing-shortcomings-of-the/github.com/gstoica27/re-tacred"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/gstoica27/re-tacred"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence"
+  ]
+ },
+ "3AXKY68L": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction"
+  ]
+ },
+ "3BQ2P6W7": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": []
+ },
+ "3CFEJDHK": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/genwiki-a-dataset-of-1-3-million-content/github.com/zhijing-jin/genwiki",
+   "https://linkedpaperswithcode.com/repository/github.com/zhijing-jin/genwiki"
+  ],
+  "repo_official": [],
+  "task": [
+   "text-generation",
+   "knowledge-graphs",
+   "unsupervised-kg-to-text-generation"
+  ]
+ },
+ "3CFG9XBR": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": []
+ },
+ "3YWTCNW4": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/towards-realistic-low-resource-relation/github.com/zjunlp/knowprompt",
+   "https://linkedpaperswithcode.com/repositoryreferences/towards-realistic-low-resource-relation/github.com/zjunlp/lrebench"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/knowprompt",
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/lrebench"
+  ],
+  "task": [
+   "relation-extraction",
+   "data-augmentation",
+   "sentence",
+   "relation"
+  ]
+ },
+ "4GUESY8U": {
+  "dataset": [
+   "NYT10-HRL",
+   "NYT11-HRL",
+   "WebNLG"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-novel-hierarchical-binary-tagging-framework/github.com/litiand/joint_re",
+   "https://linkedpaperswithcode.com/repositoryreferences/a-novel-hierarchical-binary-tagging-framework/github.com/longlongman/casrel-pytorch-reimplement",
+   "https://linkedpaperswithcode.com/repositoryreferences/a-novel-hierarchical-binary-tagging-framework/github.com/prasad4fun/casrel-torch",
+   "https://linkedpaperswithcode.com/repositoryreferences/a-novel-hierarchical-binary-tagging-framework/github.com/sherlock-coder/casrel",
+   "https://linkedpaperswithcode.com/repositoryreferences/a-novel-hierarchical-binary-tagging-framework/github.com/weizhepei/casrel",
+   "https://linkedpaperswithcode.com/repository/github.com/litiand/joint_re",
+   "https://linkedpaperswithcode.com/repository/github.com/longlongman/casrel-pytorch-reimplement",
+   "https://linkedpaperswithcode.com/repository/github.com/prasad4fun/casrel-torch",
+   "https://linkedpaperswithcode.com/repository/github.com/sherlock-coder/casrel"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/weizhepei/casrel"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence"
+  ]
+ },
+ "4W5Z29XM": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "base"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "decoder",
+   "relation"
+  ]
+ },
+ "5258M3MR": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/distant-supervision-relation-extraction-with/github.com/zhixiuye/intra-bag-and-inter-bag-attentions"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zhixiuye/intra-bag-and-inter-bag-attentions"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence-embeddings",
+   "sentence",
+   "relation"
+  ]
+ },
+ "56K3F8RX": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/autore-document-level-relation-extraction/github.com/bigdante/autore",
+   "https://linkedpaperswithcode.com/repositoryreferences/autore-document-level-relation-extraction/github.com/thudm/autore"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/bigdante/autore",
+   "https://linkedpaperswithcode.com/repository/github.com/thudm/autore"
+  ],
+  "task": [
+   "relation-extraction",
+   "tag",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "5IEQ3532": {
+  "dataset": [
+   "CoNLL04",
+   "TACRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/structured-prediction-as-translation-between-1/github.com/amazon-research/tanl",
+   "https://linkedpaperswithcode.com/repositoryreferences/structured-prediction-as-translation-between-1/github.com/amazon-science/tanl",
+   "https://linkedpaperswithcode.com/repository/github.com/amazon-science/tanl"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/amazon-research/tanl"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "coreference-resolution",
+   "nested-named-entity-recognition",
+   "translation",
+   "multi-task-learning",
+   "semantic-role-labeling",
+   "relation-classification",
+   "dialogue-state-tracking",
+   "event-extraction",
+   "named-entity-recognition-1",
+   "structured-prediction",
+   "named-entity-recognition",
+   "coreference-resolution-1",
+   "relation"
+  ]
+ },
+ "5MDSCN59": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/x-wikire-a-large-multilingual-resource-for/github.com/mhany90/multi-wikire"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/mhany90/multi-wikire"
+  ],
+  "task": [
+   "relation-extraction",
+   "reading-comprehension",
+   "relation"
+  ]
+ },
+ "6NIWMW9T": {
+  "dataset": [
+   "WebNLG"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/copymtl-copy-mechanism-for-joint-extraction/github.com/windchimeran/copymtl",
+   "https://linkedpaperswithcode.com/repositoryreferences/copymtl-copy-mechanism-for-joint-extraction/github.com/windchimeran/openjere",
+   "https://linkedpaperswithcode.com/repository/github.com/windchimeran/openjere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/windchimeran/copymtl"
+  ],
+  "task": [
+   "relation-extraction",
+   "multi-task-learning",
+   "entity-extraction"
+  ]
+ },
+ "6PDKAA8U": {
+  "dataset": [
+   "SciERC",
+   "CoNLL04",
+   "Adverse Drug Events (ADE) Corpus"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/span-based-joint-entity-and-relation/github.com/lavis-nlp/spert",
+   "https://linkedpaperswithcode.com/repositoryreferences/span-based-joint-entity-and-relation/github.com/markus-eberts/spert",
+   "https://linkedpaperswithcode.com/repositoryreferences/span-based-joint-entity-and-relation/github.com/yangyucheng000/paper-3/tree/main/spanqualifier",
+   "https://linkedpaperswithcode.com/repository/github.com/lavis-nlp/spert",
+   "https://linkedpaperswithcode.com/repository/github.com/yangyucheng000/paper-3/tree/main/spanqualifier"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/markus-eberts/spert"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "relation-classification",
+   "sentence",
+   "relation"
+  ]
+ },
+ "76Z8RQIU": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/joint-biomedical-entity-and-relation/github.com/laituan245/bio_relex"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/laituan245/bio_relex"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "event-extraction",
+   "relation"
+  ]
+ },
+ "785A3H39": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/reward-based-input-construction-for-cross/github.com/aailabkaist/reic"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/aailabkaist/reic"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "7C8ULMP9": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "classification-1",
+   "relation-classification",
+   "keyword-extraction",
+   "classification",
+   "relation"
+  ]
+ },
+ "7CMQVCXN": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/grapher-a-structure-aware-text-to-graph-model/github.com/urchade/grapher"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/urchade/grapher"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "graph-structure-learning",
+   "relation"
+  ]
+ },
+ "7I5Q34CH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/introduction-to-the-conll-2003-shared-task/github.com/aymara/lima-tfner",
+   "https://linkedpaperswithcode.com/repositoryreferences/introduction-to-the-conll-2003-shared-task/github.com/cleanlab/token-label-error-benchmarks",
+   "https://linkedpaperswithcode.com/repositoryreferences/introduction-to-the-conll-2003-shared-task/github.com/jiachengli1995/tallor",
+   "https://linkedpaperswithcode.com/repositoryreferences/introduction-to-the-conll-2003-shared-task/github.com/zliucr/crossner",
+   "https://linkedpaperswithcode.com/repository/github.com/cleanlab/token-label-error-benchmarks",
+   "https://linkedpaperswithcode.com/repository/github.com/aymara/lima-tfner",
+   "https://linkedpaperswithcode.com/repository/github.com/jiachengli1995/tallor",
+   "https://linkedpaperswithcode.com/repository/github.com/zliucr/crossner"
+  ],
+  "repo_official": [],
+  "task": [
+   "named-entity-recognition-ner",
+   "named-entity-recognition-1"
+  ]
+ },
+ "7V54XUT7": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "counterfactual",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "86GUZAF4": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/codred-a-cross-document-relation-extraction/github.com/thunlp/codred"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/codred"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "8GESFJ34": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "diversity",
+   "sentence",
+   "relation"
+  ]
+ },
+ "8GETMBZI": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/hacred-a-large-scale-relation-extraction/github.com/qiaojiim/hacred"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/qiaojiim/hacred"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "8H7SGNKQ": {
+  "dataset": [
+   "FUNSD"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "key-information-extraction",
+   "document-understanding",
+   "relation"
+  ]
+ },
+ "8LV9EG7I": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "question-answering",
+   "text-generation",
+   "knowledge-graphs"
+  ]
+ },
+ "8SKU36M3": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-survey-on-knowledge-graphs-representation/github.com/shaoxiongji/awesome-knowledge-graph"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/shaoxiongji/awesome-knowledge-graph"
+  ],
+  "task": [
+   "relational-reasoning",
+   "knowledge-graphs",
+   "graph-embedding",
+   "representation-learning",
+   "knowledge-graph-completion",
+   "graph-representation-learning",
+   "world-knowledge",
+   "knowledge-graph-embedding"
+  ]
+ },
+ "8VBKQ2HW": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "roberta",
+   "scaled",
+   "weight-decay",
+   "wordpiece",
+   "absolute-position-encodings",
+   "bpe",
+   "gpt-4",
+   "label-smoothing",
+   "position-wise-feed-forward-layer",
+   "transformer"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "event-relation-extraction",
+   "relation"
+  ]
+ },
+ "92VHKRN6": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/fewrel-a-large-scale-supervised-few-shot/github.com/prokil/fewrel",
+   "https://linkedpaperswithcode.com/repository/github.com/prokil/fewrel"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "classification-1",
+   "few-shot-learning",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "classification",
+   "sentence",
+   "relation"
+  ]
+ },
+ "94JV8DKJ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "meta-learning",
+   "relation"
+  ]
+ },
+ "99U6VMEN": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/genres-rethinking-evaluation-for-generative/github.com/pat-jj/genres"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/pat-jj/genres"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "9DR9F4EW": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm",
+   "seq2seq"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/kilt-a-benchmark-for-knowledge-intensive/github.com/facebookresearch/editeval",
+   "https://linkedpaperswithcode.com/repositoryreferences/kilt-a-benchmark-for-knowledge-intensive/github.com/facebookresearch/kilt",
+   "https://linkedpaperswithcode.com/repositoryreferences/kilt-a-benchmark-for-knowledge-intensive/github.com/zouharvi/kb-shrink",
+   "https://linkedpaperswithcode.com/repository/github.com/facebookresearch/editeval",
+   "https://linkedpaperswithcode.com/repository/github.com/zouharvi/kb-shrink"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/facebookresearch/kilt"
+  ],
+  "task": [
+   "question-answering",
+   "entity-linking",
+   "open-domain-question-answering",
+   "fact-checking",
+   "slot-filling",
+   "open-domain-dialog",
+   "fact-verification"
+  ]
+ },
+ "9MAQ5757": {
+  "dataset": [
+   "ASTE"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/unified-structure-generation-for-universal/github.com/universal-ie/uie",
+   "https://linkedpaperswithcode.com/repositoryreferences/unified-structure-generation-for-universal/github.com/ms-p3/code5/tree/main/uie",
+   "https://linkedpaperswithcode.com/repository/github.com/universal-ie/uie",
+   "https://linkedpaperswithcode.com/repository/github.com/ms-p3/code5/tree/main/uie"
+  ],
+  "repo_official": [],
+  "task": [
+   "aspect-based-sentiment-analysis",
+   "uie"
+  ]
+ },
+ "9QT5YPH4": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/effective-modeling-of-encoder-decoder/github.com/nusnlp/ptrnetdecoding4jere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/nusnlp/ptrnetdecoding4jere"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "machine-translation",
+   "decoder",
+   "sentence",
+   "relation"
+  ]
+ },
+ "9XHB7UAH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "reinforcement-learning-1",
+   "reinforcement-learning-2",
+   "sentence"
+  ]
+ },
+ "A3A8JQ2C": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/zs-bert-towards-zero-shot-relation-extraction/github.com/dinobby/zs-bert"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/dinobby/zs-bert"
+  ],
+  "task": [
+   "relation-extraction",
+   "multi-task-learning",
+   "representation-learning",
+   "zero-shot-relation-classification",
+   "relation",
+   "attribute"
+  ]
+ },
+ "A3LI2JVH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/extracting-event-temporal-relations-via/github.com/xingwei-warwick/hyper-event-temprel"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/xingwei-warwick/hyper-event-temprel"
+  ],
+  "task": [
+   "relation-extraction",
+   "natural-language-understanding",
+   "temporal-relation-extraction",
+   "relation"
+  ]
+ },
+ "A6J97ISS": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "relu",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "absolute-position-encodings",
+   "bpe",
+   "label-smoothing",
+   "position-wise-feed-forward-layer",
+   "transformer",
+   "cosine-annealing",
+   "discriminative-fine-tuning",
+   "gpt",
+   "linear-warmup-with-cosine-annealing"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/fine-tuning-pre-trained-transformer-language-1/github.com/dfki-nlp/distre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/dfki-nlp/distre"
+  ],
+  "task": [
+   "relation-extraction",
+   "common-sense-reasoning",
+   "language-modelling",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "AE3RJI3K": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/revisiting-docred-addressing-the-overlooked/github.com/tonytan48/kd-docre",
+   "https://linkedpaperswithcode.com/repositoryreferences/revisiting-docred-addressing-the-overlooked/github.com/tonytan48/re-docred",
+   "https://linkedpaperswithcode.com/repositoryreferences/revisiting-docred-addressing-the-overlooked/github.com/www-ye/p3m",
+   "https://linkedpaperswithcode.com/repository/github.com/www-ye/p3m",
+   "https://linkedpaperswithcode.com/repository/github.com/tonytan48/kd-docre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/tonytan48/re-docred"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "AECP7FXH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "word-embeddings",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "ARBZBKIE": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "bpe",
+   "cosine-annealing",
+   "linear-warmup-with-cosine-annealing",
+   "fixed-factorized-attention",
+   "gpt-3",
+   "strided-attention"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "event-relation-extraction",
+   "relation"
+  ]
+ },
+ "AWTMMJ5S": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "graph-neural-network"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/recon-relation-extraction-using-knowledge/github.com/ansonb/recon",
+   "https://linkedpaperswithcode.com/repository/github.com/ansonb/recon"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relationship-extraction-distant-supervised",
+   "graph-neural-network",
+   "sentence",
+   "relation"
+  ]
+ },
+ "AX5ZPUR7": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-distantly-supervised-relation-1/github.com/crisjk/pa-trp",
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-distantly-supervised-relation-1/github.com/jiyangzhang/learning-to-reweight-in-relation-extraion",
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-distantly-supervised-relation-1/github.com/malllabiisc/reside",
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-distantly-supervised-relation-1/github.com/matnlp/hiclre",
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-distantly-supervised-relation-1/github.com/sharmisthajat/re-ds-word-attention-models",
+   "https://linkedpaperswithcode.com/repository/github.com/matnlp/hiclre",
+   "https://linkedpaperswithcode.com/repository/github.com/crisjk/pa-trp",
+   "https://linkedpaperswithcode.com/repository/github.com/jiyangzhang/learning-to-reweight-in-relation-extraion",
+   "https://linkedpaperswithcode.com/repository/github.com/malllabiisc/reside",
+   "https://linkedpaperswithcode.com/repository/github.com/sharmisthajat/re-ds-word-attention-models"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relationship-extraction-distant-supervised",
+   "sentence",
+   "relation"
+  ]
+ },
+ "AXIJ4KXH": {
+  "dataset": [
+   "ACE 2005",
+   "CoNLL04"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/autoregressive-structured-prediction-with/github.com/lyutyuh/asp"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/lyutyuh/asp"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "coreference-resolution",
+   "named-entity-recognition-1",
+   "structured-prediction"
+  ]
+ },
+ "BBKXUJLW": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "graph-convolutional-networks",
+   "gcn"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/graphrel-modeling-text-as-relational-graphs/github.com/tsujuifu/pytorch_graph-rel",
+   "https://linkedpaperswithcode.com/repository/github.com/tsujuifu/pytorch_graph-rel"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "relation"
+  ]
+ },
+ "BEZIXWRR": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "focus"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "knowledge-graphs",
+   "position"
+  ]
+ },
+ "BKLQPADW": {
+  "dataset": [
+   "Re-TACRED",
+   "TACRED"
+  ],
+  "found": true,
+  "method": [
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/position-aware-attention-and-supervised-data/github.com/onehaitao/pa-lstm-relation-extraction",
+   "https://linkedpaperswithcode.com/repositoryreferences/position-aware-attention-and-supervised-data/github.com/yuhaozhang/tacred-relation",
+   "https://linkedpaperswithcode.com/repository/github.com/onehaitao/pa-lstm-relation-extraction",
+   "https://linkedpaperswithcode.com/repository/github.com/yuhaozhang/tacred-relation"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "knowledge-graphs",
+   "slot-filling",
+   "knowledge-base-population",
+   "slot-filling-1",
+   "relation",
+   "position"
+  ]
+ },
+ "BN7M2727": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm",
+   "seq2seq"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/minimize-exposure-bias-of-seq2seq-models-in/github.com/windchimeran/openjere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/windchimeran/openjere"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "relation"
+  ]
+ },
+ "BPU8H9ZY": {
+  "dataset": [
+   "SemEval-2010 Task-8"
+  ],
+  "found": true,
+  "method": [
+   "pruning",
+   "graph-convolutional-networks"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/dependency-driven-relation-extraction-with/github.com/cuhksz-nlp/re-agcn"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/cuhksz-nlp/re-agcn"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "BT2TGR2Q": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "softmax",
+   "tanh-activation",
+   "lama"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/large-scale-knowledge-graph-based-synthetic/github.com/google-research-datasets/kelm-corpus"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/google-research-datasets/kelm-corpus"
+  ],
+  "task": [
+   "text-generation",
+   "retrieval",
+   "language-modelling",
+   "data-to-text-generation"
+  ]
+ },
+ "BW7RX7WW": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "absolute-position-encodings",
+   "bpe",
+   "label-smoothing",
+   "position-wise-feed-forward-layer",
+   "transformer"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/claret-pre-training-a-correlation-aware/github.com/yczhou001/claret"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/yczhou001/claret"
+  ],
+  "task": [
+   "few-shot-learning",
+   "counterfactual"
+  ]
+ },
+ "BWUWQRA8": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "bpe",
+   "bart"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "navigate",
+   "sentence"
+  ]
+ },
+ "CB5IG6EH": {
+  "dataset": [
+   "TACRED"
+  ],
+  "found": true,
+  "method": [
+   "graph-convolutional-networks"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/attention-guided-graph-convolutional-networks/github.com/cartus/aggcn",
+   "https://linkedpaperswithcode.com/repositoryreferences/attention-guided-graph-convolutional-networks/github.com/cartus/aggcn_tacred",
+   "https://linkedpaperswithcode.com/repository/github.com/cartus/aggcn"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/cartus/aggcn_tacred"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "CCH6NENQ": {
+  "dataset": [
+   "FewRel",
+   "Wiki-ZSL"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/relationprompt-leveraging-prompts-to-generate/github.com/declare-lab/hyperred",
+   "https://linkedpaperswithcode.com/repositoryreferences/relationprompt-leveraging-prompts-to-generate/github.com/declare-lab/relationprompt",
+   "https://linkedpaperswithcode.com/repository/github.com/declare-lab/hyperred"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/declare-lab/relationprompt"
+  ],
+  "task": [
+   "relation-extraction",
+   "language-modelling",
+   "relation-classification",
+   "zero-shot-relation-classification",
+   "zero-shot-relation-triplet-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "CDQ9CKTF": {
+  "dataset": [
+   "ACE 2004",
+   "ACE 2005",
+   "SciERC"
+  ],
+  "found": true,
+  "method": [
+   "speed",
+   "packed-levitated-markers"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "cg",
+   "relation"
+  ]
+ },
+ "CGFQ3CVI": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/revisiting-unsupervised-relation-extraction/github.com/ttthy/ure"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/ttthy/ure"
+  ],
+  "task": [
+   "relation-extraction",
+   "inductive-bias",
+   "relation"
+  ]
+ },
+ "D9H4LZLF": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/exploiting-asymmetry-for-synthetic-training/github.com/epfl-dlab/synthie"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/epfl-dlab/synthie"
+  ],
+  "task": [
+   "synthetic-data-generation"
+  ]
+ },
+ "DBJ624PR": {
+  "dataset": [
+   "BioRED"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "graph-neural-network",
+   "adam",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece",
+   "absolute-position-encodings",
+   "bpe",
+   "label-smoothing",
+   "position-wise-feed-forward-layer",
+   "transformer",
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm",
+   "graph-transformer",
+   "lapeigen",
+   "laplacian-pe"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "benchmarking",
+   "binary-relation-extraction",
+   "graph-neural-network",
+   "sentence",
+   "relation"
+  ]
+ },
+ "DBKDZ2DF": {
+  "dataset": [
+   "ACE 2005"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "type",
+   "relation"
+  ]
+ },
+ "DCJMTMPV": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "bpe",
+   "cosine-annealing",
+   "linear-warmup-with-cosine-annealing",
+   "fixed-factorized-attention",
+   "gpt-3",
+   "strided-attention",
+   "flan-t5"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "tag",
+   "relation"
+  ]
+ },
+ "DEIBVUHB": {
+  "dataset": [
+   "CaRB",
+   "OIE2016"
+  ],
+  "found": true,
+  "method": [
+   "base"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "question-answering",
+   "natural-language-understanding",
+   "open-domain-question-answering",
+   "open-information-extraction"
+  ]
+ },
+ "DEVX86EF": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/maven-ere-a-unified-large-scale-dataset-for/github.com/thu-keg/maven-ere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thu-keg/maven-ere"
+  ],
+  "task": [
+   "relation-extraction",
+   "event-relation-extraction",
+   "relation"
+  ]
+ },
+ "EA3SCXRS": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece",
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm",
+   "bilstm",
+   "early-stopping",
+   "crf"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/scirex-a-challenge-dataset-for-document-level/github.com/allenai/scirex"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/allenai/scirex"
+  ],
+  "task": [
+   "sentence"
+  ]
+ },
+ "EDY3GC5Z": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/semi-supervised-relation-extraction-via/github.com/thu-bpm/metasre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thu-bpm/metasre"
+  ],
+  "task": [
+   "relation-extraction",
+   "meta-learning",
+   "relation-classification",
+   "pseudo-label",
+   "relation"
+  ]
+ },
+ "ETC77JCH": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "base"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/genie-generative-information-extraction/github.com/epfl-dlab/genie"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/epfl-dlab/genie"
+  ],
+  "task": []
+ },
+ "EUDCJJN9": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece",
+   "bpe",
+   "cosine-annealing",
+   "discriminative-fine-tuning",
+   "gpt",
+   "linear-warmup-with-cosine-annealing",
+   "base",
+   "bart",
+   "rag"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation",
+   "rag"
+  ]
+ },
+ "F9TAPCVF": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/sentence-embedding-alignment-for-lifelong/github.com/hongwang600/lifelong_relation_detection",
+   "https://linkedpaperswithcode.com/repositoryreferences/sentence-embedding-alignment-for-lifelong/github.com/wutong8023/lifelong_relation_detection_with_meta_learning",
+   "https://linkedpaperswithcode.com/repository/github.com/wutong8023/lifelong_relation_detection_with_meta_learning"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/hongwang600/lifelong_relation_detection"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence-embedding-1",
+   "incremental-learning",
+   "sentence-embedding",
+   "sentence",
+   "relation"
+  ]
+ },
+ "FBELVZ34": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "constituency-parsing",
+   "relation"
+  ]
+ },
+ "FC5PI993": {
+  "dataset": [
+   "ACE 2005"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "FPYE9MN4": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "tag",
+   "sentence",
+   "relation",
+   "position"
+  ]
+ },
+ "FQH2I3U7": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/prompt-for-extraction-paie-prompting-argument/github.com/mayubo2333/paie"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/mayubo2333/paie"
+  ],
+  "task": [
+   "event-argument-extraction",
+   "sentence"
+  ]
+ },
+ "FX69HP2C": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece",
+   "contrastive-learning"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/improving-bert-model-using-contrastive/github.com/udel-biotm-lab/bert-clre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/udel-biotm-lab/bert-clre"
+  ],
+  "task": [
+   "relation-extraction",
+   "data-augmentation",
+   "contrastive-learning",
+   "relation"
+  ]
+ },
+ "G2HHAZ5C": {
+  "dataset": [
+   "WebNLG"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-relation-specific-attention-network-for/github.com/anery/rsan",
+   "https://linkedpaperswithcode.com/repository/github.com/anery/rsan"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "G2VJTD8B": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "temporal-information-extraction"
+  ]
+ },
+ "GF5QHGV5": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/global-to-local-neural-networks-for-document/github.com/nju-websoft/glre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/nju-websoft/glre"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "GFRPLPIX": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/double-graph-based-reasoning-for-document/github.com/dreaminvoker/gain",
+   "https://linkedpaperswithcode.com/repositoryreferences/double-graph-based-reasoning-for-document/github.com/pkunlp-icler/gain",
+   "https://linkedpaperswithcode.com/repository/github.com/pkunlp-icler/gain"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/dreaminvoker/gain"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "GK5WTE5T": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/generative-knowledge-graph-construction-a/github.com/zjunlp/generative_kg_construction_papers"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/generative_kg_construction_papers"
+  ],
+  "task": [
+   "knowledge-graphs",
+   "graph-construction"
+  ]
+ },
+ "GK849GTP": {
+  "dataset": [
+   "SciERC"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/multi-task-identification-of-entities/bitbucket.org/luanyi/scierc",
+   "https://linkedpaperswithcode.com/repositoryreferences/multi-task-identification-of-entities/github.com/danilo-dessi/skg",
+   "https://linkedpaperswithcode.com/repositoryreferences/multi-task-identification-of-entities/github.com/luanyi/dygie",
+   "https://linkedpaperswithcode.com/repositoryreferences/multi-task-identification-of-entities/github.com/yerevann/scierc",
+   "https://linkedpaperswithcode.com/repositoryreferences/multi-task-identification-of-entities/github.com/keli-gavin/cs8750",
+   "https://linkedpaperswithcode.com/repository/github.com/luanyi/dygie",
+   "https://linkedpaperswithcode.com/repository/github.com/danilo-dessi/skg",
+   "https://linkedpaperswithcode.com/repository/bitbucket.org/luanyi/scierc",
+   "https://linkedpaperswithcode.com/repository/github.com/yerevann/scierc",
+   "https://linkedpaperswithcode.com/repository/github.com/keli-gavin/cs8750"
+  ],
+  "repo_official": [],
+  "task": [
+   "named-entity-recognition-ner",
+   "joint-entity-and-relation-extraction",
+   "coreference-resolution",
+   "sentence"
+  ]
+ },
+ "GPZT9EKI": {
+  "dataset": [
+   "DocRED",
+   "SciERC",
+   "FREDo"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/few-shot-document-level-relation-extraction/github.com/nicpopovic/fredo"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/nicpopovic/fredo"
+  ],
+  "task": [
+   "relation-extraction",
+   "domain-adaptation",
+   "few-shot-learning",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "H6923JUL": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "entity-disambiguation",
+   "entity-embeddings",
+   "decoder",
+   "sentence",
+   "relation"
+  ]
+ },
+ "HEN2B37C": {
+  "dataset": [
+   "NYT11-HRL",
+   "WebNLG"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/extracting-relational-facts-by-an-end-to-end/github.com/xiangrongzeng/copy_re",
+   "https://linkedpaperswithcode.com/repository/github.com/xiangrongzeng/copy_re"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "feature-engineering",
+   "decoder",
+   "sentence"
+  ]
+ },
+ "HGWRVUSX": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "llama"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/analysing-zero-shot-temporal-relation/github.com/vasilikikou/consistent_biotempre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/vasilikikou/consistent_biotempre"
+  ],
+  "task": [
+   "relation-extraction",
+   "temporal-relation-extraction",
+   "relation"
+  ]
+ },
+ "HMPYVTNI": {
+  "dataset": [
+   "HyperRED"
+  ],
+  "found": true,
+  "method": [
+   "cubere"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-dataset-for-hyper-relational-extraction-and/github.com/declare-lab/hyperred"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/declare-lab/hyperred"
+  ],
+  "task": [
+   "relation-extraction",
+   "graph-construction",
+   "hyper-relational-extraction",
+   "relation"
+  ]
+ },
+ "HNRGGQMK": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "HUGHBV25": {
+  "dataset": [
+   "Penn Treebank",
+   "GENIA",
+   "FewRel",
+   "OIE2016",
+   "CoNLL04",
+   "Adverse Drug Events (ADE) Corpus",
+   "TACRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/deepstruct-pretraining-of-language-models-for-1/github.com/cgraywang/deepstruct"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/cgraywang/deepstruct"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "coreference-resolution",
+   "intent-detection",
+   "language-modelling",
+   "semantic-role-labeling",
+   "relation-classification",
+   "dialogue-state-tracking",
+   "open-information-extraction",
+   "event-extraction",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "coreference-resolution-1",
+   "factual-probe",
+   "relation"
+  ]
+ },
+ "HY9SELFC": {
+  "dataset": [
+   "WN18RR",
+   "FB15k-237"
+  ],
+  "found": true,
+  "method": [
+   "speed"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/from-discrimination-to-generation-knowledge/github.com/zjunlp/promptkg/tree/main/research/genkgc"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/promptkg/tree/main/research/genkgc"
+  ],
+  "task": [
+   "language-modelling",
+   "link-prediction",
+   "representation-learning",
+   "knowledge-graph-completion"
+  ]
+ },
+ "I3SCEQ5Y": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/infusing-hierarchical-guidance-into-prompt/github.com/cyclone-joker/idrr_pdtb3_conns"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/cyclone-joker/idrr_pdtb3_conns"
+  ],
+  "task": []
+ },
+ "I8Y89X7H": {
+  "dataset": [
+   "TempEval-3"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "natural-language-understanding",
+   "temporal-relation-extraction",
+   "relation"
+  ]
+ },
+ "I9SK9377": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "ontology"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "cg",
+   "benchmarking",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "relation"
+  ]
+ },
+ "IKUZYX64": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "clustering",
+   "deep-clustering",
+   "sentence",
+   "relation"
+  ]
+ },
+ "IN5FIFNL": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/docred-a-large-scale-document-level-relation/github.com/nanguoshun/lsr",
+   "https://linkedpaperswithcode.com/repositoryreferences/docred-a-large-scale-document-level-relation/github.com/rudongyu/logire",
+   "https://linkedpaperswithcode.com/repositoryreferences/docred-a-large-scale-document-level-relation/github.com/thunlp/docred",
+   "https://linkedpaperswithcode.com/repositoryreferences/docred-a-large-scale-document-level-relation/github.com/xwjim/docre-rec",
+   "https://linkedpaperswithcode.com/repository/github.com/xwjim/docre-rec",
+   "https://linkedpaperswithcode.com/repository/github.com/rudongyu/logire",
+   "https://linkedpaperswithcode.com/repository/github.com/nanguoshun/lsr"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/docred"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "IUDLBV93": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-decade-of-knowledge-graphs-in-natural/github.com/sebischair/kg-in-nlp-survey"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/sebischair/kg-in-nlp-survey"
+  ],
+  "task": [
+   "knowledge-graphs"
+  ]
+ },
+ "IWCXTTFJ": {
+  "dataset": [
+   "SemEval-2010 Task-8"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/extracting-multiple-relations-in-one-pass/github.com/helloeve/mre-in-one-pass"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/helloeve/mre-in-one-pass"
+  ],
+  "task": [
+   "relation-extraction",
+   "structured-prediction"
+  ]
+ },
+ "J4ZG9RYP": {
+  "dataset": [
+   "TekGen"
+  ],
+  "found": true,
+  "method": [
+   "reinforce",
+   "scst"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/regen-reinforcement-learning-for-text-and/github.com/ibm/regen"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/ibm/regen"
+  ],
+  "task": [
+   "joint-entity-and-relation-extraction",
+   "text-generation",
+   "reinforcement-learning-1",
+   "graph-generation",
+   "reinforcement-learning-2"
+  ]
+ },
+ "J9HCS228": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "multi-task-learning",
+   "sentence",
+   "relation"
+  ]
+ },
+ "JPVSULWN": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/bootstrapping-generators-from-noisy-data/github.com/edinburghnlp/wikigen"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/edinburghnlp/wikigen"
+  ],
+  "task": [
+   "text-generation",
+   "data-to-text-generation",
+   "decoder"
+  ]
+ },
+ "K92HNMLN": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/coreferential-reasoning-learning-for-language/github.com/thunlp/corefbert",
+   "https://linkedpaperswithcode.com/repositoryreferences/coreferential-reasoning-learning-for-language/github.com/thunlp/kernelgat"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/kernelgat",
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/corefbert"
+  ],
+  "task": [
+   "relation-extraction"
+  ]
+ },
+ "KBY5X4D8": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "language-modelling",
+   "relation"
+  ]
+ },
+ "KIFC5W8A": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "speed"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/2408-00103/github.com/sapienzanlp/relik"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/sapienzanlp/relik"
+  ],
+  "task": [
+   "relation-extraction",
+   "entity-linking"
+  ]
+ },
+ "KTCC5S8C": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/revisiting-document-level-relation-extraction/github.com/kracr/document-level-relation-extraction"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/kracr/document-level-relation-extraction"
+  ],
+  "task": [
+   "relation-extraction",
+   "link-prediction",
+   "logical-reasoning",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "LC2NTGYJ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "text-generation"
+  ]
+ },
+ "LDB8GNAD": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "information-retrieval"
+  ]
+ },
+ "LGEXI3L6": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "classification-1",
+   "few-shot-learning",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "classification",
+   "relation"
+  ]
+ },
+ "M8ZIP36G": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "knowledge-graphs"
+  ]
+ },
+ "MFJDJ7BI": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "test"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/fewrel-20-towards-more-challenging-few-shot/github.com/thunlp/fewrel"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/fewrel"
+  ],
+  "task": [
+   "classification-1",
+   "domain-adaptation",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "classification",
+   "relation"
+  ]
+ },
+ "MK95F8MX": {
+  "dataset": [
+   "ReCoRD",
+   "TACRED",
+   "Open Entity"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/2023-mindspore-1/ms-code-156",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/beacontownfc/paddle_luke_stable",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/huggingface/transformers",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/jiachengli1995/uctopic",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/mindspore-ai/models/tree/master/research/nlp/luke",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/paddlepaddle/paddlenlp/tree/develop/examples/language_model/roformer",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/shmulvad/zero-for-ner",
+   "https://linkedpaperswithcode.com/repositoryreferences/luke-deep-contextualized-entity/github.com/studio-ousia/luke",
+   "https://linkedpaperswithcode.com/repository/github.com/huggingface/transformers",
+   "https://linkedpaperswithcode.com/repository/github.com/2023-mindspore-1/ms-code-156",
+   "https://linkedpaperswithcode.com/repository/github.com/beacontownfc/paddle_luke_stable",
+   "https://linkedpaperswithcode.com/repository/github.com/jiachengli1995/uctopic",
+   "https://linkedpaperswithcode.com/repository/github.com/mindspore-ai/models/tree/master/research/nlp/luke",
+   "https://linkedpaperswithcode.com/repository/github.com/paddlepaddle/paddlenlp/tree/develop/examples/language_model/roformer",
+   "https://linkedpaperswithcode.com/repository/github.com/shmulvad/zero-for-ner"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/studio-ousia/luke"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "question-answering",
+   "common-sense-reasoning",
+   "entity-typing",
+   "language-modelling",
+   "extractive-question-answering",
+   "relation-classification",
+   "named-entity-recognition-1"
+  ]
+ },
+ "MMPFE9HR": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "ontology"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/text2kgbench-a-benchmark-for-ontology-driven/zenodo.org/record/7916716"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/zenodo.org/record/7916716"
+  ],
+  "task": [
+   "knowledge-graphs",
+   "fact-checking",
+   "graph-generation"
+  ]
+ },
+ "N2ISBFCQ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/tacred-revisited-a-thorough-evaluation-of-the/github.com/dfki-nlp/tacrev"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/dfki-nlp/tacrev"
+  ],
+  "task": [
+   "relation-extraction",
+   "unsupervised-pre-training",
+   "relation"
+  ]
+ },
+ "N6K8UJ4Q": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/knowledgenet-a-benchmark-dataset-for/github.com/diffbot/knowledge-net"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/diffbot/knowledge-net"
+  ],
+  "task": [
+   "relation-extraction",
+   "entity-linking",
+   "knowledge-base-population"
+  ]
+ },
+ "N9NHAIHR": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": []
+ },
+ "NBB2GT8D": {
+  "dataset": [
+   "ACE 2005"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-walk-based-model-on-entity-graphs-for/github.com/fenchri/walk-based-re"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/fenchri/walk-based-re"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation",
+   "position"
+  ]
+ },
+ "NCY33YY6": {
+  "dataset": [
+   "CDR",
+   "DocRED",
+   "GDA"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/document-level-relation-extraction-with/github.com/wzhouad/atlop"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/wzhouad/atlop"
+  ],
+  "task": [
+   "relation-extraction",
+   "multi-label-classification",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "NJR3UA6S": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "bert",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "linear-warmup-with-linear-decay",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "wordpiece"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "temporal-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "NNM2PPYB": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/connecting-language-and-knowledge-with/github.com/billy-inn/hrere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/billy-inn/hrere"
+  ],
+  "task": [
+   "relation-extraction",
+   "link-prediction",
+   "relation"
+  ]
+ },
+ "NQC25RWC": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/dore-document-ordered-relation-extraction/github.com/ayyyq/dore"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/ayyyq/dore"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "NT82QLQ4": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/document-level-relation-extraction-with-1/github.com/xwjim/docre-rec"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/xwjim/docre-rec"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "PAJSE225": {
+  "dataset": [
+   "ACE 2004",
+   "ACE 2005",
+   "FewRel",
+   "CoNLL04",
+   "Adverse Drug Events (ADE) Corpus",
+   "Wiki-ZSL"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/two-are-better-than-one-joint-entity-and/github.com/lorrinwww/two-are-better-than-one",
+   "https://linkedpaperswithcode.com/repositoryreferences/two-are-better-than-one-joint-entity-and/github.com/saarahasad/relation-extraction",
+   "https://linkedpaperswithcode.com/repository/github.com/saarahasad/relation-extraction"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/lorrinwww/two-are-better-than-one"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "representation-learning",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "zero-shot-relation-triplet-extraction",
+   "relation"
+  ]
+ },
+ "PKVQ3B5P": {
+  "dataset": [
+   "ACE 2005"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/asking-effective-and-diverse-questions-a/github.com/tanyazhao/mrc4ere"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/tanyazhao/mrc4ere"
+  ],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "machine-reading-comprehension",
+   "reading-comprehension",
+   "diversity",
+   "relation"
+  ]
+ },
+ "PPJEKK5N": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/an-end-to-end-model-for-entity-level-relation/github.com/lavis-nlp/jerex"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/lavis-nlp/jerex"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "coreference-resolution",
+   "nested-named-entity-recognition",
+   "coreference-resolution-1",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "Q22WQALC": {
+  "dataset": [
+   "CDR",
+   "DocRED",
+   "GDA"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/reasoning-with-latent-structure-refinement/github.com/nanguoshun/lsr",
+   "https://linkedpaperswithcode.com/repositoryreferences/reasoning-with-latent-structure-refinement/github.com/scofield7419/diare-d2g",
+   "https://linkedpaperswithcode.com/repository/github.com/scofield7419/diare-d2g"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/nanguoshun/lsr"
+  ],
+  "task": [
+   "relation-extraction",
+   "relational-reasoning",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "Q465FMQF": {
+  "dataset": [
+   "WikiGraphs"
+  ],
+  "found": true,
+  "method": [
+   "graph-neural-network"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/wikigraphs-a-wikipedia-text-knowledge-graph/github.com/deepmind/deepmind-research/tree/master/wikigraphs"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/deepmind/deepmind-research/tree/master/wikigraphs"
+  ],
+  "task": [
+   "text-generation",
+   "retrieval",
+   "conditional-text-generation",
+   "representation-learning",
+   "text-retrieval",
+   "kg-to-text",
+   "graph-representation-learning",
+   "graph-generation",
+   "graph-neural-network"
+  ]
+ },
+ "Q4X38UNX": {
+  "dataset": [
+   "SemEval-2010 Task-8",
+   "TACRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/cypressd1999/fyp_2021",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/dfki-nlp/mtb-bert-em",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/diffbot/knowledge-net",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/hieudepchai/bert_ie",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/jpablou/matching-the-blanks-ths",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/plkmo/bert-relation-extraction",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/soikonomou/albert_final",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/soikonomou/albert_final_infer12",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/soikonomou/albert_final_infer8",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/soikonomou/bert_new",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/soikonomou/bert_new_new",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/uf-hobi-informatics-lab/clinicaltransformerrelationextraction",
+   "https://linkedpaperswithcode.com/repositoryreferences/matching-the-blanks-distributional-similarity/github.com/yi-han/bert_relation_extraction",
+   "https://linkedpaperswithcode.com/repository/github.com/cypressd1999/fyp_2021",
+   "https://linkedpaperswithcode.com/repository/github.com/hieudepchai/bert_ie",
+   "https://linkedpaperswithcode.com/repository/github.com/jpablou/matching-the-blanks-ths",
+   "https://linkedpaperswithcode.com/repository/github.com/plkmo/bert-relation-extraction",
+   "https://linkedpaperswithcode.com/repository/github.com/uf-hobi-informatics-lab/clinicaltransformerrelationextraction",
+   "https://linkedpaperswithcode.com/repository/github.com/diffbot/knowledge-net",
+   "https://linkedpaperswithcode.com/repository/github.com/dfki-nlp/mtb-bert-em",
+   "https://linkedpaperswithcode.com/repository/github.com/soikonomou/albert_final",
+   "https://linkedpaperswithcode.com/repository/github.com/soikonomou/albert_final_infer12",
+   "https://linkedpaperswithcode.com/repository/github.com/soikonomou/albert_final_infer8",
+   "https://linkedpaperswithcode.com/repository/github.com/soikonomou/bert_new",
+   "https://linkedpaperswithcode.com/repository/github.com/soikonomou/bert_new_new",
+   "https://linkedpaperswithcode.com/repository/github.com/yi-han/bert_relation_extraction"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "relation"
+  ]
+ },
+ "Q6CFGGTA": {
+  "dataset": [
+   "CDR",
+   "DocRED",
+   "GDA"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/document-level-relation-extraction-as/github.com/wutong8023/awesome_information_extraction",
+   "https://linkedpaperswithcode.com/repositoryreferences/document-level-relation-extraction-as/github.com/zjunlp/docunet",
+   "https://linkedpaperswithcode.com/repository/github.com/wutong8023/awesome_information_extraction"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/docunet"
+  ],
+  "task": [
+   "semantic-segmentation",
+   "relation-extraction",
+   "segmentation",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "Q8GCGYMV": {
+  "dataset": [
+   "SemEval-2010 Task-8",
+   "DialogRE"
+  ],
+  "found": true,
+  "method": [
+   "knowprompt"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/adaprompt-adaptive-prompt-based-finetuning/github.com/zjunlp/knowprompt"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/zjunlp/knowprompt"
+  ],
+  "task": [
+   "relation-extraction",
+   "language-modelling",
+   "representation-learning",
+   "masked-language-modeling",
+   "dialog-relation-extraction",
+   "relation"
+  ]
+ },
+ "QCB35Q76": {
+  "dataset": [
+   "Adverse Drug Events (ADE) Corpus"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "QCI6WPVI": {
+  "dataset": [
+   "WebNLG"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "multi-task-learning",
+   "relation-classification",
+   "classification",
+   "relation"
+  ]
+ },
+ "QCTIV5KG": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "llama"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/large-language-models-on-graphs-a/github.com/petergriffinjin/awesome-language-model-on-graphs"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/petergriffinjin/awesome-language-model-on-graphs"
+  ],
+  "task": [
+   "language-modelling"
+  ]
+ },
+ "QT7A8GPI": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/context-aware-representations-for-knowledge/github.com/ukplab/emnlp2017-relation-extraction",
+   "https://linkedpaperswithcode.com/repository/github.com/ukplab/emnlp2017-relation-extraction"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "sentence",
+   "relation"
+  ]
+ },
+ "QTJ2WQZQ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "event-extraction",
+   "temporal-information-extraction",
+   "temporal-tagging"
+  ]
+ },
+ "QZ727DSY": {
+  "dataset": [
+   "TACRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/learning-from-context-or-names-an-empirical/github.com/thunlp/re-context-or-names"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/re-context-or-names"
+  ],
+  "task": [
+   "relation-extraction",
+   "memorization",
+   "relation"
+  ]
+ },
+ "RDTR2WAH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/discrete-state-variational-autoencoders-for/github.com/diegma/relation-autoencoder"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/diegma/relation-autoencoder"
+  ],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "natural-language-inference",
+   "information-retrieval",
+   "clustering",
+   "relation"
+  ]
+ },
+ "RPXSR9KV": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "knowledge-graphs",
+   "graph-construction",
+   "knowledge-graph-completion"
+  ]
+ },
+ "RW5HV6YN": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/document-level-event-argument-extraction-by/github.com/raspberryice/gen-arg"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/raspberryice/gen-arg"
+  ],
+  "task": [
+   "event-extraction",
+   "event-argument-extraction",
+   "zero-shot-event-extraction",
+   "document-level-event-extraction",
+   "sentence"
+  ]
+ },
+ "RXTDU74M": {
+  "dataset": [
+   "ChemProt",
+   "MedNLI",
+   "HOC",
+   "BIOSSES"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/transfer-learning-in-biomedical-natural/github.com/bigscience-workshop/biomedical",
+   "https://linkedpaperswithcode.com/repositoryreferences/transfer-learning-in-biomedical-natural/github.com/gmpoli/electramed",
+   "https://linkedpaperswithcode.com/repositoryreferences/transfer-learning-in-biomedical-natural/github.com/ncbi-nlp/blue_benchmark",
+   "https://linkedpaperswithcode.com/repositoryreferences/transfer-learning-in-biomedical-natural/github.com/ncbi-nlp/ncbi_bert",
+   "https://linkedpaperswithcode.com/repository/github.com/bigscience-workshop/biomedical",
+   "https://linkedpaperswithcode.com/repository/github.com/gmpoli/electramed"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/ncbi-nlp/ncbi_bert",
+   "https://linkedpaperswithcode.com/repository/github.com/ncbi-nlp/blue_benchmark"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "transfer-learning",
+   "natural-language-inference",
+   "benchmarking",
+   "document-classification",
+   "semantic-similarity",
+   "medical-relation-extraction",
+   "medical-named-entity-recognition",
+   "drug-drug-interaction-extraction"
+  ]
+ },
+ "SB7L5QTS": {
+  "dataset": [
+   "CDR",
+   "DocRED",
+   "GDA"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/entity-structure-within-and-throughout/github.com/benfengxu/ssan",
+   "https://linkedpaperswithcode.com/repositoryreferences/entity-structure-within-and-throughout/github.com/fduyjx/rsman",
+   "https://linkedpaperswithcode.com/repositoryreferences/entity-structure-within-and-throughout/github.com/paddlepaddle/research",
+   "https://linkedpaperswithcode.com/repository/github.com/fduyjx/rsman"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/paddlepaddle/research",
+   "https://linkedpaperswithcode.com/repository/github.com/benfengxu/ssan"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "SJHF5GGH": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/docred-fe-a-document-level-fine-grained/github.com/pku-tangent/docred-fe"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/pku-tangent/docred-fe"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "relation-classification",
+   "sentence",
+   "relation"
+  ]
+ },
+ "U2GLANAW": {
+  "dataset": [
+   "WikiBio"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/neural-text-generation-from-structured-data/github.com/nathanlesage/so-classifier",
+   "https://linkedpaperswithcode.com/repositoryreferences/neural-text-generation-from-structured-data/github.com/parajain/data-to-text",
+   "https://linkedpaperswithcode.com/repository/github.com/nathanlesage/so-classifier",
+   "https://linkedpaperswithcode.com/repository/github.com/parajain/data-to-text"
+  ],
+  "repo_official": [],
+  "task": [
+   "text-generation",
+   "language-modelling",
+   "table-to-text-generation",
+   "concept-to-text-generation",
+   "sentence"
+  ]
+ },
+ "U67C7TM7": {
+  "dataset": [
+   "TACRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/beyond-word-attention-using-segment-attention/github.com/yubowen-ph/segment"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/yubowen-ph/segment"
+  ],
+  "task": [
+   "relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "UGD4XSRE": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/graph-neural-networks-with-generated/github.com/thunlp/gp-gnn",
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/gp-gnn"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relational-reasoning",
+   "relation"
+  ]
+ },
+ "UN6V34H6": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/neural-snowball-for-few-shot-relation/github.com/thunlp/neural-snowball"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/neural-snowball"
+  ],
+  "task": [
+   "relation-extraction",
+   "knowledge-graphs",
+   "relation"
+  ]
+ },
+ "UR4KPW6I": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "retrieval",
+   "language-modelling",
+   "valid",
+   "relation",
+   "in-context-learning"
+  ]
+ },
+ "UX7JMMGZ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/t-rex-a-large-scale-alignment-of-natural/github.com/hadyelsahar/re-nlg-dataset"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/hadyelsahar/re-nlg-dataset"
+  ],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "text-generation",
+   "entity-linking",
+   "knowledge-base-population"
+  ]
+ },
+ "UXJQ47II": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/sire-separate-intra-and-inter-sentential/github.com/dreaminvoker/sire"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/dreaminvoker/sire"
+  ],
+  "task": [
+   "relation-extraction",
+   "logical-reasoning",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "V3SIV4DA": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "relation"
+  ]
+ },
+ "V8H9UAC8": {
+  "dataset": [
+   "ACE 2004",
+   "ACE 2005",
+   "SciERC",
+   "WebNLG",
+   "Adverse Drug Events (ADE) Corpus"
+  ],
+  "found": true,
+  "method": [
+   "partition-filter-network"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-partition-filter-network-for-joint-entity/github.com/coopercoppers/pfn"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/coopercoppers/pfn"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "representation-learning",
+   "relation"
+  ]
+ },
+ "VA7IJSHB": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/unire-a-unified-label-space-for-entity/github.com/receiling/unire"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/receiling/unire"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "decoder",
+   "sentence",
+   "relation"
+  ]
+ },
+ "VAHGQ5J9": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "attention-dropout",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "weight-decay",
+   "bpe",
+   "cosine-annealing",
+   "linear-warmup-with-cosine-annealing",
+   "fixed-factorized-attention",
+   "gpt-3",
+   "strided-attention"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/gpt-re-in-context-learning-for-relation/github.com/yukinowan/gpt-re"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/yukinowan/gpt-re"
+  ],
+  "task": [
+   "relation-extraction",
+   "retrieval",
+   "relation",
+   "in-context-learning"
+  ]
+ },
+ "VJTMW93Z": {
+  "dataset": [
+   "ACE 2005",
+   "SciERC",
+   "CoNLL04"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-trigger-sense-memory-flow-framework-for/github.com/tricktreat/trimf"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/tricktreat/trimf"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "reading-comprehension",
+   "sentence",
+   "relation"
+  ]
+ },
+ "VSGHZ6TQ": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "language-modelling",
+   "few-shot-learning",
+   "synthetic-data-generation",
+   "relation"
+  ]
+ },
+ "VUXWITIV": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/on-the-robustness-of-document-level-relation/github.com/thu-bpm/env-docre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thu-bpm/env-docre"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "sentence",
+   "relation",
+   "in-context-learning"
+  ]
+ },
+ "W7Y5LF3U": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "classification-1",
+   "few-shot-learning",
+   "meta-learning",
+   "relation-classification",
+   "few-shot-relation-classification",
+   "classification",
+   "relation"
+  ]
+ },
+ "WAR4XJ4J": {
+  "dataset": [
+   "WikiHop"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "reading-comprehension",
+   "multi-hop-reading-comprehension",
+   "sentence"
+  ]
+ },
+ "WCF9PTF7": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "referring-expression",
+   "referring-expression-generation",
+   "text-generation",
+   "data-to-text-generation",
+   "sentence-segmentation",
+   "sentence"
+  ]
+ },
+ "WD6R8964": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "question-answering",
+   "knowledge-graphs"
+  ]
+ },
+ "WFVBJD39": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/comet-commonsense-transformers-for-automatic/github.com/atcbosselut/comet-commonsense",
+   "https://linkedpaperswithcode.com/repository/github.com/atcbosselut/comet-commonsense"
+  ],
+  "repo_official": [],
+  "task": [
+   "knowledge-graphs",
+   "graph-construction"
+  ]
+ },
+ "WVLFTA65": {
+  "dataset": [
+   "WNUT 2020"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/wnut-2020-task-1-overview-extracting-entities/github.com/jeniyat/wnut_2020_ner"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/jeniyat/wnut_2020_ner"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "cg",
+   "named-entity-recognition-1",
+   "named-entity-recognition",
+   "relation"
+  ]
+ },
+ "XJ7IQPI2": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "gru"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "temporal-relation-extraction",
+   "sentence",
+   "relation"
+  ]
+ },
+ "XSWHBFSZ": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "contrastive-learning"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/erica-improving-entity-and-relation/github.com/thunlp/erica"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/thunlp/erica"
+  ],
+  "task": [
+   "relation-extraction",
+   "question-answering",
+   "relational-reasoning",
+   "entity-typing",
+   "contrastive-learning",
+   "reading-comprehension",
+   "relation"
+  ]
+ },
+ "XTIKBERU": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/learning-dual-retrieval-module-for-semi/github.com/ink-usc/dualre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/ink-usc/dualre"
+  ],
+  "task": [
+   "relation-extraction",
+   "retrieval",
+   "multi-view-learning",
+   "sentence",
+   "relation"
+  ]
+ },
+ "XTKDPH8U": {
+  "dataset": [
+   "DocRED"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/dreeam-guiding-attention-with-evidence-for/github.com/youmima/dreeam"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/youmima/dreeam"
+  ],
+  "task": [
+   "relation-extraction",
+   "document-level-relation-extraction",
+   "relation"
+  ]
+ },
+ "Y8IUCCIQ": {
+  "dataset": [
+   "ACE 2004",
+   "ACE 2005",
+   "SciERC"
+  ],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/a-frustratingly-easy-approach-for-joint/github.com/princeton-nlp/pure",
+   "https://linkedpaperswithcode.com/repositoryreferences/a-frustratingly-easy-approach-for-joint/github.com/yaoxinzhi/bert-for-bionlp-ost2019-agac-task2",
+   "https://linkedpaperswithcode.com/repository/github.com/yaoxinzhi/bert-for-bionlp-ost2019-agac-task2"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/princeton-nlp/pure"
+  ],
+  "task": [
+   "named-entity-recognition-ner",
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "multi-task-learning",
+   "structured-prediction",
+   "relation"
+  ]
+ },
+ "YJ8NCXMW": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "temporal-relation-extraction",
+   "decoder",
+   "relation"
+  ]
+ },
+ "YKXRD4SU": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/crossre-a-cross-domain-dataset-for-relation/github.com/mainlp/crossre"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/mainlp/crossre"
+  ],
+  "task": [
+   "relation-extraction",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "Z6KNUJ6N": {
+  "dataset": [
+   "DocRED",
+   "CoNLL04",
+   "Adverse Drug Events (ADE) Corpus",
+   "Re-TACRED"
+  ],
+  "found": true,
+  "method": [
+   "dense-connections",
+   "dropout",
+   "softmax",
+   "adam",
+   "gelu",
+   "layer-normalization",
+   "linear-layer",
+   "multi-head-attention",
+   "residual-connection",
+   "scaled",
+   "bpe",
+   "sigmoid-activation",
+   "tanh-activation",
+   "lstm",
+   "seq2seq",
+   "bart"
+  ],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/rebel-relation-extraction-by-end-to-end/github.com/babelscape/rebel",
+   "https://linkedpaperswithcode.com/repository/github.com/babelscape/rebel"
+  ],
+  "repo_official": [],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "text-generation",
+   "entity-linking",
+   "relation-classification",
+   "relation"
+  ]
+ },
+ "ZJBCXDTW": {
+  "dataset": [],
+  "found": true,
+  "method": [
+   "base"
+  ],
+  "repo_any": [],
+  "repo_official": [],
+  "task": [
+   "question-answering",
+   "knowledge-base-question-answering",
+   "hallucination",
+   "abstract-meaning-representation"
+  ]
+ },
+ "ZQNX8529": {
+  "dataset": [],
+  "found": true,
+  "method": [],
+  "repo_any": [
+   "https://linkedpaperswithcode.com/repositoryreferences/an-autoregressive-text-to-graph-framework-for/github.com/urchade/atg"
+  ],
+  "repo_official": [
+   "https://linkedpaperswithcode.com/repository/github.com/urchade/atg"
+  ],
+  "task": [
+   "relation-extraction",
+   "joint-entity-and-relation-extraction",
+   "decoder",
+   "relation"
+  ]
+ }
+}

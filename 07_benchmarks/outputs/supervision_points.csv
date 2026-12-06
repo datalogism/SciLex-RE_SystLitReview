@@ -1,0 +1,35 @@
+config,level,mode,score,system,paper_key,setting,checked
+ADE,zero-shot,fine-tuning,10.6,DeepStruct,8JGMJCAQ,zero-shot,False
+ADE,zero-shot,in-context,1.3,GPT-3 175B,8JGMJCAQ,zero-shot,False
+ADE,1-shot,fine-tuning,85.7,GCN (K=1),CTE6PHGE,"Binary-class n-ary relation extraction, T (ternary drug-gene-mutation), Cross; 5-fold validation",False
+ADE,full,fine-tuning,83.2,PFN,IGWPSIXS,full (checked),True
+DocRED,zero-shot,in-context,15.58,0-shot GPT-4,68L4FK23,,False
+DocRED,1%,fine-tuning,40.1,ERICA RoBERTa,9TWLL53D,1%,False
+DocRED,10%,fine-tuning,52.5,ERICA BERT DocRED (Entity Marker),9TWLL53D,10%,False
+DocRED,full,fine-tuning,68.51,DocRE-CLiP,XIEYCJLN,full (checked),True
+Re-TACRED,8,fine-tuning,84.1,ODDA (KnowPrompt),J3RAFH3Z,8-shot,False
+Re-TACRED,16,fine-tuning,87.9,ODDA (KnowPrompt),J3RAFH3Z,16-shot,False
+Re-TACRED,32,fine-tuning,84.4,Distill-RE (Llama-70B),J3RAFH3Z,32-shot,False
+Re-TACRED,full,fine-tuning,90.5,"RoBERTaLARGE + entity marker (Zhou and Chen, 2021)",7FZ3597B;U3EPVFBC,full (checked),True
+SemEval2010T8,zero-shot,fine-tuning,52.7,Self-Prompting,R5ADR6E3,zero-shot,False
+SemEval2010T8,zero-shot,in-context,91.82,GPT-RE_FT + Reasoning,6DIZR8ZU,"few-shot (15-shot on Semeval, 10-shot on TACRED) with fine-tuned PURE retriever",False
+SemEval2010T8,8,fine-tuning,74.3,KnowPrompt,SJP4SZ5K,K=8,False
+SemEval2010T8,16,fine-tuning,82.9,KnowPrompt,SJP4SZ5K,K=16,False
+SemEval2010T8,32,fine-tuning,84.8,KnowPrompt,SJP4SZ5K,K=32,False
+SemEval2010T8,1%,fine-tuning,47.9,ERICA BERT,9TWLL53D,1%,False
+SemEval2010T8,10%,fine-tuning,83.54,Prompt,RR2JIJW7,"ST, 10%",False
+SemEval2010T8,full,fine-tuning,92.31,Prompt,RR2JIJW7,"DA, 100%",True
+TACRED,zero-shot,fine-tuning,66.5,FLAN-T5 XXLarge (QA4RE),Z887A96B,zero-shot,False
+TACRED,zero-shot,in-context,70.97,GPT-RE_FT + Reasoning,6DIZR8ZU,"few-shot (15-shot on Semeval, 10-shot on TACRED) with fine-tuned PURE retriever",False
+TACRED,1-shot,fine-tuning,67.9,C-AGGCN ( K =1),CTE6PHGE,,False
+TACRED,8,fine-tuning,81.0,Distill-RE (Llama-70B),J3RAFH3Z,8-shot,False
+TACRED,16,fine-tuning,84.8,ODDA (KnowPrompt),J3RAFH3Z,16-shot,False
+TACRED,32,fine-tuning,83.1,Distill-RE (Llama-70B),J3RAFH3Z,32-shot,False
+TACRED,1%,fine-tuning,63.7,NLI DeBERTa,HS9ZVCMV,Few-Shot 1%,False
+TACRED,10%,fine-tuning,67.9,NLI DeBERTa,HS9ZVCMV,Few-Shot 10%,False
+TACRED,full,fine-tuning,76.8,DeepStruct,3PPZP3RF,full (checked),True
+TACREV,8,fine-tuning,82.7,Distill-RE (Llama-70B),J3RAFH3Z,8-shot,False
+TACREV,16,fine-tuning,87.0,Distill-RE (Llama-70B),J3RAFH3Z,16-shot,False
+TACREV,32,fine-tuning,87.1,Distill-RE (Llama-70B),J3RAFH3Z,32-shot,False
+TACREV,10%,fine-tuning,77.0,Prompt,RR2JIJW7,"Balance, 10%",False
+TACREV,full,fine-tuning,81.41,Prompt,RR2JIJW7,"DA, 100%",True

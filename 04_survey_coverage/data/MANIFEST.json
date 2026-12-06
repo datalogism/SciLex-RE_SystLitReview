@@ -1,0 +1,13 @@
+{
+ "source_folder": "Survey2026",
+ "source": "local aggregated_results.csv (--from-scilex)",
+ "own_doi": "10.48550/arxiv.2511.03610",
+ "frozen_at": "2026-12-02T19:11:22",
+ "sha256": {
+  "corpus.csv": "2dbb562b185b85417761350e460a5be632a941aaa493f9056d2bc49ac2a1c476",
+  "proposed_codes.json": "ce9795c52157ba57423976238dd250f3516e26c96d61d71709a4ab8e9e8edfef",
+  "s2_ids.json": "3a565941534b49377bdbaa99168ce010efab6bbad4edfa0ca57f7289a20fd232",
+  "survey_codes.json": "a4a02c2a415c5346caf44d0dd713f1a25892a400e303e99a74e53c1606f178e7",
+  "survey_refs.json": "42869766d28614e996a17d4a34ab39e5372249b655095b9e9fc38834fafcb6a8"
+ }
+}

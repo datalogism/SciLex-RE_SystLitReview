@@ -1,0 +1,190 @@
+config,rank,system,score,status,paper_key,paper_title,paper_year,what_to_check
+ACE2005,1,TableSequence,89.5,own paper,79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders,2020,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,2,MRC4ERE++,85.5,own paper,GSP8HNNM,Asking Effective and Diverse Questions: A Machine Reading Comprehension based Framework for Joint Entity-Relation Extraction,2020,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,3,A-GCN (BERT) (L + G),79.05,own paper,2ZHQ5DPN,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks,2021,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,4,Entity-Aware BERT SP (Linear),69.25,own paper,8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,5,GraphER,68.4,own paper,6R7X9E7K,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,2024,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,6,DeepStruct,66.8,own paper,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ACE2005,7,TriMF,66.49,own paper,AZHE8Q6T,A Trigger-Sense Memory Flow Framework for Joint Entity and Relation Extraction,2021,"ACE05 RELATION F1 of end-to-end extraction (record strict RE+ vs boundaries RE), NOT entity/NER F1, not relation classification with gold entities"
+ADE,1,PFN,91.0,own paper,IGWPSIXS,A Partition Filter Network for Joint Entity and Relation Extraction,2021,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,2,TableSequence,89.7,own paper,79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders,2020,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,3,Structured Prediction as Translation between Augmented Natural Languages,88.2,own paper,VSAVPIBS,Structured Prediction as Translation between Augmented Natural Languages,2021,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,4,DeepStruct,83.8,own paper,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,5,REBELpre-training,82.2,own paper,U3EPVFBC,REBEL: Relation Extraction By End-to-end Language generation,2021,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,6,TANL,80.6,baseline,7FZ3597B,REBEL: Relation Extraction By End-to-end Language generation,2021,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+ADE,7,SpERT,79.2,baseline,7FZ3597B,REBEL: Relation Extraction By End-to-end Language generation,2021,"ADE RELATION F1 (macro, 10-fold), not entity F1"
+CDR,1,Ours,88.2,own paper,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025,CDR (BC5CDR) chemical-disease relation test F1
+CDR,2,DORE-BioBART large,72.6,own paper,TX3ENUAM,DORE: Document Ordered Relation Extraction based on Generative Framework,2022,CDR (BC5CDR) chemical-disease relation test F1
+CDR,3,SciBERT-ATLOP,69.4,own paper,JWL2WADR,Document-Level Relation Extraction with Adaptive Thresholding and Localized Context Pooling,2020,CDR (BC5CDR) chemical-disease relation test F1
+CDR,4,SSAN Biaffine,68.7,own paper,6ELFUQFC,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,2021,CDR (BC5CDR) chemical-disease relation test F1
+CDR,5,SSAN,68.7,baseline,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025,CDR (BC5CDR) chemical-disease relation test F1
+CDR,6,GLRE,68.6,own paper,J6YUMN6B,Global-to-Local Neural Networks for Document-Level Relation Extraction,2020,CDR (BC5CDR) chemical-disease relation test F1
+CDR,7,BERT-GT,65.99,own paper,XQWYVFIL,BERT-GT: Cross-sentence n-ary relation extraction with BERT and Graph Transformer,2021,CDR (BC5CDR) chemical-disease relation test F1
+ChemProt,1,SARE,82.8,own paper,YA6KKHMI,Biomedical relation extraction method based on ensemble learning and attention mechanism,2024,ChemProt test micro-F1
+ChemProt,2,PubMedBERT+CLEK,78.7,own paper,L3KUZULS,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,2021,ChemProt test micro-F1
+ChemProt,3,PubMedBERT,77.3,baseline,L3KUZULS,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,2021,ChemProt test micro-F1
+ChemProt,4,BioBERT,75.3,baseline,BDCWEM32,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019,ChemProt test micro-F1
+ChemProt,5,Our BERT Large (P),74.4,own paper,BDCWEM32,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019,ChemProt test micro-F1
+ChemProt,6,SUP-REsdp,34.0,own paper,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024,ChemProt test micro-F1
+CoNLL04,1,Structured Prediction as Translation between Augmented Natural Languages,96.4,own paper,VSAVPIBS,Structured Prediction as Translation between Augmented Natural Languages,2021,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,2,ASP + l,90.5,own paper,LGU8LGES,Autoregressive Structured Prediction with Language Models,2022,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,3,MRC4ERE++,88.9,own paper,GSP8HNNM,Asking Effective and Diverse Questions: A Machine Reading Comprehension based Framework for Joint Entity-Relation Extraction,2020,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,4,,88.9,baseline,79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders,2020,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,5,TableSequence,86.9,own paper,79EZCFJZ,Two are Better than One: Joint Entity and Relation Extraction with Table-Sequence Encoders,2020,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,6,DeepStruct,78.3,own paper,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+CoNLL04,7,GraphER + Edge features,76.6,own paper,6R7X9E7K,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,2024,"CoNLL04 RELATION F1 end-to-end (micro, strict), not entity F1"
+DDI,1,SARE,92.0,own paper,YA6KKHMI,Biomedical relation extraction method based on ensemble learning and attention mechanism,2024,DDI 2013 test micro-F1
+DDI,2,PubMedBERT+CLEK,82.9,own paper,L3KUZULS,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,2021,DDI 2013 test micro-F1
+DDI,3,PubMedBERT,82.3,baseline,L3KUZULS,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,2021,DDI 2013 test micro-F1
+DDI,4,Our BERT Large (P),79.9,own paper,BDCWEM32,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019,DDI 2013 test micro-F1
+DDI,5,BioBERT,79.0,baseline,BDCWEM32,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019,DDI 2013 test micro-F1
+DDI,6,SUP-REsdp,42.0,own paper,PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,2024,DDI 2013 test micro-F1
+DocRED,1,DocRE-CLiP,68.51,own paper,XIEYCJLN,Revisiting Document-Level Relation Extraction with Context-Guided Link Prediction,2024,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,2,DREEAM,67.5,baseline,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,3,KD-Rb-l,67.3,baseline,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,4,DREEAM +Refiner,65.82,own paper,YLQ22L9F,Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion,2025,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,5,DORE + negative sampling diagonal + distant,65.26,own paper,TX3ENUAM,DORE: Document Ordered Relation Extraction based on Generative Framework,2022,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,6,SAIS,65.1,baseline,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+DocRED,7,EIDER-RoBERTa large,64.79,own paper,PQWZI288,Eider: Empowering Document-level Relation Extraction with Efficient Evidence Extraction and Inference-stage Fusion.,2022,DocRED test F1 (record: trained with or without distantly supervised data; test vs dev)
+FewRel-10w1s,1,MapRE,93.18,own paper,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 10-way 1-shot accuracy
+FewRel-10w1s,2,DiffFSRE,91.12,own paper,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 10-way 1-shot accuracy
+FewRel-10w1s,3,BERTEM+MTB,89.2,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 10-way 1-shot accuracy
+FewRel-10w1s,4,MTB,84.3,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 10-way 1-shot accuracy
+FewRel-10w1s,5,Prototypical Network (CNN),56.4,baseline,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 10-way 1-shot accuracy
+FewRel-10w5s,1,MapRE,95.64,own paper,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 10-way 5-shot accuracy
+FewRel-10w5s,2,DCRE,94.93,own paper,VNGKTIWW,"Few-Shot, No Problem: Descriptive Continual Relation Extraction",2025,FewRel 1.0 10-way 5-shot accuracy
+FewRel-10w5s,3,BERTEM+MTB,94.3,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 10-way 5-shot accuracy
+FewRel-10w5s,4,DiffFSRE,92.79,own paper,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 10-way 5-shot accuracy
+FewRel-10w5s,5,MTB,91.8,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 10-way 5-shot accuracy
+FewRel-10w5s,6,Prototypical Network (CNN),75.5,baseline,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 10-way 5-shot accuracy
+FewRel-5w1s,1,MapRE,95.73,own paper,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,2,BERTEM+MTB,93.9,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,3,DiffFSRE,93.14,own paper,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,4,MTB,91.1,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,5,BERT-PAIR,88.3,baseline,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,6,Proto (BERT),80.7,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w1s,7,Proto-ADV (BERT),73.35,own paper,SE89IIXL,FewRel 2.0: Towards More Challenging Few-Shot Relation Classification,2019,FewRel 1.0 5-way 1-shot accuracy (record test vs val)
+FewRel-5w5s,1,MapRE,97.84,own paper,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,2,BERTEM+MTB,97.1,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,3,MTB,95.4,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,4,DiffFSRE,94.97,own paper,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,5,BERT-PAIR,93.2,baseline,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,6,Proto (BERT),89.6,baseline,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+FewRel-5w5s,7,Prototypical Network (CNN),84.8,baseline,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,FewRel 1.0 5-way 5-shot accuracy (test vs val)
+GDA,1,Ours,88.7,own paper,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025,GDA test F1
+GDA,2,DORE-BioBART large,85.3,own paper,TX3ENUAM,DORE: Document Ordered Relation Extraction based on Generative Framework,2022,GDA test F1
+GDA,3,SSAN Biaffine,83.9,own paper,6ELFUQFC,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,2021,GDA test F1
+GDA,4,SciBERT-ATLOP,83.9,own paper,JWL2WADR,Document-Level Relation Extraction with Adaptive Thresholding and Localized Context Pooling,2020,GDA test F1
+GDA,5,SSAN,83.7,baseline,5HTUXIQM,Biomedical Relation Extraction via Adaptive Document-Relation Cross-Mapping and Concept Unique Identifier,2025,GDA test F1
+GDA,6,EoG,81.5,baseline,6ELFUQFC,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,2021,GDA test F1
+GDA,7,LSR,79.6,own paper,YQHLC8MD,Reasoning with Latent Structure Refinement for Document-Level Relation Extraction,2020,GDA test F1
+NYT11-HRL,1,RIN,57.6,own paper,EZWRWVF2,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,2020,"NYT11-HRL, triple F1"
+NYT11-HRL,3,CasRel,53.9,own paper,RQ4YQUDI,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction,2020,"NYT11-HRL, triple F1"
+NYT11-HRL,4,HRL,53.8,baseline,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021,"NYT11-HRL, triple F1"
+NYT11-HRL,5,SPTree,53.1,baseline,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021,"NYT11-HRL, triple F1"
+NYT11-HRL,6,NovelTagging,47.9,baseline,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021,"NYT11-HRL, triple F1"
+NYT11-HRL,7,CoType,43.0,baseline,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021,"NYT11-HRL, triple F1"
+NYT24-exact,1,REBELpre-training,92.0,own paper,U3EPVFBC,REBEL: Relation Extraction By End-to-end Language generation,2021,"NYT (Zeng 2018 split, NYT24), exact match, triple F1"
+NYT24-exact,3,CGT BERT,89.1,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,"NYT (Zeng 2018 split, NYT24), exact match, triple F1"
+NYT24-partial,1,IPED,93.9,own paper,CW7AU8GY,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,2024,"NYT* (Zeng split), partial match (last word), triple F1"
+NYT24-partial,2,TPLinker BERT,91.9,own paper,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,"NYT* (Zeng split), partial match (last word), triple F1"
+NYT24-partial,3,PFN,91.8,own paper,IGWPSIXS,A Partition Filter Network for Joint Entity and Relation Extraction,2021,"NYT* (Zeng split), partial match (last word), triple F1"
+NYT24-partial,4,CasRel BERT,89.6,baseline,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,"NYT* (Zeng split), partial match (last word), triple F1"
+NYT24-partial,5,RIN,87.3,own paper,EZWRWVF2,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,2020,"NYT* (Zeng split), partial match (last word), triple F1"
+NYT24-unspecified,1,ReLiK-L,95.0,own paper,MFY3VDY6,"ReLiK: Retrieve and LinK, Fast and Accurate Entity Linking and Relation Extraction on an Academic Budget",2024,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,2,IPED,94.1,own paper,CW7AU8GY,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,2024,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,3,LLaMA 3.1 8B,94.0,own paper,3Q45YLH8,Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE,2025,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,4,DeepStruct,93.7,own paper,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,5,,92.8,own paper,FVE2QLRY,An Entity-Relation Extraction Method Based on the Mixture-of-Experts Model and Dependency Parsing,2025,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,6,OneRel,92.8,baseline,CW7AU8GY,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,2024,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT24-unspecified,7,TPLinker BERT,92.0,own paper,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,"NYT (Zeng 2018 split), triple F1; record whether exact or partial (NYT*) matching"
+NYT29,2,CasRel,73.0,own paper,RQ4YQUDI,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction,2020,"NYT29 = NYT10-HRL, triple F1"
+NYT29,6,NovelTagging,46.4,baseline,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021,"NYT29 = NYT10-HRL, triple F1"
+Re-DocRED,1,AA +Refiner,82.03,own paper,YLQ22L9F,Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion,2025,Re-DocRED test F1
+Re-DocRED,2,DocRE-CLiP,81.55,own paper,XIEYCJLN,Revisiting Document-Level Relation Extraction with Context-Guided Link Prediction,2024,Re-DocRED test F1
+Re-DocRED,3,DREEAM,80.7,baseline,UBIVEBHV,End-to-end Learning of Logical Rules for Enhancing Document-level Relation Extraction,2024,Re-DocRED test F1
+Re-DocRED,4,JMRL-DREEAM,78.61,own paper,UBIVEBHV,End-to-end Learning of Logical Rules for Enhancing Document-level Relation Extraction,2024,Re-DocRED test F1
+Re-DocRED,5,ATLOP,77.6,baseline,DZ2BRQA8,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,2024,Re-DocRED test F1
+Re-DocRED,6,NCRL-RoBERTa large + EVRT,77.48,own paper,JSD2N858,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,2024,Re-DocRED test F1
+Re-DocRED,7,DuRE,76.84,own paper,DZ2BRQA8,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,2024,Re-DocRED test F1
+SciERC,1,SciERC,64.5,own paper,K4674E8Z,"Multi-Task Identification of Entities, Relations, and Coreference for Scientific Knowledge Graph Construction",2018,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,2,CTN,57.5,own paper,6GXJ4PX3,A Constituency Parsing Tree based Method for Relation Extraction from Abstracts of Scholarly Publications,2019,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,3,TriMF,52.44,own paper,AZHE8Q6T,A Trigger-Sense Memory Flow Framework for Joint Entity and Relation Extraction,2021,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,4,ATG,51.1,own paper,K6TIXUKZ,An Autoregressive Text-to-Graph Framework for Joint Entity and Relation Extraction,2024,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,5,SpERT (using SciBERT),50.84,own paper,UQ8QE377,Span-based Joint Entity and Relation Extraction with Transformer Pre-training,2020,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,6,GraphER,50.6,own paper,6R7X9E7K,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,2024,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SciERC,7,PURE,48.2,baseline,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023,"SciERC RELATION F1 end-to-end (strict vs boundaries), not NER"
+SemEval2010T8,2,A-GCN (BERT) (L + G),89.85,own paper,2ZHQ5DPN,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks,2021,SemEval-2010 Task 8 official macro-F1 (supervised)
+SemEval2010T8,3,"BERTEM+MTB (entity markers, entity start)",89.2,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,SemEval-2010 Task 8 official macro-F1 (supervised)
+SemEval2010T8,4,ERICA RoBERTa,89.2,own paper,9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,2020,SemEval-2010 Task 8 official macro-F1 (supervised)
+SemEval2010T8,5,Wu and He [25],89.2,baseline,2ZHQ5DPN,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks,2021,SemEval-2010 Task 8 official macro-F1 (supervised)
+SemEval2010T8,6,BERT EM,89.2,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,SemEval-2010 Task 8 official macro-F1 (supervised)
+SemEval2010T8,7,Entity-Aware BERT SP,89.0,own paper,8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019,SemEval-2010 Task 8 official macro-F1 (supervised)
+TACRED,1,DeepStruct,76.8,baseline,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025,"TACRED original, test micro-F1"
+TACRED,2,LUKE,72.7,own paper,9EIUB54G,LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention,2020,"TACRED original, test micro-F1"
+TACRED,3,KnowBERT,71.5,baseline,94WZDL7N,GDPNet: Refining Latent Multi-View Graph for Relation Extraction.,2020,"TACRED original, test micro-F1"
+TACRED,4,SpanBERT,70.8,baseline,94WZDL7N,GDPNet: Refining Latent Multi-View Graph for Relation Extraction.,2020,"TACRED original, test micro-F1"
+TACRED,5,GDPNet,70.5,own paper,94WZDL7N,GDPNet: Refining Latent Multi-View Graph for Relation Extraction.,2020,"TACRED original, test micro-F1"
+TACRED,6,"BERTEM+MTB (entity markers, entity start)",70.1,own paper,62ETFNBN,Matching the Blanks: Distributional Similarity for Relation Learning,2019,"TACRED original, test micro-F1"
+TACRED,7,BERT EM,70.1,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,"TACRED original, test micro-F1"
+WebNLG-partial,1,IPED,95.5,own paper,CW7AU8GY,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,2024,WebNLG* partial match triple F1
+WebNLG-partial,3,TPLinker BERT,91.9,own paper,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,WebNLG* partial match triple F1
+WebNLG-partial,4,RIN,87.3,own paper,EZWRWVF2,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,2020,WebNLG* partial match triple F1
+WebNLG-partial,5,CasRel,83.7,baseline,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,WebNLG* partial match triple F1
+WebNLG-partial,6,GraphRel,42.9,baseline,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,WebNLG* partial match triple F1
+WebNLG-partial,7,GraphRel 2p,42.9,baseline,EZWRWVF2,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,2020,WebNLG* partial match triple F1
+WebNLG-unspecified,1,PFN BERT,93.6,own paper,IGWPSIXS,A Partition Filter Network for Joint Entity and Relation Extraction,2021,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,2,IPED,93.3,own paper,CW7AU8GY,IPED: An Implicit Perspective for Relational Triple Extraction based on Diffusion Model,2024,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,3,CasRel,91.8,own paper,RQ4YQUDI,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction,2020,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,4,TPLinker BERT,86.7,own paper,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,5,SGEP,85.2,own paper,VLIXAT3X,Relation Semantic Guidance and Entity Position Location for Relation Extraction,2024,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,6,CGT(UniLM),83.4,own paper,L7VZM3JH,Contrastive Triple Extraction with Generative Transformer.,2020,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+WebNLG-unspecified,7,RSAN,82.1,own paper,QUUM5NQ7,A Relation-Specific Attention Network for Joint Entity and Relation Extraction,2020,"WebNLG (Zeng RE split), triple F1; record exact or partial (WebNLG*)"
+ACE2005,,PL-Marker (ALBERT),91.1,own paper,EGQ3DWPX,Packed Levitated Marker for Entity and Relation Extraction,2022,added 2026-11-24 (new papers)
+ACE2005,,MIUK (two-view),75.7,own paper,77BRGY97,Multi-view Inference for Relation Extraction with Uncertain Knowledge.,2021,added 2026-11-24 (new papers)
+ADE,,Flan T5 (Large) + GPT-3-generated CoT,92.17,own paper,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023,added 2026-11-24 (new papers)
+ADE,,CMAN,81.14,own paper,B6SZC3GW,Modeling Dense Cross-Modal Interactions for Joint Entity-Relation Extraction,2020,added 2026-11-24 (new papers)
+CDR,,BioREDirect (Ours),71.4,own paper,BKBZYRUX,Enhancing biomedical relation extraction with directionality,2025,added 2026-11-24 (new papers)
+ChemProt,,MedicalBERT,92.05,own paper,PHYATTNC,MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model,2025,added 2026-11-24 (new papers)
+CoNLL04,,Flan T5 (Large) + GPT-3-generated CoT,80.76,own paper,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023,added 2026-11-24 (new papers)
+FewRel-10w5s,,Mistral-7B-CPL + MI,96.55,own paper,NFLK7LR6,Preserving Generalization of Language models in Few-shot Continual Relation Extraction,2024,added 2026-11-24 (new papers)
+FewRel-10w5s,,Minion (LLama3),95.97,own paper,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2025,added 2026-11-24 (new papers)
+FewRel-10w5s,,ConPL,95.2,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2024,added 2026-11-24 (new papers)
+GDA,,MRN,82.9,own paper,YHEJ5U7L,MRN: A Locally and Globally Mention-Based Reasoning Network for Document-Level Relation Extraction.,2021,added 2026-11-24 (new papers)
+NYT11-HRL,,TDEERBERT,59.3,own paper,RNKU3T4G,TDEER: An Efficient Translating Decoding Schema for Joint Extraction of Entities and Relations.,2021,added 2026-11-24 (new papers)
+NYT24-partial,,PMEIBERT,90.1,own paper,44RHS6N2,Progressive Multi-task Learning with Controlled Information Flow for Joint Entity and Relation Extraction.,2021,added 2026-11-24 (new papers)
+NYT24-unspecified,,Flan T5 (Large) + GPT-3-generated CoT,95.23,own paper,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2023,added 2026-11-24 (new papers)
+NYT24-unspecified,,TDEERBERT,92.5,own paper,RNKU3T4G,TDEER: An Efficient Translating Decoding Schema for Joint Extraction of Entities and Relations.,2021,added 2026-11-24 (new papers)
+NYT24-unspecified,,REBEL,91.9,baseline,RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,2021,added 2026-11-24 (new papers)
+NYT29,,WDec,68.2,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,added 2026-11-24 (new papers)
+NYT29,,MrMep,67.3,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,added 2026-11-24 (new papers)
+NYT29,,PNDec,67.3,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,added 2026-11-24 (new papers)
+Re-TACRED,,TCohPrompt,91.4,own paper,QM8IAMWD,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,2024,added 2026-11-24 (new papers)
+SciERC,,LLaMA w/ RE4,91.7,own paper,ZL77T2EN,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",2024,added 2026-11-24 (new papers)
+SciERC,,PL-Marker (BERT/SciBERT),69.9,own paper,EGQ3DWPX,Packed Levitated Marker for Entity and Relation Extraction,2022,added 2026-11-24 (new papers)
+SemEval2010T8,,TCohPrompt,94.3,own paper,QM8IAMWD,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,2024,added 2026-11-24 (new papers)
+SemEval2010T8,,LLaMA w/ RE4,92.1,own paper,ZL77T2EN,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",2024,added 2026-11-24 (new papers)
+TACRED,,LLM-OREF,90.7,own paper,3Q3JPYIP,LLM-OREF: An Open Relation Extraction Framework Based on Large Language Models,2025,added 2026-11-24 (new papers)
+TACRED,,LLaMA w/ RE4,77.2,own paper,ZL77T2EN,"Recall, Retrieve and Reason: Towards Better In-Context Relation Extraction",2024,added 2026-11-24 (new papers)
+TACRED,,TCohPrompt,73.4,own paper,QM8IAMWD,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,2024,added 2026-11-24 (new papers)
+TACREV,,TCohPrompt,84.0,own paper,QM8IAMWD,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,2024,added 2026-11-24 (new papers)
+TACREV,,TRE,75.3,baseline,A5YJ5WPQ,TACRED Revisited: A Thorough Evaluation of the TACRED Relation Extraction Task,2020,added 2026-11-24 (new papers)
+WebNLG-exact,,CGT BERT,83.4,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2020,added 2026-11-24 (new papers)
+WebNLG-exact,,ETLSpan,83.1,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,added 2026-11-24 (new papers)
+WebNLG-partial,,SPN BERT,93.4,baseline,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021,added 2026-11-24 (new papers)
+WebNLG-partial,,PMEIBERT,92.0,own paper,44RHS6N2,Progressive Multi-task Learning with Controlled Information Flow for Joint Entity and Relation Extraction.,2021,added 2026-11-24 (new papers)
+WebNLG-unspecified,,TDEERBERT,93.1,own paper,RNKU3T4G,TDEER: An Efficient Translating Decoding Schema for Joint Extraction of Entities and Relations.,2021,added 2026-11-24 (new papers)
+FewRel-10w5s,,SCKD,94.8,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2024,added 2026-11-24 (new papers)
+FewRel-10w5s,,CRL,94.7,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2025,added 2026-11-24 (new papers)
+TACRED,,KnowPrompt,72.4,baseline,QM8IAMWD,TCohPrompt: task-coherent prompt-oriented fine-tuning for relation extraction,2022,added 2026-11-24 (new papers)
+WebNLG-exact,,PMEIBERT,81.8,own paper,44RHS6N2,Progressive Multi-task Learning with Controlled Information Flow for Joint Entity and Relation Extraction.,2021,added 2026-11-24 (new papers)
+FewRel-10w5s,,RP-CRE,94.0,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2025,added 2026-11-24 (new papers)
+FewRel-10w5s,,CRECL,93.9,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2025,added 2026-11-24 (new papers)
+FewRel-10w5s,,ERDA,92.4,baseline,8UZS8J6U,Mitigating Non-Representative Prototypes and Representation Bias in Few-Shot Continual Relation Extraction,2025,added 2026-11-24 (new papers)
+TACREV,,GDPNet,80.2,own paper,94WZDL7N,,2020,added 2026-11-24 (TACREV now assessed)
+TACREV,,KnowBERT,79.3,baseline,A5YJ5WPQ,,2020,added 2026-11-24 (TACREV now assessed)
+TACREV,,SpanBERT,78.0,baseline,A5YJ5WPQ,,2020,added 2026-11-24 (TACREV now assessed)
+TACREV,,"CNN, masked",66.5,baseline,A5YJ5WPQ,,2020,added 2026-11-24 (TACREV now assessed)
+ACE2005,,ATG,68.7,own paper,K6TIXUKZ,,2024,added 2026-11-24 (dataset name mapping)
+NYT29,,PMEIBERT,74.5,own paper,44RHS6N2,,2021,added 2026-11-24 (dataset name mapping)
+SemEval2010T8,,KnowPrompt,90.2,own paper,SJP4SZ5K,,2022,added 2026-11-24 (metric)

@@ -1,0 +1,4 @@
+model,answers,fulltext,high,medium,low,quotes,quotes_found
+DeepSeek V4.1 Flash,13059,0.892,0.632,0.192,0.176,17424,0.963
+GLiNER2,6288,0.808,0.144,0.555,0.301,5563,0.882
+Claude Opus 5.5,6259,0.868,0.489,0.379,0.132,4842,0.989

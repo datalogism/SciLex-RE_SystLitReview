@@ -1,0 +1,25 @@
+{
+ "frozen_at": "2026-12-02T17:50:04+00:00",
+ "source": {
+  "review": "Survey2026",
+  "zotero_group": "6768790",
+  "zotero_library_version": 2947,
+  "synced_at": "2026-12-02T17:58:35"
+ },
+ "papers": 380,
+ "discarded_items_left_out": 5,
+ "result_records": 36017,
+ "files": {
+  "cost_extraction.csv": "5ce583b694478f12460c41910fe916e68bfcd2621a568868fe749d0685f44e3b",
+  "cost_extraction_quotes.json": "2ead6b27e3581c7ce2ab72d091181fc12cb344b68b3f064adff3c93217f44dd3",
+  "cost_inputs.csv": "e2802065abe6d73e01e2ec1642130f1d71ed9e927dbbb689058133c40032d45a",
+  "cost_inputs_v2.csv": "bab59441bc097074a6f74021a045b9574bd71e5e37a21db4434276071b9539d2",
+  "cost_report_corrections.csv": "1f42f355ff16f88ee6031d35a90c2524b888a3ff1dff8a9e2e59f075d65dcc71",
+  "grid_v7.csv": "c2c4c71b2a8e0bb4fe4334e7a60ee0366a0aff78d1d33ad6edbafb2ea23bbdc9",
+  "llm_api_prices.csv": "8381846883fa31dd1cc9248da1225428c24243c3422c333cbb2fde3130331ddd",
+  "llm_api_usage.json": "c1a692407fe8abe13b2aaa1ff183b25ea720fdb61ac8d08e85104213b6d6fbb9",
+  "papers.before_correction.csv": "c934a6dbb95782e346b040f0e1baa80eb46b8c457b0d73597fc7bd6ea2e7e10a",
+  "papers.csv": "e2ea7efda1ad278164efd7c17ba22d4ad4ba106218d2aa624d51e127df4509f2",
+  "result_records.jsonl": "81a7c1edaf11de21a1569d654f72cb5adf0227050c3bed6858703e6eaa7a37ed"
+ }
+}

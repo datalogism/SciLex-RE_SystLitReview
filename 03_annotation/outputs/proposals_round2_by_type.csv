@@ -1,0 +1,7 @@
+paper_type,decisions,papers,accepted,corrected,rejected,accept_rate,correct_rate,reject_rate,mean_masi_change,alpha_post_edit,redecided_cells,burst_decisions
+surveys,47,6,45,2,0,0.957,0.043,0.0,0.036,0.963,0,0
+datasets,130,11,130,0,0,1.0,0.0,0.0,0.0,1.0,95,0
+models,1019,121,904,114,1,0.887,0.112,0.001,0.071,0.928,32,0
+benchmarks,207,8,204,1,2,0.986,0.005,0.01,0.005,0.995,0,0
+other,10,2,2,8,0,0.2,0.8,0.0,0.522,0.456,0,0
+all,1413,142,1285,125,3,0.909,0.088,0.002,0.057,0.942,127,0
