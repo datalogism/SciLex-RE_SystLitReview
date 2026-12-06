@@ -1,0 +1,783 @@
+{
+ "nodes": 25734,
+ "edges_directed": 47514,
+ "edges_undirected": 47466,
+ "neighbours": 25362,
+ "neighbours_linked_to_one_review_paper": 18421,
+ "neighbours_linked_to_2plus_review_papers": 6941,
+ "neighbours_linked_to_5plus_review_papers": 1769,
+ "neighbour_neighbour_edges": 0,
+ "reciprocal_pairs": 48,
+ "is_dag": false,
+ "degree_median": 1.0,
+ "degree_max": 2112,
+ "core_degree_median": 52.0,
+ "core_in_degree_median": 19.5,
+ "core_out_degree_median": 24.0,
+ "core_internal_edges": 1383,
+ "core_isolated_internally": 61,
+ "core_no_citation_data": 29,
+ "core_internal_largest_component": 311,
+ "core_internal_density": 0.02001275251427412,
+ "average_clustering": 0.08453844879580989,
+ "transitivity": 0.004389343585144342,
+ "random_graph_expected_clustering": 0.0001433556829089356,
+ "clustering_ratio_to_random": 589.7111790783459,
+ "core_average_clustering": 0.024430467653648664,
+ "giant_component_mean_shortest_path_sampled": 3.851155522690122,
+ "giant_component_share_pairs_within_4_hops": 0.8911424197607742,
+ "louvain_modularity_over_seeds": [
+  0.6534,
+  0.6498,
+  0.6488,
+  0.65,
+  0.6524
+ ],
+ "louvain_communities_10plus_over_seeds": [
+  25,
+  24,
+  24,
+  25,
+  24
+ ],
+ "communities_10plus_with_review_papers": 25,
+ "anchor_type_counts": {
+  "dataset": 11,
+  "survey": 8,
+  "model": 4,
+  "benchmark": 2
+ },
+ "anchor_is_dataset_or_benchmark": 13,
+ "communities_containing_a_dataset_or_benchmark_paper": 18,
+ "community_table": [
+  {
+   "community": 0,
+   "size": 2964,
+   "review_papers": 69,
+   "top_paper": "TACRED",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 940,
+   "review_paper_types": {
+    "survey": 2,
+    "model": 48,
+    "dataset": 13,
+    "benchmark": 6
+   }
+  },
+  {
+   "community": 1,
+   "size": 2559,
+   "review_papers": 7,
+   "top_paper": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 1801,
+   "review_paper_types": {
+    "survey": 4,
+    "model": 1,
+    "dataset": 1,
+    "benchmark": 1
+   }
+  },
+  {
+   "community": 2,
+   "size": 2087,
+   "review_papers": 22,
+   "top_paper": "BioCreative V CDR task corpus",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 1016,
+   "review_paper_types": {
+    "survey": 1,
+    "model": 12,
+    "dataset": 5,
+    "benchmark": 4
+   }
+  },
+  {
+   "community": 3,
+   "size": 2004,
+   "review_papers": 44,
+   "top_paper": "CasRel",
+   "top_paper_types": [
+    "model"
+   ],
+   "top_paper_in_degree": 649,
+   "review_paper_types": {
+    "survey": 2,
+    "model": 36,
+    "dataset": 6
+   }
+  },
+  {
+   "community": 4,
+   "size": 1634,
+   "review_papers": 1,
+   "top_paper": "A Survey on Knowledge Graphs: Representation, Acquisition and Applications",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 1956,
+   "review_paper_types": {
+    "survey": 1
+   }
+  },
+  {
+   "community": 5,
+   "size": 1394,
+   "review_papers": 45,
+   "top_paper": "DocRED",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 587,
+   "review_paper_types": {
+    "model": 34,
+    "dataset": 10,
+    "benchmark": 1
+   }
+  },
+  {
+   "community": 6,
+   "size": 1325,
+   "review_papers": 9,
+   "top_paper": "Industry-scale Knowledge Graphs: Lessons and Challenges",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 236,
+   "review_paper_types": {
+    "survey": 6,
+    "model": 1,
+    "dataset": 1,
+    "benchmark": 1
+   }
+  },
+  {
+   "community": 7,
+   "size": 1139,
+   "review_papers": 2,
+   "top_paper": "CONLL03",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 1064,
+   "review_paper_types": {
+    "model": 1,
+    "dataset": 1
+   }
+  },
+  {
+   "community": 8,
+   "size": 1131,
+   "review_papers": 11,
+   "top_paper": "DyGIE++",
+   "top_paper_types": [
+    "model"
+   ],
+   "top_paper_in_degree": 649,
+   "review_paper_types": {
+    "survey": 1,
+    "model": 4,
+    "dataset": 6
+   }
+  },
+  {
+   "community": 9,
+   "size": 1099,
+   "review_papers": 21,
+   "top_paper": "NYT10",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 1262,
+   "review_paper_types": {
+    "survey": 4,
+    "model": 11,
+    "dataset": 5,
+    "benchmark": 1
+   }
+  },
+  {
+   "community": 10,
+   "size": 994,
+   "review_papers": 27,
+   "top_paper": "REBEL",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 399,
+   "review_paper_types": {
+    "survey": 3,
+    "benchmark": 5,
+    "model": 13,
+    "dataset": 6
+   }
+  },
+  {
+   "community": 11,
+   "size": 936,
+   "review_papers": 9,
+   "top_paper": "SciERC",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 772,
+   "review_paper_types": {
+    "survey": 2,
+    "model": 1,
+    "dataset": 6
+   }
+  },
+  {
+   "community": 12,
+   "size": 924,
+   "review_papers": 6,
+   "top_paper": "WikiBio",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 537,
+   "review_paper_types": {
+    "dataset": 6
+   }
+  },
+  {
+   "community": 13,
+   "size": 886,
+   "review_papers": 2,
+   "top_paper": "COMET",
+   "top_paper_types": [
+    "model"
+   ],
+   "top_paper_in_degree": 968,
+   "review_paper_types": {
+    "model": 2
+   }
+  },
+  {
+   "community": 14,
+   "size": 781,
+   "review_papers": 17,
+   "top_paper": "MATRES",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 184,
+   "review_paper_types": {
+    "model": 12,
+    "dataset": 3,
+    "benchmark": 2
+   }
+  },
+  {
+   "community": 15,
+   "size": 654,
+   "review_papers": 15,
+   "top_paper": "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 186,
+   "review_paper_types": {
+    "survey": 2,
+    "model": 13
+   }
+  },
+  {
+   "community": 16,
+   "size": 650,
+   "review_papers": 9,
+   "top_paper": "Large language models for generative information extraction: a survey",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 514,
+   "review_paper_types": {
+    "survey": 1,
+    "model": 2,
+    "dataset": 2,
+    "benchmark": 4
+   }
+  },
+  {
+   "community": 17,
+   "size": 572,
+   "review_papers": 10,
+   "top_paper": "AGGCN",
+   "top_paper_types": [
+    "model"
+   ],
+   "top_paper_in_degree": 445,
+   "review_paper_types": {
+    "survey": 1,
+    "model": 9
+   }
+  },
+  {
+   "community": 18,
+   "size": 531,
+   "review_papers": 2,
+   "top_paper": "WIKIHOP",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 551,
+   "review_paper_types": {
+    "model": 1,
+    "dataset": 1
+   }
+  },
+  {
+   "community": 19,
+   "size": 501,
+   "review_papers": 1,
+   "top_paper": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 417,
+   "review_paper_types": {
+    "survey": 1
+   }
+  },
+  {
+   "community": 20,
+   "size": 233,
+   "review_papers": 2,
+   "top_paper": "Zero-Shot and Few-Shot Learning With Knowledge Graphs: A Comprehensive Survey",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 95,
+   "review_paper_types": {
+    "survey": 2
+   }
+  },
+  {
+   "community": 21,
+   "size": 216,
+   "review_papers": 2,
+   "top_paper": "Named Entity Recognition and Relation Extraction: State-of-the-Art",
+   "top_paper_types": [
+    "survey"
+   ],
+   "top_paper_in_degree": 160,
+   "review_paper_types": {
+    "survey": 2
+   }
+  },
+  {
+   "community": 22,
+   "size": 199,
+   "review_papers": 1,
+   "top_paper": "KILT",
+   "top_paper_types": [
+    "benchmark"
+   ],
+   "top_paper_in_degree": 206,
+   "review_paper_types": {
+    "benchmark": 1
+   }
+  },
+  {
+   "community": 23,
+   "size": 144,
+   "review_papers": 4,
+   "top_paper": "A study of calibration as a measurement of trustworthiness of large language models in biomedical natural language processing",
+   "top_paper_types": [
+    "benchmark"
+   ],
+   "top_paper_in_degree": 21,
+   "review_paper_types": {
+    "model": 1,
+    "dataset": 1,
+    "benchmark": 2
+   }
+  },
+  {
+   "community": 24,
+   "size": 138,
+   "review_papers": 3,
+   "top_paper": "RadGraph-XL",
+   "top_paper_types": [
+    "dataset"
+   ],
+   "top_paper_in_degree": 73,
+   "review_paper_types": {
+    "model": 1,
+    "dataset": 2
+   }
+  }
+ ],
+ "communities_5plus_review_papers": {
+  "count": 15,
+  "review_papers": 321,
+  "anchor_types": {
+   "dataset": 8,
+   "survey": 4,
+   "model": 3
+  },
+  "anchors": [
+   "TACRED",
+   "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+   "BioCreative V CDR task corpus",
+   "CasRel",
+   "DocRED",
+   "Industry-scale Knowledge Graphs: Lessons and Challenges",
+   "DyGIE++",
+   "NYT10",
+   "REBEL",
+   "SciERC",
+   "WikiBio",
+   "MATRES",
+   "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+   "Large language models for generative information extraction: a survey",
+   "AGGCN"
+  ]
+ },
+ "impact_by_type": {
+  "benchmark": {
+   "papers_with_citation_data": 28,
+   "median_references_out": 30.5,
+   "median_citing_works_in": 7.5,
+   "median_citations_from_corpus": 0.0,
+   "mean_citations_from_corpus": 0.8928571428571429,
+   "share_of_corpus_citations_received": 0.018076644974692697,
+   "share_of_papers": 0.08163265306122448,
+   "median_references_to_corpus": 3.0,
+   "top_by_corpus_citations": [
+    [
+     "Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets",
+     10
+    ],
+    [
+     "What do You Mean by Relation Extraction? A Survey on Datasets and Study on Scientific Relation Classification",
+     3
+    ],
+    [
+     "Temporal Relation Extraction in Clinical Texts",
+     2
+    ],
+    [
+     "Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study",
+     2
+    ],
+    [
+     "SyntaxBart",
+     1
+    ]
+   ]
+  },
+  "dataset": {
+   "papers_with_citation_data": 77,
+   "median_references_out": 22,
+   "median_citing_works_in": 50,
+   "median_citations_from_corpus": 3,
+   "mean_citations_from_corpus": 8.545454545454545,
+   "share_of_corpus_citations_received": 0.4757772957339118,
+   "share_of_papers": 0.22448979591836735,
+   "median_references_to_corpus": 1,
+   "top_by_corpus_citations": [
+    [
+     "TACRED",
+     82
+    ],
+    [
+     "NYT10",
+     58
+    ],
+    [
+     "FewRel",
+     47
+    ],
+    [
+     "DocRED",
+     44
+    ],
+    [
+     "SemEval2010",
+     38
+    ]
+   ]
+  },
+  "model": {
+   "papers_with_citation_data": 203,
+   "median_references_out": 26,
+   "median_citing_works_in": 26,
+   "median_citations_from_corpus": 1,
+   "mean_citations_from_corpus": 3.1576354679802954,
+   "share_of_corpus_citations_received": 0.46348517715112075,
+   "share_of_papers": 0.5918367346938775,
+   "median_references_to_corpus": 3,
+   "top_by_corpus_citations": [
+    [
+     "BERTEM+MTB",
+     57
+    ],
+    [
+     "PURE",
+     23
+    ],
+    [
+     "Span-based Joint Entity and Relation Extraction with Transformer Pre-training",
+     21
+    ],
+    [
+     "GraphRel",
+     20
+    ],
+    [
+     "KnowPrompt",
+     18
+    ]
+   ]
+  },
+  "survey": {
+   "papers_with_citation_data": 35,
+   "median_references_out": 61,
+   "median_citing_works_in": 35,
+   "median_citations_from_corpus": 1,
+   "mean_citations_from_corpus": 1.6857142857142857,
+   "share_of_corpus_citations_received": 0.04266088214027477,
+   "share_of_papers": 0.10204081632653061,
+   "median_references_to_corpus": 2,
+   "top_by_corpus_citations": [
+    [
+     "Large language models for generative information extraction: a survey",
+     7
+    ],
+    [
+     "Named Entity Recognition and Relation Extraction: State-of-the-Art",
+     7
+    ],
+    [
+     "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+     6
+    ],
+    [
+     "Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey",
+     6
+    ],
+    [
+     "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+     5
+    ]
+   ]
+  }
+ },
+ "top20_corpus_citations_by_type": {
+  "dataset": 13,
+  "model": 7
+ },
+ "top20_corpus_citations": [
+  [
+   "TACRED",
+   "dataset",
+   82
+  ],
+  [
+   "NYT10",
+   "dataset",
+   58
+  ],
+  [
+   "BERTEM+MTB",
+   "model",
+   57
+  ],
+  [
+   "FewRel",
+   "dataset",
+   47
+  ],
+  [
+   "DocRED",
+   "dataset",
+   44
+  ],
+  [
+   "SemEval2010",
+   "dataset",
+   38
+  ],
+  [
+   "SciERC",
+   "dataset",
+   34
+  ],
+  [
+   "N-ARY",
+   "dataset",
+   29
+  ],
+  [
+   "REBEL",
+   "dataset",
+   26
+  ],
+  [
+   "NYT-MULTI",
+   "dataset",
+   26
+  ],
+  [
+   "BioCreative V CDR task corpus",
+   "dataset",
+   25
+  ],
+  [
+   "PURE",
+   "model",
+   23
+  ],
+  [
+   "Span-based Joint Entity and Relation Extraction with Transformer Pre-training",
+   "model",
+   21
+  ],
+  [
+   "TACREV",
+   "dataset",
+   21
+  ],
+  [
+   "ADE",
+   "dataset",
+   21
+  ],
+  [
+   "GraphRel",
+   "model",
+   20
+  ],
+  [
+   "FewRel2",
+   "dataset",
+   19
+  ],
+  [
+   "KnowPrompt",
+   "model",
+   18
+  ],
+  [
+   "AGGCN",
+   "model",
+   18
+  ],
+  [
+   "CasRel",
+   "model",
+   18
+  ]
+ ],
+ "top10_corpus_pagerank": [
+  [
+   "NYT10",
+   "dataset",
+   0.0665
+  ],
+  [
+   "SemEval2010",
+   "dataset",
+   0.0468
+  ],
+  [
+   "TACRED",
+   "dataset",
+   0.0434
+  ],
+  [
+   "FewRel",
+   "dataset",
+   0.0254
+  ],
+  [
+   "N-ARY",
+   "dataset",
+   0.023
+  ],
+  [
+   "BERTEM+MTB",
+   "model",
+   0.0205
+  ],
+  [
+   "ADE",
+   "dataset",
+   0.0202
+  ],
+  [
+   "WikiBio",
+   "dataset",
+   0.0135
+  ],
+  [
+   "SciERC",
+   "dataset",
+   0.0132
+  ],
+  [
+   "CLINICALTEMPEVAL",
+   "dataset",
+   0.0127
+  ]
+ ],
+ "top10_out_degree": [
+  [
+   "Machine Knowledge: Creation and Curation of Comprehensive Knowledge   Bases",
+   "survey",
+   559
+  ],
+  [
+   "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+   "survey",
+   363
+  ],
+  [
+   "Large language models for generative information extraction: a survey",
+   "survey",
+   276
+  ],
+  [
+   "Information extraction meets the Semantic Web: A survey",
+   "survey",
+   263
+  ],
+  [
+   "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+   "survey",
+   263
+  ],
+  [
+   "A Comprehensive Survey on Relation Extraction: Recent Advances and New Frontiers",
+   "survey",
+   250
+  ],
+  [
+   "Large Language Models on Graphs: A Comprehensive Survey",
+   "survey",
+   228
+  ],
+  [
+   "Few-Shot Relation Extraction Based on Prompt Learning: A Taxonomy, Survey, Challenges and Future Directions",
+   "survey",
+   186
+  ],
+  [
+   "Zero-Shot and Few-Shot Learning With Knowledge Graphs: A Comprehensive Survey",
+   "survey",
+   179
+  ],
+  [
+   "A Survey of Event Extraction From Text",
+   "survey",
+   172
+  ]
+ ]
+}

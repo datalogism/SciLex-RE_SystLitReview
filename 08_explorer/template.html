@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciLEx RE Explorer</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div class="sx-page">
+  <h1 class="sx-h1">SciLEx RE explorer</h1>
+  <p class="sx-sub">The papers of the SciLEx systematic review of relation extraction: their citation network
+    and the performances they report. <span id="built"></span></p>
+  <div class="ex-tabs" role="tablist">
+    <button class="ex-tab" role="tab" data-view="net">Citation network</button>
+    <button class="ex-tab" role="tab" data-view="perf">Performances</button>
+  </div>
+
+  <!-- ================= citation network ================= -->
+  <section id="view-net">
+    <div class="sx-stats" id="stats"></div>
+    <div class="sx-bar"><div class="sx-chips" id="chips"></div><button class="sx-reset" id="reset">Reset filters</button></div>
+    <div class="sx-main">
+      <aside class="sx-side">
+        <div class="sx-side-head">Filters</div>
+        <div class="sx-xs">Click a value to filter: OR within a card, AND across cards; counts follow the other filters.</div>
+        <div class="sx-controls" style="margin:6px 0"><select id="addfacet" aria-label="Add a filter"></select></div>
+        <div class="sx-grid" id="facets"></div>
+      </aside>
+      <div class="sx-center">
+        <div class="sx-controls">
+          <label>Size <select id="size">
+            <option value="default">Default (citing papers, log)</option>
+            <option value="in_corpus">Citations from the corpus</option>
+            <option value="citations">Citing papers (network)</option>
+            <option value="pagerank">PageRank</option>
+          </select></label>
+          <label><input type="checkbox" id="works" checked> Show cited or citing works</label>
+          <label><input type="checkbox" id="hide" checked> Hide filtered-out papers</label>
+          <label><input type="checkbox" id="labels" checked> Labels</label>
+          <input type="search" id="search" placeholder="Search title, author, label">
+          <button class="sx-more" id="neighbours" disabled>Keep this paper and its neighbours</button>
+        </div>
+        <div class="sx-legend" id="legend"></div>
+        <div class="sx-canvas-wrap">
+          <canvas class="sx-canvas" id="canvas"></canvas>
+          <div class="sx-zoom">
+            <button class="sx-reset" data-zoom="in" title="Zoom in">+</button>
+            <button class="sx-reset" data-zoom="out" title="Zoom out">&minus;</button>
+            <button class="sx-reset" data-zoom="fit" title="Fit to view">&#8634;</button>
+          </div>
+          <div class="sx-tip" id="tip"></div>
+        </div>
+        <div class="sx-help">Backbone of the citation network: the papers of the review and the works cited by or
+          citing at least two of them (OpenCitations, Semantic Scholar, Crossref). Review papers without citation
+          data are in the grid below the network. Scroll to zoom, drag to pan, click a paper to read its notice;
+          click a legend type to hide/show it, double-click to keep only it.</div>
+      </div>
+      <aside class="sx-notice" id="notice"><div class="sx-empty">Select a paper to read its notice.</div></aside>
+    </div>
+  </section>
+
+  <!-- ================= performances ================= -->
+  <section id="view-perf" hidden>
+    <div class="sx-card ex-board">
+      <div class="ex-h2">Performances reported by the papers</div>
+      <div class="sx-xs ex-lead">The scores read from the papers' tables (SciLEx Results tab), compared across papers.
+        Only scores of the same dataset, metric, split and setting are comparable: pick a dataset, then its
+        benchmark, and/or a model. Each row is the best score of a system in a paper; the paper's own systems are
+        in blue. Names written differently (ACE 2005, ACE2005) are grouped. Labels come from an LLM and scores
+        from the table cells: check the paper before quoting a score.</div>
+      <div class="sx-controls">
+        <label id="checked-wrap"><input type="checkbox" id="checked"> Checked results only</label>
+        <label><input type="checkbox" id="own"> Only the papers' own systems</label>
+        <span class="sx-chips" id="perf-chips"></span>
+        <button class="sx-more" id="perf-net" disabled title="Filter the citation network on the papers reporting these scores">Show these papers in the network</button>
+      </div>
+      <div class="sx-xs" id="perf-summary"></div>
+      <div class="ex-cols">
+        <div class="ex-left">
+          <div class="ex-seg" id="listmode">
+            <button data-mode="dataset">Datasets</button><button data-mode="model">Models</button>
+          </div>
+          <input type="search" id="perf-search" class="ex-search" placeholder="Search a dataset">
+          <div class="ex-scroll" id="perf-list"></div>
+        </div>
+        <div class="ex-right" id="perf-board"></div>
+      </div>
+    </div>
+  </section>
+</div>
+<script type="application/json" id="data">/*__DATA__*/</script>
+<script>/*__D3__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

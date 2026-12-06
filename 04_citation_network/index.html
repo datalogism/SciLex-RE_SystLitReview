@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciLEx RE Citations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/scilex.css">
+</head>
+<body>
+<div class="sx-page">
+  <h1 class="sx-h1">Citation network</h1>
+  <p class="sx-sub">The papers of the SciLEx systematic review of relation extraction (release 2026-11-18) and the
+    citations between them. Click a type in the legend to filter, click a paper to read its notice.
+    Other views: <a href="explore.html?config=config.json">backbone</a> (with the works cited or citing at least two
+    review papers) and <a href="explore.html?config=config_full.json">full network</a>.</p>
+  <div class="sx-stats" id="stats"></div>
+  <div class="sx-bar"><div class="sx-chips" id="chips"></div><button class="sx-reset" id="reset">Reset filters</button></div>
+  <div class="sx-main">
+    <aside class="sx-side">
+      <div class="sx-side-head">Filters</div>
+      <div class="sx-xs">Click a value to filter: OR within a card, AND across cards; counts follow the other filters.</div>
+      <div class="sx-controls" style="margin:6px 0"><select id="addfacet" aria-label="Add a filter"></select></div>
+      <div class="sx-grid" id="facets"></div>
+    </aside>
+    <div class="sx-center">
+      <div class="sx-controls">
+        <label>Size <select id="size">
+          <option value="in_corpus">Citations from the corpus</option>
+          <option value="citations">Citing papers (network)</option>
+          <option value="pagerank">PageRank</option>
+        </select></label>
+        <label><input type="checkbox" id="hide" checked> Hide filtered-out papers</label>
+        <label><input type="checkbox" id="isolated"> Show unlinked papers</label>
+        <label><input type="checkbox" id="labels" checked> Labels</label>
+        <input type="search" id="search" placeholder="Search title, author, label">
+        <button class="sx-more" id="neighbours" disabled>Keep this paper and its neighbours</button>
+      </div>
+      <div class="sx-legend" id="legend"></div>
+      <div class="sx-canvas-wrap">
+        <canvas class="sx-canvas" id="canvas"></canvas>
+        <div class="sx-zoom">
+          <button class="sx-reset" data-zoom="in" title="Zoom in">+</button>
+          <button class="sx-reset" data-zoom="out" title="Zoom out">&minus;</button>
+          <button class="sx-reset" data-zoom="fit" title="Fit to view">&#8634;</button>
+        </div>
+        <div class="sx-tip" id="tip"></div>
+      </div>
+      <div class="sx-help" id="help">Links: citations between review papers (OpenCitations, Semantic Scholar, Crossref).
+        Layout: d3-force, as in the SciLEx dashboard. Scroll to zoom, drag to pan, click a paper to read its notice;
+        click a legend type to hide/show it, double-click to keep only it.</div>
+    </div>
+    <aside class="sx-notice" id="notice"><div class="sx-empty">Select a paper to read its notice.</div></aside>
+  </div>
+</div>
+<script src="js/d3.min.js"></script>
+<script src="js/scilex_network.js"></script>
+</body>
+</html>
