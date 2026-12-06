@@ -1,0 +1,21 @@
+system,config,score,gap,flops,flops_derived,phase,gpu_hours,device
+LUKE,TACRED,72.7,-4.5,2.007754566673925e+21,False,pre-training,11520.0-11520.0,V100
+LUKE,Re-TACRED,90.3,-1.1,2.007754566673925e+21,False,pre-training,11520.0-11520.0,V100
+MapRE,FewRel-5w1s,95.73,-0.62,8.36564402780802e+18,False,pre-training,48.0-48.0,V100
+MapRE,FewRel-5w5s,97.84,-0.02,8.36564402780802e+18,False,pre-training,48.0-48.0,V100
+MapRE,FewRel-10w1s,93.18,-2.46,8.36564402780802e+18,False,pre-training,48.0-48.0,V100
+MapRE,FewRel-10w5s,95.64,-0.83,8.36564402780802e+18,False,pre-training,48.0-48.0,V100
+CorefBERT,DocRED,57.0,-11.51,5.850238974151534e+19,False,pre-training,288.0-2112.0,RTX 2080 Ti
+DeepStruct,TACRED,76.8,-0.4,2.9952e+21,True,pre-training and fine-tuning,-,A100
+DeepStruct,CoNLL04,78.3,-2.46,2.9952e+21,True,pre-training and fine-tuning,-,A100
+DeepStruct,ACE2005,66.8,-6.2,2.9952e+21,True,pre-training and fine-tuning,-,A100
+DeepStruct,NYT24-exact,93.7,-1.53,2.9952e+21,True,pre-training and fine-tuning,-,A100
+REBEL,CoNLL04,75.4,-5.36,3.7799429138546524e+18,False,pre-training,27.0-54.0,RTX 3090
+REBEL,NYT24-exact,93.4,-1.83,3.7799429138546524e+18,False,pre-training,27.0-54.0,RTX 3090
+REBEL,Re-TACRED,90.4,-1.0,3.7799429138546524e+18,False,pre-training,27.0-54.0,RTX 3090
+ASP,CoNLL04,76.3,-4.46,6.244830386398017e+17,False,fine-tuning,0.32-6.44,A100
+DREEAM,DocRED-DS,67.53,0.0,1.6772907654905871e+18,False,fine-tuning,4.65-7.98,V100|A100
+DuRE,Re-DocRED,76.84,-5.19,2.584984004592678e+19,False,fine-tuning,74.16-296.64,V100
+BERT-GT,CDR,65.99,-6.61,9e+17,True,fine-tuning,5.0-5.0,
+SIRE,DocRED,62.05,-6.46,2.0575403101762063e+18,False,fine-tuning,18.0-24.0,RTX 3090
+QA4RE,TACRED,52.2,-25.0,1.0099387156060511e+18,False,inference (prompted LLM),7.0-9.0,RTX 2080 Ti|RTX A6000

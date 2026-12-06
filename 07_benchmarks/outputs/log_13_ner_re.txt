@@ -1,0 +1,9 @@
+411 NER/RE pairs from 24 papers
+  DocRED (end-to-end)    n= 51  median RE/NER = 0.36  median NER 72.1  median RE 25.7  papers 3
+  SciERC                 n= 56  median RE/NER = 0.64  median NER 68.4  median RE 41.8  papers 10
+  ACE04                  n= 24  median RE/NER = 0.67  median NER 88.3  median RE 60.0  papers 3
+  ACE05                  n= 85  median RE/NER = 0.72  median NER 87.6  median RE 62.8  papers 11
+  CoNLL04                n= 52  median RE/NER = 0.81  median NER 87.9  median RE 71.6  papers 8
+  DWIE                   n= 48  median RE/NER = 0.81  median NER 85.5  median RE 70.0  papers 2
+  ADE                    n= 27  median RE/NER = 0.89  median NER 87.1  median RE 78.8  papers 6
+  NYT                    n=  7  median RE/NER = 0.96  median NER 94.7  median RE 90.7  papers 2

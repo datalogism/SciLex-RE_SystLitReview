@@ -1,0 +1,155 @@
+config,model,year,score,status,source,raw_dataset,raw_metric,raw_min,raw_max,note,line
+ACE 2004 | RE+ Micro F1,PURE,2020,66.1,not assessed,PWC,ACE 2004,RE+ Micro F1,62.2,66.1,,40
+ACE 2004 | RE+ Micro F1,Table-Sequence,2020,63.3,not assessed,PWC,ACE 2004,RE+ Micro F1,59.6,63.3,,36
+ACE 2004 | RE+ Micro F1,PFN,2021,62.5,not assessed,PWC,ACE 2004,RE+ Micro F1,62.5,62.5,,43
+ACE 2005 | Cross Sentence,TriMF,2021,66.49,not assessed,PWC,ACE 2005,Cross Sentence,62.77,66.49,,44
+ACE 2005 | NER Micro F1,MRC4ERE++,2020,85.5,not assessed,PWC,ACE 2005,NER Micro F1,62.1,85.5,,39
+ACE 2005 | RE Micro F1,PURE,2020,99.0,not assessed,PWC,ACE 2005,RE Micro F1,62.2,99.0,,41
+ACE 2005 | RE Micro F1,DyGIE++,2019,63.4,not assessed,PWC,ACE 2005,RE Micro F1,63.4,63.4,,47
+ACE 2005 | RE Micro F1,Span-level,2019,62.83,not assessed,PWC,ACE 2005,RE Micro F1,62.83,62.83,,45
+ACE 2005 | RE+ Micro F1,Table-Sequence,2020,67.6,not assessed,PWC,ACE 2005,RE+ Micro F1,64.3,67.6,,49
+ACE 2005 | RE+ Micro F1,PFN,2021,66.8,not assessed,PWC,ACE 2005,RE+ Micro F1,66.8,66.8,,58
+ACE 2005 | RE+ Micro F1,GCN,2019,59.1,not assessed,PWC,ACE 2005,RE+ Micro F1,59.1,59.1,,34
+ACE 2005 | Relation classification F1,Walk-based,2019,81.14,not assessed,PWC,ACE 2005,Relation classification F1,81.14,81.14,,71
+ASTE | F1 (R16),UIE,2022,72.86,not assessed,PWC,ASTE,F1 (R16),62.94,72.86,,46
+ATIS | F1,DeepStruct,2022,97.8,not assessed,PWC,ATIS,F1,97.3,97.8,,91
+Adverse Drug Events (ADE) Corpus | NER Macro F1,Table-Sequence,2020,89.7,not assessed,PWC,Adverse Drug Events (ADE) Corpus,NER Macro F1,81.0,89.7,,4
+Adverse Drug Events (ADE) Corpus | NER Macro F1,CMAN,2020,89.4,not assessed,PWC,Adverse Drug Events (ADE) Corpus,NER Macro F1,89.4,89.4,,70
+Adverse Drug Events (ADE) Corpus | RE+ Macro F1,PFN,2021,83.2,not assessed,PWC,Adverse Drug Events (ADE) Corpus,RE+ Macro F1,83.2,83.2,,75
+Adverse Drug Events (ADE) Corpus | RE+ Macro F1,REBEL,2021,82.2,not assessed,PWC,Adverse Drug Events (ADE) Corpus,RE+ Macro F1,82.2,82.2,,74
+Adverse Drug Events (ADE) Corpus | Relation F1,DeepStruct,2022,83.8,not assessed,PWC,Adverse Drug Events (ADE) Corpus,Relation F1,16.0,83.8,,81
+BC2GM | F1,HDP,2019,85.1,not assessed,PWC,BC2GM,F1,85.1,85.1,,80
+BioRED | F1,BERT-GT,2021,72.1,not assessed,PWC,BioRED,F1,56.5,72.1,,30
+CDR | F1,DocuNet,2021,76.3,not assessed,PWC,CDR,F1,61.74,76.3,,38
+CDR | F1,ATLOP,2020,69.4,not assessed,PWC,CDR,F1,69.4,69.4,,62
+CDR | F1,SSAN,2021,68.7,not assessed,PWC,CDR,F1,68.7,68.7,,61
+CDR | F1,LSR,2020,64.8,not assessed,PWC,CDR,F1,64.8,64.8,,53
+ChemProt | F1,HDP,2019,81.9,not assessed,PWC,ChemProt,F1,77.5,81.9,,69
+DWIE | Avg. F1,KB-both,2021,91.5,not assessed,PWC,DWIE,Avg. F1,52.1,91.5,,20
+DialogRE | F1 (v1),KnowPrompt,2022,66.0,not assessed,PWC,DialogRE,F1 (v1),66.0,66.0,,55
+DialogRE | F1 (v1),GDPNet,2020,64.9,not assessed,PWC,DialogRE,F1 (v1),61.0,64.9,,37
+DocRED,EIDER,2022,64.79,kept,PWC,DocRED,F1,64.2,64.79,,48
+DocRED,DocuNet,2021,64.55,kept,PWC,DocRED,F1,62.4,64.55,,42
+DocRED,ATLOP,2020,63.4,kept,PWC,DocRED,F1,59.31,63.4,,35
+DocRED,GAIN-BERT,2020,63.1,kept,PWC,DocRED,F1,52.66,63.1,,22
+DocRED,CorefBERT,2020,62.5,kept,PWC,DocRED,F1,54.54,62.5,,25
+DocRED,MRN,2021,61.74,corrected,PWC,DocRED,Ign F1,56.19,62.05,"62.05 is not in the paper; test F1 61.74 with BERT (56.19 is the GloVe Ign F1) (Table 2; paper, checked 2026-11-19)",29
+DocRED,LogiRE,2021,61.45,corrected,PWC,DocRED,F1,58.62,66.1,"66.1 is not in the paper; best test F1 61.45 (ATLOP+LogiRE; 58.62 is GAIN+LogiRE Ign F1) (Table 3; paper, checked 2026-11-19)",33
+DocRED,MIUK,2021,59.99,corrected,PWC,DocRED,Ign F1,58.05,65.92,"65.92 is not in the paper; test Ign F1 58.05 / F1 59.99 (Table 2; paper, checked 2026-11-19)",32
+DocRED,HeterGSAN,2020,59.45,kept,PWC,DocRED,F1,53.27,59.45,,23
+DocRED,LSR,2020,59.05,kept,PWC,DocRED,F1,52.15,59.05,,21
+DocRED,GLRE,2020,59.0,kept,PWC,DocRED,F1,56.8,59.0,,31
+DocRED,SIRE,2021,55.96,kept,PWC,DocRED,F1,55.96,55.96,,28
+DocRED,DocRED,2019,51.06,corrected,PWC,DocRED,F1,36.44,56.4,"56.40 is not in the paper; best supervised baseline test F1 51.06 (BiLSTM) (Table 4; paper, checked 2026-11-19)",9
+DocRED-DS,DREEAM,2023,67.53,corrected,PWC,DocRED,F1,65.47,67.53,67.53 uses distantly supervised data (paper table (results_extraction)),54
+DocRED-DS,SSAN,2021,65.92,corrected,PWC,DocRED,F1,55.84,63.78,63.78 is SSAN+adaptation Ign F1 with distant data; its F1 is 65.92 (paper table (results_extraction)),27
+DocRED-e2e,REBEL,2021,47.1,corrected,PWC,DocRED,Relation F1,47.1,64.0,end-to-end setting; REBEL (pre-trained) = 47.1 (paper table (results_extraction)),15
+DocRED-e2e,JEREX,2021,40.4,corrected,PWC,DocRED,F1,43.8,64.0,end-to-end setting; JEREX = 40.4 (paper table (results_extraction)); 64 matches no row,13
+FewRel | Avg. F1,RelationPrompt,2022,24.61,not assessed,PWC,FewRel,Avg. F1,24.61,24.61,,6
+FewRel | Avg. F1,Table-Sequence,2020,6.37,not assessed,PWC,FewRel,Avg. F1,6.37,6.37,,2
+FewRel | F1 (10-way 1-shot),DeepStruct,2022,97.8,not assessed,PWC,FewRel,F1 (10-way 1-shot),67.6,97.8,,59
+FewRel | F1 (10-way 5-shot),DeepStruct,2022,94.6,not assessed,PWC,FewRel,F1 (10-way 5-shot),66.4,94.6,,57
+FewRel | F1 (5-way 1-shot),DeepStruct,2022,98.4,not assessed,PWC,FewRel,F1 (5-way 1-shot),72.4,98.4,,65
+FewRel | F1 (5-way 5-shot,DeepStruct,2022,100.0,not assessed,PWC,FewRel,F1 (5-way 5-shot,96.4,100.0,,90
+GAD | F1,HDP,2019,84.3,not assessed,PWC,GAD,F1,84.3,84.3,,79
+GDA | F1,DocuNet,2021,85.3,not assessed,PWC,GDA,F1,64.55,85.3,,51
+GDA | F1,ATLOP,2020,83.9,not assessed,PWC,GDA,F1,83.9,83.9,,77
+GDA | F1,SSAN,2021,83.9,not assessed,PWC,GDA,F1,83.9,83.9,,78
+GDA | F1,LSR,2020,82.2,not assessed,PWC,GDA,F1,82.2,82.2,,73
+GENIA | F1,DeepStruct,2022,82.0,not assessed,PWC,GENIA,F1,47.2,82.0,,16
+JNLPBA | F1,HDP,2019,82.0,not assessed,PWC,JNLPBA,F1,82.0,82.0,,72
+MATRES | F1,SCS-EERE,2022,83.4,not assessed,PWC,MATRES,F1,83.4,83.4,,76
+NYT10-HRL | F1,CopyMTL,2020,72.0,dropped,Nayak_2021,NYT10-HRL,F1,72.0,72.0,duplicate of CopyMTL (Ye et al. 2022),135
+NYT10-HRL | F1,CopyR,2018,58.7,dropped,Nayak_2021,NYT10-HRL,F1,58.7,58.7,"duplicate of CopyRE (same score, other survey)",125
+NYT11-HRL,ReRe,2021,56.23,corrected,PWC,NYT11-HRL,F1,53.8,56.23,"ReRe on NYT11-HRL (paper table (results_extraction)); PwC range 53.8-56.23, max kept",155
+NYT24-exact,DeepStruct,2022,93.7,corrected,ye-etal-2022-generative,NYT10-HRL,F1,93.9,93.9,"93.9 is not in the paper; relation F1 93.7 multi-task, 93.3 fine-tuned, TANL scripts (Table 2; paper, checked 2026-11-19)",148
+NYT24-exact,UIE,2022,93.5,corrected,ye-etal-2022-generative,NYT10-HRL,F1,93.5,91.8,Min 93.5 > Max 91.8 in the raw file; UIE reports 93.5 (paper table (results_extraction)),147
+NYT24-exact,SPN,2020,92.5,corrected,ye-etal-2022-generative,NYT10-HRL,F1,92.5,92.5,NYT24 exact (paper table (results_extraction)),133
+NYT24-exact,TPLinkerBERT,2020,92.0,corrected,PWC,NYT10-HRL,F1,92.0,92.0,NYT24 exact (paper table (results_extraction)); NYT* = 91.9,130
+NYT24-exact,REBEL,2021,91.8,corrected,ye-etal-2022-generative,NYT10-HRL,F1,91.8,91.8,strict evaluation (paper table (results_extraction)),145
+NYT24-exact,TANL,2021,90.8,corrected,ye-etal-2022-generative,NYT10-HRL,F1,90.8,90.8,strict evaluation (paper table (results_extraction)),146
+NYT24-exact,CGT,2021,89.1,corrected,ye-etal-2022-generative,NYT10-HRL,F1,89.1,89.1,"CGT BERT, NYT24 exact (paper table (results_extraction))",144
+NYT24-exact,RIN,2020,84.7,corrected,Nayak_2021,NYT10-HRL,F1,84.7,84.7,NYT24 exact (paper table (results_extraction)),142
+NYT24-exact,RSAN,2020,84.6,corrected,Nayak_2021,NYT10-HRL,F1,84.6,84.6,NYT24 exact (paper table (results_extraction)),141
+NYT24-exact,TPLinkerLSTM,2020,84.0,corrected,Nayak_2021,NYT10-HRL,F1,84.0,84.0,NYT24 exact (paper table (results_extraction)),140
+NYT24-exact,TPLinkerLSTM,2020,84.0,dropped,PWC,NYT11-HRL,F1,84.0,84.0,"same score as TPLinker LSTM on NYT24 exact, already kept",152
+NYT24-exact,PNDec,2020,83.8,dropped,ye-etal-2022-generative,NYT10-HRL,F1,83.8,83.8,83.8 is the ensemble of PNDec (paper table (results_extraction)); the single model (78.9) is kept,132
+NYT24-exact,WDec,2020,81.7,corrected,Nayak_2021,NYT10-HRL,F1,81.7,81.7,NYT24 exact (paper table (results_extraction)),138
+NYT24-exact,PNDec,2020,78.9,corrected,Nayak_2021,NYT10-HRL,F1,78.9,78.9,single model (paper table (results_extraction)),137
+NYT24-exact,ETLSpan,2020,78.0,corrected,Nayak_2021,NYT10-HRL,F1,78.0,78.0,NYT24 exact (paper table (results_extraction)),136
+NYT24-exact,HRL,2019,77.6,corrected,Nayak_2021,NYT10-HRL,F1,77.6,77.6,NYT24 (paper table (results_extraction)),129
+NYT24-exact,MrMep,2019,77.1,corrected,Nayak_2021,NYT10-HRL,F1,77.1,77.1,"NYT24, exact entity matching (paper table (results_extraction))",128
+NYT24-exact,Seq2UMTree,2020,77.1,corrected,ye-etal-2022-generative,NYT10-HRL,F1,77.1,77.1,"F1 .771 on the CopyRE split, entity begin and end decoded (Table 1; paper, checked 2026-11-19)",134
+NYT24-exact,CopyMTL,2020,72.0,corrected,ye-etal-2022-generative,NYT10-HRL,F1,72.0,72.0,NYT24 exact (paper table (results_extraction)),131
+NYT24-partial,CasRelBERT,2020,89.6,corrected,PWC,NYT11-HRL,F1,89.6,89.6,CasRel BERT on NYT* (paper table (results_extraction)),151
+NYT24-partial,CasRelLSTM,2020,83.6,corrected,Nayak_2021,NYT10-HRL,F1,83.6,83.6,partial match column (paper table (results_extraction)),139
+NYT24-partial,CopyRRL,2019,72.1,corrected,ye-etal-2022-generative,NYT10-HRL,F1,72.1,72.1,OrderCopyRE on NYT* (paper table (results_extraction)),126
+NYT24-partial,GraphR,2019,61.9,corrected,Nayak_2021,NYT10-HRL,F1,61.9,61.9,"GraphRel 2p, partial match (paper table (results_extraction))",127
+NYT24-partial,CopyR,2018,58.7,corrected,ye-etal-2022-generative,NYT10-HRL,F1,58.7,58.7,CopyRE on Zeng's NYT (last-word entities),64
+NYT24-partial,Tagging,2017,42.0,corrected,Nayak_2021,NYT10-HRL,F1,42.0,42.0,"NovelTagging, partial match column of Nayak 2021",50
+NYT29,ReRe,2021,73.95,corrected,PWC,NYT10-HRL,F1,64.4,73.95,"ReRe on NYT10-HRL (paper table (results_extraction)); PwC range 64.4-73.95, max kept",143
+NYT29,WDec,2020,68.2,corrected,Nayak_2021,NYT11-HRL,F1,68.2,68.2,NYT29 (paper table (results_extraction)),154
+NYT29,MrMep,2019,67.3,corrected,Nayak_2021,NYT11-HRL,F1,67.3,67.3,NYT29 (paper table (results_extraction)),150
+NYT29,PNDec,2020,67.3,corrected,Nayak_2021,NYT11-HRL,F1,67.3,67.3,NYT29 (paper table (results_extraction)),153
+NYT29,HRL,2019,64.3,corrected,Nayak_2021,NYT11-HRL,F1,64.3,64.3,NYT29 (paper table (results_extraction)),149
+NYT29,SPTree,2016,52.2,corrected,Nayak_2021,NYT11-HRL,F1,52.2,52.2,NYT29 (paper table (results_extraction)),18
+NYT29,CopyR,2018,50.4,corrected,Nayak_2021,NYT11-HRL,F1,50.4,50.4,NYT29 (paper table (results_extraction)),26
+NYT29,Tagging,2017,46.4,corrected,Nayak_2021,NYT11-HRL,F1,46.7,46.7,"Nayak et al. 2021 Table 8: NYT29 F1 0.464, exact matching (paper, checked 2026-11-19)",24
+OIE2016 | F1,DeepStruct,2022,71.3,not assessed,PWC,OIE2016,F1,28.1,71.3,,7
+Penn Treebank | F1,DeepStruct,2022,54.5,not assessed,PWC,Penn Treebank,F1,45.1,54.5,,14
+Re-TACRED,REBEL,2021,90.4,corrected,PWC,Re-TACRED,F1,94.0,94.0,REBEL reports 90.4 on Re-TACRED (paper table (results_extraction)); 94.0 matches no row,89
+SNIPS | F1,DeepStruct,2022,97.4,not assessed,PWC,SNIPS,F1,97.3,97.4,,92
+SciERC | RE+ Micro F1,PURE,2020,68.2,not assessed,PWC,SciERC,RE+ Micro F1,36.7,68.2,,10
+SciERC | RE+ Micro F1,PFN,2021,38.4,not assessed,PWC,SciERC,RE+ Micro F1,38.4,38.4,,11
+SciERC | Relation F1,DyGIE++,2019,48.4,not assessed,PWC,SciERC,Relation F1,48.4,48.4,,17
+SemEval2010T8,KnowPrompt,2022,90.2,corrected,PWC,SemEval-2010 Task 8,F1,93.0,93.0,"93.0 is in no version of the paper; standard supervised F1 = 90.2 (Table 3; paper, checked 2026-11-19)",85
+SemEval2010T8,BERTEM+MTB,2019,89.5,kept,PWC,SemEval-2010 Task 8,F1,89.5,89.5,,82
+SemEval2010T8,BERTEM,2019,89.2,kept,Nayak_2021,SemEval-2010 Task 8,F1,89.2,89.2,,113
+SemEval2010T8,Att-Pooling-CNN,2016,88.0,kept,Nayak_2021,SemEval-2010 Task 8,F1,88.0,88.0,,112
+SemEval2010T8,Att-Input-CNN,2016,87.5,kept,Nayak_2021,SemEval-2010 Task 8,F1,87.5,87.5,,111
+SemEval2010T8,C-AGGCN,2019,85.7,kept,Nayak_2021,SemEval-2010 Task 8,F1,85.7,85.7,,110
+SemEval2010T8,C-GCN,2018,84.8,kept,Nayak_2021,SemEval-2010 Task 8,F1,84.8,84.8,,109
+SemEval2010T8,SPTree,2016,84.4,kept,Nayak_2021,SemEval-2010 Task 8,F1,84.4,84.4,,108
+SemEval2010T8,CNN,2014,82.7,kept,Nayak_2021,SemEval-2010 Task 8,F1,82.7,82.7,,106
+SemEval2010T8,PA-LSTM,2017,82.7,kept,Nayak_2021,SemEval-2010 Task 8,F1,82.7,82.7,,107
+SemEval2010T8,SVM,2010,82.2,kept,Nayak_2021,SemEval-2010 Task 8,F1,82.2,82.2,,105
+TACRED,DeepStruct,2022,76.8,kept,PWC,TACRED,F1,76.8,76.8,,104
+TACRED,GDPNet,2020,75.0,kept,PWC,TACRED,F1,75.0,75.0,,103
+TACRED,LUKE,2020,72.7,kept,PWC,TACRED,F1,72.7,72.7,,102
+TACRED,BERTEM+MTB,2019,71.5,kept,PWC,TACRED,F1,71.5,71.5,,96
+TACRED,SpanBERT,2019,70.8,kept,Nayak_2021,TACRED,F1,70.8,70.8,,101
+TACRED,BERTEM,2019,70.1,kept,Nayak_2021,TACRED,F1,70.1,70.1,,100
+TACRED,C-AGGCN,2019,69.0,kept,Nayak_2021,TACRED,F1,69.0,69.0,,98
+TACRED,C-GCN+PA-LSTM,2018,68.2,kept,Nayak_2021,TACRED,F1,68.2,68.2,,94
+TACRED,AGGCN,2019,68.2,dropped,PWC,TACRED,F1,68.2,68.2,AGGCN reports 65.1 and C-AGGCN 69.0 (paper table (results_extraction)); 68.2 matches no row,95
+TACRED,GCN+PA-LSTM,2018,67.1,kept,Nayak_2021,TACRED,F1,67.1,67.1,,93
+TACRED,C-GCN,2018,66.4,kept,Nayak_2021,TACRED,F1,66.4,66.4,,68
+TACRED,BERT,2019,66.4,kept,Nayak_2021,TACRED,F1,66.4,66.4,,99
+TACRED,PA-LSTM,2017,65.1,kept,Nayak_2021,TACRED,F1,65.1,65.1,,66
+TACRED,AGGCN,2019,65.1,kept,Nayak_2021,TACRED,F1,65.1,65.1,,97
+TACRED,GCN,2018,64.0,kept,Nayak_2021,TACRED,F1,64.0,64.0,,67
+TACRED,Tree-LSTM,2015,62.4,kept,Nayak_2021,TACRED,F1,62.4,62.4,,63
+TACRED,SDP-LSTM,2015,58.7,kept,Nayak_2021,TACRED,F1,58.7,58.7,,60
+TACRED | F1 (1% Few-Shot),BERTEM+MTB,2019,43.4,not assessed,PWC,TACRED,F1 (1% Few-Shot),43.4,43.4,,12
+TACRED | F1 (1% Few-Shot),LUKE,2020,17.0,not assessed,PWC,TACRED,F1 (1% Few-Shot),17.0,17.0,,5
+TACRED | F1 (10% Few-Shot),LUKE,2020,66.0,not assessed,PWC,TACRED,F1 (10% Few-Shot),66.0,66.0,,56
+TACRED | F1 (10% Few-Shot),BERTEM+MTB,2019,64.8,not assessed,PWC,TACRED,F1 (10% Few-Shot),64.8,64.8,,52
+TACRED | F1 (5% Few-Shot),LUKE,2020,51.6,not assessed,PWC,TACRED,F1 (5% Few-Shot),51.6,51.6,,19
+WebNLG-exact,TPLinkerLSTM,2020,86.4,kept,Nayak_2021,WebNLG,F1,86.4,86.4,,119
+WebNLG-exact,CGT,2021,83.4,corrected,Nayak_2021,WebNLG,F1,83.7,83.7,CGT BERT exact = 83.4 (paper table (results_extraction)); 83.7 was CasRel LSTM's,123
+WebNLG-exact,ETLSpan,2020,83.1,kept,Nayak_2021,WebNLG,F1,83.1,83.1,,117
+WebNLG-exact,RSAN,2020,82.1,kept,Nayak_2021,WebNLG,F1,82.1,82.1,,116
+WebNLG-exact,HRL,2019,66.0,kept,Nayak_2021,WebNLG,F1,66.0,66.0,,87
+WebNLG-exact,CopyMTL,2020,58.9,kept,Nayak_2021,WebNLG,F1,58.9,58.9,,115
+WebNLG-partial,PFN,2021,93.6,corrected,PWC,WebNLG,F1,93.6,93.6,partial match (paper table (results_extraction)); stray value 78.7 in an extra column ignored,122
+WebNLG-partial,SPN,2021,93.4,kept,Nayak_2021,WebNLG,F1_Partial,93.4,93.4,,124
+WebNLG-partial,TDEER,2021,93.1,corrected,PWC,WebNLG,F1,93.1,93.1,"TDEER-BERT 93.1, compared with the WebNLG* scores of CasRel and TPLinker (Table 2; paper, checked 2026-11-19)",120
+WebNLG-partial,TDEER,2021,93.1,dropped,PWC,WebNLG,F1,93.1,93.1,"TDEER-BERT 93.1, compared with the WebNLG* scores of CasRel and TPLinker (Table 2; paper, checked 2026-11-19); duplicate of line 120",121
+WebNLG-partial,TPLinkerBERT,2020,91.9,corrected,PWC,WebNLG,F1,91.9,91.9,91.9 is WebNLG* (paper table (results_extraction)); exact = 88.4,114
+WebNLG-partial,CasRelBERT,2020,91.8,kept,PWC,WebNLG,F1_Partial,91.8,91.8,,88
+WebNLG-partial,CasRelLSTM,2020,83.7,corrected,Nayak_2021,WebNLG,F1_Partial,91.8,91.8,91.8 is CasRel BERT's score copied on the LSTM row; CasRel LSTM = 83.7 on WebNLG* (paper table (results_extraction)),118
+WebNLG-partial,GraphR,2019,42.9,kept,Nayak_2021,WebNLG,F1_Partial,42.9,42.9,,86
+WebNLG-partial,CopyR,2018,37.1,kept,Nayak_2021,WebNLG,F1_Partial,37.1,37.1,,84
+WebNLG-partial,Tagging,2017,28.3,kept,Nayak_2021,WebNLG,F1_Partial,28.3,28.3,,83
+Wiki-ZSL | Avg. F1,RelationPrompt,2022,31.19,not assessed,PWC,Wiki-ZSL,Avg. F1,31.19,31.19,,8
+Wiki-ZSL | Avg. F1,Table-Sequence,2020,6.4,not assessed,PWC,Wiki-ZSL,Avg. F1,6.4,6.4,,3

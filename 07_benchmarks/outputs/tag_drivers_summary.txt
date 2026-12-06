@@ -1,0 +1,85 @@
+(3) Extracted scores checked against the papers: 282; needing a correction: 143 (51%).
+
+-- top scores (n=189, errors 92)
+  share needing correction by role:
+  own model                    n=127   42.5%
+  baseline                     n= 62   61.3%
+  share needing correction by table_source:
+  latex                        n=108   39.8%
+  pdf                          n= 55   49.1%
+  unknown                      n= 26   84.6%
+  share needing correction by version_stated:
+  not coded                    n=136   47.1%
+  stated                       n= 30   56.7%
+  unstated                     n= 23   47.8%
+  share needing correction by match_criterion:
+  not coded                    n=132   49.2%
+  stated (strict)              n= 34   61.8%
+  stated (boundaries)          n= 20   30.0%
+  stated (headonly)            n=  3    0.0%
+  share needing correction by norel_rule:
+  not coded                    n=149   47.0%
+  stated                       n= 40   55.0%
+
+-- LLM scores (n=93, errors 51)
+  share needing correction by role:
+  LLM row                      n= 93   54.8%
+  share needing correction by table_source:
+  latex                        n= 54   46.3%
+  pdf                          n= 23   56.5%
+  unknown                      n=  9   66.7%
+  latex|pdf                    n=  7  100.0%
+  share needing correction by version_stated:
+  not coded                    n= 72   55.6%
+  unstated                     n= 12   16.7%
+  stated                       n=  9  100.0%
+  share needing correction by match_criterion:
+  not coded                    n= 75   61.3%
+  stated (strict)              n= 15   13.3%
+  stated (setofstrings)        n=  3  100.0%
+  share needing correction by norel_rule:
+  not coded                    n= 81   51.9%
+  stated                       n= 12   75.0%
+
+(2) Proposed systems of the Table 13 configurations: 137 results (84 systems). Gap = score - state of the art at publication (points); SOTA = set or matched it.
+  by backbone:
+    encoder-only                       n= 95  median gap =   0.00  SOTA 49/95   mean year 2021
+    encoder-decoder                    n= 13  median gap =  -2.10  SOTA  5/13   mean year 2022
+    non-Transformer                    n= 12  median gap =  -4.25  SOTA  1/12   mean year 2020
+    decoder-only                       n= 11  median gap =   0.00  SOTA  6/11   mean year 2023
+    not coded                          n=  6  median gap =  -1.43  SOTA  2/6    mean year 2019
+  by ptm:
+    BERT/SpanBERT/ALBERT               n= 60  median gap =   0.00  SOTA 32/60   mean year 2021
+    domain BERT (Sci/Bio/PubMed)       n= 23  median gap =   0.00  SOTA 15/23   mean year 2022
+    RoBERTa/DeBERTa                    n= 19  median gap =  -2.60  SOTA  5/19   mean year 2022
+    T5/BART                            n= 11  median gap =   0.00  SOTA  6/11   mean year 2022
+    word vectors only (GloVe, word2vec) n=  9  median gap =  -4.60  SOTA  1/9    mean year 2020
+    not coded                          n=  8  median gap =  -2.41  SOTA  2/8    mean year 2021
+    other                              n=  7  median gap =  -2.60  SOTA  2/7    mean year 2021
+  by regime:
+    fine-tuning                        n=110  median gap =  -0.77  SOTA 48/110  mean year 2021
+    continued pre-training             n= 12  median gap =   0.00  SOTA  7/12   mean year 2021
+    not coded                          n= 11  median gap =   0.00  SOTA  7/11   mean year 2020
+    other                              n=  2  median gap =  -0.32  SOTA  1/2    mean year 2020
+    PEFT                               n=  2  median gap =  -4.43  SOTA  0/2    mean year 2024
+  by eval_setting:
+    supervised                         n= 91  median gap =  -1.13  SOTA 34/91   mean year 2021
+    not coded                          n= 14  median gap =   0.00  SOTA 10/14   mean year 2020
+    fewshot                            n= 10  median gap =   0.00  SOTA 10/10   mean year 2020
+    incontextlearning|supervised       n=  5  median gap =  -4.07  SOTA  1/5    mean year 2024
+    crossdomain|supervised             n=  4  median gap =  -1.96  SOTA  0/4    mean year 2022
+    crossdomain|fewshot                n=  4  median gap =   0.00  SOTA  4/4    mean year 2024
+    fewshot|supervised|zeroshot        n=  3  median gap =   0.00  SOTA  2/3    mean year 2022
+    fewshot|supervised                 n=  3  median gap =  -3.90  SOTA  0/3    mean year 2021
+    fewshot|incontextlearning|supervised n=  2  median gap =   0.00  SOTA  2/2    mean year 2023
+    supervised|zeroshot                n=  1  median gap = -56.95  SOTA  0/1    mean year 2025
+  by llm_role:
+    not coded                          n= 74  median gap =   0.00  SOTA 38/74   mean year 2022
+    no LLM                             n= 46  median gap =  -1.35  SOTA 17/46   mean year 2020
+    LLM extractor                      n= 17  median gap =  -0.80  SOTA  8/17   mean year 2023
+  by gold_entities:
+    text only                          n=118  median gap =  -0.64  SOTA 53/118  mean year 2021
+    gold entities                      n= 19  median gap =   0.00  SOTA 10/19   mean year 2024
+  by graph_layers:
+    no graph layers                    n=126  median gap =  -0.17  SOTA 62/126  mean year 2021
+    graph layers                       n= 11  median gap =  -3.18  SOTA  1/11   mean year 2020

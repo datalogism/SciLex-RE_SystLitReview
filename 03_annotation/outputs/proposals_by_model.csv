@@ -1,0 +1,8 @@
+model,decisions,papers,accepted,corrected,rejected,accept_rate,correct_rate,reject_rate,mean_masi_change,alpha_post_edit
+Claude Opus 5.5,2505,169,2499,3,3,0.998,0.001,0.001,0.001,0.999
+DeepSeek V4.1 Flash + GLiNER2,2427,95,1079,1343,5,0.445,0.553,0.002,0.383,0.598
+DeepSeek V4.1 Flash,2122,164,2025,96,1,0.954,0.045,0.0,0.029,0.97
+GLiNER2,55,15,46,1,8,0.836,0.018,0.145,0.021,0.977
+Claude Opus 5.5 + DeepSeek V4.1 Flash,15,4,15,0,0,1.0,0.0,0.0,0.0,1.0
+unknown,1,1,1,0,0,1.0,0.0,0.0,0.0,nan
+All,7125,323,5665,1443,17,0.795,0.203,0.002,0.139,0.857

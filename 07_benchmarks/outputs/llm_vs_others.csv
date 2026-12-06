@@ -1,0 +1,15 @@
+config,family,best_other,other_system,llm_fine-tuned,llm_in-context,llm_fine-tuned_system,llm_in-context_system,llm_fine-tuned_comparable,llm_in-context_comparable
+NYT24-exact,Triple F1,95.23,Flan T5 (Large) + GPT-3-generated CoT,89.97,61.79,"YAYI-UIE (Baichuan2-13B, 13B)","GPT-3 (few-shot) (text-davinci-002 (GPT-3), 175B)",no,no
+CoNLL04,End-to-end F1,80.76,Flan T5 (Large) + GPT-3-generated CoT,79.73,18.1,"YAYI-UIE (Baichuan2-13B, 13B)","GPT-3 (zero-shot) (GPT-3 (davinci), 175B)",yes,yes
+SciERC,End-to-end F1,53.2,PL-Marker (BERT/SciBERT),40.94,,"YAYI-UIE (Baichuan2-13B, 13B)",,no,
+ADE,End-to-end F1,83.2,PFN,84.41,1.3,"YAYI-UIE (Baichuan2-13B, 13B)","GPT-3 (zero-shot) (GPT-3 (davinci), 175B)",no,yes
+SemEval2010T8,Classification F1,89.85,A-GCN (BERT) (L + G),92.1,91.9,"RE4 (LLaMA-7B) (LLaMA-7B, 7B)","GPT-RE (text-davinci-003 (GPT-3.5), 175B)",no,no
+TACRED,Classification F1,76.8,DeepStruct,77.2,,"RE4 (LLaMA-7B) (LLaMA-7B, 7B)",,yes,
+TACREV,Classification F1,84.0,TCohPrompt,87.1,,"Distill-RE (LLaMA-3-70B-Instruct, 70B)",,no,
+Re-TACRED,Classification F1,91.4,TCohPrompt,84.4,,"Distill-RE (LLaMA-3-70B-Instruct, 70B)",,no,
+ChemProt,Classification F1,82.8,SARE,95.13,52.0,"LEAP (MedLLaMA-13B, 13B)","GPT-3 (GPT-3 (davinci), 175B)",no,no
+DDI,Classification F1,92.0,SARE,94.29,50.0,"LEAP (MedLLaMA-13B, 13B)","GPT-3 (GPT-3 (davinci), 175B)",no,no
+DocRED,Document F1,68.51,DocRE-CLiP,60.84,15.58,"LMRC (LLaMA-3-8B-Instruct, 8B)","GPT-4 (GPT-4, API)",yes,yes
+Re-DocRED,Document F1,82.03,AA +Refiner,74.63,16.0,"LMRC (LLaMA-2-13B-Chat, 13B)","GPT-3.5 Turbo (GPT-3.5 Turbo, API)",yes,yes
+CDR,Document F1,72.6,DORE-BioBART large,70.0,43.6,"GPT-3.5 (fine-tuned) (GPT-3.5 (OpenAI fine-tuning API), API)","Llama 3.2-11B (zero-shot) (Llama-3.2-11B, 11B)",yes,yes
+GDA,Document F1,85.3,DORE-BioBART large,80.7,69.4,"LLaMA-2-7B (LoRA) (LLaMA-2-7B-Chat, 7B)","LLaMA-2-7B (LLaMA-2-7B-Chat, 7B)",no,yes

@@ -1,0 +1,42 @@
+records: 36017 from 259 papers
+1. test or unspecified split: 33968
+1b. generic F1 in a table that also reports entity F1 (ambiguous): 22 dropped
+2. records in a configuration (standard setting): 3414 from 106 papers
+3. without ablations / oracles / human rows: 3226 (4 human-performance records kept aside)
+4. proposed systems: 211
+5. baselines kept once: 895 (dropped because proposed in the corpus: 87)
+6-7. systems after merging duplicate items: 1102; own paper or corroborated baseline: 375
+8. top scores checked in the papers: {'drop': 36, 'ok': 97, 'corrected': 34, 'move': 17, 'drop (merged under another name)': 5, 'ok (merged under another name)': 1, 'corrected (merged under another name)': 1}
+check vs consolidated: 87 consolidated scores, 81 found in the records, 69 within 0.15 point
+systems per configuration: all / own paper or corroborated (top scores of the latter)
+  NYT24-exact           24 /  16   Flan T5 (Large) +  95.23, ReLiK-L 95, IPED 94.1, DeepStruct 93.7, REBELpre-training 93.4, TPLinker BERT 92, TANL 90.8, PMEIBERT 88.7, RIN 84.7, RSAN 8
+  NYT24-partial         26 /  14   IPED 93.9, OneRel 92.8, PFN 92.4, TPLinker BERT 91.9, PMEIBERT 90.1, CasRel BERT 89.6, RIN 87.3, CopyRRL 72.1, OrderRL 72.1, GraphR 61.9, GraphRel 1p 
+  NYT24-unspecified     58 /  14    92.8, TDEERBERT 92.5, PFN BERT 91.8, Structured Predict 90.8, CasRel 89.6, CGT BERT 89.1, RSAN 84.6, SGEP 82.1, CopyRRL 72.1, CopyMTL 72, GraphRel2p 
+  NYT29                 12 /  10   PMEIBERT 74.5, ReRe 73.95, CasRel 73, WDec 68.2, PNDec 67.3, HRL 64.4, SPTree 52.2, CopyR 50.4, NovelTagging 46.4, Tagging 46.4
+  NYT11-HRL             14 /   9   TDEERBERT 59.3, ReRe 56.23, CasRel 53.9, HRL 53.8, SPTree 53.1, NovelTagging 47.9, CoType 43, CopyR 42.1, MultiR 31.7
+  NYT10-Riedel-AUC       5 /   1   REDSandT 42.4
+  WebNLG-exact          16 /   8   IPED 93.3, TPLinker BERT 86.7, ETLSpan 83.1, RSAN 82.1, PMEIBERT 81.8, RIN 77, HRL 66, CopyMTL-One 58.9
+  WebNLG-partial        25 /  12   IPED 95.5, PFN BERT 93.6, PMEIBERT 92, TPLinker BERT 91.9, CasRel 91.8, RIN 87.3, OrderRL 61.6, GraphRel 42.9, GraphRel 1p 40.7, MultiDecoder 37.1, On
+  WebNLG-unspecified    34 /   8   TDEERBERT 93.1, SGEP 85.2, CGT(UniLM) 83.4, CopyRRL 61.6, CopyMTL 56.4, GraphRel2p 42.9, MultiDecoder 37.1, NovelTagging 28.3
+  TACRED                94 /  23   LLaMA w/ RE4 77.2, DeepStruct 76.8, TCohPrompt 73.4, LUKE 72.7, KnowPrompt 72.4, BERTEM+MTB (entity 71.5, KnowBERT 71.5, SpanBERT 70.8, GDPNet 70.5, B
+  TACREV                53 /   6   TCohPrompt 84, GDPNet 80.2, KnowBERT 79.3, SpanBERT 78, TRE 75.3, CNN, masked 66.5
+  Re-TACRED              9 /   4   TCohPrompt 91.4, RoBERTaLARGE + ent 90.5, REBEL 90.4, LUKE (Yamada et al 90.3
+  SemEval2010T8         56 /  16   A-GCN (BERT) (L +  89.85, BERTEM+MTB (entity 89.5, Wu and He [25] 89.25, ERICA RoBERTa 89.2, BERT EM 89.2, Entity-Aware BERT  89, Wang et al. [31] 88,
+  DocRED                86 /  39   DocRE-CLiP 68.51, SAIS 65.11, EIDER-RoBERTa larg 64.79, DocuNet-RoBERTa la 64.55, RoBERTa-ATLOP LARG 63.4, GAIN-BERT large 62.76, DocuNet-RoBERTa la 6
+  DocRED-DS              4 /   4   DREEAM 67.53, KD-Rb-l 67.28, DREEAM +Refiner 65.82, DORE + negative sa 65.26
+  DocRED-IgnF1          88 /  40   DocRE-CLiP 66.31, DREEAM 65.5, SSAN Biaffine + Ad 63.78, DREEAM +Refiner 63.47, SAIS 63.4, DORE + negative sa 63.26, EIDER-RoBERTa larg 62.85, DocuNet
+  Re-DocRED             28 /   7   AA +Refiner 82.03, DocRE-CLiP 81.55, JMRL-DREEAM 78.61, ATLOP 77.56, NCRL-RoBERTa large 77.48, DuRE 76.84, GLiREL (+ predicte 25.08
+  FewRel-5w1s           23 /   8   DiffFSRE 96.35, MapRE 95.73, BERTEM+MTB 93.9, BERT-PAIR 88.32, Proto (BERT) 80.68, Proto-ADV (BERT) 73.35, Prototypical Netwo 69.2, GNN (CNN) 66.2
+  FewRel-5w5s           22 /   8   DiffFSRE 97.86, MapRE 97.84, BERTEM+MTB 97.1, BERT-PAIR 93.22, Proto (BERT) 89.6, Prototypical Netwo 84.79, Proto-ADV (CNN) 84.63, GNN (CNN) 81.3
+  FewRel-10w1s          20 /   4   DiffFSRE 95.64, MapRE 93.18, BERTEM+MTB 89.2, Prototypical Netwo 56.44
+  FewRel-10w5s          26 /   4   DiffFSRE 96.47, MapRE 95.64, BERTEM+MTB 94.3, Prototypical Netwo 75.55
+  ACE2005               50 /  14   PL-Marker (ALBERT) 73, ATG 68.7, GraphER 68.4, TableSequence 67.6, DeepStruct 66.8, PFN 66.8, TriMF 66.49, UniRE (ALBERT XXLA 66, SPTree 65.3, Structu
+  SciERC                35 /  11   PL-Marker (BERT/Sc 53.2, TriMF 52.44, ATG 51.1, SpERT (using SciBE 50.84, GraphER 50.6, PURE 48.2, DyGIE++ (mean) 46.2, SciERC 39.3, SciIE 39.3, PFN 3
+  CoNLL04               41 /  14   Flan T5 (Large) +  80.76, DeepStruct 78.3, GraphER + Edge fea 76.6, ASP + l 76.3, REBELpre-training 75.4, ReLiK-L 75, TableSequence 73.6, CMAN 72.97, 
+  ADE                   24 /   9   PFN 83.2, CMAN 81.14, Structured Predict 80.6, TableSequence 80.1, SpERT 79.24, Multi-head + AT 75.5, Multi-head 74.6, BiLSTM + SDP 71.4, CNN + Global
+  CDR                   78 /  11   DORE-BioBART large 72.6, BioREDirect (Ours) 71.4, SciBERT-ATLOP 69.4, SSAN Biaffine 68.7, GLRE 68.6, BERT-GT 65.99, MRN 65.9, LSR 64.8, EoG 63.6, BRAN
+  GDA                   35 /   6   DORE-BioBART large 85.3, SSAN Biaffine 83.9, SciBERT-ATLOP 83.9, MRN 82.9, EoG 81.5, LSR 79.6
+  ChemProt              26 /   5   SARE 82.8, PubMedBERT+CLEK 78.7, PubMedBERT 77.24, BioBERT 76.46, Our BERT Large (P) 74.4
+  DDI                   31 /   6   SARE 92, PubMedBERT+CLEK 82.9, PubMedBERT 82.36, Our BERT Large (P) 79.9, BioBERT 78.8, MedicalBERT 76.89
+  BioRED                10 /   1   Ours 72.7
+  DialogRE               6 /   1   GDPNet 64.9

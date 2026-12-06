@@ -1,0 +1,53 @@
+config,system,extracted_score,verdict,correct_score,split(test/dev/val),extra(distant data / other),source_url,table,note
+DocRED,DocRE-CLiP,68.51,ok,68.51,test,no distant data reported; uses external context (Wikidata/WordNet/REBEL triples); BERT encoder,https://arxiv.org/abs/2401.11800,Table 2 (Dataset-DocRED),Test F1 (official CodaLab); dev F1 68.13±0.15; test Ign F1 66.31
+DocRED,DREEAM,67.5,ok,67.53,test,with distantly supervised data (student RoBERTa-large + inference-stage fusion),https://aclanthology.org/2023.eacl-main.145.pdf,Table 2 (b),Test F1 67.53 / Ign F1 65.47; without ISF 67.22; teacher without distant data 63.55 (64.27 with ISF)
+DocRED,KD-Rb-l,67.3,ok,67.28,test,with distantly supervised data (KD-Rb-l = RoBERTa-large),https://arxiv.org/abs/2203.10900,Table 2,Exact value 67.28 test F1 (Ign F1 65.24); best without distant data is Ours-Rb-l 64.28
+DocRED,DREEAM +Refiner,65.82,ok,65.82,test,with distantly supervised data (built on DREEAM student BERT-base 65.30) + LLM refiner,https://aclanthology.org/2025.naacl-long.319.pdf,Table 4,Test F1 65.82 / Ign F1 63.47
+DocRED,DORE + negative sampling diagonal + distant,65.26,ok,65.26,test,with distantly supervised data (T5-based generative),https://arxiv.org/abs/2210.16064,Table 2,Test F1 65.26 / Ign F1 63.26; dev F1 64.70
+DocRED,SAIS,65.1,ok,65.11,test,no distant data (SAIS-B-All RoBERTa-large),https://arxiv.org/abs/2109.12093,Table 1,Test F1 65.11 / Ign F1 63.44
+DocRED,EIDER-RoBERTa large,64.79,ok,64.79,test,no distant data,https://arxiv.org/abs/2106.08657,Table 1,Test F1 64.79 / Ign F1 62.85
+Re-DocRED,AA +Refiner,82.03,ok,82.03,test,distant data not stated (AA base 81.20) + LLM refiner,https://aclanthology.org/2025.naacl-long.319.pdf,Table 4,Test F1 82.03 / Ign F1 80.93; DREEAM+Refiner 81.69
+Re-DocRED,DocRE-CLiP,81.55,ok,81.55,test,no distant data reported; external KB context,https://arxiv.org/abs/2401.11800,Table 2 (Dataset-ReDocRED),Test F1 81.55±0.14 / Ign F1 80.57; same table lists DREEAM at 81.44 (= DREEAM with distant data + ISF)
+Re-DocRED,DREEAM,80.7,ok,80.73,test,without distant data (RoBERTa-large + inference-stage fusion),https://arxiv.org/abs/2302.08675,Table 6 (a),Own paper. With distant data + ISF = 81.44. The cited JMRL paper (Table 6) lists DREEAM at 77.94 (no ISF) so 80.7 is not from JMRL
+Re-DocRED,JMRL-DREEAM,78.61,ok,78.61,test,without distant data,https://aclanthology.org/2024.acl-long.391.pdf,Table 6,Test F1 78.61 / Ign F1 77.98 (built on DREEAM w/o ISF 77.94). Same paper Table 4: JMRL-DREEAM on DocRED test F1 67.91 (with distant data) - would top the DocRED list but is missing from it
+Re-DocRED,ATLOP,77.6,ok,77.56,test,without distant data (RoBERTa-large); with distant data 79.46,https://arxiv.org/abs/2205.12696,Re-DocRED paper Table 6,Value comes from the Re-DocRED paper (Tan et al. 2022b); ATLOP's own paper predates Re-DocRED. The cited DuRE paper reports ATLOP (BERT-base) at 72.61 not 77.6
+Re-DocRED,NCRL-RoBERTa large + EVRT,77.48,ok,77.48,test,no distant data,https://arxiv.org/abs/2406.07444,Table 7,Test F1 77.48±0.21 / Ign 76.78. EVRT lowers the Re-DocRED score; plain NCRL-RoBERTa-large in the same table = 79.31 (would rank higher)
+Re-DocRED,DuRE,76.84,ok,76.84,test,semi-supervised: Re-DocRED distant set used as unlabeled data (labels ignored); BERT-base,https://aclanthology.org/2024.naacl-long.30.pdf,Table 2,Test F1 76.84 / Ign F1 75.32
+SemEval2010T8,A-GCN (BERT) (L + G),89.85,ok,89.85,test,BERT-large; best run (mean over runs 89.22±0.17 in Table 9),https://aclanthology.org/2021.acl-long.344,Table 3 / Table 4 row 9,Official macro-F1 (official scorer)
+SemEval2010T8,BERTEM+MTB (entity markers; entity start),89.2,wrong-system,89.5,test,MTB pretraining,https://arxiv.org/abs/1906.03158,Table 4,89.2 is BERTEM (entity markers/entity start without MTB); BERTEM+MTB = 89.5. Paper labels the metric only as F1
+SemEval2010T8,ERICA RoBERTa,89.2,ok,89.2,test,RoBERTa-base; 100% training data,https://arxiv.org/abs/2012.15022,Table 2,Metric given only as test F1 using the Peng et al. (2020) implementation; not stated to be the official macro-F1 scorer
+SemEval2010T8,Wu and He [25],89.2,ok,89.25,test,R-BERT (BERT-large),https://arxiv.org/abs/1905.08284,R-BERT Table 2/3; A-GCN Table 3,Own paper: official scorer macro-F1 89.25; A-GCN lists it as 89.2
+SemEval2010T8,BERT EM,89.2,ok,89.2,test,BERTEM (no MTB pretraining),https://arxiv.org/abs/1906.03158,Table 4,Metric labelled F1 only
+SemEval2010T8,Entity-Aware BERT SP,89.0,ok,89.0,test,BERT-base,https://arxiv.org/abs/1902.01030,Table 4,Macro-F1
+TACRED,DeepStruct,76.8,ok,76.8,test,original TACRED; DeepStruct 10B multi-task + task finetune,https://arxiv.org/abs/2205.10569,Table 1 / Table 7,Test F1; checkpoint selected on dev. Multi-task without finetune 74.9
+TACRED,LUKE,72.7,ok,72.7,test,original TACRED,https://aclanthology.org/2020.emnlp-main.523.pdf,Table 2,P 70.4 / R 75.1 / F1 72.7
+TACRED,KnowBERT,71.5,ok,71.5,test,original TACRED; KnowBert-W+W BERT-base,https://arxiv.org/abs/1909.04164,Table 4,Single-model test F1 71.5
+TACRED,SpanBERT,70.8,ok,70.8,test,original TACRED,https://arxiv.org/abs/1907.10529,Table 4,P 70.8 / R 70.9 / F1 70.8; TACRED-Revisit 78.0 per GDPNet
+TACRED,GDPNet,70.5,ok,70.5,test,original TACRED,https://arxiv.org/abs/2012.06780,Table 5,TACRED-Revisit 80.2
+TACRED,BERTEM+MTB (entity markers; entity start),70.1,wrong-system,71.5,test,original TACRED; MTB pretraining,https://arxiv.org/abs/1906.03158,Table 4,70.1 is BERTEM (no MTB); BERTEM+MTB = 71.5
+TACRED,BERT EM,70.1,ok,70.1,test,original TACRED,https://arxiv.org/abs/1906.03158,Table 1 / Table 4,BERTEM entity markers + entity start
+FewRel-5w1s,MapRE,95.73,ok,95.73,test,FewRel 1.0,https://arxiv.org/abs/2109.04108,Table 2 / Table 3,Test accuracy
+FewRel-5w1s,BERTEM+MTB,93.9,ok,93.9,test,FewRel 1.0; BERT-large,https://arxiv.org/abs/1906.03158,Table 3,Test accuracy
+FewRel-5w1s,DiffFSRE,93.14,wrong-config,96.35,val,FewRel 1.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,Table 1,Table reports val/test; 93.14 is validation. Test = 96.35 (would rank 1st above MapRE 95.73)
+FewRel-5w1s,MTB,91.1,ok,91.1,test,FewRel 1.0; MTB re-run with BERT-base (as in CP/MapRE tables),https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,DiffFSRE Table 1 (also MapRE Table 2),Duplicate of BERTEM+MTB (own paper 93.9 with BERT-large); 91.1 is not in the MTB paper - consider dropping as duplicate
+FewRel-5w1s,BERT-PAIR,88.3,ok,88.32,test,FewRel 1.0 test,https://arxiv.org/abs/1910.07124,FewRel 2.0 paper Table 2 (On 1.0 column),Exact 88.32±0.64
+FewRel-5w1s,Proto (BERT),80.7,ok,80.68,test,FewRel 1.0 test,https://arxiv.org/abs/1910.07124,FewRel 2.0 paper Table 2 (On 1.0 column),Exact 80.68±0.28; DiffFSRE val = 82.92
+FewRel-5w1s,Proto-ADV (BERT),73.35,ok,73.35,test,FewRel 1.0 test; adversarially trained for domain adaptation,https://arxiv.org/abs/1910.07124,Table 2 (On 1.0 column),Score on original FewRel 1.0 test (not 2.0); Proto-ADV is a DA variant
+FewRel-5w5s,MapRE,97.84,ok,97.84,test,FewRel 1.0,https://arxiv.org/abs/2109.04108,Table 2 / Table 3,Test accuracy
+FewRel-5w5s,BERTEM+MTB,97.1,ok,97.1,test,FewRel 1.0,https://arxiv.org/abs/1906.03158,Table 3,Test accuracy
+FewRel-5w5s,MTB,95.4,ok,95.4,test,FewRel 1.0; BERT-base re-run,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,DiffFSRE Table 1 (also MapRE Table 2),Duplicate of BERTEM+MTB (own paper 97.1)
+FewRel-5w5s,DiffFSRE,94.97,wrong-config,97.86,val,FewRel 1.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,Table 1,94.97 is validation; test = 97.86 (would rank 1st above MapRE 97.84)
+FewRel-5w5s,BERT-PAIR,93.2,ok,93.22,test,FewRel 1.0 test,https://arxiv.org/abs/1910.07124,FewRel 2.0 paper Table 2 (On 1.0 column),Exact 93.22±0.13
+FewRel-5w5s,Proto (BERT),89.6,ok,89.60,test,FewRel 1.0 test,https://arxiv.org/abs/1910.07124,FewRel 2.0 paper Table 2 (On 1.0 column),89.60±0.09
+FewRel-5w5s,Prototypical Network (CNN),84.8,ok,84.79,test,FewRel 1.0 test,https://aclanthology.org/D18-1514.pdf,FewRel 1.0 paper Table 4 (also MTB Table 3),84.79±0.16
+FewRel-10w1s,MapRE,93.18,ok,93.18,test,FewRel 1.0,https://arxiv.org/abs/2109.04108,Table 2 / Table 3,Test accuracy
+FewRel-10w1s,DiffFSRE,91.12,wrong-config,95.64,val,FewRel 1.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,Table 1,91.12 is validation; test = 95.64 (would rank 1st above MapRE 93.18)
+FewRel-10w1s,BERTEM+MTB,89.2,ok,89.2,test,FewRel 1.0,https://arxiv.org/abs/1906.03158,Table 3,Test accuracy
+FewRel-10w1s,MTB,84.3,ok,84.3,test,FewRel 1.0; BERT-base re-run,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,DiffFSRE Table 1 (also MapRE Table 2),Duplicate of BERTEM+MTB (own paper 89.2)
+FewRel-10w1s,Prototypical Network (CNN),56.4,ok,56.44,test,FewRel 1.0 test,https://aclanthology.org/D18-1514.pdf,FewRel 1.0 paper Table 4 (also MTB Table 3),56.44±0.22
+FewRel-10w5s,MapRE,95.64,ok,95.64,test,FewRel 1.0,https://arxiv.org/abs/2109.04108,Table 2 / Table 3,Test accuracy
+FewRel-10w5s,DCRE,94.93,wrong-config,,other,few-shot continual RE (accuracy after task T1 of an 8-task sequence; 10-way 5-shot CL split),https://arxiv.org/abs/2502.20596,Table 1,Not the standard FewRel episodic N-way K-shot test/CodaLab; final-task accuracy 68.24. Exclude
+FewRel-10w5s,BERTEM+MTB,94.3,ok,94.3,test,FewRel 1.0,https://arxiv.org/abs/1906.03158,Table 3,Test accuracy
+FewRel-10w5s,DiffFSRE,92.79,wrong-config,96.47,val,FewRel 1.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,Table 1,92.79 is validation; test = 96.47 (would rank 1st above MapRE 95.64)
+FewRel-10w5s,MTB,91.8,ok,91.8,test,FewRel 1.0; BERT-base re-run,https://pmc.ncbi.nlm.nih.gov/articles/PMC11119809/,DiffFSRE Table 1 (also MapRE Table 2),Duplicate of BERTEM+MTB (own paper 94.3)
+FewRel-10w5s,Prototypical Network (CNN),75.5,ok,75.55,test,FewRel 1.0 test,https://aclanthology.org/D18-1514.pdf,FewRel 1.0 paper Table 4 (also MTB Table 3),75.55±0.19

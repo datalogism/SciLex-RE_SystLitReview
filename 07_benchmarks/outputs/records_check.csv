@@ -1,0 +1,88 @@
+config,model,consolidated,extracted,extracted_config,status,agree
+DocRED,EIDER,64.79,64.79,DocRED,own paper (checked in paper),True
+DocRED,DocuNet,64.55,64.55,DocRED,own paper,True
+DocRED,ATLOP,63.4,61.3,DocRED,baseline,False
+DocRED,GAIN-BERT,63.1,62.76,DocRED,own paper,False
+DocRED,CorefBERT,62.5,57.0,DocRED,baseline,False
+DocRED,MRN,61.74,61.74,DocRED,own paper,True
+DocRED,LogiRE,61.45,,,,
+DocRED,MIUK,59.99,59.99,DocRED,own paper,True
+DocRED,HeterGSAN,59.45,59.5,DocRED,baseline,True
+DocRED,LSR,59.05,59.0,DocRED,baseline,True
+DocRED,GLRE,59.0,59.0,DocRED,own paper,True
+DocRED,SIRE,55.96,62.05,DocRED,own paper,False
+DocRED,DocRED,51.06,,,,
+NYT24-exact,DeepStruct,93.7,93.7,NYT24-exact,own paper (checked in paper),True
+NYT24-exact,UIE,93.5,93.5,NYT24-unspecified,baseline (unverified),True
+NYT24-exact,SPN,92.5,92.3,NYT24-exact,baseline (unverified),False
+NYT24-exact,TPLinkerBERT,92.0,92.0,NYT24-exact,own paper (checked in paper),True
+NYT24-exact,REBEL,91.8,93.4,NYT24-exact,own paper (checked in paper),False
+NYT24-exact,TANL,90.8,90.8,NYT24-exact,baseline,True
+NYT24-exact,CGT,89.1,89.1,NYT24-unspecified,baseline (checked in paper),True
+NYT24-exact,RIN,84.7,84.7,NYT24-exact,own paper,True
+NYT24-exact,RSAN,84.6,84.6,NYT24-exact,baseline,True
+NYT24-exact,TPLinkerLSTM,84.0,92.0,NYT24-exact,own paper (checked in paper),False
+NYT24-exact,WDec,81.7,81.7,NYT24-exact,baseline,True
+NYT24-exact,PNDec,78.9,78.9,NYT24-exact,baseline,True
+NYT24-exact,ETLSpan,78.0,78.0,NYT24-exact,baseline,True
+NYT24-exact,HRL,77.6,77.6,NYT24-exact,baseline,True
+NYT24-exact,MrMep,77.1,77.1,NYT24-exact,baseline,True
+NYT24-exact,Seq2UMTree,77.1,77.1,NYT24-unspecified,baseline (unverified),True
+NYT24-exact,CopyMTL,72.0,72.0,NYT24-unspecified,baseline,True
+NYT24-partial,CasRelBERT,89.6,89.6,NYT24-partial,baseline (checked in paper),True
+NYT24-partial,CasRelLSTM,83.6,89.6,NYT24-partial,baseline (checked in paper),False
+NYT24-partial,CopyRRL,72.1,72.1,NYT24-partial,baseline,True
+NYT24-partial,GraphR,61.9,61.9,NYT24-partial,baseline,True
+NYT24-partial,CopyR,58.7,58.7,NYT24-partial,baseline,True
+NYT24-partial,Tagging,42.0,42.0,NYT24-partial,baseline,True
+NYT29,ReRe,73.95,73.95,NYT29,own paper,True
+NYT29,WDec,68.2,68.2,NYT29,baseline (checked in paper),True
+NYT29,MrMep,67.3,,,,
+NYT29,PNDec,67.3,67.3,NYT29,baseline (checked in paper),True
+NYT29,HRL,64.3,64.4,NYT29,baseline,True
+NYT29,SPTree,52.2,52.2,NYT29,baseline,True
+NYT29,CopyR,50.4,50.4,NYT29,baseline,True
+NYT29,Tagging,46.4,46.4,NYT29,baseline,True
+Re-TACRED,REBEL,90.4,90.4,Re-TACRED,own paper,True
+SemEval2010T8,KnowPrompt,90.2,,,,
+SemEval2010T8,BERTEM+MTB,89.5,89.5,SemEval2010T8,own paper (checked in paper),True
+SemEval2010T8,BERTEM,89.2,89.2,SemEval2010T8,baseline (checked in paper),True
+SemEval2010T8,Att-Pooling-CNN,88.0,88.0,SemEval2010T8,baseline,True
+SemEval2010T8,Att-Input-CNN,87.5,87.5,SemEval2010T8,baseline,True
+SemEval2010T8,C-AGGCN,85.7,85.7,SemEval2010T8,own paper,True
+SemEval2010T8,C-GCN,84.8,84.8,SemEval2010T8,baseline,True
+SemEval2010T8,SPTree,84.4,84.4,SemEval2010T8,baseline,True
+SemEval2010T8,CNN,82.7,82.7,SemEval2010T8,baseline,True
+SemEval2010T8,PA-LSTM,82.7,82.7,SemEval2010T8,baseline,True
+SemEval2010T8,SVM,82.2,82.2,SemEval2010T8,baseline,True
+TACRED,DeepStruct,76.8,76.8,TACRED,baseline (checked in paper),True
+TACRED,GDPNet,75.0,70.5,TACRED,own paper (checked in paper),False
+TACRED,LUKE,72.7,72.7,TACRED,own paper (checked in paper),True
+TACRED,BERTEM+MTB,71.5,71.5,TACRED,own paper (checked in paper),True
+TACRED,SpanBERT,70.8,70.8,TACRED,baseline (checked in paper),True
+TACRED,BERTEM,70.1,70.1,TACRED,baseline (checked in paper),True
+TACRED,C-AGGCN,69.0,69.0,TACRED,own paper,True
+TACRED,C-GCN+PA-LSTM,68.2,68.2,TACRED,baseline,True
+TACRED,GCN+PA-LSTM,67.1,67.1,TACRED,baseline,True
+TACRED,C-GCN,66.4,66.4,TACRED,baseline,True
+TACRED,BERT,66.4,66.4,TACRED,baseline,True
+TACRED,PA-LSTM,65.1,65.1,TACRED,baseline,True
+TACRED,AGGCN,65.1,,,,
+TACRED,GCN,64.0,64.0,TACRED,baseline,True
+TACRED,Tree-LSTM,62.4,62.4,TACRED,baseline,True
+TACRED,SDP-LSTM,58.7,58.7,TACRED,baseline,True
+WebNLG-exact,TPLinkerLSTM,86.4,86.7,WebNLG-exact,own paper (checked in paper),False
+WebNLG-exact,CGT,83.4,83.4,WebNLG-unspecified,own paper (checked in paper),True
+WebNLG-exact,ETLSpan,83.1,83.1,WebNLG-exact,baseline (checked in paper),True
+WebNLG-exact,RSAN,82.1,82.1,WebNLG-exact,own paper (checked in paper),True
+WebNLG-exact,HRL,66.0,66.0,WebNLG-exact,baseline,True
+WebNLG-exact,CopyMTL,58.9,56.4,WebNLG-unspecified,baseline,False
+WebNLG-partial,PFN,93.6,93.6,WebNLG-partial,own paper (checked in paper),True
+WebNLG-partial,SPN,93.4,,,,
+WebNLG-partial,TDEER,93.1,93.1,WebNLG-unspecified,own paper (checked in paper),True
+WebNLG-partial,TPLinkerBERT,91.9,91.9,WebNLG-partial,own paper (checked in paper),True
+WebNLG-partial,CasRelBERT,91.8,91.8,WebNLG-partial,own paper (checked in paper),True
+WebNLG-partial,CasRelLSTM,83.7,91.8,WebNLG-partial,own paper (checked in paper),False
+WebNLG-partial,GraphR,42.9,42.9,WebNLG-partial,baseline (checked in paper),True
+WebNLG-partial,CopyR,37.1,37.1,WebNLG-partial,baseline,True
+WebNLG-partial,Tagging,28.3,28.3,WebNLG-partial,baseline,True

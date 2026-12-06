@@ -1,0 +1,29 @@
+config,level,mode,score,system,paper_key,paper_title,paper_year,setting
+ADE,zero-shot,fine-tuning,10.6,DeepStruct,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,zero-shot
+ADE,zero-shot,in-context,1.3,GPT-3 175B,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022,zero-shot
+ADE,1-shot,fine-tuning,85.7,GCN (K=1),CTE6PHGE,Attention Guided Graph Convolutional Networks for Relation Extraction,2019,"Binary-class n-ary relation extraction, T (ternary drug-gene-mutation), Cross; 5-fold validation"
+DocRED,zero-shot,in-context,15.58,0-shot GPT-4,68L4FK23,LLM With Relation Classifier for Document-Level Relation Extraction,2024,
+DocRED,1%,fine-tuning,40.1,ERICA RoBERTa,9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,2020,1%
+DocRED,10%,fine-tuning,52.5,ERICA BERT DocRED (Entity Marker),9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,2020,10%
+Re-TACRED,8,fine-tuning,84.1,ODDA (KnowPrompt),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,8-shot
+Re-TACRED,16,fine-tuning,87.9,ODDA (KnowPrompt),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,16-shot
+Re-TACRED,32,fine-tuning,84.4,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,32-shot
+SemEval2010T8,zero-shot,fine-tuning,52.7,Self-Prompting,R5ADR6E3,Unleashing the Power of Large Language Models in Zero-shot Relation Extraction via Self-Prompting,2024,zero-shot
+SemEval2010T8,zero-shot,in-context,91.82,GPT-RE_FT + Reasoning,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023,"few-shot (15-shot on Semeval, 10-shot on TACRED) with fine-tuned PURE retriever"
+SemEval2010T8,8,fine-tuning,74.3,KnowPrompt,SJP4SZ5K,KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction,2022,K=8
+SemEval2010T8,16,fine-tuning,82.9,KnowPrompt,SJP4SZ5K,KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction,2022,K=16
+SemEval2010T8,32,fine-tuning,84.8,KnowPrompt,SJP4SZ5K,KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction,2022,K=32
+SemEval2010T8,1%,fine-tuning,47.9,ERICA BERT,9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,2020,1%
+SemEval2010T8,10%,fine-tuning,83.54,Prompt,RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study,2022,"ST, 10%"
+TACRED,zero-shot,fine-tuning,66.5,FLAN-T5 XXLarge (QA4RE),Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,2023,zero-shot
+TACRED,zero-shot,in-context,70.97,GPT-RE_FT + Reasoning,6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,2023,"few-shot (15-shot on Semeval, 10-shot on TACRED) with fine-tuned PURE retriever"
+TACRED,1-shot,fine-tuning,67.9,C-AGGCN ( K =1),CTE6PHGE,Attention Guided Graph Convolutional Networks for Relation Extraction,2019,
+TACRED,8,fine-tuning,81.0,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,8-shot
+TACRED,16,fine-tuning,84.8,ODDA (KnowPrompt),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,16-shot
+TACRED,32,fine-tuning,83.1,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,32-shot
+TACRED,1%,fine-tuning,63.7,NLI DeBERTa,HS9ZVCMV,Label Verbalization and Entailment for Effective Zero and Few-Shot Relation Extraction.,2021,Few-Shot 1%
+TACRED,10%,fine-tuning,67.9,NLI DeBERTa,HS9ZVCMV,Label Verbalization and Entailment for Effective Zero and Few-Shot Relation Extraction.,2021,Few-Shot 10%
+TACREV,8,fine-tuning,82.7,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,8-shot
+TACREV,16,fine-tuning,87.0,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,16-shot
+TACREV,32,fine-tuning,87.1,Distill-RE (Llama-70B),J3RAFH3Z,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,2026,32-shot
+TACREV,10%,fine-tuning,77.0,Prompt,RR2JIJW7,Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study,2022,"Balance, 10%"

@@ -1,0 +1,30 @@
+model_pattern,provider,usd_per_m_in,usd_per_m_out,usd_per_m_train,valid_from,note
+text-davinci-002,OpenAI,20,20,,2022-09-01,$0.02/1K tokens (was $0.06/1K before 2022-09-01)
+text-davinci-003,OpenAI,20,20,,2022-11-28,$0.02/1K tokens
+code-davinci-002,OpenAI,0,0,,2022-03-15,free during the Codex beta
+gpt-3.5-turbo-0301,OpenAI,2,2,,2023-03-01,$0.002/1K tokens
+gpt-3.5-turbo-0613,OpenAI,1.5,2,,2023-06-13,
+gpt-3.5-turbo-16k,OpenAI,3,4,,2023-06-13,gpt-3.5-turbo-16k(-0613)
+gpt-3.5-turbo-1106,OpenAI,1,2,,2023-11-06,
+gpt-3.5-turbo-0125,OpenAI,0.5,1.5,,2024-01-25,
+gpt-3.5-turbo,OpenAI,1.5,2,,2023-06-13,unversioned: assumed 0613 pricing unless the date says otherwise (0301: 2/2; 0125: 0.5/1.5)
+gpt-3.5-turbo fine-tuning,OpenAI,3,6,8,2023-08-22,inference of the fine-tuned model 3/6; training $8/1M tokens
+gpt-4-turbo,OpenAI,10,30,,2023-11-06,
+gpt-4,OpenAI,30,60,,2023-03-14,8K context
+gpt-4o-2024-05-13,OpenAI,5,15,,2024-05-13,
+gpt-4o-mini,OpenAI,0.15,0.6,,2024-07-18,
+gpt-4o fine-tuning,OpenAI,3.75,15,25,2024-08-20,gpt-4o-2024-08-06 fine-tuning; inference of the fine-tuned model 3.75/15
+gpt-4o,OpenAI,2.5,10,,2024-08-06,gpt-4o-2024-08-06 and later
+gpt-5-mini,OpenAI,0.25,2,,2025-08-07,Batch API: 50% off
+gpt-5,OpenAI,1.25,10,,2025-08-07,
+text-embedding-ada-002,OpenAI,0.1,0,,2022-12-15,
+text-embedding-3-small,OpenAI,0.02,0,,2024-01-25,
+gemini-1.5-flash-8b,Google,0.0375,0.15,,2024-10-03,prompts <=128K
+gemini-1.5-flash,Google,0.075,0.3,,2024-08-12,prompts <=128K
+deepseek,DeepSeek,0.27,1.1,,2025-02-08,deepseek-chat (V3) cache-miss list price
+gpt-4.1-nano,OpenAI,0.1,0.4,,2025-04-14,
+gpt-4-1106-preview,OpenAI,10,30,,2023-11-06,GPT-4 Turbo preview
+gpt-3.5-turbo-instruct,OpenAI,1.5,2,,2023-09-18,
+gemini-1.0-pro,Google,0.5,1.5,,2024-02-15,
+gemini-1.5-pro,Google,1.25,5,,2024-10-01,prompts <=128K (3.5/10.5 before 2024-10-01)
+davinci,OpenAI,20,20,,2022-09-01,GPT-3 davinci models (base davinci and unversioned "GPT-3 DaVinci")

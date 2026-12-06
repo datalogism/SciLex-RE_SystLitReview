@@ -1,0 +1,10 @@
+C:\Users\doccr\Desktop\SLRV2\supplementary_files\benchmark_saturation\03_figure.py:128: SyntaxWarning: invalid escape sequence '\p'
+  b.set_xlabel("Reported F1 (band: best score $\pm$ 2 SE)")
+Traceback (most recent call last):
+  File "C:\Users\doccr\Desktop\SLRV2\supplementary_files\benchmark_saturation\03_figure.py", line 151, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\doccr\Desktop\SLRV2\supplementary_files\benchmark_saturation\03_figure.py", line 121, in main
+    a.set_yticklabels([LABEL[r["config"]] for r in order], fontsize=6.5)
+                       ~~~~~^^^^^^^^^^^^^
+KeyError: 'TACREV'

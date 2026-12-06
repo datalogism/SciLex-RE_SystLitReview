@@ -1,0 +1,283 @@
+config,system,paper,own,error,verdict,score,kind,version_stated,match_criterion,norel_rule,role,table_source
+NYT11-HRL,RIN,EZWRWVF2,True,True,drop,57.6,top scores,stated,stated (strict),not coded,own model,latex
+NYT11-HRL,CasRel,RQ4YQUDI,True,False,ok,53.9,top scores,stated,stated (boundaries),not coded,own model,pdf
+NYT11-HRL,HRL,5MXZR6AX,False,False,ok,53.8,top scores,stated,stated (boundaries),stated,baseline,latex
+NYT11-HRL,SPTree,5MXZR6AX,False,False,ok,53.1,top scores,stated,stated (boundaries),stated,baseline,latex
+NYT11-HRL,NovelTagging,5MXZR6AX,False,False,ok,47.9,top scores,stated,stated (boundaries),stated,baseline,latex
+NYT11-HRL,CoType,5MXZR6AX,False,False,ok,43.0,top scores,stated,stated (boundaries),stated,baseline,latex
+NYT24-exact,REBELpre-training,U3EPVFBC,True,True,corrected,92.0,top scores,not coded,not coded,not coded,own model,pdf
+NYT24-exact,CGT BERT,KIH6ILEG,False,True,move,89.1,top scores,not coded,not coded,not coded,baseline,latex
+NYT24-partial,IPED,CW7AU8GY,True,False,ok,93.9,top scores,not coded,stated (boundaries),not coded,own model,latex
+NYT24-partial,TPLinker BERT,BS8TQIAM,True,False,ok,91.9,top scores,not coded,not coded,not coded,own model,latex
+NYT24-partial,PFN,IGWPSIXS,True,True,corrected,91.8,top scores,unstated,stated (strict),not coded,own model,latex
+NYT24-partial,CasRel BERT,BS8TQIAM,False,False,ok,89.6,top scores,not coded,not coded,not coded,baseline,latex
+NYT24-partial,RIN,EZWRWVF2,True,False,ok,87.3,top scores,stated,stated (strict),not coded,own model,latex
+NYT24-unspecified,ReLiK-L,MFY3VDY6,True,True,move,95.0,top scores,unstated,stated (boundaries),not coded,own model,latex
+NYT24-unspecified,IPED,CW7AU8GY,True,True,move,94.1,top scores,not coded,stated (boundaries),not coded,own model,latex
+NYT24-unspecified,LLaMA 3.1 8B,3Q45YLH8,True,True,drop,94.0,top scores,stated,not coded,stated,own model,latex
+NYT24-unspecified,DeepStruct,8JGMJCAQ,True,True,move,93.7,top scores,unstated,stated (strict),not coded,own model,latex
+NYT24-unspecified,,FVE2QLRY,True,False,ok,92.8,top scores,not coded,not coded,not coded,own model,pdf
+NYT24-unspecified,OneRel,CW7AU8GY,False,True,move,92.8,top scores,not coded,stated (boundaries),not coded,baseline,latex
+NYT24-unspecified,TPLinker BERT,BS8TQIAM,True,True,move,92.0,top scores,not coded,not coded,not coded,own model,latex
+NYT29,CasRel,RQ4YQUDI,True,False,ok,73.0,top scores,stated,stated (boundaries),not coded,own model,pdf
+NYT29,NovelTagging,5MXZR6AX,False,False,ok,46.4,top scores,stated,stated (boundaries),stated,baseline,latex
+WebNLG-partial,IPED,CW7AU8GY,True,False,ok,95.5,top scores,not coded,stated (boundaries),not coded,own model,latex
+WebNLG-partial,TPLinker BERT,BS8TQIAM,True,False,ok,91.9,top scores,not coded,not coded,not coded,own model,latex
+WebNLG-partial,RIN,EZWRWVF2,True,False,ok,87.3,top scores,stated,stated (strict),not coded,own model,latex
+WebNLG-partial,CasRel,BS8TQIAM,False,True,drop,83.7,top scores,not coded,not coded,not coded,baseline,unknown
+WebNLG-partial,GraphRel,BS8TQIAM,False,False,ok,42.9,top scores,not coded,not coded,not coded,baseline,latex
+WebNLG-partial,GraphRel 2p,EZWRWVF2,False,True,drop,42.9,top scores,stated,stated (strict),not coded,baseline,latex
+WebNLG-unspecified,PFN BERT,IGWPSIXS,True,True,move,93.6,top scores,unstated,stated (strict),not coded,own model,latex
+WebNLG-unspecified,IPED,CW7AU8GY,True,True,move,93.3,top scores,not coded,stated (boundaries),not coded,own model,latex
+WebNLG-unspecified,CasRel,RQ4YQUDI,True,True,move,91.8,top scores,stated,stated (boundaries),not coded,own model,pdf
+WebNLG-unspecified,TPLinker BERT,BS8TQIAM,True,True,move,86.7,top scores,not coded,not coded,not coded,own model,latex
+WebNLG-unspecified,SGEP,VLIXAT3X,True,False,ok,85.2,top scores,not coded,stated (boundaries),not coded,own model,pdf
+WebNLG-unspecified,CGT(UniLM),L7VZM3JH,True,False,ok,83.4,top scores,not coded,not coded,not coded,own model,latex
+WebNLG-unspecified,RSAN,QUUM5NQ7,True,True,move,82.1,top scores,not coded,stated (boundaries),not coded,own model,pdf
+ACE2005,TableSequence,79EZCFJZ,True,True,corrected,89.5,top scores,stated,stated (strict),stated,own model,latex
+ACE2005,MRC4ERE++,GSP8HNNM,True,True,corrected,85.5,top scores,stated,stated (strict),not coded,own model,pdf
+ACE2005,A-GCN (BERT) (L + G),2ZHQ5DPN,True,True,drop,79.05,top scores,stated,not coded,stated,own model,pdf
+ACE2005,Entity-Aware BERT SP (Linear),8FNAUDAU,True,True,drop,69.25,top scores,stated,stated (strict),not coded,own model,latex
+ACE2005,GraphER,6R7X9E7K,True,False,ok,68.4,top scores,not coded,stated (strict),not coded,own model,latex
+ACE2005,DeepStruct,8JGMJCAQ,True,False,ok,66.8,top scores,unstated,stated (strict),not coded,own model,latex
+ACE2005,TriMF,AZHE8Q6T,True,False,ok,66.49,top scores,unstated,stated (strict),stated,own model,latex
+ADE,PFN,IGWPSIXS,True,True,corrected,91.0,top scores,unstated,stated (strict),not coded,own model,latex
+ADE,TableSequence,79EZCFJZ,True,True,corrected,89.7,top scores,stated,stated (strict),stated,own model,latex
+ADE,Structured Prediction as Translation between Augmented Natural Languages,VSAVPIBS,True,True,corrected,88.2,top scores,stated,stated (strict),not coded,own model,latex
+ADE,DeepStruct,8JGMJCAQ,True,True,drop,83.8,top scores,unstated,stated (strict),not coded,own model,latex
+ADE,REBELpre-training,U3EPVFBC,True,True,drop,82.2,top scores,not coded,not coded,not coded,own model,pdf
+ADE,TANL,7FZ3597B,False,False,ok,80.6,top scores,not coded,not coded,not coded,baseline,pdf
+ADE,SpERT,7FZ3597B,False,True,corrected,79.2,top scores,not coded,not coded,not coded,baseline,pdf
+CDR,Ours,5HTUXIQM,True,True,drop,88.2,top scores,not coded,not coded,not coded,own model,latex
+CDR,DORE-BioBART large,TX3ENUAM,True,False,ok,72.6,top scores,not coded,not coded,stated,own model,latex
+CDR,SciBERT-ATLOP,JWL2WADR,True,False,ok,69.4,top scores,not coded,not coded,stated,own model,latex
+CDR,SSAN Biaffine,6ELFUQFC,True,False,ok,68.7,top scores,not coded,not coded,not coded,own model,latex
+CDR,SSAN,5HTUXIQM,False,True,drop,68.7,top scores,not coded,not coded,not coded,baseline,latex
+CDR,GLRE,J6YUMN6B,True,False,ok,68.6,top scores,unstated,not coded,stated,own model,latex
+CDR,BERT-GT,XQWYVFIL,True,False,ok,65.99,top scores,unstated,not coded,not coded,own model,pdf
+ChemProt,SARE,YA6KKHMI,True,False,ok,82.8,top scores,not coded,not coded,not coded,own model,pdf
+ChemProt,PubMedBERT+CLEK,L3KUZULS,True,False,ok,78.7,top scores,not coded,not coded,stated,own model,latex
+ChemProt,PubMedBERT,L3KUZULS,False,True,corrected,77.3,top scores,not coded,not coded,stated,baseline,latex
+ChemProt,BioBERT,BDCWEM32,False,True,corrected,75.3,top scores,not coded,not coded,not coded,baseline,unknown
+ChemProt,Our BERT Large (P),BDCWEM32,True,False,ok,74.4,top scores,not coded,not coded,not coded,own model,latex
+ChemProt,SUP-REsdp,PPPS86AE,True,True,drop,34.0,top scores,not coded,not coded,stated,own model,pdf
+CoNLL04,Structured Prediction as Translation between Augmented Natural Languages,VSAVPIBS,True,True,corrected,96.4,top scores,stated,stated (strict),not coded,own model,latex
+CoNLL04,ASP + l,LGU8LGES,True,True,corrected,90.5,top scores,not coded,not coded,not coded,own model,latex
+CoNLL04,MRC4ERE++,GSP8HNNM,True,True,corrected,88.9,top scores,stated,stated (strict),not coded,own model,pdf
+CoNLL04,,79EZCFJZ,False,True,drop,88.9,top scores,stated,stated (strict),stated,baseline,latex
+CoNLL04,TableSequence,79EZCFJZ,True,True,corrected,86.9,top scores,stated,stated (strict),stated,own model,latex
+CoNLL04,DeepStruct,8JGMJCAQ,True,False,ok,78.3,top scores,unstated,stated (strict),not coded,own model,latex
+CoNLL04,GraphER + Edge features,6R7X9E7K,True,False,ok,76.6,top scores,not coded,stated (strict),not coded,own model,latex
+DDI,SARE,YA6KKHMI,True,False,ok,92.0,top scores,not coded,not coded,not coded,own model,pdf
+DDI,PubMedBERT+CLEK,L3KUZULS,True,False,ok,82.9,top scores,not coded,not coded,stated,own model,latex
+DDI,PubMedBERT,L3KUZULS,False,True,corrected,82.3,top scores,not coded,not coded,stated,baseline,latex
+DDI,Our BERT Large (P),BDCWEM32,True,False,ok,79.9,top scores,not coded,not coded,not coded,own model,latex
+DDI,BioBERT,BDCWEM32,False,True,corrected,79.0,top scores,not coded,not coded,not coded,baseline,unknown
+DDI,SUP-REsdp,PPPS86AE,True,True,drop,42.0,top scores,not coded,not coded,stated,own model,pdf
+GDA,Ours,5HTUXIQM,True,True,drop,88.7,top scores,not coded,not coded,not coded,own model,latex
+GDA,DORE-BioBART large,TX3ENUAM,True,False,ok,85.3,top scores,not coded,not coded,stated,own model,latex
+GDA,SSAN Biaffine,6ELFUQFC,True,False,ok,83.9,top scores,not coded,not coded,not coded,own model,latex
+GDA,SciBERT-ATLOP,JWL2WADR,True,False,ok,83.9,top scores,not coded,not coded,stated,own model,latex
+GDA,SSAN,5HTUXIQM,False,True,drop,83.7,top scores,not coded,not coded,not coded,baseline,latex
+GDA,EoG,6ELFUQFC,False,False,ok,81.5,top scores,not coded,not coded,not coded,baseline,latex
+GDA,LSR,YQHLC8MD,True,False,ok,79.6,top scores,unstated,not coded,not coded,own model,latex
+SciERC,SciERC,K4674E8Z,True,True,corrected,64.5,top scores,not coded,not coded,not coded,own model,latex
+SciERC,CTN,6GXJ4PX3,True,True,drop,57.5,top scores,not coded,not coded,not coded,own model,pdf
+SciERC,TriMF,AZHE8Q6T,True,False,ok,52.44,top scores,unstated,stated (strict),stated,own model,latex
+SciERC,ATG,K6TIXUKZ,True,False,ok,51.1,top scores,not coded,not coded,not coded,own model,latex
+SciERC,SpERT (using SciBERT),UQ8QE377,True,False,ok,50.84,top scores,not coded,stated (strict),not coded,own model,latex
+SciERC,GraphER,6R7X9E7K,True,False,ok,50.6,top scores,not coded,stated (strict),not coded,own model,latex
+SciERC,PURE,6DIZR8ZU,False,False,ok,48.2,top scores,stated,not coded,not coded,baseline,unknown
+DocRED,DocRE-CLiP,XIEYCJLN,True,False,ok,68.51,top scores,not coded,not coded,not coded,own model,unknown
+DocRED,DREEAM,3PPZP3RF,False,True,move,67.5,top scores,not coded,not coded,not coded,baseline,unknown
+DocRED,KD-Rb-l,3PPZP3RF,False,True,move,67.3,top scores,not coded,not coded,not coded,baseline,unknown
+DocRED,DREEAM +Refiner,YLQ22L9F,True,True,move,65.82,top scores,stated,not coded,not coded,own model,pdf
+DocRED,DORE + negative sampling diagonal + distant,TX3ENUAM,True,True,move,65.26,top scores,not coded,not coded,stated,own model,latex
+DocRED,SAIS,3PPZP3RF,False,True,corrected,65.1,top scores,not coded,not coded,not coded,baseline,unknown
+DocRED,EIDER-RoBERTa large,PQWZI288,True,False,ok,64.79,top scores,unstated,not coded,not coded,own model,latex
+Re-DocRED,AA +Refiner,YLQ22L9F,True,False,ok,82.03,top scores,stated,not coded,not coded,own model,pdf
+Re-DocRED,DocRE-CLiP,XIEYCJLN,True,False,ok,81.55,top scores,not coded,not coded,not coded,own model,unknown
+Re-DocRED,DREEAM,UBIVEBHV,False,True,corrected,80.7,top scores,not coded,not coded,stated,baseline,unknown
+Re-DocRED,JMRL-DREEAM,UBIVEBHV,True,False,ok,78.61,top scores,not coded,not coded,stated,own model,pdf
+Re-DocRED,ATLOP,DZ2BRQA8,False,True,corrected,77.6,top scores,not coded,not coded,stated,baseline,unknown
+Re-DocRED,NCRL-RoBERTa large + EVRT,JSD2N858,True,False,ok,77.48,top scores,not coded,not coded,not coded,own model,latex
+Re-DocRED,DuRE,DZ2BRQA8,True,False,ok,76.84,top scores,not coded,not coded,stated,own model,pdf
+SemEval2010T8,A-GCN (BERT) (L + G),2ZHQ5DPN,True,False,ok,89.85,top scores,stated,not coded,stated,own model,pdf
+SemEval2010T8,"BERTEM+MTB (entity markers, entity start)",62ETFNBN,True,True,corrected,89.2,top scores,unstated,not coded,not coded,own model,latex
+SemEval2010T8,ERICA RoBERTa,9TWLL53D,True,False,ok,89.2,top scores,not coded,not coded,not coded,own model,latex
+SemEval2010T8,Wu and He [25],2ZHQ5DPN,False,True,corrected,89.2,top scores,stated,not coded,stated,baseline,unknown
+SemEval2010T8,BERT EM,KIH6ILEG,False,False,ok,89.2,top scores,not coded,not coded,not coded,baseline,latex
+SemEval2010T8,Entity-Aware BERT SP,8FNAUDAU,True,False,ok,89.0,top scores,stated,stated (strict),not coded,own model,latex
+TACRED,DeepStruct,3PPZP3RF,False,False,ok,76.8,top scores,not coded,not coded,not coded,baseline,latex
+TACRED,LUKE,9EIUB54G,True,False,ok,72.7,top scores,not coded,not coded,not coded,own model,latex
+TACRED,KnowBERT,94WZDL7N,False,False,ok,71.5,top scores,not coded,not coded,not coded,baseline,latex
+TACRED,SpanBERT,94WZDL7N,False,False,ok,70.8,top scores,not coded,not coded,not coded,baseline,latex
+TACRED,GDPNet,94WZDL7N,True,False,ok,70.5,top scores,not coded,not coded,not coded,own model,latex
+TACRED,"BERTEM+MTB (entity markers, entity start)",62ETFNBN,True,True,corrected,70.1,top scores,unstated,not coded,not coded,own model,latex
+TACRED,BERT EM,KIH6ILEG,False,False,ok,70.1,top scores,not coded,not coded,not coded,baseline,latex
+FewRel-5w1s,MapRE,IKI9FNCZ,True,False,ok,95.73,top scores,not coded,not coded,not coded,own model,latex
+FewRel-5w1s,BERTEM+MTB,62ETFNBN,True,False,ok,93.9,top scores,unstated,not coded,not coded,own model,latex
+FewRel-5w1s,DiffFSRE,5QY6CNZR,True,True,corrected,93.14,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-5w1s,MTB,5QY6CNZR,False,True,drop,91.1,top scores,not coded,not coded,not coded,baseline,pdf
+FewRel-5w1s,BERT-PAIR,IKI9FNCZ,False,True,corrected,88.3,top scores,not coded,not coded,not coded,baseline,unknown
+FewRel-5w1s,Proto (BERT),5QY6CNZR,False,True,corrected,80.7,top scores,not coded,not coded,not coded,baseline,unknown
+FewRel-5w1s,Proto-ADV (BERT),SE89IIXL,True,False,ok,73.35,top scores,not coded,not coded,not coded,own model,latex
+FewRel-5w5s,MapRE,IKI9FNCZ,True,False,ok,97.84,top scores,not coded,not coded,not coded,own model,latex
+FewRel-5w5s,BERTEM+MTB,62ETFNBN,True,False,ok,97.1,top scores,unstated,not coded,not coded,own model,latex
+FewRel-5w5s,MTB,5QY6CNZR,False,True,drop,95.4,top scores,not coded,not coded,not coded,baseline,pdf
+FewRel-5w5s,DiffFSRE,5QY6CNZR,True,True,corrected,94.97,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-5w5s,BERT-PAIR,IKI9FNCZ,False,True,corrected,93.2,top scores,not coded,not coded,not coded,baseline,unknown
+FewRel-5w5s,Proto (BERT),5QY6CNZR,False,False,ok,89.6,top scores,not coded,not coded,not coded,baseline,unknown
+FewRel-5w5s,Prototypical Network (CNN),62ETFNBN,False,True,corrected,84.8,top scores,unstated,not coded,not coded,baseline,unknown
+FewRel-10w1s,MapRE,IKI9FNCZ,True,False,ok,93.18,top scores,not coded,not coded,not coded,own model,latex
+FewRel-10w1s,DiffFSRE,5QY6CNZR,True,True,corrected,91.12,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-10w1s,BERTEM+MTB,62ETFNBN,True,False,ok,89.2,top scores,unstated,not coded,not coded,own model,latex
+FewRel-10w1s,MTB,5QY6CNZR,False,True,drop,84.3,top scores,not coded,not coded,not coded,baseline,pdf
+FewRel-10w1s,Prototypical Network (CNN),62ETFNBN,False,True,corrected,56.4,top scores,unstated,not coded,not coded,baseline,unknown
+FewRel-10w5s,MapRE,IKI9FNCZ,True,False,ok,95.64,top scores,not coded,not coded,not coded,own model,latex
+FewRel-10w5s,DCRE,VNGKTIWW,True,True,drop,94.93,top scores,stated,not coded,not coded,own model,latex
+FewRel-10w5s,BERTEM+MTB,62ETFNBN,True,False,ok,94.3,top scores,unstated,not coded,not coded,own model,latex
+FewRel-10w5s,DiffFSRE,5QY6CNZR,True,True,corrected,92.79,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-10w5s,MTB,5QY6CNZR,False,True,drop,91.8,top scores,not coded,not coded,not coded,baseline,pdf
+FewRel-10w5s,Prototypical Network (CNN),62ETFNBN,False,True,corrected,75.5,top scores,unstated,not coded,not coded,baseline,unknown
+ADE,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,True,True,drop,92.17,top scores,not coded,stated (strict),not coded,own model,pdf
+CoNLL04,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,True,False,ok,80.76,top scores,not coded,stated (strict),not coded,own model,pdf
+NYT24-unspecified,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,True,True,move,95.23,top scores,not coded,stated (strict),not coded,own model,pdf
+NYT24-unspecified,REBEL,RSSV6MY7,False,True,drop,91.9,top scores,not coded,stated (strict),not coded,baseline,unknown
+Re-TACRED,TCohPrompt,QM8IAMWD,True,False,ok,91.4,top scores,not coded,not coded,not coded,own model,pdf
+SciERC,LLaMA w/ RE4,ZL77T2EN,True,True,drop,91.7,top scores,not coded,not coded,not coded,own model,pdf
+SemEval2010T8,TCohPrompt,QM8IAMWD,True,True,drop,94.3,top scores,not coded,not coded,not coded,own model,pdf
+SemEval2010T8,LLaMA w/ RE4,ZL77T2EN,True,True,drop,92.1,top scores,not coded,not coded,not coded,own model,pdf
+TACRED,LLM-OREF,3Q3JPYIP,True,True,drop,90.7,top scores,not coded,not coded,not coded,own model,latex
+TACRED,LLaMA w/ RE4,ZL77T2EN,True,False,ok,77.2,top scores,not coded,not coded,not coded,own model,pdf
+TACRED,TCohPrompt,QM8IAMWD,True,False,ok,73.4,top scores,not coded,not coded,not coded,own model,pdf
+TACREV,TCohPrompt,QM8IAMWD,True,False,ok,84.0,top scores,not coded,not coded,not coded,own model,pdf
+ACE2005,PL-Marker (ALBERT),EGQ3DWPX,True,True,corrected,91.1,top scores,not coded,stated (strict),not coded,own model,latex
+ACE2005,MIUK (two-view),77BRGY97,True,True,drop,75.7,top scores,not coded,not coded,stated,own model,latex
+ADE,CMAN,B6SZC3GW,True,False,ok,81.14,top scores,not coded,stated (strict),not coded,own model,pdf
+NYT11-HRL,TDEERBERT,RNKU3T4G,True,False,ok,59.3,top scores,not coded,stated (headonly),not coded,own model,pdf
+NYT24-partial,PMEIBERT,44RHS6N2,True,False,ok,90.1,top scores,not coded,stated (boundaries),not coded,own model,pdf
+NYT24-unspecified,TDEERBERT,RNKU3T4G,True,False,ok,92.5,top scores,not coded,stated (headonly),not coded,own model,pdf
+SciERC,PL-Marker (BERT/SciBERT),EGQ3DWPX,True,True,corrected,69.9,top scores,not coded,stated (strict),not coded,own model,latex
+WebNLG-partial,PMEIBERT,44RHS6N2,True,False,ok,92.0,top scores,not coded,stated (boundaries),not coded,own model,pdf
+WebNLG-unspecified,TDEERBERT,RNKU3T4G,True,False,ok,93.1,top scores,not coded,stated (headonly),not coded,own model,pdf
+NYT29,WDec,KIH6ILEG,False,False,ok,68.2,top scores,not coded,not coded,not coded,baseline,latex
+NYT29,MrMep,KIH6ILEG,False,True,drop,67.3,top scores,not coded,not coded,not coded,baseline,latex
+NYT29,PNDec,KIH6ILEG,False,False,ok,67.3,top scores,not coded,not coded,not coded,baseline,latex
+TACREV,TRE,A5YJ5WPQ,False,False,ok,75.3,top scores,not coded,not coded,not coded,baseline,latex
+WebNLG-exact,CGT BERT,KIH6ILEG,False,True,move,83.4,top scores,not coded,not coded,not coded,baseline,latex
+WebNLG-exact,ETLSpan,KIH6ILEG,False,False,ok,83.1,top scores,not coded,not coded,not coded,baseline,latex
+WebNLG-partial,SPN BERT,KIH6ILEG,False,True,drop,93.4,top scores,not coded,not coded,not coded,baseline,latex
+CDR,BioREDirect (Ours),BKBZYRUX,True,False,ok,71.4,top scores,not coded,not coded,stated,own model,pdf
+ChemProt,MedicalBERT,PHYATTNC,True,True,drop,92.05,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-10w5s,Mistral-7B-CPL + MI,NFLK7LR6,True,True,drop,96.55,top scores,not coded,not coded,not coded,own model,latex
+FewRel-10w5s,Minion (LLama3),8UZS8J6U,True,True,drop,95.97,top scores,not coded,not coded,stated,own model,pdf
+FewRel-10w5s,ConPL,8UZS8J6U,False,True,drop,95.2,top scores,not coded,not coded,stated,baseline,unknown
+GDA,MRN,YHEJ5U7L,True,False,ok,82.9,top scores,not coded,not coded,not coded,own model,pdf
+FewRel-10w5s,SCKD,8UZS8J6U,False,True,drop,94.8,top scores,not coded,not coded,stated,baseline,unknown
+FewRel-10w5s,CRL,8UZS8J6U,False,True,drop,94.7,top scores,not coded,not coded,stated,baseline,unknown
+TACRED,KnowPrompt,QM8IAMWD,False,False,ok,72.4,top scores,not coded,not coded,not coded,baseline,pdf
+WebNLG-exact,PMEIBERT,44RHS6N2,True,False,ok,81.8,top scores,not coded,stated (boundaries),not coded,own model,pdf
+FewRel-10w5s,RP-CRE,8UZS8J6U,False,True,drop,94.0,top scores,not coded,not coded,stated,baseline,unknown
+FewRel-10w5s,CRECL,8UZS8J6U,False,True,drop,93.9,top scores,not coded,not coded,stated,baseline,unknown
+FewRel-10w5s,ERDA,8UZS8J6U,False,True,drop,92.4,top scores,not coded,not coded,stated,baseline,unknown
+TACREV,GDPNet,94WZDL7N,True,False,ok,80.2,top scores,not coded,not coded,not coded,own model,latex
+TACREV,KnowBERT,A5YJ5WPQ,False,False,ok,79.3,top scores,not coded,not coded,not coded,baseline,latex
+TACREV,SpanBERT,A5YJ5WPQ,False,False,ok,78.0,top scores,not coded,not coded,not coded,baseline,latex
+TACREV,"CNN, masked",A5YJ5WPQ,False,False,ok,66.5,top scores,not coded,not coded,not coded,baseline,latex
+ACE2005,ATG,K6TIXUKZ,True,False,ok,68.7,top scores,not coded,not coded,not coded,own model,latex
+NYT29,PMEIBERT,44RHS6N2,True,False,ok,74.5,top scores,not coded,stated (boundaries),not coded,own model,pdf
+SemEval2010T8,KnowPrompt,SJP4SZ5K,True,True,drop,90.2,top scores,not coded,not coded,not coded,own model,latex
+ACE2005,DEEPSTRUCT,DCPQS64K,,True,wrong-config,86.9,LLM scores,not coded,not coded,not coded,LLM row,latex
+ACE2005,DeepStruct,8JGMJCAQ,,True,wrong-config,86.9,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+ACE2005,InstructUIE,DCPQS64K,,True,wrong-config,86.66,LLM scores,not coded,not coded,not coded,LLM row,latex
+ACE2005,GPT-NER,DCPQS64K,,True,wrong-config,73.59,LLM scores,not coded,not coded,not coded,LLM row,latex
+ACE2005,GPT-RE_FT,6DIZR8ZU,,True,wrong-config,68.73,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+ACE2005,DeepStruct,8JGMJCAQ,,True,wrong-config,28.1,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+ADE,YAYI-UIE,DCPQS64K,,False,ok,84.41,LLM scores,not coded,not coded,not coded,LLM row,latex
+ADE,DeepStruct,8JGMJCAQ,,False,ok,83.8,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+ADE,DeepStruct,8JGMJCAQ,,False,ok,83.6,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+ADE,DeepStruct,8JGMJCAQ,,False,ok,10.6,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+ADE,GPT-3 175B,8JGMJCAQ,,False,ok,1.3,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+BioRED,GPT4,5HTUXIQM,,False,ok,46.8,LLM scores,not coded,not coded,not coded,LLM row,latex
+BioRED,GPT-3.5,5HTUXIQM,,False,ok,42.8,LLM scores,not coded,not coded,not coded,LLM row,latex
+BioRED,LLaMA2-7B-Chat,5HTUXIQM,,False,ok,24.9,LLM scores,not coded,not coded,not coded,LLM row,latex
+CDR,MedLLaMA_13B EAT,3AGZHWHI,,True,wrong-config,95.13,LLM scores,not coded,not coded,not coded,LLM row,pdf
+CDR,Llama2-13b EAT,3AGZHWHI,,True,wrong-config,94.7,LLM scores,not coded,not coded,not coded,LLM row,pdf
+CDR,MedLLaMA_13B,3AGZHWHI,,True,wrong-config,92.7,LLM scores,not coded,not coded,not coded,LLM row,pdf
+CDR,Llama2-7b,3AGZHWHI,,True,wrong-config,89.93,LLM scores,not coded,not coded,not coded,LLM row,pdf
+CDR,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,82.3,LLM scores,not coded,not coded,not coded,LLM row,latex
+CDR,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,82.1,LLM scores,not coded,not coded,not coded,LLM row,latex
+ChemProt,GPT3 (SDPnn),PPPS86AE,,True,wrong-config,52.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+ChemProt,GPT3 (fixed),PPPS86AE,,True,wrong-config,51.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+ChemProt,GPT3 (random),PPPS86AE,,True,wrong-config,47.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+CoNLL04,YAYI-UIE,DCPQS64K,,False,ok,79.73,LLM scores,not coded,not coded,not coded,LLM row,latex
+CoNLL04,InstructUIE,DCPQS64K,,False,ok,78.48,LLM scores,not coded,not coded,not coded,LLM row,latex
+CoNLL04,DeepStruct,8JGMJCAQ,,False,ok,78.3,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+CoNLL04,DeepStruct,8JGMJCAQ,,False,ok,25.8,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+CoNLL04,DeepStruct 220M zero-shot,8JGMJCAQ,,False,ok,22.9,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+CoNLL04,GPT-3 175B,8JGMJCAQ,,False,ok,18.1,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+DDI,GPT3 (SDPnn),PPPS86AE,,True,wrong-config,50.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+DDI,GPT3 (random),PPPS86AE,,True,wrong-config,43.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+DDI,GPT3 (fixed),PPPS86AE,,True,wrong-config,40.0,LLM scores,not coded,not coded,stated,LLM row,pdf
+DocRED,DocuNet (Context-based),7UZRCBHT,,False,ok,61.83,LLM scores,unstated,not coded,stated,LLM row,latex
+DocRED,LMRC LLaMA3-8B-Instruct,68L4FK23,,False,ok,60.84,LLM scores,not coded,not coded,not coded,LLM row,latex
+DocRED,LMRC LLaMA3.1-8B-Instruct,68L4FK23,,False,ok,60.69,LLM scores,not coded,not coded,not coded,LLM row,latex
+DocRED,ChatGPT,UBIVEBHV,,True,wrong-config,28.89,LLM scores,not coded,not coded,stated,LLM row,pdf
+DocRED,0-shot GPT-4,68L4FK23,,False,ok,15.58,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,84.5,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,False,ok,80.7,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,76.7,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,80.1,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,True,corrected,77.2,LLM scores,not coded,not coded,not coded,LLM row,latex
+GDA,LLaMA2-7B-Chat,5HTUXIQM,,False,ok,76.4,LLM scores,not coded,not coded,not coded,LLM row,latex
+NYT24-exact,InstructUIE,DCPQS64K,,False,ok,90.47,LLM scores,not coded,not coded,not coded,LLM row,latex
+NYT24-exact,YAYI-UIE,DCPQS64K,,False,ok,89.97,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-DocRED,DuRE,DZ2BRQA8,,False,ok,76.84,LLM scores,not coded,not coded,stated,LLM row,pdf
+Re-DocRED,LMRC-LLaMA2-13B-Chat,VVJBIGI3,,False,ok,74.63,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-DocRED,LMRC-LLaMA2-7B-Chat,VVJBIGI3,,False,ok,72.92,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-DocRED,GPT-4 Turbo,JSD2N858,,True,wrong-config,32.41,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-DocRED,GPT-4 Turbo,JSD2N858,,True,wrong-config,28.35,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-DocRED,GPT-3.5 Turbo,JSD2N858,,False,ok,16.0,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-TACRED,QA4RE,Z887A96B,,True,wrong-config,61.2,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-TACRED,NLI4RE,Z887A96B,,True,wrong-config,36.8,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-TACRED,Llama2-7b,38YVNXFQ,,True,not found,94.0,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-TACRED,Flan T5-XL,38YVNXFQ,,True,corrected,87.7,LLM scores,not coded,not coded,not coded,LLM row,latex
+Re-TACRED,Distill-RE (Llama-70B),J3RAFH3Z,,False,ok,84.4,LLM scores,not coded,not coded,not coded,LLM row,pdf
+SciERC,InstructUIE,DCPQS64K,,False,ok,45.15,LLM scores,not coded,not coded,not coded,LLM row,latex
+SciERC,YAYI-UIE,DCPQS64K,,False,ok,40.94,LLM scores,not coded,not coded,not coded,LLM row,latex
+SciERC,GPT-Random,6DIZR8ZU,,True,wrong-config,17.92,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SciERC,GPT-RE_FT,6DIZR8ZU,,True,wrong-config,69.0,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SciERC,GPT-RE_SimCSE,6DIZR8ZU,,True,wrong-config,26.46,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SciERC,GPT-Sent,6DIZR8ZU,,True,wrong-config,20.96,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SemEval2010T8,GPT-Random,6DIZR8ZU,,True,wrong-config,70.04,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SemEval2010T8,QA4RE,Z887A96B,,True,wrong-config,43.3,LLM scores,not coded,not coded,not coded,LLM row,latex
+SemEval2010T8,NLI4RE,Z887A96B,,True,wrong-config,22.4,LLM scores,not coded,not coded,not coded,LLM row,latex
+SemEval2010T8,GPT-RE,DCPQS64K,,True,wrong-config,91.9,LLM scores,not coded,not coded,not coded,LLM row,latex
+SemEval2010T8,GPT-RE_FT,6DIZR8ZU,,True,wrong-config,91.9,LLM scores,stated,not coded,not coded,LLM row,latex|pdf
+SemEval2010T8,GPT-RE_FT* + Reasoning,6DIZR8ZU,,True,wrong-config,91.82,LLM scores,stated,not coded,not coded,LLM row,pdf
+TACRED,DeepStruct,3PPZP3RF,,False,ok,76.8,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACRED,DeepStruct,8JGMJCAQ,,False,ok,74.9,LLM scores,unstated,stated (strict),not coded,LLM row,latex
+TACRED,QA4RE,Z887A96B,,True,wrong-config,59.4,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACRED,Flan T5-XL,38YVNXFQ,,True,corrected,88.8,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACRED,Distill-RE (Llama-70B),J3RAFH3Z,,False,ok,83.1,LLM scores,not coded,not coded,not coded,LLM row,pdf
+TACRED,Distill-RE (Llama-70B),J3RAFH3Z,,False,ok,82.8,LLM scores,not coded,not coded,not coded,LLM row,pdf
+TACREV,QA4RE,Z887A96B,,True,wrong-config,59.4,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACREV,NLI4RE,Z887A96B,,True,wrong-config,39.2,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACREV,Flan T5-XL,38YVNXFQ,,True,corrected,92.4,LLM scores,not coded,not coded,not coded,LLM row,latex
+TACREV,Distill-RE (Llama-70B),J3RAFH3Z,,False,ok,87.1,LLM scores,not coded,not coded,not coded,LLM row,pdf
+TACREV,Distill-RE (Llama-70B),J3RAFH3Z,,False,ok,87.0,LLM scores,not coded,not coded,not coded,LLM row,pdf
+ADE,Few-Shot In-Context Prompting GPT-3,3Q3JPYIP,,False,ok,82.7,LLM scores,not coded,not coded,not coded,LLM row,unknown
+CoNLL04,Few-Shot In-Context Prompting GPT-3,RSSV6MY7,,False,ok,76.5,LLM scores,not coded,stated (strict),not coded,LLM row,unknown
+NYT24-exact,Few-Shot In-Context Prompting GPT-3,3Q3JPYIP,,True,corrected,68.5,LLM scores,not coded,not coded,not coded,LLM row,unknown
+CoNLL04,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,,False,ok,80.76,LLM scores,not coded,stated (strict),not coded,LLM row,pdf
+ADE,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,,False,ok,92.17,LLM scores,not coded,stated (strict),not coded,LLM row,pdf
+NYT24-exact,Flan T5 (Large) + GPT-3-generated CoT,RSSV6MY7,,False,ok,95.23,LLM scores,not coded,stated (strict),not coded,LLM row,pdf
+CoNLL04,Vanilla Fine-Tune Flan-T5-Large,BKBZYRUX,,False,ok,75.3,LLM scores,not coded,not coded,stated,LLM row,unknown
+CDR,BioGPT,TSI5M66W,,True,wrong-config,29.85,LLM scores,stated,stated (setofstrings),not coded,LLM row,unknown
+ChemProt,BioMedLM,3Q3JPYIP,,True,wrong-config,17.1,LLM scores,not coded,not coded,not coded,LLM row,unknown
+DDI,GPT-2-XL,I59QF9CS,,True,wrong-config,24.3,LLM scores,not coded,stated (setofstrings),stated,LLM row,unknown
+TACRED,LLaMA w/ RE4,ZL77T2EN,,False,ok,77.2,LLM scores,not coded,not coded,not coded,LLM row,pdf
+SemEval2010T8,GPT-3,ZL77T2EN,,True,wrong-config,70.1,LLM scores,not coded,not coded,not coded,LLM row,pdf
+TACRED,GPT-RE,I59QF9CS,,True,wrong-config,72.1,LLM scores,not coded,stated (setofstrings),stated,LLM row,unknown
+TACRED,GPT-3,3Q3JPYIP,,True,wrong-config,32.5,LLM scores,not coded,not coded,not coded,LLM row,unknown

@@ -1,0 +1,287 @@
+benchmark,metric,setting,value,flag,relation_level,label,year,types,backbone,eval_setting,system,raw_metric,raw_setting,source,paper_key
+ACE2004,F1,supervised,88.6,unlabelled F1 on a joint benchmark,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Micro-F1,,latex,79EZCFJZ
+ACE2004,F1,supervised,66.1,,True,PURE,2020,models,EncoderOnly,,PURE (ALB),"F1 (Rel, boundaries)",cross-sentence,latex,4TUHXV23
+ACE2004,F1,supervised,63.0,,True,UNIRE,2021,models,EncoderOnly,Supervised,UniRE (ALBERT XXLARGE),Relation F1,,latex,DRF29YUT
+ACE2004,MacroF1,supervised,59.6,,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Macro-F1,,latex,79EZCFJZ
+ACE2005,F1,few/zero-shot,68.73,unlabelled F1 on a joint benchmark,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,"few-shot (in-context learning, best k-shot) with fine-tuned PURE retriever",latex,6DIZR8ZU
+ACE2005,F1,few/zero-shot,53.23,unlabelled F1 on a joint benchmark,False,UIE,2022,models,EncoderDecoder,,UIE-base,Evt Tri F1,few-shot (10-shot),latex,EV4JAK9V
+ACE2005,F1,few/zero-shot,28.1,unlabelled F1 on a joint benchmark,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,zero-shot,latex,8JGMJCAQ
+ACE2005,F1,supervised,89.5,unlabelled F1 on a joint benchmark,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Micro-F1,,latex,79EZCFJZ
+ACE2005,F1,supervised,79.05,unlabelled F1 on a joint benchmark,False,A-GCN + BERT,2021,models,EncoderOnly,Supervised,A-GCN (2 layers),F1,L + G,pdf,2ZHQ5DPN
+ACE2005,F1,supervised,69.4,,True,PURE,2020,models,EncoderOnly,,PURE (ALB),"F1 (Rel, boundaries)",cross-sentence,latex,4TUHXV23
+ACE2005,F1,supervised,69.25,unlabelled F1 on a joint benchmark,False,Entity-Aware BERT,2019,models,EncoderOnly,CrossDomain|Supervised,Entity-Aware BERT SP (Linear),F1,,latex,8FNAUDAU
+ACE2005,F1,supervised,68.73,unlabelled F1 on a joint benchmark,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,PURE retriever,pdf,6DIZR8ZU
+ACE2005,F1,supervised,68.4,,True,Zaratiana,2024,models,,,GraphER,REL F1,,latex,6R7X9E7K
+ACE2005,F1,supervised,66.8,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,Relation,latex,8JGMJCAQ
+ACE2005,F1,supervised,66.49,,True,TriMF,2021,models,EncoderOnly,Supervised,TriMF,Relation F1,,latex,AZHE8Q6T
+ACE2005,F1,supervised,66.06,,True,UIE,2022,models,EncoderDecoder,,UIE,Relation Strict F1,,latex,EV4JAK9V
+ACE2005,F1,supervised,66.0,,True,UNIRE,2021,models,EncoderOnly,Supervised,UniRE (ALBERT XXLARGE),Relation F1,,latex,DRF29YUT
+ACE2005,F1,supervised,64.2,unlabelled F1 on a joint benchmark,False,Walk-based,2019,models,NonTransformer,Supervised,+ Walks l = 4,F1,,latex,GXCD2KWI
+ACE2005,F1,supervised,63.7,,True,Paolini,2021,models,EncoderDecoder,,Structured Prediction as Translation between Augmented Natural Languages,Relation F1,,latex,VSAVPIBS
+ACE2005,F1,supervised,62.83,,True,Span-level,2019,models,NonTransformer,Supervised,Span-level,F1,Relation Extraction,pdf,J858WCXJ
+ACE2005,F1,supervised,62.1,,True,MRC4ERE++,2020,models,EncoderOnly,Supervised,MRC4ERE++,F1,Relation,pdf,GSP8HNNM
+ACE2005,F1,supervised,59.1,,True,GCN,2019,models,NonTransformer,Supervised,GCN (dynamic + hard),F1,Relation,pdf,GRMX8AMY
+ACE2005,MacroF1,supervised,64.3,,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Macro-F1,,latex,79EZCFJZ
+ADE,Accuracy,supervised,82.0,,False,N-ARY,2017,datasets,,,Graph LSTM (N-ARY),Accuracy,multi-task,latex,TCFQ4CKD
+ADE,F1,few/zero-shot,88.3,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Micro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+ADE,F1,few/zero-shot,10.6,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,Relation F1,zero-shot,latex,8JGMJCAQ
+ADE,F1,supervised,93.2,unlabelled F1 on a joint benchmark,False,Zhan,2024,benchmarks+models,EncoderOnly,,,F1 Score,"Data preparation, TC task",latex,AC7DVF32
+ADE,F1,supervised,90.4,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,GPT+ASP,F1-Micro E,,latex,BCCMRHG7
+ADE,F1,supervised,89.7,unlabelled F1 on a joint benchmark,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Micro-F1,,latex,79EZCFJZ
+ADE,F1,supervised,88.2,,True,Paolini,2021,models,EncoderDecoder,,Structured Prediction as Translation between Augmented Natural Languages,Relation F1,,latex,VSAVPIBS
+ADE,F1,supervised,83.8,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,Relation,latex,8JGMJCAQ
+ADE,F1,supervised,82.2,,True,REBEL,2021,models,EncoderDecoder,,REBELpre-training,Micro-F1,Strict Evaluation,pdf,U3EPVFBC
+ADE,MacroF1,few/zero-shot,88.75,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Macro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+ADE,MacroF1,supervised,91.0,,False,PFN,2021,models,EncoderOnly,Supervised,PFN,Macro-F1,Supervised,latex,IGWPSIXS
+ADE,MacroF1,supervised,90.91,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,GPT+ASP,F1-Macro E,,latex,BCCMRHG7
+ADE,MacroF1,supervised,80.1,,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Macro-F1,,latex,79EZCFJZ
+BioRED,F1,supervised,72.7,,False,Shang,2025,models,DecoderOnly,Supervised,Ours,F1,,latex,5HTUXIQM
+BioRED,F1,supervised,64.05,,False,Zhan,2024,benchmarks+models,EncoderOnly,,,F1 Score,RE,latex,AC7DVF32
+CDR,F1,few/zero-shot,78.01,,False,Zhao,2025,models,,,Ours,F1,zero-shot,pdf,JR928C2Y
+CDR,F1,supervised,88.2,,False,Shang,2025,models,DecoderOnly,Supervised,Ours,Overall F1,,latex,5HTUXIQM
+CDR,F1,supervised,72.6,,False,DORE,2022,models,EncoderDecoder,Supervised,DORE-BioBART large,F1,,latex,TX3ENUAM
+CDR,F1,supervised,69.4,,False,ATLOP,2020,models,EncoderOnly,Supervised,SciBERT-ATLOP,F1,,latex,JWL2WADR
+CDR,F1,supervised,68.7,,False,SSAN,2021,models,EncoderOnly,Supervised,SSAN Biaffine,F1,SciBERT,latex,6ELFUQFC
+CDR,F1,supervised,68.6,,False,GLRE,2020,models,EncoderOnly,Supervised,GLRE,F1,BERT-Large,latex,J6YUMN6B
+CDR,F1,supervised,65.99,,False,BERT-GT,2021,models,EncoderDecoder|EncoderOnly,CrossDomain|Supervised,BERT-GT,F,,pdf,XQWYVFIL
+ChemProt,F1,supervised,82.8,,False,Jia,2024,models,EncoderOnly,Supervised,SARE,F,,pdf,YA6KKHMI
+ChemProt,F1,supervised,80.6,,False,MTB,2020,models,EncoderOnly,FewShot,CP,micro F1,C+M,latex,CB6GCZG3
+ChemProt,F1,supervised,78.7,,False,BERT-CLRE,2021,models,EncoderOnly,Supervised,PubMedBERT+CLEK,F,,latex,L3KUZULS
+ChemProt,F1,supervised,74.58,,False,BERT-GT,2021,models,EncoderDecoder|EncoderOnly,CrossDomain|Supervised,BERT-GT,F1,same-sentence,pdf,XQWYVFIL
+ChemProt,F1,supervised,74.4,,False,Peng,2019,benchmarks,,,Our BERT Large (P),F,test,latex,BDCWEM32
+ChemProt,F1,supervised,56.0,,False,Enayati,2024,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning|Supervised,SSL-REsdp,F1,500 labels,pdf,PPPS86AE
+CoNLL04,F1,few/zero-shot,73.29,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Micro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+CoNLL04,F1,few/zero-shot,52.39,,True,UIE,2022,models,EncoderDecoder,,UIE-base,Rel-S F1,few-shot (10-shot),latex,EV4JAK9V
+CoNLL04,F1,few/zero-shot,25.8,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,Relation F1,zero-shot,latex,8JGMJCAQ
+CoNLL04,F1,supervised,96.4,,True,Paolini,2021,models,EncoderDecoder,,Structured Prediction as Translation between Augmented Natural Languages,Relation F1,,latex,VSAVPIBS
+CoNLL04,F1,supervised,90.5,unlabelled F1 on a joint benchmark,False,Liu,2022,models,EncoderDecoder,Supervised,ASP + l,F1,Supervised,latex,LGU8LGES
+CoNLL04,F1,supervised,86.9,unlabelled F1 on a joint benchmark,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Micro-F1,,latex,79EZCFJZ
+CoNLL04,F1,supervised,80.45,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,GPT+ASP,F1-Micro E,,latex,BCCMRHG7
+CoNLL04,F1,supervised,78.3,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,Relation,latex,8JGMJCAQ
+CoNLL04,F1,supervised,78.1,unlabelled F1 on a joint benchmark,False,Orlando,2024,models,,,ReLiK-L,Micro-F1,Pretr.,latex,MFY3VDY6
+CoNLL04,F1,supervised,76.6,,True,Zaratiana,2024,models,,,GraphER + Edge features,REL F1,,latex,6R7X9E7K
+CoNLL04,F1,supervised,75.4,,True,REBEL,2021,models,EncoderDecoder,,REBELpre-training,Micro-F1,Strict Evaluation,pdf,U3EPVFBC
+CoNLL04,F1,supervised,75.0,,True,UIE,2022,models,EncoderDecoder,,UIE,Relation Strict F1,,latex,EV4JAK9V
+CoNLL04,F1,supervised,72.87,,True,Eberts,2020,models,,,SpERT,Relation F1,,latex,UQ8QE377
+CoNLL04,F1,supervised,72.35,,True,TriMF,2021,models,EncoderOnly,Supervised,TriMF,Relation F1,,latex,AZHE8Q6T
+CoNLL04,F1,supervised,72.0,,True,MRC4ERE++,2020,models,EncoderOnly,Supervised,MRC4ERE + DQA,F1,Relation,pdf,GSP8HNNM
+CoNLL04,MacroF1,few/zero-shot,67.42,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Macro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+CoNLL04,MacroF1,supervised,75.4,,False,Table-Sequence,2020,models,EncoderOnly,Supervised,TableSequence,Macro-F1,,latex,79EZCFJZ
+CoNLL04,MacroF1,supervised,74.79,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,GPT+ASP,F1-Macro E,,latex,BCCMRHG7
+CrossRE,F1,few/zero-shot,20.27,,False,Stranisci,2024,benchmarks+models+surveys,EncoderOnly,,ReLiK,Micro-F1,zero-shot,pdf,RSHSIG9S
+CrossRE,F1,supervised,52.12,,False,Stranisci,2024,benchmarks+models+surveys,EncoderOnly,,ReLiK,Micro-F1,fine-tuned,pdf,RSHSIG9S
+DDI,F1,supervised,92.0,,False,Jia,2024,models,EncoderOnly,Supervised,SARE,F,,pdf,YA6KKHMI
+DDI,F1,supervised,82.9,,False,BERT-CLRE,2021,models,EncoderOnly,Supervised,PubMedBERT+CLEK,F,,latex,L3KUZULS
+DDI,F1,supervised,79.9,,False,Peng,2019,benchmarks,,,Our BERT Large (P),F,test,latex,BDCWEM32
+DDI,F1,supervised,77.87,,False,BERT-GT,2021,models,EncoderDecoder|EncoderOnly,CrossDomain|Supervised,BERT-GT,F1,same-sentence,pdf,XQWYVFIL
+DDI,F1,supervised,73.94,,False,Zhan,2024,benchmarks+models,EncoderOnly,,,F1 Score,RE,latex,AC7DVF32
+DDI,F1,supervised,56.0,,False,Enayati,2024,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning|Supervised,SSL-REsdp,F1,500 labels,pdf,PPPS86AE
+DWIE,F1,supervised,91.6,,False,DWIE,2021,datasets,,,Joint+BERT,Avg. F1,Coreference,latex,TZMSBRP7
+DWIE,F1,supervised,77.85,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-ATLOP,F1,,pdf,UBIVEBHV
+DWIE,F1,supervised,75.8,,False,KB-both,2021,models,NonTransformer,Supervised,Gold link yamada,"RE F1,m",,latex,7F6LMXCA
+DWIE,F1,supervised,67.1,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,F1,,latex,XIEYCJLN
+DWIE,IgnF1,supervised,70.92,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-ATLOP,Ign F1,,pdf,UBIVEBHV
+DWIE,IgnF1,supervised,58.87,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,Ign F1,,latex,XIEYCJLN
+DialogRE,F1,supervised,64.9,,False,GDPNet,2020,models,EncoderOnly,Supervised,GDPNet,F1,,latex,94WZDL7N
+DocRED,F1,supervised,68.51,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,F1,,latex,XIEYCJLN
+DocRED,F1,supervised,67.91,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-DREEAM,F1,,pdf,UBIVEBHV
+DocRED,F1,supervised,67.53,,False,DREEAM,2023,models,EncoderOnly,Supervised,DREEAM (student) + Inference-Stage Fusion (RoBERTa large),F1,with Distantly-Supervised Data,latex,FFJA9FXH
+DocRED,F1,supervised,65.82,,False,Zhang,2025,benchmarks,DecoderOnly|EncoderOnly|NonTransformer,InContextLearning|Supervised,DREEAM +Refiner,F1,,pdf,YLQ22L9F
+DocRED,F1,supervised,65.26,,False,DORE,2022,models,EncoderDecoder,Supervised,DORE + negative sampling diagonal + distant,F1,,latex,TX3ENUAM
+DocRED,F1,supervised,64.79,,False,EIDER,2022,models,EncoderOnly,Supervised,EIDER-RoBERTa large,F1,,latex,PQWZI288
+DocRED,F1,supervised,64.55,,False,DocuNet,2021,models,EncoderOnly,Supervised,DocuNet-RoBERTa large,F1,,latex,7UZRCBHT
+DocRED,F1,supervised,63.4,,False,ATLOP,2020,models,EncoderOnly,Supervised,RoBERTa-ATLOP LARGE,F1,,latex,JWL2WADR
+DocRED,F1,supervised,62.76,,False,"GAIN-BERT, GAIN-GloVe, GAIN-BERT-large",2020,models,EncoderOnly,Supervised,GAIN-BERT large,F1,,latex,4NDZSBGA
+DocRED,F1,supervised,62.46,,False,Meng,2024,models,,,DocuNet-RoBERTa large + EVRT,F1,,latex,JSD2N858
+DocRED,F1,supervised,62.05,,False,SIRE,2021,models,EncoderOnly,Supervised,SIRE-BERT,F1,,latex,LTXYGLL6
+DocRED,F1,supervised,61.37,,False,Xu,2021,models,EncoderOnly,Supervised,DRN +BERT base,F1,,latex,EMUQ98JA
+DocRED,F1,supervised,60.84,,False,Li,2024,models,DecoderOnly|EncoderOnly,InContextLearning|Supervised,LMRC LLaMA3-8B-Instruct,F1,,latex,68L4FK23
+DocRED,F1,supervised,60.4,,False,JEREX,2021,models,EncoderOnly,Supervised,(MRC),F1,,latex,BB2IB652
+DocRED,F1,supervised,60.25,,False,CorefBERT,2020,models,EncoderOnly,,CorefRoBERTa,F1,Large,latex,WQPGDJU6
+DocRED,F1,supervised,59.45,,False,HeterGSAN,2020,models,EncoderOnly,Supervised,HeterGSAN +BERT +Reconstruction,Micro-F1,,latex,9W4JGJVB
+DocRED,F1,supervised,59.05,,False,LSR,2020,models,EncoderOnly,Supervised,BERT+LSR,F1,,latex,YQHLC8MD
+DocRED,F1,supervised,59.0,,False,GLRE,2020,models,EncoderOnly,Supervised,GLRE,F1,XLNet-Large,latex,J6YUMN6B
+DocRED,F1,supervised,50.7,,False,DocRED,2019,datasets,EncoderOnly,,ContextAware,F1,Supervised,latex,RH6HV3B5
+DocRED,F1,supervised,47.3,,False,KB-both,2021,models,NonTransformer,Supervised,Prior KG,"RE F1,m",,latex,7F6LMXCA
+DocRED,F1,supervised,47.1,,True,REBEL,2021,models,EncoderDecoder,,REBELpre-training,Micro-F1,Strict Evaluation,pdf,U3EPVFBC
+DocRED,IgnF1,supervised,66.31,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,Ign F1,,latex,XIEYCJLN
+DocRED,IgnF1,supervised,65.69,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-DREEAM,Ign F1,,pdf,UBIVEBHV
+DocRED,IgnF1,supervised,65.47,,False,DREEAM,2023,models,EncoderOnly,Supervised,DREEAM (student) + Inference-Stage Fusion (RoBERTa large),Ign F1,with Distantly-Supervised Data,latex,FFJA9FXH
+DocRED,IgnF1,supervised,63.78,,False,SSAN,2021,models,EncoderOnly,Supervised,SSAN Biaffine + Adaptation,Ign F1 / F1,RoBERTa Large,latex,6ELFUQFC
+DocRED,IgnF1,supervised,63.47,,False,Zhang,2025,benchmarks,DecoderOnly|EncoderOnly|NonTransformer,InContextLearning|Supervised,DREEAM +Refiner,Ign F1,,pdf,YLQ22L9F
+DocRED,IgnF1,supervised,63.26,,False,DORE,2022,models,EncoderDecoder,Supervised,DORE + negative sampling diagonal + distant,Ign F1,,latex,TX3ENUAM
+DocRED,IgnF1,supervised,62.85,,False,EIDER,2022,models,EncoderOnly,Supervised,EIDER-RoBERTa large,Ign F1,,latex,PQWZI288
+DocRED,IgnF1,supervised,62.39,,False,DocuNet,2021,models,EncoderOnly,Supervised,DocuNet-RoBERTa large,Ign-F1,,latex,7UZRCBHT
+DocRED,IgnF1,supervised,61.39,,False,ATLOP,2020,models,EncoderOnly,Supervised,RoBERTa-ATLOP LARGE,Ign F1,,latex,JWL2WADR
+DocRED,IgnF1,supervised,60.49,,False,Meng,2024,models,,,KDDocRE-RoBERTa large + EVRT,Ign F1,,latex,JSD2N858
+DocRED,IgnF1,supervised,60.31,,False,"GAIN-BERT, GAIN-GloVe, GAIN-BERT-large",2020,models,EncoderOnly,Supervised,GAIN-BERT large,Ign F1,,latex,4NDZSBGA
+DocRED,IgnF1,supervised,60.18,,False,SIRE,2021,models,EncoderOnly,Supervised,SIRE-BERT,Ign F1,,latex,LTXYGLL6
+DocRED,IgnF1,supervised,59.15,,False,Xu,2021,models,EncoderOnly,Supervised,DRN +BERT base,Ign F1,,latex,EMUQ98JA
+DocRED,IgnF1,supervised,58.77,,False,Li,2024,models,DecoderOnly|EncoderOnly,InContextLearning|Supervised,LMRC LLaMA3-8B-Instruct,Ign F1,,latex,68L4FK23
+DocRED,IgnF1,supervised,58.44,,False,JEREX,2021,models,EncoderOnly,Supervised,(MRC),Ign F1,,latex,BB2IB652
+DocRED,IgnF1,supervised,57.9,,False,CorefBERT,2020,models,EncoderOnly,,CorefRoBERTa,IgnF1,Large,latex,WQPGDJU6
+DocRED,IgnF1,supervised,57.12,,False,HeterGSAN,2020,models,EncoderOnly,Supervised,HeterGSAN +BERT +Reconstruction,Ign-F1,,latex,9W4JGJVB
+DocRED,IgnF1,supervised,56.97,,False,LSR,2020,models,EncoderOnly,Supervised,BERT+LSR,Ign F1,,latex,YQHLC8MD
+DocRED,IgnF1,supervised,56.8,,False,GLRE,2020,models,EncoderOnly,Supervised,GLRE,Ign F1,BERT-Large,latex,J6YUMN6B
+DocRED,IgnF1,supervised,48.4,,False,DocRED,2019,datasets,EncoderOnly,,ContextAware,Ign F1,Supervised,latex,RH6HV3B5
+DocRED,IgnF1,supervised,22.8,,False,KB-both,2021,models,NonTransformer,Supervised,Uniform KG,RE Ign F1,,latex,7F6LMXCA
+DocRED (joint),F1,supervised,40.38,,True,JEREX,2021,models,EncoderOnly,Supervised,JEREX (Joint Model),F1,Relation Classification,pdf,BB2IB652
+FewRel,Accuracy,few/zero-shot,97.9,,False,Le,2024,models,EncoderOnly,Supervised,WAVE-CRE,average accuracy,T1,latex,9KV3ZD4I
+FewRel,Accuracy,few/zero-shot,97.84,,False,Dong,2021,models,EncoderOnly,FewShot,MapRE,accuracy,5-way 5-shot,latex,IKI9FNCZ
+FewRel,Accuracy,few/zero-shot,97.1,,False,BERTEM+MTB,2019,models,EncoderOnly,FewShot,BERTEM+MTB,Accuracy,"few-shot, 5-way 5-shot",latex,62ETFNBN
+FewRel,Accuracy,few/zero-shot,94.93,,False,Nguyen,2025,benchmarks,EncoderOnly,,DCRE,Accuracy,10-way-5-shot,latex,VNGKTIWW
+FewRel,Accuracy,few/zero-shot,93.78,,False,Zhang,2024,models,NonTransformer,FewShot,RK2DA,Accuracy,"10-way 5-shot, task 1",pdf,U2ZRI9CP
+FewRel,Accuracy,few/zero-shot,89.65,,False,Gong,2024,models,EncoderOnly,FewShot,MFS-HVE,accuracy,5-Way 5-Shot,latex,FU8RM7WC
+FewRel,Accuracy,few/zero-shot,84.63,,False,FewRel2,2019,datasets,,,Proto-ADV (CNN),Accuracy,"few-shot, 5-way 5-shot (rows 2-7) / 10-way 5-shot (rows 10-15)",latex,SE89IIXL
+FewRel,Accuracy,few/zero-shot,76.4,,False,Wu,2021,models,,Supervised,CML,Acc a,"Train 200, Memory 50",latex,YYTHYUKL
+FewRel,F1,few/zero-shot,90.19,,False,Liu,2024,models,DecoderOnly,InContextLearning|ZeroShot,Self-Prompting,F1,Zero-shot,latex,R5ADR6E3
+FewRel,F1,supervised,63.45,,False,Zhao,2022,benchmarks,EncoderOnly,CrossDomain|FewShot|ZeroShot,Ours,F1,,pdf,2Q8IXBWI
+FewRel,F1,supervised,46.8,,False,Thomas,2024,models,EncoderOnly,FewShot,ProtoNet++,F1,random,pdf,HLVGXYXY
+FewRel 2.0,Accuracy,few/zero-shot,93.27,,False,Liu,2024,models,EncoderOnly,CrossDomain|FewShot,DCFT,Accuracy,5-way 5-shot,pdf,IC3CYINY
+FewRel 2.0,Accuracy,few/zero-shot,92.72,,False,Chen,2024,models,EncoderOnly,CrossDomain|FewShot,DiffFSRE,Accuracy,few-shot 5-way 5-shot,pdf,5QY6CNZR
+FewRel 2.0,Accuracy,few/zero-shot,58.71,,False,FewRel2,2019,datasets,,,Proto-ADV (CNN),Accuracy,"few-shot, 5-way 5-shot (rows 2-7) / 10-way 5-shot (rows 10-15)",latex,SE89IIXL
+GDA,F1,supervised,88.7,,False,Shang,2025,models,DecoderOnly,Supervised,Ours,Overall F1,,latex,5HTUXIQM
+GDA,F1,supervised,85.3,,False,DORE,2022,models,EncoderDecoder,Supervised,DORE-BioBART large,F1,,latex,TX3ENUAM
+GDA,F1,supervised,83.9,,False,SSAN,2021,models,EncoderOnly,Supervised,SSAN Biaffine,F1,BERT Large,latex,6ELFUQFC
+GDA,F1,supervised,83.9,,False,ATLOP,2020,models,EncoderOnly,Supervised,SciBERT-ATLOP,F1,,latex,JWL2WADR
+GDA,F1,supervised,82.2,,False,LSR,2020,models,EncoderOnly,Supervised,LSR w/o MDP Nodes,F1,,latex,YQHLC8MD
+GENIA,F1,few/zero-shot,47.2,,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,zero-shot,latex,8JGMJCAQ
+GENIA,F1,supervised,80.8,,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,multi-task w/ finetune,latex,8JGMJCAQ
+GENIA,F1,supervised,35.8,,False,N-ARY,2017,datasets,,,Graph LSTM (GOLD),F1,,latex,TCFQ4CKD
+HiEve,F1,supervised,63.9,,False,HIEVE,2014,datasets,,,EVE + BoW + PS,F1,SUBSUPER,pdf,M2HVLRDA
+HyperRED,F1,supervised,71.01,,True,HyperRED,2022,datasets,,,CubeRE,F1,triplet only,latex,2BLLCIED
+KBP37,F1,supervised,68.3,,False,BERTEM+MTB,2019,models,EncoderOnly,FewShot,"BERTEM+MTB (entity markers, entity start)",F1,Supervised,latex,62ETFNBN
+MATRES,Accuracy,supervised,74.2,,False,Tan,2021,models,EncoderOnly|NonTransformer,Supervised,HGRU (RoBERTa) + knowledge,Acc,,pdf,F9ZCQS2K
+MATRES,F1,supervised,84.7,,False,Xu,2025,models,DecoderOnly,Supervised|ZeroShot,MAQInstruct,F1,,latex,KCJV4EVD
+MATRES,F1,supervised,84.0,,False,Tan,2021,models,EncoderOnly|NonTransformer,Supervised,TempRel HGRU,F1,Before,pdf,F9ZCQS2K
+MNRE,Accuracy,few/zero-shot,54.88,,False,Gong,2024,models,EncoderOnly,FewShot,MFS-HVE,accuracy,5-Way 1-Shot,latex,FU8RM7WC
+MNRE,Accuracy,supervised,93.57,,False,Li,2024,models,EncoderOnly,Supervised,VM-HAN (Ours),Acc.,,latex,24V57ZNG
+MNRE,Accuracy,supervised,54.88,,False,Gong,2024,models,EncoderOnly,FewShot,MFS-HVE,accuracy,Text+Image,latex,FU8RM7WC
+MNRE,F1,supervised,85.22,,False,Li,2024,models,EncoderOnly,Supervised,VM-HAN (Ours),F1,,latex,24V57ZNG
+NYT (unversioned),F1,few/zero-shot,33.66,unlabelled F1 on a joint benchmark,False,Stranisci,2024,benchmarks+models+surveys,EncoderOnly,,ReLiK,Micro-F1,zero-shot,pdf,RSHSIG9S
+NYT (unversioned),F1,few/zero-shot,28.9,unlabelled F1 on a joint benchmark,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,zero-shot,latex,8JGMJCAQ
+NYT (unversioned),F1,supervised,95.0,unlabelled F1 on a joint benchmark,False,Orlando,2024,models,,,ReLiK-L,Micro-F1,,latex,MFY3VDY6
+NYT (unversioned),F1,supervised,94.1,unlabelled F1 on a joint benchmark,False,IPED,2024,models,EncoderOnly,Supervised,IPED,F1,,latex,CW7AU8GY
+NYT (unversioned),F1,supervised,94.0,unlabelled F1 on a joint benchmark,False,BioREBench,2025,benchmarks,DecoderOnly|EncoderOnly,CrossDomain|FewShot|InContextLearning|Supervised|ZeroShot,LLaMA 3.1 8B,Micro-F1,,latex,3Q45YLH8
+NYT (unversioned),F1,supervised,93.7,,True,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,Relation,latex,8JGMJCAQ
+NYT (unversioned),F1,supervised,93.54,,True,UIE,2022,models,EncoderDecoder,,SEL,Relation Triplet F1,,latex,EV4JAK9V
+NYT (unversioned),F1,supervised,93.4,,True,REBEL,2021,models,EncoderDecoder,,REBELpre-training,Micro-F1,Boundaries Evaluation,pdf,U3EPVFBC
+NYT (unversioned),F1,supervised,92.8,unlabelled F1 on a joint benchmark,False,Li,2025,models,EncoderOnly,Supervised,,F1,,pdf,FVE2QLRY
+NYT (unversioned),F1,supervised,92.0,unlabelled F1 on a joint benchmark,False,TPLinker,2020,models,EncoderOnly,,TPLinker BERT,F1,,latex,BS8TQIAM
+NYT (unversioned),F1,supervised,91.8,unlabelled F1 on a joint benchmark,False,PFN,2021,models,EncoderOnly,Supervised,PFN BERT,F1,,latex,IGWPSIXS
+NYT (unversioned),F1,supervised,90.8,,True,Paolini,2021,models,EncoderDecoder,,Structured Prediction as Translation between Augmented Natural Languages,Relation F1,,latex,VSAVPIBS
+NYT (unversioned),F1,supervised,89.83,unlabelled F1 on a joint benchmark,False,Stranisci,2024,benchmarks+models+surveys,EncoderOnly,,ReLiK,Micro-F1,fine-tuned,pdf,RSHSIG9S
+NYT (unversioned),F1,supervised,89.6,unlabelled F1 on a joint benchmark,False,CasRel,2020,models,EncoderOnly,Supervised,CasRel,F1,,pdf,RQ4YQUDI
+NYT (unversioned),F1,supervised,89.1,unlabelled F1 on a joint benchmark,False,CGT,2020,models,EncoderDecoder|EncoderOnly,Supervised,CGT(UniLM),F,,latex,L7VZM3JH
+NYT (unversioned),F1,supervised,84.7,,True,RIN,2020,models,NonTransformer,Supervised,RIN,F1,Exact Match,latex,EZWRWVF2
+NYT (unversioned),F1,supervised,84.6,unlabelled F1 on a joint benchmark,False,RSAN,2020,models,NonTransformer,Supervised,RSAN,F1,,pdf,QUUM5NQ7
+NYT (unversioned),F1,supervised,82.1,unlabelled F1 on a joint benchmark,False,Chen,2024,models,NonTransformer,Supervised,SGEP,F1 (%),,pdf,VLIXAT3X
+NYT (unversioned),F1,supervised,61.9,unlabelled F1 on a joint benchmark,False,GraphRel,2019,models,NonTransformer,Supervised,GraphRel2p,F1,,pdf,F9P5J7XT
+NYT (unversioned),F1,supervised,58.7,unlabelled F1 on a joint benchmark,False,NYT-MULTI,2018,datasets,,,MultiDecoder,F1,,pdf,KVNCQTXA
+NYT (unversioned),F1,supervised,55.5,unlabelled F1 on a joint benchmark,False,Chen,2021,models,EncoderOnly,Supervised,CIL,F1,,latex,CH6VXDNJ
+NYT (unversioned),F1,supervised,53.8,unlabelled F1 on a joint benchmark,False,PA,2019,models,NonTransformer,Supervised,PA-LSTM-CRF,F1,,pdf,57JQI755
+NYT (unversioned),MacroF1,supervised,89.0,,False,BioREBench,2025,benchmarks,DecoderOnly|EncoderOnly,CrossDomain|FewShot|InContextLearning|Supervised|ZeroShot,LLaMA 3.1 8B,Macro-F1,,latex,3Q45YLH8
+NYT* (partial match),F1,supervised,93.9,,False,IPED,2024,models,EncoderOnly,Supervised,IPED,F1,,latex,CW7AU8GY
+NYT* (partial match),F1,supervised,91.9,,False,TPLinker,2020,models,EncoderOnly,,TPLinker BERT,F1,,latex,BS8TQIAM
+NYT10,F1,supervised,70.8,,True,RIN,2020,models,NonTransformer,Supervised,RIN,F1,Exact Match,latex,EZWRWVF2
+NYT10,F1,supervised,52.2,,False,Chen,2021,models,EncoderOnly,Supervised,CIL,F1,,latex,CH6VXDNJ
+NYT11,F1,supervised,56.8,,True,RIN,2020,models,NonTransformer,Supervised,RIN,F1,Exact Match,latex,EZWRWVF2
+NYT24,F1,supervised,92.5,,True,PNDec,2020,models,EncoderDecoder,Supervised,PNDec,F1,Rel,pdf,6KRE9Y2H
+NYT29,F1,supervised,82.3,,True,PNDec,2020,models,EncoderDecoder,Supervised,PNDec,F1,Rel,pdf,6KRE9Y2H
+REBEL,F1,supervised,85.1,unlabelled F1 on a joint benchmark,False,Orlando,2024,models,,,ReLiK-L,Micro-F1 (EL),,latex,MFY3VDY6
+REBEL,F1,supervised,70.36,unlabelled F1 on a joint benchmark,False,GenIE,2022,models,EncoderDecoder,CrossDomain|FewShot|Supervised,GenIE,F1,schema constrained at both training and testing time,latex,G7SF5CT2
+REBEL,F1,supervised,61.26,unlabelled F1 on a joint benchmark,False,SynthIE,2023,models,EncoderDecoder,,SynthIE T5-large,F1,Micro,latex,UGNNVVR3
+REBEL,F1,supervised,36.0,,True,Mihindukulasooriya,2025,benchmarks,,CrossDomain|FewShot|InContextLearning,Automatic Prompt Optimization,Rel. F1,Prompt Strategy: Predict (E-R-T); Train/Val Set: N/A,latex,JYDBKKGZ
+REDFM,Accuracy,supervised,93.3,,False,REDfm,2023,datasets,,,+XNLI,Accuracy,Arabic,latex,Z9V99IYQ
+REDFM,F1,supervised,96.5,unlabelled F1 on a joint benchmark,False,REDfm,2023,datasets,,,+XNLI,F1,Arabic,latex,Z9V99IYQ
+Re-DocRED,F1,few/zero-shot,34.32,,False,Meng,2024,models,,,+ DA + CG,F1,3-shot in-context learning,latex,JSD2N858
+Re-DocRED,F1,supervised,82.03,,False,Zhang,2025,benchmarks,DecoderOnly|EncoderOnly|NonTransformer,InContextLearning|Supervised,AA +Refiner,F1,,pdf,YLQ22L9F
+Re-DocRED,F1,supervised,81.55,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,F1,,latex,XIEYCJLN
+Re-DocRED,F1,supervised,81.44,,False,DREEAM,2023,models,EncoderOnly,Supervised,DREEAM + Inference-Stage Fusion,F1,with distantly-supervised data,latex,FFJA9FXH
+Re-DocRED,F1,supervised,79.81,,False,DuRE,2024,models,EncoderDecoder,Supervised,DuRE,Freq_F1,,pdf,DZ2BRQA8
+Re-DocRED,F1,supervised,78.61,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-DREEAM,F1,,pdf,UBIVEBHV
+Re-DocRED,F1,supervised,77.48,,False,Meng,2024,models,,,NCRL-RoBERTa large + EVRT,F1,,latex,JSD2N858
+Re-DocRED,F1,supervised,72.06,,True,Xue,2024,models,,,QLoRA-relation,F1,RHF relation module,latex,HCE4LTNT
+Re-DocRED,F1,supervised,54.13,,False,Boylan,2025,models,,,GLiREL (+ gold coref clusters),F1,,latex,VVJBIGI3
+Re-DocRED,IgnF1,supervised,80.93,,False,Zhang,2025,benchmarks,DecoderOnly|EncoderOnly|NonTransformer,InContextLearning|Supervised,AA +Refiner,Ign F1,,pdf,YLQ22L9F
+Re-DocRED,IgnF1,supervised,80.57,,False,Jain,2024,models,EncoderOnly,Supervised,DocRE-CLiP,Ign F1,,latex,XIEYCJLN
+Re-DocRED,IgnF1,supervised,80.39,,False,DREEAM,2023,models,EncoderOnly,Supervised,DREEAM + Inference-Stage Fusion,Ign-F1,with distantly-supervised data,latex,FFJA9FXH
+Re-DocRED,IgnF1,supervised,77.98,,False,Qi,2024,models,EncoderOnly|NonTransformer,Supervised,JMRL-DREEAM,Ign F1,,pdf,UBIVEBHV
+Re-DocRED,IgnF1,supervised,76.78,,False,Meng,2024,models,,,NCRL-RoBERTa large + EVRT,Ign F1,,latex,JSD2N858
+Re-DocRED,IgnF1,supervised,75.32,,False,DuRE,2024,models,EncoderDecoder,Supervised,DuRE,Ign_F1,,pdf,DZ2BRQA8
+Re-DocRED,IgnF1,supervised,53.24,,False,Boylan,2025,models,,,GLiREL (+ gold coref clusters),Ign F1,,latex,VVJBIGI3
+Re-TACRED,F1,few/zero-shot,84.4,,False,Distill-RE,2026,models,,,Distill-RE (Llama-70B),micro-F1,32-shot,pdf,J3RAFH3Z
+Re-TACRED,F1,few/zero-shot,66.5,,False,Zhang,2023,models,,,FLAN-T5 XXLarge (QA4RE),F1,zero-shot,latex,Z887A96B
+Re-TACRED,F1,supervised,90.4,,False,REBEL,2021,models,EncoderDecoder,,REBEL,F1,,pdf,U3EPVFBC
+Re-TACRED,F1,supervised,87.7,,False,Efeoglu,2024,models,,,Flan T5-XL,F1,RAG4RE,latex,38YVNXFQ
+Re-TACRED,F1,supervised,61.2,,False,Zhang,2023,models,,,QA4RE,F1,text-davinci-003,latex,Z887A96B
+SciERC,F1,few/zero-shot,69.0,unlabelled F1 on a joint benchmark,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,"few-shot (in-context learning, best k-shot) with fine-tuned PURE retriever",latex,6DIZR8ZU
+SciERC,F1,few/zero-shot,42.83,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Micro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+SciERC,F1,few/zero-shot,21.82,unlabelled F1 on a joint benchmark,False,Zavarella,2024,models,,,ChatGPT Schema/Descr Prompt + SciERC,Micro-F1 RE,few-shot,latex,AHV25EAR
+SciERC,F1,supervised,69.0,unlabelled F1 on a joint benchmark,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,PURE retriever,pdf,6DIZR8ZU
+SciERC,F1,supervised,64.5,unlabelled F1 on a joint benchmark,False,SciERC,2018,datasets,,,SciERC,F1,,latex,K4674E8Z
+SciERC,F1,supervised,62.32,unlabelled F1 on a joint benchmark,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,Ens.+ASP,F1-Micro E,,latex,BCCMRHG7
+SciERC,F1,supervised,57.5,unlabelled F1 on a joint benchmark,False,CTN,2019,models,NonTransformer,Supervised,CTN,F1,,pdf,6GXJ4PX3
+SciERC,F1,supervised,52.44,,True,TriMF,2021,models,EncoderOnly,Supervised,TriMF,Relation F1,,latex,AZHE8Q6T
+SciERC,F1,supervised,51.1,,True,Zaratiana,2024,models,,,ATG,REL F1,,latex,K6TIXUKZ
+SciERC,F1,supervised,50.84,,True,Eberts,2020,models,,,SpERT (using SciBERT),Relation F1,,latex,UQ8QE377
+SciERC,F1,supervised,50.6,,True,Zaratiana,2024,models,,,GraphER,REL F1,,latex,6R7X9E7K
+SciERC,F1,supervised,50.1,,True,PURE,2020,models,EncoderOnly,,PURE (SciB),"F1 (Rel, boundaries)",cross-sentence,latex,4TUHXV23
+SciERC,F1,supervised,46.2,,True,DyGIE++,2019,models,EncoderOnly,Supervised,DyGIE++ (mean),Relation F1,,latex,APRM2UYC
+SciERC,F1,supervised,38.4,unlabelled F1 on a joint benchmark,False,PFN,2021,models,EncoderOnly,Supervised,PFN,F1,Fine-grained,latex,IGWPSIXS
+SciERC,F1,supervised,36.9,,True,UNIRE,2021,models,EncoderOnly,Supervised,UniRE (SciBERT),Relation F1,,latex,DRF29YUT
+SciERC,F1,supervised,36.53,,True,UIE,2022,models,EncoderDecoder,,UIE,Relation Strict F1,,latex,EV4JAK9V
+SciERC,MacroF1,few/zero-shot,35.56,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,One-shot prompt,F1-Macro (E),"one-shot, no ASP Checking",latex,BCCMRHG7
+SciERC,MacroF1,supervised,76.8,,False,Bassignana,2022,benchmarks+surveys,EncoderOnly,,SciBERT,Macro-F1,AI-ML,latex,VSKIA7VB
+SciERC,MacroF1,supervised,61.64,,False,Tran,2026,models+surveys,DecoderOnly,InContextLearning|Supervised,Ens.+ASP,F1-Macro E,,latex,BCCMRHG7
+SemEval-2010 T8,F1,few/zero-shot,91.9,,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,"few-shot (in-context learning, best k-shot) with fine-tuned PURE retriever",latex,6DIZR8ZU
+SemEval-2010 T8,F1,few/zero-shot,43.5,,False,Zhang,2023,models,,,FLAN-T5 XXLarge (QA4RE),F1,zero-shot,latex,Z887A96B
+SemEval-2010 T8,F1,supervised,91.9,,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,PURE retriever,pdf,6DIZR8ZU
+SemEval-2010 T8,F1,supervised,90.2,,False,KnowPrompt,2022,models,EncoderOnly,,KnowPrompt,F1,Full,latex,SJP4SZ5K
+SemEval-2010 T8,F1,supervised,89.85,,False,A-GCN + BERT,2021,models,EncoderOnly,Supervised,A-GCN (2 layers),F1,L + G,pdf,2ZHQ5DPN
+SemEval-2010 T8,F1,supervised,89.2,,False,BERTEM+MTB,2019,models,EncoderOnly,FewShot,"BERTEM+MTB (entity markers, entity start)",F1,Supervised,latex,62ETFNBN
+SemEval-2010 T8,F1,supervised,87.6,,False,MTB,2020,models,EncoderOnly,FewShot,CP,micro F1,C+M,latex,CB6GCZG3
+SemEval-2010 T8,F1,supervised,85.7,,False,AGGCN,2019,models,NonTransformer,Supervised,C-AGGCN,F1,,latex,CTE6PHGE
+SemEval-2010 T8,F1,supervised,43.3,,False,Zhang,2023,models,,,QA4RE,F1,text-davinci-003,latex,Z887A96B
+SemEval-2010 T8,MacroF1,supervised,89.0,,False,Entity-Aware BERT,2019,models,EncoderOnly,CrossDomain|Supervised,Entity-Aware BERT SP,Macro-F1,,latex,8FNAUDAU
+SemEval-2018 T7,F1,supervised,41.6,,False,CTN,2019,models,NonTransformer,Supervised,CTN,F1,,pdf,6GXJ4PX3
+TAC-KBP,F1,supervised,35.3,,False,TACRED,2017,datasets,,,Our model + Patterns,Micro-F1,Hop-0,pdf,4ZTC677B
+TACRED,Accuracy,few/zero-shot,86.27,,False,Nguyen,2025,benchmarks,EncoderOnly,,CPL,Accuracy,5-way-5-shot,latex,VNGKTIWW
+TACRED,Accuracy,supervised,98.4,,False,Le,2024,models,EncoderOnly,Supervised,WAVE-CRE,accuracy,T1,latex,9KV3ZD4I
+TACRED,Accuracy,supervised,49.3,,False,Wu,2021,models,,Supervised,CML (ours),Acc a,Cluster,latex,YYTHYUKL
+TACRED,F1,few/zero-shot,83.1,,False,Distill-RE,2026,models,,,Distill-RE (Llama-70B),micro-F1,32-shot,pdf,J3RAFH3Z
+TACRED,F1,few/zero-shot,72.14,,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,"few-shot (in-context learning, best k-shot) with fine-tuned PURE retriever",latex,6DIZR8ZU
+TACRED,F1,few/zero-shot,57.1,,False,Liu,2024,models,DecoderOnly,InContextLearning|ZeroShot,Self-Prompting,F1,zero-shot,latex,R5ADR6E3
+TACRED,F1,few/zero-shot,52.2,,False,Zhang,2023,models,,,FLAN-T5 XXLarge (QA4RE),F1,zero-shot,latex,Z887A96B
+TACRED,F1,few/zero-shot,36.1,,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,zero-shot,latex,8JGMJCAQ
+TACRED,F1,supervised,89.4,,False,Paolini,2021,models,EncoderDecoder,,Structured Prediction as Translation between Augmented Natural Languages (multi-dataset),F1,,latex,VSAVPIBS
+TACRED,F1,supervised,88.8,,False,Efeoglu,2024,models,,,Flan T5-XL,F1,RAG4RE,latex,38YVNXFQ
+TACRED,F1,supervised,77.8,,False,Sainz,2021,models,EncoderOnly,FewShot|ZeroShot,NLI DeBERTa,PvsN F1,Full train,latex,HS9ZVCMV
+TACRED,F1,supervised,76.8,,False,DeepStruct,2022,models,DecoderOnly|EncoderDecoder,FewShot|Supervised|ZeroShot,DeepStruct,F1,multi-task w/ finetune,latex,8JGMJCAQ
+TACRED,F1,supervised,72.7,,False,LUKE,2020,models,EncoderOnly,,LUKE,F1,,latex,9EIUB54G
+TACRED,F1,supervised,72.14,,False,GPT-RE,2023,models,DecoderOnly|EncoderOnly,FewShot|InContextLearning,GPT-RE_FT,Micro-F1,PURE retriever,pdf,6DIZR8ZU
+TACRED,F1,supervised,70.5,,False,GDPNet,2020,models,EncoderOnly,Supervised,GDPNet,F1,,latex,94WZDL7N
+TACRED,F1,supervised,70.1,,False,BERTEM+MTB,2019,models,EncoderOnly,FewShot,"BERTEM+MTB (entity markers, entity start)",F1,Supervised,latex,62ETFNBN
+TACRED,F1,supervised,69.0,,False,AGGCN,2019,models,NonTransformer,Supervised,C-AGGCN,F1,,latex,CTE6PHGE
+TACRED,F1,supervised,67.6,,False,SA-LSTM+D,2019,models,NonTransformer,Supervised,SA-LSTM+D,F1,,pdf,G94TBTWE
+TACRED,F1,supervised,64.8,,False,TACRED,2017,datasets,,,Ensemble,F1,micro-averaged over instances,pdf,4ZTC677B
+TACRED,F1,supervised,59.4,,False,Zhang,2023,models,,,QA4RE,F1,text-davinci-003,latex,Z887A96B
+TACREV,F1,few/zero-shot,87.1,,False,Distill-RE,2026,models,,,Distill-RE (Llama-70B),micro-F1,32-shot,pdf,J3RAFH3Z
+TACREV,F1,few/zero-shot,53.4,,False,Zhang,2023,models,,,FLAN-T5 XXLarge (QA4RE),F1,zero-shot,latex,Z887A96B
+TACREV,F1,supervised,92.4,,False,Efeoglu,2024,models,,,Flan T5-XL,F1,RAG4RE,latex,38YVNXFQ
+TACREV,F1,supervised,80.2,,False,GDPNet,2020,models,EncoderOnly,Supervised,GDPNet,F1,,latex,94WZDL7N
+TACREV,F1,supervised,59.4,,False,Zhang,2023,models,,,QA4RE,F1,text-davinci-003,latex,Z887A96B
+TACREV,F1,supervised,39.3,,False,Thomas,2024,models,EncoderOnly,FewShot,ProtoNet,F1,middle,pdf,HLVGXYXY
+WebNLG,F1,supervised,95.5,unlabelled F1 on a joint benchmark,False,IPED,2024,models,EncoderOnly,Supervised,IPED,F1,,latex,CW7AU8GY
+WebNLG,F1,supervised,93.6,unlabelled F1 on a joint benchmark,False,PFN,2021,models,EncoderOnly,Supervised,PFN BERT,F1,,latex,IGWPSIXS
+WebNLG,F1,supervised,91.9,unlabelled F1 on a joint benchmark,False,TPLinker,2020,models,EncoderOnly,,TPLinker BERT,F1,,latex,BS8TQIAM
+WebNLG,F1,supervised,91.8,unlabelled F1 on a joint benchmark,False,CasRel,2020,models,EncoderOnly,Supervised,CasRel,F1,,pdf,RQ4YQUDI
+WebNLG,F1,supervised,85.2,unlabelled F1 on a joint benchmark,False,Chen,2024,models,NonTransformer,Supervised,SGEP,F1 (%),,pdf,VLIXAT3X
+WebNLG,F1,supervised,83.4,unlabelled F1 on a joint benchmark,False,CGT,2020,models,EncoderDecoder|EncoderOnly,Supervised,CGT(UniLM),F,,latex,L7VZM3JH
+WebNLG,F1,supervised,82.1,unlabelled F1 on a joint benchmark,False,RSAN,2020,models,NonTransformer,Supervised,RSAN,F1,,pdf,QUUM5NQ7
+WebNLG,F1,supervised,77.0,,True,RIN,2020,models,NonTransformer,Supervised,RIN,F1,Exact Match,latex,EZWRWVF2
+WebNLG,F1,supervised,42.9,unlabelled F1 on a joint benchmark,False,GraphRel,2019,models,NonTransformer,Supervised,GraphRel2p,F1,,pdf,F9P5J7XT
+WebNLG,F1,supervised,37.1,unlabelled F1 on a joint benchmark,False,NYT-MULTI,2018,datasets,,,MultiDecoder,F1,,pdf,KVNCQTXA
+Wiki-NRE,F1,supervised,91.48,,False,GenIE,2022,models,EncoderDecoder,CrossDomain|FewShot|Supervised,GenIE (R+W),F1,Small Evaluation Schema,latex,G7SF5CT2
+Wiki-NRE,F1,supervised,75.21,,False,WIKI-NRE/GEO-NRE,2019,datasets,DecoderOnly|EncoderOnly,,N-gram Attention (+triple classifier),F1,,pdf,BEGQMKW5
+Wiki80,Accuracy,supervised,92.2,,False,MTB,2020,models,EncoderOnly,FewShot,CP,accuracy,C+M,latex,CB6GCZG3

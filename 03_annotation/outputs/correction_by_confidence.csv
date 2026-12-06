@@ -1,0 +1,25 @@
+model,signal,level,proposals,changed,change_rate
+All,confidence,high,2450,85,0.035
+All,confidence,low,538,0,0.0
+All,confidence,medium,1694,27,0.016
+All,evidence,all quotes found,3947,88,0.022
+All,evidence,no quote,558,11,0.02
+All,evidence,quote not found,177,13,0.073
+Claude Opus 5.5,confidence,high,1170,1,0.001
+Claude Opus 5.5,confidence,low,398,0,0.0
+Claude Opus 5.5,confidence,medium,937,5,0.005
+Claude Opus 5.5,evidence,all quotes found,2137,2,0.001
+Claude Opus 5.5,evidence,no quote,341,4,0.012
+Claude Opus 5.5,evidence,quote not found,27,0,0.0
+DeepSeek V4.1 Flash,confidence,high,1272,82,0.064
+DeepSeek V4.1 Flash,confidence,low,130,0,0.0
+DeepSeek V4.1 Flash,confidence,medium,720,15,0.021
+DeepSeek V4.1 Flash,evidence,all quotes found,1784,84,0.047
+DeepSeek V4.1 Flash,evidence,no quote,196,0,0.0
+DeepSeek V4.1 Flash,evidence,quote not found,142,13,0.092
+GLiNER2,confidence,high,8,2,0.25
+GLiNER2,confidence,low,10,0,0.0
+GLiNER2,confidence,medium,37,7,0.189
+GLiNER2,evidence,all quotes found,26,2,0.077
+GLiNER2,evidence,no quote,21,7,0.333
+GLiNER2,evidence,quote not found,8,0,0.0

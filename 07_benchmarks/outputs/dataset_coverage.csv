@@ -1,0 +1,42 @@
+dataset,papers,scores,papers_in_config,configurations,reason
+TACRED,43,2995,17,TACRED (17); TACREV (1),
+NYT,37,1966,23,NYT24-unspecified (18); NYT24-partial (6); NYT24-exact (4); NYT10-Riedel-AUC (1),
+FewRel,33,3133,9,FewRel-5w1s (6); FewRel-10w5s (6); FewRel-5w5s (5); FewRel-10w1s (3),
+DocRED,32,2662,27,DocRED-IgnF1 (26); DocRED (24),
+ACE 2005,25,1348,14,ACE2005 (14),
+SemEval-2010 Task 8,23,1008,12,SemEval2010T8 (12),
+CDR,19,658,10,CDR (10),
+SciERC,19,716,12,SciERC (12),
+CoNLL04,16,438,12,CoNLL04 (12),
+WebNLG,16,965,13,WebNLG-unspecified (10); WebNLG-partial (6); WebNLG-exact (3),
+ADE,15,445,8,ADE (8),
+ChemProt,13,395,6,ChemProt (6),
+GDA,11,195,6,GDA (6),
+DDI,10,384,6,DDI (6),
+Re-TACRED,10,237,2,Re-TACRED (2),
+TACREV,10,250,2,TACREV (2),
+Re-DocRED,9,525,7,Re-DocRED (7),
+ACE 2004,8,165,0,,end-to-end relation F1 in 5 papers (5-fold cross-validation); no configuration defined
+CoNLL03,7,210,0,,NER only
+BioRED,6,679,1,BioRED (1),
+NYT29 (NYT10-HRL),6,183,4,NYT29 (4),
+Wiki80,6,196,0,,"accuracy, mostly low-resource runs (1 to 100\% of the training data); no configuration defined"
+DWIE,5,648,0,,"two settings, end-to-end (2 papers) and with gold entities (3 papers); no configuration defined"
+FewRel 2.0,5,146,0,,few-shot domain adaptation (PubMed test) and none-of-the-above; no configuration defined
+OntoNotes,5,68,0,,NER and coreference only
+Wiki-ZSL,5,659,0,,"zero-shot benchmark (unseen relations, $m$ = 5 to 15)"
+GENIA,4,52,0,,NER (3 papers) and one $n$-ary RE paper
+MATRES,4,175,0,,temporal relations between events
+MAVEN-ERE,4,303,0,,"event relations (causal, subevent, coreference)"
+REBEL,4,152,0,,three different setups; the closed-IE setting of GenIE has only 3 systems
+DialogRE,3,79,1,DialogRE (1),
+Drug-Gene-Mutation,3,94,0,,"$n$-ary cross-sentence accuracy, several class settings; no configuration defined"
+HiEve,3,132,0,,subevent (hierarchy) relations between events
+NYT10 (Riedel),3,74,0,,"distant-supervision held-out evaluation (AUC, P@N) in 2 papers; RIN's scores are in an unavailable supplement"
+NYT11-HRL,3,81,3,NYT11-HRL (3),
+Natural Questions,3,82,0,,question answering
+SQuAD,3,45,0,,question answering
+SimpleQuestions,3,114,0,,"lifelong (continual) relation detection, accuracy"
+TriviaQA,3,28,0,,question answering
+WebNLG+,3,813,0,,"mostly RDF-to-text generation (BLEU, METEOR); text-to-RDF in 2 papers, different protocols"
+Wikikbp,3,76,0,,"two protocols (triple F1, distant-supervision P@N), each from 1 or 2 papers"

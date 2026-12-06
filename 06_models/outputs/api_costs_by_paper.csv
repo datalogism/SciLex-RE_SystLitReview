@@ -1,0 +1,27 @@
+key,title,cost_usd_min,cost_usd_max,quality,uses_priced,uses_not_priced
+6DIZR8ZU,GPT-RE: In-context Learning for Relation Extraction using Large Language Models,3885.48,16153.65,derived/rough,8,0
+CDJPDZ36,LLMpedia: A Transparent Framework to Materialize an LLM's Encyclopedic Knowledge at Scale,3500.0,3500.0,stated,1,0
+3AGZHWHI,LEAP: LLM instruction-example adaptive prompting framework for biomedical relation extraction,387.65,2589.4,rough,2,0
+W8INATCW,Are LLMs Good Annotators for Discourse-level Event Relation Extraction?,1696.6,1902.59,derived/stated,3,0
+RSSV6MY7,Revisiting Relation Extraction in the era of Large Language Models,1531.28,1531.28,stated,7,0
+8PMV2XA2,AREEj: Arabic Relation Extraction with Evidence,365.17,933.22,derived/rough,2,0
+Z887A96B,Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors,839.0,839.0,stated,2,0
+FNNDSH7R,Analysing zero-shot temporal relation extraction on clinical notes using temporal consistency,800.0,800.0,stated,1,0
+8YYYVJ75,GenRES: Rethinking Evaluation for Generative Relation Extraction in the Era of Large Language Models,422.13,672.74,derived/rough,9,0
+VDBQVHUM,Grasping the Essentials: Tailoring Large Language Models for Zero-Shot Relation Extraction,64.73,291.77,derived/rough/stated,8,0
+R5ADR6E3,Unleashing the Power of Large Language Models in Zero-shot Relation Extraction via Self-Prompting,95.3,243.34,derived/rough/stated,5,0
+UGNNVVR3,Exploiting Asymmetry for Synthetic Training Data Generation: SynthIE and the Case of Information Extraction,223.55,235.55,rough/stated,3,0
+BCCMRHG7,An LLM + ASP Workflow for Joint Entity-Relation Extraction,87.38,231.08,rough,5,0
+Z3CRIHLM,TacoERE: Cluster-aware Compression for Event Relation Extraction,48.28,203.63,rough,6,0
+4PNZHL3U,UOREX: Towards Uncertainty-Aware Open Relation Extraction,49.83,128.09,rough,2,0
+QIN6FV65,Adapting WebNLG to DBpedia Evolution for Evaluating LLM-based Triple Extraction,2.36,107.76,derived,1,0
+YLQ22L9F,Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion,105.87,105.87,stated,2,0
+PPPS86AE,Leveraging shortest dependency paths in low-resource biomedical relation extraction,29.57,59.64,rough,1,0
+68L4FK23,LLM With Relation Classifier for Document-Level Relation Extraction,11.93,43.06,rough,4,0
+FPTFHHZ3,Document-level Causal Relation Extraction with Knowledge-guided Binary Question Answering,18.63,25.66,rough,2,0
+4ARX9UN2,Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cross-modal Prompt Model,7.93,21.31,rough,3,0
+BKBZYRUX,Enhancing biomedical relation extraction with directionality,8.88,18.65,rough,2,0
+KZMYRNGX,Research on Graph-Retrieval Augmented Generation Based on Historical Text Knowledge Graphs,3.74,10.12,rough,4,0
+AHV25EAR,A Few-Shot Approach for Relation Extraction Domain Adaptation using Large Language Models,1.96,3.38,derived,2,0
+PYASTM64,S2ynRE: Two-stage Self-training with Synthetic data for Low-resource Relation Extraction,1.06,1.98,derived,1,0
+78U52PL6,"Zero-Shot End-to-End Relation Extraction in Chinese: A Comparative Study of Gemini, LLaMA, and ChatGPT",0.0,0.0,,0,12

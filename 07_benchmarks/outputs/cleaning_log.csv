@@ -1,0 +1,109 @@
+line,dataset,model,change,detail
+4,Adverse Drug Events (ADE) Corpus,Table-Sequence,range,Min 81.0 / Max 89.7: Max kept
+7,OIE2016,DeepStruct,range,Min 28.1 / Max 71.3: Max kept
+9,DocRED,DocRED,score 56.4 -> 51.06,"56.40 is not in the paper; best supervised baseline test F1 51.06 (BiLSTM) (Table 4; paper, checked 2026-11-19)"
+10,SciERC,PURE,range,Min 36.7 / Max 68.2: Max kept
+13,DocRED,JEREX,configuration -> DocRED-e2e; score 64.0 -> 40.4,end-to-end setting; JEREX = 40.4 (paper table (results_extraction)); 64 matches no row
+14,Penn Treebank,DeepStruct,range,Min 45.1 / Max 54.5: Max kept
+15,DocRED,REBEL,configuration -> DocRED-e2e; score 64.0 -> 47.1,end-to-end setting; REBEL (pre-trained) = 47.1 (paper table (results_extraction))
+16,GENIA,DeepStruct,range,Min 47.2 / Max 82.0: Max kept
+18,NYT11-HRL,SPTRee,configuration -> NYT29,NYT29 (paper table (results_extraction))
+18,NYT11-HRL,SPTRee,model name -> SPTree,alias
+20,DWIE,KB-both,range,Min 52.1 / Max 91.5: Max kept
+21,DocRED,LSR,range,Min 52.15 / Max 59.05: Max kept
+22,DocRED,GAIN-BERT,range,Min 52.66 / Max 63.1: Max kept
+23,DocRED,HeterGSAN,range,Min 53.27 / Max 59.45: Max kept
+24,NYT11-HRL,Tagging,configuration -> NYT29; score 46.7 -> 46.4,"Nayak et al. 2021 Table 8: NYT29 F1 0.464, exact matching (paper, checked 2026-11-19)"
+25,DocRED,CorefBERT,range,Min 54.54 / Max 62.5: Max kept
+26,NYT11-HRL,CopyR,configuration -> NYT29,NYT29 (paper table (results_extraction))
+27,DocRED,SSAN,configuration -> DocRED-DS; score 63.78 -> 65.92,63.78 is SSAN+adaptation Ign F1 with distant data; its F1 is 65.92 (paper table (results_extraction))
+29,DocRED,MRN,score 62.05 -> 61.74,"62.05 is not in the paper; test F1 61.74 with BERT (56.19 is the GloVe Ign F1) (Table 2; paper, checked 2026-11-19)"
+30,BioRED,BERT-GT,range,Min 56.5 / Max 72.1: Max kept
+31,DocRED,GLRE,range,Min 56.8 / Max 59.0: Max kept
+32,DocRED,MIUK,score 65.92 -> 59.99,"65.92 is not in the paper; test Ign F1 58.05 / F1 59.99 (Table 2; paper, checked 2026-11-19)"
+33,DocRED,LogiRE,score 66.1 -> 61.45,"66.1 is not in the paper; best test F1 61.45 (ATLOP+LogiRE; 58.62 is GAIN+LogiRE Ign F1) (Table 3; paper, checked 2026-11-19)"
+35,DocRED,ATLOP,range,Min 59.31 / Max 63.4: Max kept
+36,ACE 2004,Table-Sequence,range,Min 59.6 / Max 63.3: Max kept
+37,DialogRE,GDPNet,range,Min 61.0 / Max 64.9: Max kept
+38,CDR,DocuNet,range,Min 61.74 / Max 76.3: Max kept
+39,ACE 2005,MRC4ERE++,range,Min 62.1 / Max 85.5: Max kept
+40,ACE 2004,PURE,range,Min 62.2 / Max 66.1: Max kept
+41,ACE 2005,PURE,range,Min 62.2 / Max 99.0: Max kept
+42,DocRED,DocuNet,range,Min 62.4 / Max 64.55: Max kept
+44,ACE 2005,TriMF,range,Min 62.77 / Max 66.49: Max kept
+46,ASTE,UIE,range,Min 62.94 / Max 72.86: Max kept
+48,DocRED,EIDER,range,Min 64.2 / Max 64.79: Max kept
+49,ACE 2005,Table-Sequence,range,Min 64.3 / Max 67.6: Max kept
+50,NYT10-HRL,Tagging,configuration -> NYT24-partial,"NovelTagging, partial match column of Nayak 2021"
+51,GDA,DocuNet,range,Min 64.55 / Max 85.3: Max kept
+54,DocRED,DREEAM,configuration -> DocRED-DS,67.53 uses distantly supervised data (paper table (results_extraction))
+54,DocRED,DREEAM,range,Min 65.47 / Max 67.53: Max kept
+57,FewRel,DeepStruct,range,Min 66.4 / Max 94.6: Max kept
+59,FewRel,DeepStruct,range,Min 67.6 / Max 97.8: Max kept
+60,TACRED,SDP-LSTM,extra columns ignored,"2015 | 64,8"
+63,TACRED,Tree-LSTM,extra columns ignored,"2016 | 64,95"
+64,NYT10-HRL,CopyRE,configuration -> NYT24-partial,CopyRE on Zeng's NYT (last-word entities)
+64,NYT10-HRL,CopyRE,model name -> CopyR,alias
+65,FewRel,DeepStruct,range,Min 72.4 / Max 98.4: Max kept
+66,TACRED,PA-LSTM,extra columns ignored,"2017 | 65,1 | 0,00462962963"
+67,TACRED,GCN,extra columns ignored,"2018 | 76,84785714 | 0,1804586351"
+68,TACRED,C-GCN,extra columns ignored,"2019 | 68,72857143 | -0,1056540288"
+69,ChemProt,HDP,range,Min 77.5 / Max 81.9: Max kept
+81,Adverse Drug Events (ADE) Corpus,DeepStruct,range,Min 16.0 / Max 83.8: Max kept
+85,SemEval-2010 Task 8,KnowPrompt,score 93.0 -> 90.2,"93.0 is in no version of the paper; standard supervised F1 = 90.2 (Table 3; paper, checked 2026-11-19)"
+89,Re-TACRED,REBEL,score 94.0 -> 90.4,REBEL reports 90.4 on Re-TACRED (paper table (results_extraction)); 94.0 matches no row
+90,FewRel,DeepStruct,range,Min 96.4 / Max 100.0: Max kept
+91,ATIS,DeepStruct,range,Min 97.3 / Max 97.8: Max kept
+92,SNIPS,DeepStruct,range,Min 97.3 / Max 97.4: Max kept
+93,TACRED,GCN+PA-LSTM,extra columns ignored,"2020 | 74,83333333 | #DIV/0!"
+95,TACRED,AGGCN,dropped,AGGCN reports 65.1 and C-AGGCN 69.0 (paper table (results_extraction)); 68.2 matches no row
+101,TACRED,SPANBERT,model name -> SpanBERT,alias
+109,SemEval-2010 Task 8,CGCN,model name -> C-GCN,alias
+114,WebNLG,TPLinkerBERT,configuration -> WebNLG-partial,91.9 is WebNLG* (paper table (results_extraction)); exact = 88.4
+115,WebNLG,CopyMLT,model name -> CopyMTL,alias
+117,WebNLG,ETLSPAN,model name -> ETLSpan,alias
+118,WebNLG,CasRelLSTM,score 91.8 -> 83.7,91.8 is CasRel BERT's score copied on the LSTM row; CasRel LSTM = 83.7 on WebNLG* (paper table (results_extraction))
+120,WebNLG,TDEER,configuration -> WebNLG-partial,"TDEER-BERT 93.1, compared with the WebNLG* scores of CasRel and TPLinker (Table 2; paper, checked 2026-11-19)"
+121,WebNLG,TDEER,configuration -> WebNLG-partial,"TDEER-BERT 93.1, compared with the WebNLG* scores of CasRel and TPLinker (Table 2; paper, checked 2026-11-19)"
+121,WebNLG,TDEER,dropped,"TDEER-BERT 93.1, compared with the WebNLG* scores of CasRel and TPLinker (Table 2; paper, checked 2026-11-19); duplicate of line 120"
+122,WebNLG,PFN,extra columns ignored,"78,7"
+122,WebNLG,PFN,configuration -> WebNLG-partial,partial match (paper table (results_extraction)); stray value 78.7 in an extra column ignored
+123,WebNLG,CGTBERT,score 83.7 -> 83.4,CGT BERT exact = 83.4 (paper table (results_extraction)); 83.7 was CasRel LSTM's
+123,WebNLG,CGTBERT,model name -> CGT,alias
+124,WebNLG,SPNBERT,model name -> SPN,alias
+125,NYT10-HRL,CopyR,dropped,"duplicate of CopyRE (same score, other survey)"
+126,NYT10-HRL,CopyRRL,configuration -> NYT24-partial,OrderCopyRE on NYT* (paper table (results_extraction))
+127,NYT10-HRL,GraphR,configuration -> NYT24-partial,"GraphRel 2p, partial match (paper table (results_extraction))"
+128,NYT10-HRL,MrMep,configuration -> NYT24-exact,"NYT24, exact entity matching (paper table (results_extraction))"
+129,NYT10-HRL,HRL,configuration -> NYT24-exact,NYT24 (paper table (results_extraction))
+130,NYT10-HRL,TPLinkerBERT,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction)); NYT* = 91.9
+131,NYT10-HRL,CopyMTL,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+132,NYT10-HRL,PNDEC,configuration -> NYT24-exact; dropped,83.8 is the ensemble of PNDec (paper table (results_extraction)); the single model (78.9) is kept
+132,NYT10-HRL,PNDEC,model name -> PNDec,alias
+133,NYT10-HRL,SPN,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+134,NYT10-HRL,Seq2UMTree,configuration -> NYT24-exact,"F1 .771 on the CopyRE split, entity begin and end decoded (Table 1; paper, checked 2026-11-19)"
+135,NYT10-HRL,CopyMTL,dropped,duplicate of CopyMTL (Ye et al. 2022)
+136,NYT10-HRL,ETLSpan,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+137,NYT10-HRL,PNDec,configuration -> NYT24-exact,single model (paper table (results_extraction))
+138,NYT10-HRL,WDec,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+139,NYT10-HRL,CasRelLSTM,configuration -> NYT24-partial,partial match column (paper table (results_extraction))
+140,NYT10-HRL,TPLinkerLSTM,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+141,NYT10-HRL,RSAN,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+142,NYT10-HRL,RIN,configuration -> NYT24-exact,NYT24 exact (paper table (results_extraction))
+143,NYT10-HRL,ReRe,configuration -> NYT29,"ReRe on NYT10-HRL (paper table (results_extraction)); PwC range 64.4-73.95, max kept"
+143,NYT10-HRL,ReRe,range,Min 64.4 / Max 73.95: Max kept
+144,NYT10-HRL,CGT,configuration -> NYT24-exact,"CGT BERT, NYT24 exact (paper table (results_extraction))"
+145,NYT10-HRL,REBEL,configuration -> NYT24-exact,strict evaluation (paper table (results_extraction))
+146,NYT10-HRL,TANL,configuration -> NYT24-exact,strict evaluation (paper table (results_extraction))
+147,NYT10-HRL,UIE,configuration -> NYT24-exact; score 91.8 -> 93.5,Min 93.5 > Max 91.8 in the raw file; UIE reports 93.5 (paper table (results_extraction))
+148,NYT10-HRL,DEEPSTRUCT,configuration -> NYT24-exact; score 93.9 -> 93.7,"93.9 is not in the paper; relation F1 93.7 multi-task, 93.3 fine-tuned, TANL scripts (Table 2; paper, checked 2026-11-19)"
+148,NYT10-HRL,DEEPSTRUCT,model name -> DeepStruct,alias
+149,NYT11-HRL,HRL,configuration -> NYT29,NYT29 (paper table (results_extraction))
+150,NYT11-HRL,MrMeep,configuration -> NYT29,NYT29 (paper table (results_extraction))
+150,NYT11-HRL,MrMeep,model name -> MrMep,alias
+151,NYT11-HRL,CasRelBERT,configuration -> NYT24-partial,CasRel BERT on NYT* (paper table (results_extraction))
+152,NYT11-HRL,TPLinkerLSTM,configuration -> NYT24-exact; dropped,"same score as TPLinker LSTM on NYT24 exact, already kept"
+153,NYT11-HRL,PNDec,configuration -> NYT29,NYT29 (paper table (results_extraction))
+154,NYT11-HRL,WDec,configuration -> NYT29,NYT29 (paper table (results_extraction))
+155,NYT11-HRL,ReRe,configuration -> NYT11-HRL,"ReRe on NYT11-HRL (paper table (results_extraction)); PwC range 53.8-56.23, max kept"
+155,NYT11-HRL,ReRe,range,Min 53.8 / Max 56.23: Max kept

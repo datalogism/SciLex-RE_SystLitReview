@@ -1,0 +1,5 @@
+dimension,papers,lpwc_assertions,confirmed,confirmation_rate,expert_codes,not_in_lpwc,enrichment_rate,agreement,kappa
+TASK,65,100,75,0.75,170,78,0.459,,
+PTM,36,20,12,0.6,106,93,0.877,,
+DATASET_EVAL,44,87,78,0.897,151,72,0.477,,
+ARTEFACT_AVAILABILITY (Code),117,78,66,0.846,81,15,0.185,0.769,0.471

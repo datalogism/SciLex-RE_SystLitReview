@@ -1,0 +1,19 @@
+model,model_id,paper_type,coverage,papers,cells,exact,precision,recall,f1,alpha,alpha_lo,alpha_hi
+DeepSeek V4.1 Flash,"openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,provider=Baidu",all,0.889,76,1004,0.481,0.618,0.67,0.643,0.296,0.23,0.326
+DeepSeek V4.1 Flash,"openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,provider=Baidu",datasets,0.889,27,323,0.551,0.656,0.68,0.668,0.401,0.287,0.45
+DeepSeek V4.1 Flash,"openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,provider=Baidu",models,0.889,47,672,0.451,0.603,0.668,0.633,0.234,0.164,0.272
+DeepSeek V4.1 Flash,"openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,provider=Baidu",benchmarks,0.889,2,9,0.222,0.422,0.481,0.45,0.218,-0.5,0.218
+GLiNER2 (BM25 passages),gliner2:fastino/GLiNER2.5-Decide@bm25,all,0.839,89,842,0.251,0.367,0.449,0.404,-0.21,-0.254,-0.197
+GLiNER2 (BM25 passages),gliner2:fastino/GLiNER2.5-Decide@bm25,datasets,0.839,27,272,0.268,0.361,0.39,0.375,-0.152,-0.244,-0.134
+GLiNER2 (BM25 passages),gliner2:fastino/GLiNER2.5-Decide@bm25,models,0.839,58,555,0.243,0.365,0.476,0.413,-0.247,-0.293,-0.231
+GLiNER2 (BM25 passages),gliner2:fastino/GLiNER2.5-Decide@bm25,benchmarks,0.839,4,15,0.2,0.572,0.522,0.546,-0.084,-0.513,-0.084
+Claude Haiku 5.5,openrouter:anthropic/claude-haiku-5.5,all,0.895,34,462,0.426,0.571,0.631,0.6,0.183,0.104,0.217
+Claude Haiku 5.5,openrouter:anthropic/claude-haiku-5.5,models,0.895,33,458,0.428,0.573,0.634,0.602,0.184,0.108,0.217
+Claude Haiku 5.5,openrouter:anthropic/claude-haiku-5.5,benchmarks,0.895,1,4,0.25,0.375,0.333,0.353,0.0,nan,nan
+DeepSeek V4.1 Flash (reasoning),openrouter:deepseek/deepseek-v4.1-flash,all,0.898,3,44,0.432,0.614,0.655,0.634,0.213,-0.667,0.213
+DeepSeek V4.1 Flash (reasoning),openrouter:deepseek/deepseek-v4.1-flash,models,0.898,3,44,0.432,0.614,0.655,0.634,0.213,-0.667,0.213
+GLiNER2 (reranked passages),gliner2:fastino/GLiNER2.5-Decide@rerank,all,0.709,6,39,0.282,0.425,0.467,0.445,-0.119,-0.506,-0.116
+GLiNER2 (reranked passages),gliner2:fastino/GLiNER2.5-Decide@rerank,datasets,0.709,4,32,0.312,0.422,0.475,0.447,-0.109,-0.593,-0.092
+GLiNER2 (reranked passages),gliner2:fastino/GLiNER2.5-Decide@rerank,benchmarks,0.709,2,7,0.143,0.44,0.429,0.434,-0.036,-0.5,-0.036
+DeepSeek V4.1 Flash (no reasoning),openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,all,0.867,3,39,0.462,0.662,0.688,0.675,0.227,-0.667,0.227
+DeepSeek V4.1 Flash (no reasoning),openrouter:deepseek/deepseek-v4.1-flash@reasoning=none,models,0.867,3,39,0.462,0.662,0.688,0.675,0.227,-0.667,0.227

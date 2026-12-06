@@ -1,0 +1,20 @@
+{
+ "configurations": 84,
+ "papers": 35,
+ "rows": 41,
+ "papers_with_flops": 32,
+ "rows_by_phase": {
+  "FT": 26,
+  "PT": 7,
+  "PT+FT": 0,
+  "Inference": 8
+ },
+ "flops_range": [
+  9836423999999.998,
+  2.592e+21
+ ],
+ "gpu_h_range": [
+  0.000806,
+  11520.0
+ ]
+}

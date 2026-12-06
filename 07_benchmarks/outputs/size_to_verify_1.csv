@@ -1,0 +1,47 @@
+key,system,configs,where,paper_key,paper_title,paper_year
+aarefiner,DREEAM +Refiner,DocRED-DS;Re-DocRED,own paper,YLQ22L9F,Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion,2025
+agcn,A-GCN (BERT) (L + G),SemEval2010T8,own paper,2ZHQ5DPN,Dependency-driven Relation Extraction with Attentive Graph Convolutional Networks,2021
+asp,ASP + l,CoNLL04,own paper,LGU8LGES,Autoregressive Structured Prediction with Language Models,2022
+atg,ATG,SciERC,own paper,K6TIXUKZ,An Autoregressive Text-to-Graph Framework for Joint Entity and Relation Extraction,2024
+atlop,ATLOP,Re-DocRED,read as a baseline in,DZ2BRQA8,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,2024
+bertatlop,RoBERTa-ATLOP LARGE,DocRED,own paper,JWL2WADR,Document-Level Relation Extraction with Adaptive Thresholding and Localized Context Pooling,2020
+bertem,BERT EM,SemEval2010T8;TACRED,read as a baseline in,KIH6ILEG,Deep Neural Approaches to Relation Triplets Extraction: A Comprehensive Survey,2021
+bertgt,BERT-GT,CDR,own paper,XQWYVFIL,BERT-GT: Cross-sentence n-ary relation extraction with BERT and Graph Transformer,2021
+bertlsr,BERT+LSR,DocRED,own paper,YQHLC8MD,Reasoning with Latent Structure Refinement for Document-Level Relation Extraction,2020
+bertpair,BERT-PAIR,FewRel-5w1s;FewRel-5w5s,read as a baseline in,IKI9FNCZ,MapRE: An Effective Semantic Mapping Approach for Low-resource Relation Extraction.,2021
+best,DyGIE++ (mean),SciERC,own paper,APRM2UYC,"Entity, Relation, and Event Extraction with Contextualized Span Representations.",2019
+bilstmsdp,BiLSTM + SDP,ADE,read as a baseline in,IGWPSIXS,A Partition Filter Network for Joint Entity and Relation Extraction,2021
+biobert,BioBERT,ChemProt;DDI,read as a baseline in,BDCWEM32,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019
+biobertcl,PubMedBERT+CLEK,ChemProt;DDI,own paper,L3KUZULS,Improving BERT Model Using Contrastive Learning for Biomedical Relation Extraction,2021
+biobertsslatt,SARE,ChemProt;DDI,own paper,YA6KKHMI,Biomedical relation extraction method based on ensemble learning and attention mechanism,2024
+bran,BRAN,CDR,read as a baseline in,6ELFUQFC,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,2021
+caggcn,C-AGGCN,SemEval2010T8;TACRED,own paper,CTE6PHGE,Attention Guided Graph Convolutional Networks for Relation Extraction,2019
+casrel,CasRel,NYT11-HRL;NYT24-partial;NYT29;WebNLG-partial,own paper,RQ4YQUDI,A Novel Cascade Binary Tagging Framework for Relational Triple Extraction,2020
+contextaware,ContextAware,DocRED,own paper,RH6HV3B5,DocRED: A Large-Scale Document-Level Relation Extraction Dataset,2019
+copyr,CopyR,NYT11-HRL;NYT29,read as a baseline in,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021
+copyrrl,CopyRRL,NYT24-partial,read as a baseline in,IGWPSIXS,A Partition Filter Network for Joint Entity and Relation Extraction,2021
+cotype,CoType,NYT11-HRL,read as a baseline in,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021
+deepstruct,DeepStruct,ACE2005;CoNLL04;NYT24-exact;TACRED,own paper,8JGMJCAQ,DeepStruct: Pretraining of Language Models for Structure Prediction,2022
+difffsre,DiffFSRE,FewRel-10w1s;FewRel-10w5s;FewRel-5w1s;FewRel-5w5s,own paper,5QY6CNZR,DiffFSRE: Diffusion-Enhanced Prototypical Network for Few-Shot Relation Extraction,2024
+docreclip,DocRE-CLiP,DocRED;Re-DocRED,own paper,XIEYCJLN,Revisiting Document-Level Relation Extraction with Context-Guided Link Prediction,2024
+docunet,DocuNet-RoBERTa large,DocRED,own paper,7UZRCBHT,Document-level Relation Extraction as Semantic Segmentation,2021
+docunetbertevrt,DocuNet-RoBERTa large + EVRT,DocRED;Re-DocRED,own paper,JSD2N858,On the Robustness of Document-Level Relation Extraction Models to Entity Name Variations,2024
+dore,DORE + negative sampling diagonal + distant,DocRED-DS,own paper,TX3ENUAM,DORE: Document Ordered Relation Extraction based on Generative Framework,2022
+dorebio,DORE-BioBART large,CDR;GDA,own paper,TX3ENUAM,DORE: Document Ordered Relation Extraction based on Generative Framework,2022
+dreeam,DREEAM,DocRED-DS;Re-DocRED,read as a baseline in,3PPZP3RF,A survey on cutting-edge relation extraction techniques based on language models,2025
+drn,DRN +BERT base,DocRED,own paper,EMUQ98JA,Discriminative Reasoning for Document-level Relation Extraction.,2021
+dure,DuRE,Re-DocRED,own paper,DZ2BRQA8,DuRE: Dual Contrastive Self Training for Semi-Supervised Relation Extraction,2024
+dygie,DyGIE++,ACE2005,read as a baseline in,6R7X9E7K,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,2024
+eider,EIDER-RoBERTa large,DocRED,own paper,PQWZI288,Eider: Empowering Document-level Relation Extraction with Efficient Evidence Extraction and Inference-stage Fusion.,2022
+entityaware,Entity-Aware BERT SP,SemEval2010T8,own paper,8FNAUDAU,Extracting Multiple-Relations in One-Pass with Pre-Trained Transformers,2019
+eog,EoG,CDR;GDA,read as a baseline in,6ELFUQFC,Entity Structure Within and Throughout: Modeling Mention Dependencies for Document-Level Relation Extraction,2021
+erica,ERICA BERT DocRED (Entity Marker),DocRED;SemEval2010T8;TACRED,own paper,9TWLL53D,ERICA: Improving Entity and Relation Understanding for Pre-trained Language Models via Contrastive Learning,2020
+gain,GAIN-BERT large,DocRED,own paper,4NDZSBGA,Double Graph Based Reasoning for Document-level Relation Extraction,2020
+gcn,GCN (dynamic + hard),ACE2005,own paper,GRMX8AMY,Joint Type Inference on Entities and Relations via Graph Convolutional Networks,2019
+gdpnet,GDPNet,TACRED,own paper,94WZDL7N,GDPNet: Refining Latent Multi-View Graph for Relation Extraction.,2020
+glirel,GLiREL (+ predicted coref clusters),Re-DocRED,own paper,VVJBIGI3,GLiREL - Generalist Model for Zero-Shot Relation Extraction,2025
+glre,GLRE,CDR;DocRED,own paper,J6YUMN6B,Global-to-Local Neural Networks for Document-Level Relation Extraction,2020
+grapher,GraphER,ACE2005;CoNLL04;SciERC,own paper,6R7X9E7K,GraphER: A Structure-aware Text-to-Graph Model for Entity and Relation Extraction,2024
+graphrel,GraphRel,WebNLG-partial,read as a baseline in,BS8TQIAM,TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking.,2020
+graphrel1p,GraphRel 1p,WebNLG-partial,read as a baseline in,EZWRWVF2,Recurrent Interaction Network for Jointly Extracting Entities and Classifying Relations,2020
+hrl,HRL,NYT11-HRL;NYT29,read as a baseline in,5MXZR6AX,Revisiting the Negative Data of Distantly Supervised Relation Extraction.,2021

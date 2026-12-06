@@ -1,0 +1,1947 @@
+{
+ "KBDBGLVZ#0": {
+  "label": "Kastor (M_RD-, M'_RD0, M'_RD1+)",
+  "quotes": [
+   "For the pre-trained model, we chose BART-base (140M parameters).",
+   "The models were finetuned on a single Tesla V100-SXM2-32GB GPU",
+   "they require less than 10 minutes",
+   "C O2 (g ) 0,018 0,019 0,018",
+   "time (mins) 7,65 8,11 7,91"
+  ]
+ },
+ "KBDBGLVZ#1": {
+  "label": "Kastor (fold / sample-size exploration, Table 2)",
+  "quotes": [
+   "10 900 (90%) 100 (10%) 100 (10%) 2h 0.90",
+   "5 4000 (80%) 1000 (20%) 1000 (10%) 14h 0.91",
+   "Impact of the number of folds and sample size on the model performances, sorted by computation time"
+  ]
+ },
+ "J6ERZQMC#0": {
+  "label": "PURE",
+  "quotes": [
+   "an NVIDIA GeForce RTX 3090 GPU. We utilize the MacBERT-large model that incorporates a 24-layer Transformer with a hidden layer size of 1024",
+   "1024 128 AdamW 100 2e-5 1e-5 64 0.2"
+  ]
+ },
+ "TJUR6VQL#0": {
+  "label": "Summarization + instruction tuning (Llama 3.2-3B-Instruct, LoRA)",
+  "quotes": [
+   "instruction-tuning is performed using parameter-efficient fine-tuning techniques, specifically the Unsloth framework2 and LoRA",
+   "Llama 3.2-3B (24M) and Llama3 8B (50M)"
+  ]
+ },
+ "TJUR6VQL#1": {
+  "label": "Summarization + instruction tuning (Llama3 8B, LoRA)",
+  "quotes": [
+   "Llama 3.2-3B (24M) and Llama3 8B (50M)"
+  ]
+ },
+ "TJUR6VQL#2": {
+  "label": "Summarization + instruction tuning (Mistral 7B, LoRA)",
+  "quotes": [
+   "while Mistral 7B (95M) showed signs of overfitting"
+  ]
+ },
+ "TJUR6VQL#3": {
+  "label": "Biomedical BERT baselines (BioBERT, SciBERT, PubMedBERT, BioLinkBERT)",
+  "quotes": [
+   "fine-tuned for 30 epochs, using a fixed batch size of 4 and a learning rate set to 1 × 10−5"
+  ]
+ },
+ "TJUR6VQL#4": {
+  "label": "Zero-shot direct RE (Llama2 13B, Llama3 8B, Llama 3.2-3B, Mistral 7B, BioMistral 7B) + Llama 3.1 summarizer",
+  "quotes": [
+   "using Llama2 13B (Touvron et al., 2023), Llama3 8B, Llama 3.2-3B-Instruct (Dubey et al., 2024), Mistral 7B-Instruct (Jiang et al., 2023), and BioMistral 7B",
+   "For the initial summarization task, we employ Llama 3.1 in a few-shot setting."
+  ]
+ },
+ "VLIXAT3X#0": {
+  "label": "SGEP",
+  "quotes": [
+   "it was trained on a machine equipped with an RTX3050Ti graphics card",
+   "107,719,680 109,602,962 446,442,38",
+   "54.0 82.7 14.01",
+   "107,984,216 110,281,220 372,984,88",
+   "76.8 112.6 19.84",
+   "InfTime represents the average time (ms) the model takes to process a sample"
+  ]
+ },
+ "UBIVEBHV#0": {
+  "label": "JMRL (JMRL-ATLOP; also LSTM/BiLSTM/GAIN/DREEAM backbones)",
+  "quotes": [
+   "We implemented all JMRL-enhanced models by Pytorch 2.0.0 on an NVIDIA A100 GPU2.",
+   "Total size 115,087,170 117,369,453 175,386,173 175,485,113",
+   "0.0240.0186 0.00 ATLOP",
+   "0.0450.0537",
+   "20 2 Adam 300 1e-3 1e-1 4 0.2 0.0 0.0 1.0",
+   "20 2 AdamW 30 5e-5 1e-1 4 0.1 0.06 0.0 1.0"
+  ]
+ },
+ "89HTBWR7#0": {
+  "label": "LLaMA 3B (LoRA, NER baseline)",
+  "quotes": [
+   "The present study investigates the refinement of [21] with 3B parameters",
+   "The learning rate was set to 2 × 10−4, with a batch size of 2. The training was conducted for 2 epochs, with a maximum of 180 steps per epoch.",
+   "The experiments were conducted using a single NVIDIA Tesla A100 GPU with 80 GB of memory."
+  ]
+ },
+ "EQTMYXEE#0": {
+  "label": "GatorTron-Base (standard FT / hard-prompt / soft-prompt / LoRA)",
+  "quotes": [
+   "We selected the GatorTron-Base (345M parameters), GatorTron-Large (8.9B parameters), LLaMA3-8B, and MeLLaMA-13B models"
+  ]
+ },
+ "EQTMYXEE#1": {
+  "label": "GatorTron-Large (soft-prompt / QLoRA)",
+  "quotes": [
+   "GatorTron-Large (8.9B parameters)"
+  ]
+ },
+ "EQTMYXEE#2": {
+  "label": "LLaMA3-8B (QLoRA)",
+  "quotes": [
+   "LLaMA3-8B and MeLLaMA-13B employed two PEFT strategies"
+  ]
+ },
+ "EQTMYXEE#3": {
+  "label": "MeLLaMA-13B (QLoRA)",
+  "quotes": [
+   "LLaMA3-8B and MeLLaMA-13B employed two PEFT strategies"
+  ]
+ },
+ "RSSV6MY7#0": {
+  "label": "Flan-T5 (Large), vanilla fine-tuning",
+  "quotes": [
+   "We perform all experiments with a single NVIDIA Quadro RTX 8000 with 64GB of RAM",
+   "Time/Epoch (minutes) 36 22 99 38 28 107 37 28 109",
+   "Max Epochs 6 10 4 6 10 4 6 10 4",
+   "Batch Size 8 4 4 8 4 4 8 4 4",
+   "Params 110M 220M 220M 460M 760M 760M 175B 175B 760M"
+  ]
+ },
+ "RSSV6MY7#1": {
+  "label": "Flan-T5 (Large) fine-tuned with GPT-3-generated CoT (+ GPT-3 labels)",
+  "quotes": [
+   "We perform all experiments with a single NVIDIA Quadro RTX 8000 with 64GB of RAM",
+   "Time/Epoch (minutes) 36 22 99 38 28 107 37 28 109",
+   "Max Epochs 6 10 4 6 10 4 6 10 4",
+   "Params 110M 220M 220M 460M 760M 760M 175B 175B 760M",
+   "In this case we generate CoT explanations via GPT-3 for only a subset of 25k examples"
+  ]
+ },
+ "RSSV6MY7#2": {
+  "label": "GPT-3 few-shot in-context RE",
+  "quotes": [
+   "All references to GPT-3 in this work refer to the “text-davinci-002” variant.",
+   "Cost (US$) 64.91 19.24 238.70 93.96 44.20 983.86 86.41",
+   "comprising 755 tokens",
+   "The size of this prompt was 2095 tokens."
+  ]
+ },
+ "RSSV6MY7#3": {
+  "label": "GPT-3 CoT explanation / label generation for training sets",
+  "quotes": [
+   "Cost (US$) 64.91 19.24 238.70 93.96 44.20 983.86 86.41",
+   "Table 5: Summary of costs incurred by prompting and using GPT-3 as a labeler for RE."
+  ]
+ },
+ "8JGMJCAQ#0": {
+  "label": "DeepStruct structure pretraining (task-agnostic)",
+  "quotes": [
+   "We conduct the pretraining on 8 NVIDIA DGX-A100 machines using an Adam optimizer",
+   "We train the model with batch size 4 per GPU for 3 epochs",
+   "In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B",
+   "whose energy cost and carbon footprint during pretraining were 80.6 MWh and 4.6 tCO2e, respectively",
+   "the structure pretraining takes less than 5% gradient-steps of the number of pretraining steps of LMs"
+  ]
+ },
+ "8JGMJCAQ#1": {
+  "label": "DeepStruct multi-task training",
+  "quotes": [
+   "We conduct the multi-task training on 8 NVIDIA DGX-A100 machines",
+   "We train the model with batch size 4 per GPU for 6 epochs",
+   "In this work, we leverage the models in four different scales: 110M, 220M, 2B, and 10B"
+  ]
+ },
+ "QIN6FV65#0": {
+  "label": "Mistral-small-3.1 (24B), one-shot triple extraction",
+  "quotes": [
+   "Executing the triple extraction task on an NVIDIA RTX 3090 GPU, the Mistral model completed the process, significantly fast, in 1 hour and 20 minutes.",
+   "Mistral-small-3.1 (https://huggingface.co/mistralai/ Mistral-Small-3.1-24B-Instruct-2503) (Mistral) with 24 billion parameters"
+  ]
+ },
+ "QIN6FV65#1": {
+  "label": "Qwen3 (32B), one-shot triple extraction",
+  "quotes": [
+   "In contrast, the Qwen model in the same GPU required 23 hours to complete the same task.",
+   "employed two open-weight models: Qwen3 [31] with 32 billion parameters (Qwen)"
+  ]
+ },
+ "QIN6FV65#2": {
+  "label": "GPT-5 (API), one-shot triple extraction",
+  "quotes": [
+   "We repeated the triple extraction experiment on WebNLG+ using the GPT-5 API (GPT-5) with the predefined settings and the same conditions. The same 1779 texts from the WebNLG+ test set were used"
+  ]
+ },
+ "KYJPBY3Y#0": {
+  "label": "LLaMA-2-7B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Fine-tuning parameters included a learning rate of 2e-4, 2 epochs, batch size of 4",
+   "(7B, 13B, and 70B for LLaMA-2-chat; 8B and 70B for LLaMA-3-instruct)",
+   "Training: 1413 documents; Test: 175 documents.",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#1": {
+  "label": "LLaMA-2-7B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#2": {
+  "label": "LLaMA-2-13B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Fine-tuning parameters included a learning rate of 2e-4, 2 epochs, batch size of 4",
+   "(7B, 13B, and 70B for LLaMA-2-chat; 8B and 70B for LLaMA-3-instruct)",
+   "Training: 1413 documents; Test: 175 documents.",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#3": {
+  "label": "LLaMA-2-13B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#4": {
+  "label": "LLaMA-2-70B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Fine-tuning parameters included a learning rate of 2e-4, 2 epochs, batch size of 4",
+   "(7B, 13B, and 70B for LLaMA-2-chat; 8B and 70B for LLaMA-3-instruct)",
+   "Training: 1413 documents; Test: 175 documents.",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#5": {
+  "label": "LLaMA-2-70B-chat (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#6": {
+  "label": "LLaMA-3-8B-instruct (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Fine-tuning parameters included a learning rate of 2e-4, 2 epochs, batch size of 4",
+   "(7B, 13B, and 70B for LLaMA-2-chat; 8B and 70B for LLaMA-3-instruct)",
+   "Training: 1413 documents; Test: 175 documents.",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#7": {
+  "label": "LLaMA-3-8B-instruct (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6",
+   "Total GPU Hours (hours) Train Test* 41.7 71.2 320.2 38.6 0.5 0.9 2.2 0.4",
+   "Energy Consumption (kWh) Train Test* 15.22 0.19 27.98 0.36 125.21 0.86 13.16 0.14",
+   "Carbon Emissions (kg CO2) Train 5.94 10.91 48.83 5.13 Test* 0.08 0.14 0.33 0.06"
+  ]
+ },
+ "KYJPBY3Y#8": {
+  "label": "LLaMA-3-70B-instruct (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Fine-tuning parameters included a learning rate of 2e-4, 2 epochs, batch size of 4",
+   "(7B, 13B, and 70B for LLaMA-2-chat; 8B and 70B for LLaMA-3-instruct)",
+   "Training: 1413 documents; Test: 175 documents.",
+   "LLaMA370B 66.3 145.9 273.5 2.2 136.75 101.21 0.81 39.47 0.32"
+  ]
+ },
+ "KYJPBY3Y#9": {
+  "label": "LLaMA-3-70B-instruct (QLoRA)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6",
+   "LLaMA370B 66.3 145.9 273.5 2.2 136.75 101.21 0.81 39.47 0.32"
+  ]
+ },
+ "KYJPBY3Y#10": {
+  "label": "BERT (BioClinicalBERT NER + BiomedBERT RE)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "Biomed BERT 21.3 65.7 96.8 0.08 4.84 15.7 0.03 6.12 0.01",
+   "Training: 1413 documents; Test: 175 documents.",
+   "20 epochs with a batch size of 4. The RE model was trained using a learning rate of 1e-6 over 20 epochs with a batch size of 64.",
+   "We fine-tuned BioClinicalBERT for NER and BiomedBERT for RE tasks"
+  ]
+ },
+ "KYJPBY3Y#11": {
+  "label": "BERT (BioClinicalBERT NER + BiomedBERT RE)",
+  "quotes": [
+   "We compared the computational resources and throughput of BERT, LLaMA-2, and LLaMA-3 using NVIDIA A100 80GB GPUs (Tables 3 and 4). Fine-tuning was conducted with 1 GPU for BERT and the LLaMA.",
+   "For inference, BERT and the 7B, 8B, and 13B LLaMA models used 1 GPU, whereas the 70B models required 2 GPUs.",
+   "Biomed BERT 21.3 65.7 96.8 0.08 4.84 15.7 0.03 6.12 0.01",
+   "Inference timer per note (seconds/note) UTP 14.5 25.4 60.2 11.6 59.6 2.9 MTSamples 5.3 9.4 23.2 4.6 22.8 0.4 MIMIC-III 18.8 32.6 79.9 16.3 80.6 1.9 i2b2 8.0 13.9 35.1 6.7 35.7 1.6"
+  ]
+ },
+ "2Q8IXBWI#0": {
+  "label": "Prompt-based zero-shot RE (Ours)",
+  "quotes": [
+   "We adopt BERT-base-cased as the encoder and all experiments are conducted using a NVIDIA GeForce RTX 3090 with 24GB memory.",
+   "we run our experiment 5 times"
+  ]
+ },
+ "Z887A96B#0": {
+  "label": "QA4RE / vanilla RE with FLAN-T5 (S, M, L, XL, XXL)",
+  "quotes": [
+   "We use 8 NVIDIA GeForce RTX 2080 Ti and 2 NVIDIA RTX A6000 to conduct all the experi",
+   "Table 11: Total GPU Hours for open sources LMs and",
+   "FLAN-T5 XXL 80 <1",
+   "OpenAI Text API 250 <1",
+   "OpenAI Chat API 780 1",
+   "sample 3 times to obtain different training subsets, 3, 000 2",
+   "used as in-context demonstra- 11, 000 4"
+  ]
+ },
+ "Z887A96B#1": {
+  "label": "QA4RE / vanilla RE with GPT-3.5 series (OpenAI API)",
+  "quotes": [
+   "175, 000 - $835",
+   "To avoid over-estimating ? - $4",
+   "To keep OpenAI API costs under control"
+  ]
+ },
+ "Z887A96B#2": {
+  "label": "Small-LM baselines (NLI4RE / SuRE / few-shot FT, PTR, KnowPrompt)",
+  "quotes": [
+   "We use 8 NVIDIA GeForce RTX 2080 Ti and 2 NVIDIA RTX A6000 to conduct all the experi",
+   "Table 11: Total GPU Hours for open sources LMs and",
+   "RoBERTa-Large Num of Params Total GPU Total",
+   "DeBERTa-XLarge (Millions) Hours Cost",
+   "Pegasus-Large 354 284",
+   "FLAN-T5 S 900 14",
+   "FLAN-T5 M 406 2",
+   "FLAN-T5 L 568 50"
+  ]
+ },
+ "J3RAFH3Z#0": {
+  "label": "Distill-RE (Llama-3B)",
+  "quotes": [
+   "Student models were trained with supervised finetuning under a causal language modeling objective using a single NVIDIA H100 NVL GPU.",
+   "All final experimental models were trained for 15 epochs.",
+   "Llama-3B 0.1 3.0 0.1 3.6 Mistral-7B 0.3 4.3 0.1 5.0 Llama-70B 1.5 55.3 1.1 40.1",
+   "Table 5 reports training and inference latency in seconds per sample. Training latency is computed by measuring total fine-tuning time and normalizing by epochs and the number of training samples",
+   "This selection covers small (3B), medium (7B), and large (70B) capacity models"
+  ]
+ },
+ "J3RAFH3Z#1": {
+  "label": "Distill-RE (Mistral-7B)",
+  "quotes": [
+   "Student models were trained with supervised finetuning under a causal language modeling objective using a single NVIDIA H100 NVL GPU.",
+   "All final experimental models were trained for 15 epochs.",
+   "Llama-3B 0.1 3.0 0.1 3.6 Mistral-7B 0.3 4.3 0.1 5.0 Llama-70B 1.5 55.3 1.1 40.1",
+   "Table 5 reports training and inference latency in seconds per sample. Training latency is computed by measuring total fine-tuning time and normalizing by epochs and the number of training samples",
+   "This selection covers small (3B), medium (7B), and large (70B) capacity models"
+  ]
+ },
+ "J3RAFH3Z#2": {
+  "label": "Distill-RE (Llama-70B)",
+  "quotes": [
+   "Student models were trained with supervised finetuning under a causal language modeling objective using a single NVIDIA H100 NVL GPU.",
+   "All final experimental models were trained for 15 epochs.",
+   "Llama-3B 0.1 3.0 0.1 3.6 Mistral-7B 0.3 4.3 0.1 5.0 Llama-70B 1.5 55.3 1.1 40.1",
+   "Table 5 reports training and inference latency in seconds per sample. Training latency is computed by measuring total fine-tuning time and normalizing by epochs and the number of training samples",
+   "This selection covers small (3B), medium (7B), and large (70B) capacity models",
+   "while Llama70B used QLoRA with the base model loaded in 4-bit quantization to accommodate GPU memory constraints"
+  ]
+ },
+ "J3RAFH3Z#3": {
+  "label": "Mixtral-8x22B teacher (CoT generation)",
+  "quotes": [
+   "Teacher models were hosted with vLLM (Kwon et al., 2023) for efficient GPU inference. Mixtral-8x22B was used exclusively for offline CoT generation as a data augmentation step."
+  ]
+ },
+ "3AGZHWHI#0": {
+  "label": "LEAP (Llama2-7b, Llama2-13b, MedLLaMA_13B)",
+  "quotes": [
+   "the Llama2-7b with 7 billion parameters, and the more expansive Llama2-13b with 13 billion parameters",
+   "For the tuning of LEAP, we experimented with the insertion of 5 to 20 soft tokens and tested learning rates of 1e-4 and 1e-5. Training was conducted with batch sizes ranging from 1 to 4."
+  ]
+ },
+ "3AGZHWHI#1": {
+  "label": "GPT3.5 / GPT4 prompting",
+  "quotes": [
+   "Moreover, we included OpenAI’s GPT3.5 Turbo (hereafter referred to as GPT3.5) and GPT4 in our arsenal"
+  ]
+ },
+ "FVE2QLRY#0": {
+  "label": "MoE + dependency-parsing ERE model",
+  "quotes": [
+   "The proposed model, along with several baseline models, is trained and tested using an NVIDIA A40 GPU.",
+   "The FLOPs of the proposed model are 134.62 GFLOPs, and the number of parameters is 98.27 M.",
+   "The initial learning rate is set to 2 × 10−5, and the batch size is set to 4."
+  ]
+ },
+ "PPPS86AE#0": {
+  "label": "SUP-REsdp / SSL-REsdp",
+  "quotes": [
+   "We used 1 GPU, Tesla V100-SXM2, for training.",
+   "Batch size: 32 • Optimizer: adam • Training epochs: 5",
+   "In practical testing, SDP generation took only 8.86 seconds for 500 samples, while scaling to larger datasets, such as 2000 samples, necessitated a proportional increase in computation time to 34.05 seconds."
+  ]
+ },
+ "PPPS86AE#1": {
+  "label": "GPT-3 ICL with SDP-retrieved examples",
+  "quotes": [
+   "However, due to cost considerations associated with using GPT-3, we restrict our test set to a subsample of 200 examples for each experiment."
+  ]
+ },
+ "FU8RM7WC#0": {
+  "label": "MFS-HVE",
+  "quotes": [
+   "Specifically, our model needs 5-6 hours of training on a single GPU card, which results in 0.25lbs of carbon dioxide emissions.",
+   "GPU of 16G memory is needed for the training process. The training time is around 5-6 hours depending on the computing resource.",
+   "We report the result based on a fivetimes run of the experiment."
+  ]
+ },
+ "HLYWSVN9#0": {
+  "label": "LayoutLMv3-based RE model",
+  "quotes": [
+   "We initialize our model using the LayoutLMv3 large model, which contains 357 million parameters",
+   "During training, those inputs are grouped into batches of size 2."
+  ]
+ },
+ "FNNDSH7R#0": {
+  "label": "Gemma 7B BatchQA",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Gemma 7B BatchQA: 3 hours"
+  ]
+ },
+ "FNNDSH7R#1": {
+  "label": "Gemma 7B CoT",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Gemma 7B CoT: 25 hours"
+  ]
+ },
+ "FNNDSH7R#2": {
+  "label": "Mixtral 8x7B BatchQA",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Mixtral 8x7B BatchQA: 6 hours"
+  ]
+ },
+ "FNNDSH7R#3": {
+  "label": "Mixtral 8x7B CoT",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Mixtral 8x7B CoT: 48 hours"
+  ]
+ },
+ "FNNDSH7R#4": {
+  "label": "Llama2 70B BatchQA",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Llama2 70B BatchQA: 24 hours"
+  ]
+ },
+ "FNNDSH7R#5": {
+  "label": "Llama2 70B CoT",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• Llama2 70B CoT: 7 days"
+  ]
+ },
+ "FNNDSH7R#6": {
+  "label": "PMC-LLaMA 13B CoT",
+  "quotes": [
+   "For the opensource models we used a single H100 GPU, and for the rest two H100 GPUs.",
+   "• PMC-Llama 13B CoT: 2.5 days"
+  ]
+ },
+ "FNNDSH7R#7": {
+  "label": "GPT-3.5 (BatchQA + CoT)",
+  "quotes": [
+   "Getting responses from GPT3.5 for all the pairs for both types of prompts costed around 800$ and lasted 27 hours."
+  ]
+ },
+ "PQWZI288#0": {
+  "label": "EIDER (BERT-base)",
+  "quotes": [
+   "Our BERTbase models are trained with one GTX 1080 Ti GPU and RoBERTalarge models with one RTX A6000 GPU.",
+   "We perform early stopping based on the F1 score on the development set, with a maximum of 30 epochs.",
+   "The batch size (number of documents per batch) is set to 4",
+   "5.19 it/s 0.53 it/s 4.92 it/s",
+   "We benchmark the time and memory usage of EIDER on an RTX A6000 GPU."
+  ]
+ },
+ "PQWZI288#1": {
+  "label": "EIDER (RoBERTa-large)",
+  "quotes": [
+   "Our BERTbase models are trained with one GTX 1080 Ti GPU and RoBERTalarge models with one RTX A6000 GPU.",
+   "We perform early stopping based on the F1 score on the development set, with a maximum of 30 epochs."
+  ]
+ },
+ "G7SF5CT2#0": {
+  "label": "GenIE (W)",
+  "quotes": [
+   "equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (W) GenIE (R) GenIE (R + W) GenIE - Genre GenIE - PLM",
+   "60,000 100,000 100,000",
+   "32 0.1 384 0.1 384 0.1 2,048 0.3 2,048 0.3",
+   "0.5 GPU days"
+  ]
+ },
+ "G7SF5CT2#1": {
+  "label": "GenIE (R)",
+  "quotes": [
+   "equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (W) GenIE (R) GenIE (R + W) GenIE - Genre GenIE - PLM",
+   "60,000 100,000 100,000",
+   "32 0.1 384 0.1 384 0.1 2,048 0.3 2,048 0.3",
+   "18.5 GPU days"
+  ]
+ },
+ "G7SF5CT2#2": {
+  "label": "GenIE (R+W)",
+  "quotes": [
+   "equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (W) GenIE (R) GenIE (R + W) GenIE - Genre GenIE - PLM",
+   "60,000 100,000 100,000",
+   "32 0.1 384 0.1 384 0.1 2,048 0.3 2,048 0.3",
+   "20.5 GPU days"
+  ]
+ },
+ "G7SF5CT2#3": {
+  "label": "GenIE - GENRE",
+  "quotes": [
+   "equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (W) GenIE (R) GenIE (R + W) GenIE - Genre GenIE - PLM",
+   "60,000 100,000 100,000",
+   "32 0.1 384 0.1 384 0.1 2,048 0.3 2,048 0.3",
+   "11 GPU days"
+  ]
+ },
+ "G7SF5CT2#4": {
+  "label": "GenIE - PLM",
+  "quotes": [
+   "equipped with 4 Tesla V100-PCIE-16GB GPUs.",
+   "GenIE (W) GenIE (R) GenIE (R + W) GenIE - Genre GenIE - PLM",
+   "60,000 100,000 100,000",
+   "32 0.1 384 0.1 384 0.1 2,048 0.3 2,048 0.3",
+   "17 GPU days"
+  ]
+ },
+ "CDJPDZ36#0": {
+  "label": "LLMpedia (gpt-5-mini)",
+  "quotes": [
+   "is approximately $3,500. Open-weight models contribute GPU-hours but no API cost.",
+   "All gpt-5-mini runs use the OpenAI Batch API with temperature 0 and minimal reasoning effort, receiving a 50% cost reduction.",
+   "GPT-5-mini 1,063,949 1,063,930 174,100"
+  ]
+ },
+ "CDJPDZ36#1": {
+  "label": "LLMpedia (Llama-3.3-70B)",
+  "quotes": [
+   "Llama-3.3-70B-Instruct and DeepSeek-V3-0324 are served on-premise (4×A100 and 16×H100 respectively); their marginal cost is GPU-hours not monetized here."
+  ]
+ },
+ "CDJPDZ36#2": {
+  "label": "LLMpedia (DeepSeek-V3-0324)",
+  "quotes": [
+   "DeepSeek-V3-0324 (671B/37B MoE, 16×H100 on-prem)",
+   "Llama-3.3-70B-Instruct and DeepSeek-V3-0324 are served on-premise (4×A100 and 16×H100 respectively); their marginal cost is GPU-hours not monetized here."
+  ]
+ },
+ "8YYYVJ75#0": {
+  "label": "Local LLMs (LLaMA-2-7B ... WizardLM-70B, Galactica-30B, OpenChat-3.5)",
+  "quotes": [
+   "All local LLMs are run",
+   "on 8 NVIDIA A100 GPUs."
+  ]
+ },
+ "8YYYVJ75#1": {
+  "label": "GPT family (text-davinci-003, GPT-3.5-Turbo, GPT-3.5-Turbo-Instruct, GPT-4, GPT-4-Turbo)",
+  "quotes": [
+   "GPT Family (Brown et al., 2020): text-davinci-003, GPT-3.5Turbo (1106), GPT-3.5-Turbo-Instruct, GPT-4, and GPT-4-Turbo (OpenAI, 2023)."
+  ]
+ },
+ "8PMV2XA2#0": {
+  "label": "AREEj",
+  "quotes": [
+   "Model fine-tuning was executed on 1x NVIDIA RTX A6000 48 GB VRAM GPU. The hyperparameters used are .00005 learning rate, 5000 warm-up steps, 16 batch size, and 156140 max steps.",
+   "AREEj was trained on 2.9-Million relations with evidence annotations"
+  ]
+ },
+ "8PMV2XA2#1": {
+  "label": "ChatGPT-4 evidence annotation",
+  "quotes": [
+   "We ended up with 68,183 relations selected from their corresponding 13,180 documents.",
+   "We used ChatGPT-4 to find evidence for the RDRS relations."
+  ]
+ },
+ "XQWYVFIL#0": {
+  "label": "BERT-GT",
+  "quotes": [
+   "The hyperparameters of the two models are the same with the sequence length of 512 and the number epoch of 5.",
+   "Table 5. The computational costs of the BERT and BERT-GT on the CDR dataset.",
+   "BlueBERT ~20m",
+   "~1 hr.",
+   "which allows BERT-GT to reuse the pretrained weights from Lee, et al. (2019)"
+  ]
+ },
+ "PYASTM64#0": {
+  "label": "S2ynRE (BERT-base student, two-stage self-training)",
+  "quotes": [
+   "For stage-one training, we set batch size to 64, learning rate to 3e-5, and ﬁx the training steps as 1500.",
+   "For stage-two training, we set batch size to 16, learning rate to 3e-5, and the epochs are set as Table 10.",
+   "We use bert-base-uncased to initialize the student model. All experiments are conducted on 40GB A100 machines."
+  ]
+ },
+ "PYASTM64#1": {
+  "label": "S2ynRE synthesizer (GPT2-Large finetuned)",
+  "quotes": [
+   "For data synthesis, we use GPT2-Large and GPT3.5 as the aforementioned LLMs.",
+   "For the ﬁnetuning of LLM as synthesizer, we set batch size to 64, learning rate to 3e-5.",
+   "The synthesis efﬁciency is 24.05 instances per second before any ﬁltering.",
+   "it only costs several hours of GPU computation to produce according synthetic data (104) as needed"
+  ]
+ },
+ "PYASTM64#2": {
+  "label": "S2ynRE synthesizer (gpt-3.5-turbo ICL)",
+  "quotes": [
+   "we use the recently released gpt-3.5-turbo-0301 API2 as even larger LLMs in comparison with GPT2-Large",
+   "We sent 1,321 queries in total to collect 10,000 synthetic data"
+  ]
+ },
+ "JR928C2Y#0": {
+  "label": "Two-stage scenario prompting (Llama 3.1-70B)",
+  "quotes": [
+   "we utilize Llama 3.1-70b-instruct(Grattafiori et al., 2024)",
+   "We run our experiments on two Nvidia RTX A6000",
+   "GPU cards, costing approximately $13,000."
+  ]
+ },
+ "JR928C2Y#1": {
+  "label": "Two-stage scenario prompting (other LLMs: Qwen 2.5 72B/32B, Gemma2 27B, Phi-4 14B)",
+  "quotes": [
+   "We endeavored to reduce the parameter size from 70 billion to 32 billion, 27 billion, 14",
+   "billion to assess the viability of cost reduction. Additionally, we included Qwen 2.5 (72 billion"
+  ]
+ },
+ "YA6KKHMI#0": {
+  "label": "SARE (BioBERT+BlueBERT+PubMedBERT stacking)",
+  "quotes": [
+   "The GPU is 4 * NVIDIA A40 (48GB), the deep learning framework is PyTorch 1.7.0",
+   "with a batch size of 8, and the models are trained for 20 epochs."
+  ]
+ },
+ "YA6KKHMI#1": {
+  "label": "SARE (inference)",
+  "quotes": [
+   "Table 7  F1 score and computational efficiency comparison",
+   "Memory usage(GB) Inference time(s) 28.0 120 26.5 110 12.5 45"
+  ]
+ },
+ "8AEQCNMI#0": {
+  "label": "BERT-MIMIC (continued pre-training on MIMIC-III)",
+  "quotes": [
+   "We use a single NVIDIA GTX Titan Xp GPU to pre-train BERT on MIMIC-III",
+   "with 10,000 training steps, standard warm up, and takes three hours to ﬁnish."
+  ]
+ },
+ "8AEQCNMI#1": {
+  "label": "BERT / BioBERT / BERT-MIMIC fine-tuning (temporal RE)",
+  "quotes": [
+   "and ﬁne-tune BERT, BioBERT, and BERT-MIMIC for our task. We use BERTbase",
+   "For ﬁne-tuning, the batch size is selected from (16,32)"
+  ]
+ },
+ "6R7X9E7K#0": {
+  "label": "GraphER (ALBERT, ACE05/CoNLL04)",
+  "quotes": [
+   "Training Steps 120k 50k 30k",
+   "ALB denotes albert-xxlarge-v1",
+   "trained on a server equipped with A100 GPUs."
+  ]
+ },
+ "6R7X9E7K#1": {
+  "label": "GraphER (SciBERT, SciERC)",
+  "quotes": [
+   "Training Steps 120k 50k 30k",
+   "SciB denotes scibert_scivocab_uncased",
+   "trained on a server equipped with A100 GPUs."
+  ]
+ },
+ "PHYATTNC#0": {
+  "label": "MedicalBERT (domain pre-training)",
+  "quotes": [
+   "The original BERT (large) weights trained on the general domain",
+   "the model was trained for 450k steps on PubMed and 200k steps on MIMIC-III [40] on NVIDIA A100 GPUs"
+  ]
+ },
+ "PHYATTNC#1": {
+  "label": "MedicalBERT (fine-tuning)",
+  "quotes": [
+   "We used two NVIDIA A100 GPUs with parallel training to fine-tune our BERT model on each task.",
+   "It took approximately 15-20 minutes to fine-tune the model for sequence labeling and sequence classification tasks.",
+   "for sequence classification, a batch size of 32 and learning rates of 2e-5 and 3e-5 were used. The model was trained for 10 epochs on the ChemProt, DDI-2013 and GAD datasets."
+  ]
+ },
+ "DZ2BRQA8#0": {
+  "label": "DuRE",
+  "quotes": [
+   "use four NVIDIA Tesla V100 nodes to train our model.",
+   "The total number of training hours is around 39.62h for Re-DocRED and 34.54h for CDG(5%).",
+   "The number of parameters of our model is 242.91M.",
+   "and batch size = 8 for optimization across all tasks."
+  ]
+ },
+ "FFJA9FXH#0": {
+  "label": "DREEAM (BERT-base)",
+  "quotes": [
+   "We train and evaluate DREEAM on a single Tesla V100 16GB GPU when utilizing BERTbase",
+   "BERTbase 1h18min 2h55min 26min",
+   "115.4 113.5 200.1 120.2 118.0 115.4",
+   "Table 4: Memory consumption and the number of trainable parameters of DREEAM and existing methods."
+  ]
+ },
+ "FFJA9FXH#1": {
+  "label": "DREEAM (RoBERTa-large)",
+  "quotes": [
+   "and on a single NVIDIA A100 40GB GPU when utilizing RoBERTalarge",
+   "RoBERTalarge 1h18min 6h12min 29min"
+  ]
+ },
+ "IKI9FNCZ#0": {
+  "label": "MapRE (pre-training)",
+  "quotes": [
+   "The pretraining is implemented with eight Tesla V100 32G GPUs, which will take about 6 hours for about 11,000 training steps",
+   "The batch size is set as 2040"
+  ]
+ },
+ "IKI9FNCZ#1": {
+  "label": "MapRE (supervised fine-tuning)",
+  "quotes": [
+   "Wiki80 64 20 3 × 10−5 1 × 10−5 500 100",
+   "ChemProt 64 100 3 × 10−5 1 × 10−5 500 100"
+  ]
+ },
+ "LZUVLBND#0": {
+  "label": "BERT-style RE classifiers (bert-base-uncased, mBERT, bert-base-german-cased, xlm-roberta-base)",
+  "quotes": [
+   "The models were trained using a 24 GB RTX 3090 GPU over five epochs.",
+   "a maximum sequence length of 512, and a batch size of 32 samples."
+  ]
+ },
+ "AC7DVF32#0": {
+  "label": "Dataset-combination framework (LLama3-8B instruction tuning)",
+  "quotes": [
+   "we opted for a representative open-source model: LLama3-8B",
+   "we instruction-tuned each model for 5000 steps, no matter how many tasks we included.",
+   "The framework was set to automatically run for 48 hours, exploring better dataset combinations"
+  ]
+ },
+ "6T3G64PP#0": {
+  "label": "AREEj",
+  "quotes": [
+   "Model fine-tuning was executed on 1x NVIDIA",
+   "RTX A6000 48 GB VRAM GPU. The hyper-",
+   "warm-up steps, 16 batch size, and 156140 max",
+   "AREEj was trained on 2.9-Million rela-"
+  ]
+ },
+ "LTXYGLL6#0": {
+  "label": "SIRE-GloVe",
+  "quotes": [
+   "Experiments are run on NVIDIARTX-3090-24GB GPU.",
+   "95M 18 hours",
+   "Table 4: Settings for SIRE-GloVe."
+  ]
+ },
+ "LTXYGLL6#1": {
+  "label": "SIRE-BERT",
+  "quotes": [
+   "Experiments are run on NVIDIARTX-3090-24GB GPU.",
+   "307M 24 hours",
+   "Table 5: Settings for SIRE-BERT."
+  ]
+ },
+ "486ZVE7Y#0": {
+  "label": "GUIDEX data generation (Llama 3.1-70B Instruct)",
+  "quotes": [
+   "The data generation process was conducted on four",
+   "NVIDIA A100 GPUs with 80GB of memory each,",
+   "The synthetic",
+   "dataset was generated using Llama 3.1-70B In-",
+   "4× A100 (80GB)",
+   "erate a dataset with 10,000 annotated documents,"
+  ]
+ },
+ "486ZVE7Y#1": {
+  "label": "GUIDEXFT (Llama 3.1-8B, QLoRA)",
+  "quotes": [
+   "while model training was performed using two",
+   "GPUs of the same type.",
+   "use Llama 3.1-8B with 4-bit LoRA, AdamW op-",
+   "Training is conducted on 2× A100 (80GB) GPUs with",
+   "GUIDEXFT + GoldFT",
+   "erate a dataset with 10,000 annotated documents,"
+  ]
+ },
+ "486ZVE7Y#2": {
+  "label": "GoldFT (Llama 3.1-8B, QLoRA)",
+  "quotes": [
+   "Training is conducted on 2× A100 (80GB) GPUs with",
+   "use Llama 3.1-8B with 4-bit LoRA, AdamW op-"
+  ]
+ },
+ "KVP8ISSW#0": {
+  "label": "MLNRNN",
+  "quotes": [
+   "Our method contains 69.73 M parameters",
+   "the training set contains 522,611 sentences",
+   "Value\n50 5 60 60 0.018 2 4 0.0005 0.1 45"
+  ]
+ },
+ "8VEH3CZW#0": {
+  "label": "Continual RE via sequential multi-task learning (frozen BERT)",
+  "quotes": [
+   "Computing infrastructure: Single NVIDIA A100 40GB.",
+   "Batch size: 16, similar to CRL",
+   "Number of embeddings training epoch: {10, 20, 50}",
+   "Number of classifier training epoch: {100, 300, 500}"
+  ]
+ },
+ "IC3CYINY#0": {
+  "label": "DCFT",
+  "quotes": [
+   "We take the uncased model of BERTbase as the encoder in our approach.",
+   "we set the number of iterations to 5000",
+   "We train and evaluate our model using one GeForce RTX 3090 GPU with about 24 GB of memory.",
+   "with a total of 44800/1000/1500 labeled instances for training/validation/testing"
+  ]
+ },
+ "VDBQVHUM#0": {
+  "label": "REPAL synthesis (GPT-4o)",
+  "quotes": [
+   "REPAL, in contrast, even with GPT-4-0125preview, costs around $3.7 for generating 30p30n",
+   "train and 30p30n dev examples",
+   "Approximated by multiplying the number of input and output tokens of GPT-4o with the price of GPT-4-0125preview.",
+   "We use gpt-4o-2024-05-13 for GPT-4o and gpt-4o-mini-2024-07-18 for GPT-4o mini."
+  ]
+ },
+ "VDBQVHUM#1": {
+  "label": "REPAL SLM (RoBERTa-large-MNLI)",
+  "quotes": [
+   "The SLM checkpoint used is ROBERTA-LARGE-MNLI.",
+   "we train the SLM with 12 epochs using AdamW optimizer",
+   "with learning rate equal to 3e-5 and batch size equal to 64"
+  ]
+ },
+ "VDBQVHUM#2": {
+  "label": "RE AS QA baseline (GPT-3.5)",
+  "quotes": [
+   "RE AS QA (w/ GPT-3.5) would cost around $260 for one DefOn-FewRel split on our setting if without down-sampling",
+   "For traditional setting, the RE AS QA would cost around $2.3."
+  ]
+ },
+ "4PNZHL3U#0": {
+  "label": "UOREX",
+  "quotes": [
+   "We ran the training on NVIDIA A100 GPUs, allocating 6GB of memory for TACRED and 8GB for FewRel.",
+   "The reported training configuration takes approximately 8 hours for TACRED and 14 hours for FewRel.",
+   "we utilized BERT-base uncased and unfroze the 8th layer",
+   "Value Adam 1 × 10−4 100 10−5 100 160"
+  ]
+ },
+ "4PNZHL3U#1": {
+  "label": "GPT-4o oracle",
+  "quotes": [
+   "we used gpt-4o-2024-08-06 from the OpenAI API. We sampled 5 answers per query"
+  ]
+ },
+ "UUHVZ8HY#0": {
+  "label": "REIC + End-to-end (BERT)",
+  "quotes": [
+   "We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.",
+   "The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM.",
+   "108,523,285 111,805,206 355,746,069 358,028,990"
+  ]
+ },
+ "UUHVZ8HY#1": {
+  "label": "REIC + End-to-end (RoBERTa)",
+  "quotes": [
+   "We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.",
+   "The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM.",
+   "108,523,285 111,805,206 355,746,069 358,028,990"
+  ]
+ },
+ "UUHVZ8HY#2": {
+  "label": "REIC + ECRIM (BERT)",
+  "quotes": [
+   "We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.",
+   "The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM.",
+   "122,225,509 125,844,193 375,111,397 388,063,055",
+   "One change is to set the batch size to 4 and"
+  ]
+ },
+ "UUHVZ8HY#3": {
+  "label": "REIC + ECRIM (RoBERTa)",
+  "quotes": [
+   "We utilized a single NVIDIA A100 80GB model for training both the baseline and our model.",
+   "The training process involved running 2 epochs for the End-to-end and 10 epochs for the ECRIM.",
+   "122,225,509 125,844,193 375,111,397 388,063,055",
+   "One change is to set the batch size to 4 and"
+  ]
+ },
+ "TV9S9LUG#0": {
+  "label": "ClarET",
+  "quotes": [
+   "Our continual pretraining only needs 90 GPU hours on 200M tokens",
+   "we perform continual pre-training from BART-large",
+   "The batch size and number of training steps are 1152 and 160k.",
+   "our ClarET (400M parameters)"
+  ]
+ },
+ "TV9S9LUG#1": {
+  "label": "ClarET (fine-tuning)",
+  "quotes": [
+   "The dropout rate, batch size and weight decay are 0.1, 32 and 0.01."
+  ]
+ },
+ "RNKU3T4G#0": {
+  "label": "TDEER (BERT)",
+  "quotes": [
+   "TDEER O(n + sr) 31.4 36.9",
+   "Inference time presents the average time BERT-",
+   "we use the pre-trained Cased BERT-base",
+   "the batch size is set to 32/8 in the backbone as LSTM/BERT"
+  ]
+ },
+ "LEXA584T#0": {
+  "label": "BiodiViz RE (BERT)",
+  "quotes": [
+   "This is due to the constraints of the NVIDIA® GeForce RTX™ 3060 graphics processor.",
+   "BERT excelled in the RE task with an F1-score of 81.28%"
+  ]
+ },
+ "LEXA584T#1": {
+  "label": "BiodiViz NER (BiodivBERT)",
+  "quotes": [
+   "Experiments were conducted with a batch size of four",
+   "This is due to the constraints of the NVIDIA® GeForce RTX™ 3060 graphics processor."
+  ]
+ },
+ "RSHSIG9S#0": {
+  "label": "ReLiK (DeBERTa-v3-large)",
+  "quotes": [
+   "We train every model on a single NVIDIA® RTX 3090 graphic card with 24GB of VRAM.",
+   "We use the same default parameters as the original paper and train on top of DeBERTa-v3-large."
+  ]
+ },
+ "WQPGDJU6#0": {
+  "label": "CorefBERT (base)",
+  "quotes": [
+   "The pre-training process consumes 1.5 days for",
+   "base model and 11 days for large model with 8",
+   "RTX 2080 Ti GPUs in mixed precision.",
+   "33k steps, where the learning rate is warmed-up",
+   "and Ba, 2015) with batch size of 256.",
+   "which contains about 3,000M tokens.",
+   "CorefBERTBASE                         110M"
+  ]
+ },
+ "WQPGDJU6#1": {
+  "label": "CorefBERT (large)",
+  "quotes": [
+   "base model and 11 days for large model with 8",
+   "RTX 2080 Ti GPUs in mixed precision.",
+   "33k steps, where the learning rate is warmed-up",
+   "CorefBERTLARGE                        340M"
+  ]
+ },
+ "62ETFNBN#0": {
+  "label": "BERTEM+MTB",
+  "quotes": [
+   "we generate 600 million relation statement pairs from English Wikipedia",
+   "by initializing the Transformer weights to the weights from BERTLARGE",
+   "Batch size: 2,048 • Number of steps: 1 million"
+  ]
+ },
+ "62ETFNBN#1": {
+  "label": "BERTEM / BERTEM+MTB (task fine-tuning)",
+  "quotes": [
+   "Training Epochs: 1 to 10",
+   "Batch Size (supervised): 64",
+   "Batch Size (few shot): 256"
+  ]
+ },
+ "38YVNXFQ#0": {
+  "label": "RAG4RE",
+  "quotes": [
+   "these language models have undergone evaluation utilizing a setup com- prising 4 GPUs, with each GPU boasting a memory capacity of 12 GB in the NVIDIA system",
+   "integrating various LLMs, such as Flan T5 (XL and XXL), Llama2-7b, and Mistral-7B-Instruct-v0.2 models"
+  ]
+ },
+ "RVS2LNDZ#0": {
+  "label": "PL-Marker (SciBERT)",
+  "quotes": [
+   "Google Colaboratory as an IDE, and it is executeTTdhheeonffrraaammTee4wwGoorrPkkUiis",
+   "BERT is pre-trained unsupervised on 1.14 million Semantic Scholar journals"
+  ]
+ },
+ "R5ADR6E3#0": {
+  "label": "Self-Prompting (ChatGPT)",
+  "quotes": [
+   "we employed ChatGPT with the API version gpt-3.5-turbo-0301",
+   "totaling approximately $0.264 for around 600 samples per relation",
+   "the full data generation cost is estimated at $30",
+   "Total  150.89  56.77  207.66 0.26443"
+  ]
+ },
+ "R5ADR6E3#1": {
+  "label": "Self-Prompting (Qwen 1.8B/7B/14B)",
+  "quotes": [
+   "The Qwen series models (1.8B, 7B, and 14B parameters) demonstrated clear enhancements using Self-Prompting"
+  ]
+ },
+ "24V57ZNG#0": {
+  "label": "VM-HAN",
+  "quotes": [
+   "All experiments were conducted on a server with one GPU (Tesla V100). The BERT version is bert-base-uncased",
+   "The learning rate is 2e-5, and batch size is 16",
+   "Our model demonstrates significantly reduced training time compared to BE"
+  ]
+ },
+ "KCJV4EVD#0": {
+  "label": "MAQInstruct",
+  "quotes": [
+   "MAQInstruct is conducted on a 4×A10080G setup",
+   "a batch size of 16, and a gradient accumulation of 2",
+   "the model is trained for 20 epochs. The results reported in the experiment are the averages of 5 different random seeds",
+   "ChatGLM3 (ChatGLM3-6b), Qwen (Qwen-7B-Chat), and Llama2 (Llama2-7B-Chat)"
+  ]
+ },
+ "KCJV4EVD#1": {
+  "label": "MAQInstruct (Llama2)",
+  "quotes": [
+   "Using an A100-80G GPU for inference with the same base model, Llama2",
+   "#doc  #mention #query cost(min)  710  17,780  631,486  16  710  17,780  631,486  813  710  17,780  17,780  25"
+  ]
+ },
+ "EYRN53HP#0": {
+  "label": "RELATE (MedGemma 27B)",
+  "quotes": [
+   "We experimented with MedGemma (4B), LLaMA2 (7B), LLaMA3 (8B), LLaMA3 (70B), MedGemma (27B), and OpenAI GPT-4o-mini",
+   "we only report results using MedGemma (27B) in this work"
+  ]
+ },
+ "EYRN53HP#1": {
+  "label": "SapBERT (fine-tuned, RELATE retrieval)",
+  "quotes": [
+   "We initialized the model with BiomedNLP-PubMedBERT-base-uncased-abstract -fulltext",
+   "Training was carried out for 10 epochs with a batch size of 256"
+  ]
+ },
+ "CW7AU8GY#0": {
+  "label": "IPED",
+  "quotes": [
+   "Training Time means the time (seconds) to train one epoch",
+   "All experiments are conducted on a single GeForce RTX 3090 with default configuration",
+   "IPED[σ=5]  887",
+   "5636 5636 5636  22.1 / 4.7 94.0  102",
+   "we utilize the cased base version of BERT"
+  ]
+ },
+ "CW7AU8GY#1": {
+  "label": "IPED",
+  "quotes": [
+   "Infer. Time (1/8) donates the time (ms) to process each sentence with the batch sizes of 1 and 8, respectively",
+   "22.1 / 4.7 94.0",
+   "33.4 / 7.2 94.2",
+   "30.1 / 7.7 93.1 35.5 / 8.7 93.3 40.6 / 10.2 93.4"
+  ]
+ },
+ "MA9UPT9Z#0": {
+  "label": "GenKGC",
+  "quotes": [
+   "The time under RTX 3090 is used to estimate the speed of training and inference given a single (entity,relation) pair on OpenBG500",
+   "0.08ms 72ms 2.35ms",
+   "pre-trained models (BERT or BART) only utilize 110M parameters",
+   "We adopt BART-base as our backbone"
+  ]
+ },
+ "MA9UPT9Z#1": {
+  "label": "GenKGC",
+  "quotes": [
+   "0.02s 10100s 0.96s"
+  ]
+ },
+ "2ZHQ5DPN#0": {
+  "label": "A-GCN + BERT (base)",
+  "quotes": [
+   "All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second)",
+   "110M 26.4 110M 25.1 110M 26.4 110M 25.1",
+   "112M 23.1 112M 23.0 112M 23.1 112M 23.0",
+   "16, 32, 64, 128"
+  ]
+ },
+ "2ZHQ5DPN#1": {
+  "label": "A-GCN + BERT (large)",
+  "quotes": [
+   "All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second)",
+   "337M 8.6 337M 8.1 337M 8.6 337M 8.1",
+   "339M 7.4 339M 7.2 339M 7.4 339M 7.2"
+  ]
+ },
+ "2ZHQ5DPN#2": {
+  "label": "A-GCN + BERT (base)",
+  "quotes": [
+   "All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second)",
+   "110M 52.2 110M 50.4 110M 52.2 110M 50.4",
+   "112M 47.9 112M 47.2 112M 47.9 112M 47.2",
+   "112M 23.1 112M 23.0 112M 23.1 112M 23.0"
+  ]
+ },
+ "2ZHQ5DPN#3": {
+  "label": "A-GCN + BERT (large)",
+  "quotes": [
+   "All models are performed on an NVIDIA Tesla V100 GPU.",
+   "Table 7: Numbers of trainable parameters (Para.) in different models and the inference speed (sentences per second)",
+   "337M 16.9 337M 16.6 337M 16.9 337M 16.6",
+   "339M 15.8 339M 15.5 339M 15.8 339M 15.5",
+   "339M 7.4 339M 7.2 339M 7.4 339M 7.2"
+  ]
+ },
+ "DERMVLZK#0": {
+  "label": "TIJERE (SecureBERT+-BiGRU-CRF and compared architectures)",
+  "quotes": [
+   "GPU type  NVIDIA Tesla T4",
+   "The models have execution times ranging from approximately 72 to 84 min",
+   "The BERT-CRF model has the shortest execution time at approximately 72 min",
+   "number of epochs  3",
+   "batch size  16"
+  ]
+ },
+ "YLQ22L9F#0": {
+  "label": "ATLOP (SLM)",
+  "quotes": [
+   "Our hardware environment consists of",
+   "an A100 with 40GB GPU, and the LLaMA3-8B",
+   "Table 11: Analysis the SLM training time and LLM inference time (hours).",
+   "ATLOP+Ref iner            2.23                     -               2.23",
+   "num_train_epochs = 30"
+  ]
+ },
+ "YLQ22L9F#1": {
+  "label": "Eider (SLM)",
+  "quotes": [
+   "an A100 with 40GB GPU, and the LLaMA3-8B",
+   "Eider+Ref iner            1.61                 0.44                1.61                           16.48",
+   "DREEAM                    1.61                     -                2.1"
+  ]
+ },
+ "YLQ22L9F#2": {
+  "label": "DREEAM (SLM)",
+  "quotes": [
+   "an A100 with 40GB GPU, and the LLaMA3-8B",
+   "DREEAM+Ref iner           2.15                                     2.15",
+   "0.52                                               19.48",
+   "num_train_epochs(teacher) = 30",
+   "num_train_epochs(student) = 10"
+  ]
+ },
+ "YLQ22L9F#3": {
+  "label": "Refiner (LLaMA3-8B, with task distribution)",
+  "quotes": [
+   "an A100 with 40GB GPU, and the LLaMA3-8B",
+   "Eider+Ref iner            1.61                 0.44                1.61                           16.48",
+   "Self-supervision prompting           1.21             -",
+   "4.96 33.34 34.01                                 1.21 41.67"
+  ]
+ },
+ "YLQ22L9F#4": {
+  "label": "Refiner w/o task distribution (LLaMA3-8B, direct inference)",
+  "quotes": [
+   "an A100 with 40GB GPU, and the LLaMA3-8B",
+   "Only-LLM                           28.69              -",
+   "28.77              -",
+   "100.91 24.17 27.65                                 28.69 30.48  42.43"
+  ]
+ },
+ "YLQ22L9F#5": {
+  "label": "Only-LLM (GPT-3.5-turbo)",
+  "quotes": [
+   "24.21       100.91",
+   "3.5-turbo-0613 for Only-LLM Template"
+  ]
+ },
+ "9EIUB54G#0": {
+  "label": "LUKE",
+  "quotes": [
+   "Xeon Platinum 8168 CPUs and 16 NVIDIA Tesla",
+   "V100 GPUs. The training takes approximately 30",
+   "The total number of parameters is approximately 483 M",
+   "The model is trained via iterations over Wikipedia pages in a random order for 200K steps",
+   "Batch size                             2048",
+   "proximately 3.5 billion words and 11 million entity"
+  ]
+ },
+ "9EIUB54G#1": {
+  "label": "LUKE (TACRED fine-tuning)",
+  "quotes": [
+   "with two Intel Xeon E5-2698 v4 CPUs and eight",
+   "Number of GPUs         1       190min      203min",
+   "Batch size             4          32           8             32",
+   "Training epochs        3           5           5"
+  ]
+ },
+ "VVJBIGI3#0": {
+  "label": "GLiREL",
+  "quotes": [
+   "The batch size was 8, with total number of steps set to 20,000. All experiments were carried out using one NVIDIA Tesla T4 GPU.",
+   "GLiREL has 467M parameters in total.",
+   "We choose DeBERTa V3-large as the encoder model"
+  ]
+ },
+ "VVJBIGI3#1": {
+  "label": "GLiREL",
+  "quotes": [
+   "We run inference for each model on both GPU (one Tesla T4) and CPU.",
+   "GLiREL 83.67 47.60 87.60 41.07",
+   "m = 10 and batch size of 32."
+  ]
+ },
+ "F74N5LGN#0": {
+  "label": "DiscReT (DistilmBERT)",
+  "quotes": [
+   "The fine-tuning process for these models, per epoch, was around 1 hour for DistilmBERT, 2 hours for mBERT, and 2 hours 10 minutes for XLM-RoBERTa, on a GPU cluster with 4 Nvidia Geforce GTX 1080TI graphics cards.",
+   "Each classification model is trained for 10 epochs, keeping the best result out of the 10 epochs, based on the development set.",
+   "The base and cased model has 6 layers, 12 heads, and 134M parameters."
+  ]
+ },
+ "F74N5LGN#1": {
+  "label": "DiscReT (mBERT)",
+  "quotes": [
+   "The fine-tuning process for these models, per epoch, was around 1 hour for DistilmBERT, 2 hours for mBERT, and 2 hours 10 minutes for XLM-RoBERTa, on a GPU cluster with 4 Nvidia Geforce GTX 1080TI graphics cards.",
+   "Each classification model is trained for 10 epochs, keeping the best result out of the 10 epochs, based on the development set.",
+   "The base and cased version of the model contains 12 layers, 12 heads, and 177M parameters."
+  ]
+ },
+ "F74N5LGN#2": {
+  "label": "DiscReT (XLM-RoBERTa)",
+  "quotes": [
+   "The fine-tuning process for these models, per epoch, was around 1 hour for DistilmBERT, 2 hours for mBERT, and 2 hours 10 minutes for XLM-RoBERTa, on a GPU cluster with 4 Nvidia Geforce GTX 1080TI graphics cards.",
+   "Each classification model is trained for 10 epochs, keeping the best result out of the 10 epochs, based on the development set.",
+   "The base version of the model has 12 layers and 279M parameters."
+  ]
+ },
+ "FPTFHHZ3#0": {
+  "label": "KnowQA (Flan-T5-Large, fine-tuned)",
+  "quotes": [
+   "During the fine-tuning process, we set the batch size as 4, the gradient accummulation steps as 4, the learning rate as 5e − 5, and the number of epochs as 5",
+   "The main experiments were conducted on a single GeForce RTX 3090 graphic card.",
+   "Flan-T5Large under fine-tuning settings"
+  ]
+ },
+ "FPTFHHZ3#1": {
+  "label": "KnowQA (Flan-T5-XL, zero-shot)",
+  "quotes": [
+   "We also conducted experiments using Flan-T5XL under zero-shot",
+   "The main experiments were conducted on a single GeForce RTX 3090 graphic card."
+  ]
+ },
+ "FPTFHHZ3#2": {
+  "label": "KnowQA (GPT-3.5, zero-shot)",
+  "quotes": [
+   "we experimented with GPT-3.5 (gpt-3.5-turbo0125) under the zero-shot setting from its official API"
+  ]
+ },
+ "AHV25EAR#0": {
+  "label": "SpERT (SciBERT) on ChatGPT-annotated data",
+  "quotes": [
+   "We trained for 20 epochs with 0.1 dropout rate. Experiments were run on NVIDIA A100-SXM4-40GB GPU device.",
+   "we query ChatGPT on 3373 sentences from AECO abstracts"
+  ]
+ },
+ "AHV25EAR#1": {
+  "label": "ChatGPT annotation (few-shot)",
+  "quotes": [
+   "For each prompt configuration, we query ChatGPT on 3373 sentences from AECO abstracts",
+   "Due to OpenAI API maximum request tokens limit, these are sent in batches of 10 sentences each."
+  ]
+ },
+ "3Q3JPYIP#0": {
+  "label": "LLM-OREF (LLaMA-2-7B)",
+  "quotes": [
+   "All models are trained for one epoch using LoRA with r=64 and α=64.",
+   "All experiments are conducted on two NVIDIA H100 (80GB).",
+   "We compare our LLM-OREF (based on LLaMA-2-7B"
+  ]
+ },
+ "3Q3JPYIP#1": {
+  "label": "LLM-OREF (Qwen2.5-14B)",
+  "quotes": [
+   "All models are trained for one epoch using LoRA with r=64 and α=64.",
+   "All experiments are conducted on two NVIDIA H100 (80GB).",
+   "Qwen2.5-14B (Yang et al., 2025))"
+  ]
+ },
+ "KZMYRNGX#0": {
+  "label": "Xunzi-Qwen1.5-14B (fine-tuned)",
+  "quotes": [
+   "with a dual A800 GPU cluster and CUDA 12.2 acceleration for computational efficiency",
+   "Value 3.0 4.0 4096 5e-5 0",
+   "this study fine-tuned and evaluated models using 4000 samples of Simplified Chinese glyphs",
+   "with parameter scales of 7B and 14B"
+  ]
+ },
+ "KZMYRNGX#1": {
+  "label": "Xunzi-Qwen2-7B / Qwen2-7B (fine-tuned)",
+  "quotes": [
+   "with a dual A800 GPU cluster and CUDA 12.2 acceleration for computational efficiency",
+   "Value 3.0 4.0 4096 5e-5 0",
+   "this study fine-tuned and evaluated models using 4000 samples of Simplified Chinese glyphs",
+   "We conduct horizontal comparisons with the Qwen series models (7B and 14B parameters)"
+  ]
+ },
+ "KZMYRNGX#2": {
+  "label": "GPT-4 / DeepSeek (API)",
+  "quotes": [
+   "we assess performance using API calls to billion-parameter models, specifically GPT-4 and DeepSeek"
+  ]
+ },
+ "UQ8QE377#0": {
+  "label": "SpERT",
+  "quotes": [
+   "a batch size of B=2, and width embeddings w of 25 dimensions.",
+   "choose the number of epochs (20)",
+   "in a total 110M parameters."
+  ]
+ },
+ "HTQYSA9L#0": {
+  "label": "PAIE (base)",
+  "quotes": [
+   "We train each large model on single NVIDIA-V100 GPU and each base model on a single NVIDIA-1080Ti GPU.",
+   "16 (ACE05) / 4 (Others) 0.01 10000",
+   "For each setting, we train models with 5 fixed seeds [13, 21, 42, 88, 100] and 3 learning rates"
+  ]
+ },
+ "HTQYSA9L#1": {
+  "label": "PAIE (large)",
+  "quotes": [
+   "We train each large model on single NVIDIA-V100 GPU and each base model on a single NVIDIA-1080Ti GPU.",
+   "16 (ACE05) / 4 (Others) 0.01 10000",
+   "For each setting, we train models with 5 fixed seeds [13, 21, 42, 88, 100] and 3 learning rates"
+  ]
+ },
+ "HTQYSA9L#2": {
+  "label": "PAIE (base)",
+  "quotes": [
+   "Table 7: Inference time (second) for different models on test set of ACE05, RAMS, WIKIEVENTS. Experiments are run on one same NVIDIA-1080Ti GPU.",
+   "2.9 8.4 19.0 38.6 8.4 18.3"
+  ]
+ },
+ "HTQYSA9L#3": {
+  "label": "PAIE (large)",
+  "quotes": [
+   "Table 7: Inference time (second) for different models on test set of ACE05, RAMS, WIKIEVENTS. Experiments are run on one same NVIDIA-1080Ti GPU.",
+   "2.9 8.4 19.0 38.6 8.4 18.3"
+  ]
+ },
+ "CB6GCZG3#0": {
+  "label": "CP (contrastive pre-training)",
+  "quotes": [
+   "We use four Nvidia 2080Ti GPUs to pre-train models. Pretraining MTB takes 30, 000 training steps and approximately 24 hours. Pre-training our model takes 3, 500 training steps and approximately 12 hours.",
+   "so they both hold 110M parameters approximately.",
+   "we get a pre-training dataset containing 744 relations and 867, 278 sentences.",
+   "CP\n3 × 10−5 2048 64 0.7"
+  ]
+ },
+ "CB6GCZG3#1": {
+  "label": "MTB (re-implemented pre-training)",
+  "quotes": [
+   "We use four Nvidia 2080Ti GPUs to pre-train models. Pretraining MTB takes 30, 000 training steps and approximately 24 hours. Pre-training our model takes 3, 500 training steps and approximately 12 hours.",
+   "so they both hold 110M parameters approximately.",
+   "we get a pre-training dataset containing 744 relations and 867, 278 sentences.",
+   "MTB\n3 × 10−5 256 64 0.7"
+  ]
+ },
+ "CB6GCZG3#2": {
+  "label": "CP / MTB / BERT (supervised RE fine-tuning)",
+  "quotes": [
+   "Supervised RE\n3 × 10−5 64 6 100 768",
+   "so they both hold 110M parameters approximately.",
+   "we run each experiment 5 times using 5 different seeds"
+  ]
+ },
+ "BKBZYRUX#0": {
+  "label": "BioREDirect",
+  "quotes": [
+   "We utilized Nvidia V100 and A100 GPUs for our experiments. Batch sizes of 4 and 8 were run on V100 GPUs, while a batch size of 16 required A100 GPUs for fine-tuning the model.",
+   "epoch counts (5, 10, and 20), batch sizes (4, 8, and 16)",
+   "were conducted ten times using different random seeds"
+  ]
+ },
+ "BKBZYRUX#1": {
+  "label": "LLama3.2-11B + fine-tune",
+  "quotes": [
+   "All fine-tuning of LLama was performed using A100 GPUs",
+   "the batch size to 4, the number of epochs to 5, learning rate to 1e-4, and used 4-bit QLora quantization",
+   "LLama3.2-11B + fine-tune"
+  ]
+ },
+ "BKBZYRUX#2": {
+  "label": "GPT-3.5 + fine-tune",
+  "quotes": [
+   "ChatGPT models were fine-tuned with OpenAI playground"
+  ]
+ },
+ "W8INATCW#0": {
+  "label": "LLaMA-2 7B (SFT)",
+  "quotes": [
+   "fine-tuning using 200 training documents for 3 epochs requires approximately 72 hours for LLaMA-2 7B",
+   "4-bit quantization is used to save memory space, and LoRA with 64 attention dimension"
+  ]
+ },
+ "W8INATCW#1": {
+  "label": "RoBERTa-base baseline",
+  "quotes": [
+   "The training and inference time in total varies from 30 minutes to 2.5 hours depending on the relation type.",
+   "For coreference, temporal, and causal resolutions, we train the model for 50 epochs.",
+   "while only about one hour is needed for the \\textit{roberta-base} baseline model"
+  ]
+ },
+ "W8INATCW#2": {
+  "label": "GPT-3.5 (gpt-3.5-turbo-16k) prompting",
+  "quotes": [
+   "It takes around 48 - 60 hours to run though the test set of \\mavenere for inference with \\textit{gpt-3.5-turbo-16k}.",
+   "The total cost is around \\$1650, resulting \\$330 on average for each different prompt pattern used, \\$0.385 on average for annotating a document."
+  ]
+ },
+ "W8INATCW#3": {
+  "label": "LLaMA-2 7B prompting",
+  "quotes": [
+   "It takes around 36 - 48 hours to run though the test set of \\mavenere for inference with \\textit{Llama-2-7b-chat-hf}."
+  ]
+ },
+ "U3EPVFBC#0": {
+  "label": "REBEL (pre-training on silver data)",
+  "quotes": [
+   "Experiments were performed using a single NVIDIA 3090 GPU with 64GB of RAM",
+   "Time per epoch 30 sec 8 min 2 min 1 min 8.5 min 9 hours",
+   "Max epochs 33 42 20 25 6 3",
+   "We ﬁne-tune REBEL (using BART-large as the base model) on the silver dataset for 6 epochs.",
+   "of parameters for REBEL is the same as for BARTlarge, 406M parameters"
+  ]
+ },
+ "U3EPVFBC#1": {
+  "label": "REBEL (fine-tuning)",
+  "quotes": [
+   "Experiments were performed using a single NVIDIA 3090 GPU with 64GB of RAM",
+   "Time per epoch 30 sec 8 min 2 min 1 min 8.5 min 9 hours",
+   "Max epochs 33 42 20 25 6 3",
+   "Batch size 32 24 32 32 32 32",
+   "of parameters for REBEL is the same as for BARTlarge, 406M parameters"
+  ]
+ },
+ "5QY6CNZR#0": {
+  "label": "DiffFSRE",
+  "quotes": [
+   "The experiments are deployed on 8 Tesla V100 32 GB GPUs.",
+   "The training timestep is configured as 1000."
+  ]
+ },
+ "4ARX9UN2#0": {
+  "label": "KECPM",
+  "quotes": [
+   "we employ T5large as our feature extractor",
+   "the mini-batch size is configured to be 6. Our model undergoes training for 30 epochs"
+  ]
+ },
+ "4ARX9UN2#1": {
+  "label": "KECPM knowledge ingestion (ChatGPT)",
+  "quotes": [
+   "we utilize ChatGPT with the GPT-3.5-turbo version and set the sampling temperature to 0"
+  ]
+ },
+ "BCCMRHG7#0": {
+  "label": "GPT+ASP (fine-tuned GPT-4o)",
+  "quotes": [
+   "Fine-tuning GPT-4o on 400 training samples for the ADE dataset for 5 epochs takes ≈15 minutes, with evaluation of the full test set taking an additional 15 minutes.",
+   "which has approximately 1.76 trillion parameters",
+   "with 5 epochs, a batch size of 1, and a learning rate multiplier of 2",
+   "performed on a MacBook Pro with an Apple M3 Max chip. The fine-tuning and JERE tasks were run on OpenAI’s servers"
+  ]
+ },
+ "MFY3VDY6#0": {
+  "label": "ReLiKS (NYT RE)",
+  "quotes": [
+   "NYT (RE) 2 h 7 h 10 h 23 h 34 h 3090",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKS 33M + 141M",
+   "Training Steps 50000 750,000 1,000 600,000",
+   "Training Steps 110,000 5000 40,000"
+  ]
+ },
+ "MFY3VDY6#1": {
+  "label": "ReLiKS (REBEL cIE)",
+  "quotes": [
+   "REBEL (cIE) 6 h 20 h 30 h 3 d 18.5 d V100",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKS 33M + 141M",
+   "Training Steps 50000 750,000 1,000 600,000"
+  ]
+ },
+ "MFY3VDY6#2": {
+  "label": "ReLiKB (NYT RE)",
+  "quotes": [
+   "NYT (RE) 2 h 7 h 10 h 23 h 34 h 3090",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKB 33M + 183M",
+   "Training Steps 50000 750,000 1,000 600,000",
+   "Training Steps 110,000 5000 40,000"
+  ]
+ },
+ "MFY3VDY6#3": {
+  "label": "ReLiKB (REBEL cIE)",
+  "quotes": [
+   "REBEL (cIE) 6 h 20 h 30 h 3 d 18.5 d V100",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKB 33M + 183M",
+   "Training Steps 50000 750,000 1,000 600,000"
+  ]
+ },
+ "MFY3VDY6#4": {
+  "label": "ReLiKL (NYT RE)",
+  "quotes": [
+   "NYT (RE) 2 h 7 h 10 h 23 h 34 h 3090",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKL 33M + 434M",
+   "Training Steps 50000 750,000 1,000 600,000",
+   "Training Steps 110,000 5000 40,000"
+  ]
+ },
+ "MFY3VDY6#5": {
+  "label": "ReLiKL (REBEL cIE)",
+  "quotes": [
+   "REBEL (cIE) 6 h 20 h 30 h 3 d 18.5 d V100",
+   "We train every model on a single NVIDIA RTX 4090 graphic card with 24GB of VRAM.",
+   "Table 6: Training and inference times for ReLiK on a single NVIDIA RTX 4090 GPU. Retriever times are reported separately, as they are shared across Reader sizes. The total time for any model size X is Retriever + ReLiKX.",
+   "ReLiKL 33M + 434M",
+   "Training Steps 50000 750,000 1,000 600,000"
+  ]
+ },
+ "Z3CRIHLM#0": {
+  "label": "TacoERE (PLMs)",
+  "quotes": [
+   "Each training and testing process is running on two NVIDIA GeForce RTX 3090 GPU."
+  ]
+ },
+ "Z3CRIHLM#1": {
+  "label": "TacoERE (LLMs)",
+  "quotes": [
+   "For LLMs implementation, we use the model API provided by OpenAI"
+  ]
+ },
+ "ZBGQMNX7#0": {
+  "label": "MatSciRE PNM (MatBERT)",
+  "quotes": [
+   "We experiment on NVIDIA Tesla K40m GPU with 12GB RAM",
+   "All methods took less than 4 GPU hours for training.",
+   "num_epochs = \"50\", \"batch_size\" = \"32\"",
+   "We use BERT-base uncased model with (L = 12, H = 768, A = 12, Total Parameters = 110M)"
+  ]
+ },
+ "EGQ3DWPX#0": {
+  "label": "PL-Marker (RE, BASE encoder)",
+  "quotes": [
+   "we compare the models’ inference speed on an A100 GPU with a batch size of 32",
+   "PL-Marker 69.3 211.7 52.8 190.9"
+  ]
+ },
+ "EGQ3DWPX#1": {
+  "label": "PL-Marker (RE)",
+  "quotes": [
+   "10 for all the RE models",
+   "Hence, we choose a batch size",
+   "of 8 for all the datasets",
+   "We run all experiments with 5 different seeds"
+  ]
+ },
+ "XGYX5TND#0": {
+  "label": "REDSandT",
+  "quotes": [
+   "NVIDIA’s GeForce GTX 1080 with 8GB. Training time takes ∼100min/epoch.",
+   "We select batch size=32 among {8, 16, 32}, epochs=3 among {3, 4}",
+   "which consists of 12 layers, 12 attention heads, and 110M parameters",
+   "There are 522,611 (172,448) sentences"
+  ]
+ },
+ "HW4HMSEY#0": {
+  "label": "Kastor2.0 (BART-base models)",
+  "quotes": [
+   "We used the BART-base (140M parameters) pre-trained model.",
+   "finetuned on a single Nvidia Tesla V100 GPU",
+   "1,000 steps of warmup",
+   "D10, containing 12,000 examples"
+  ]
+ },
+ "78U52PL6#0": {
+  "label": "gpt-4",
+  "quotes": [
+   "gpt-4 reaching 3.98 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#1": {
+  "label": "gpt-4o",
+  "quotes": [
+   "gpt-4o and gpt-4o-mini achieve lower latencies of 1.86 and 2.31 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#2": {
+  "label": "gpt-4o-mini",
+  "quotes": [
+   "gpt-4o and gpt-4o-mini achieve lower latencies of 1.86 and 2.31 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#3": {
+  "label": "gemini-1.5-flash-8b",
+  "quotes": [
+   "gemini-1.5-flash-8b achieving 0.57 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#4": {
+  "label": "gemini-1.5-flash",
+  "quotes": [
+   "by gemini-1.5-flash at 0.91 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#5": {
+  "label": "llama3.1-405b",
+  "quotes": [
+   "llama3.1-405b reaching 3.36 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#6": {
+  "label": "llama3.2-3b",
+  "quotes": [
+   "llama3.2-3b and llama3.2-90b-vision demonstrate latencies of 2.23 and 2.77 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "78U52PL6#7": {
+  "label": "llama3.2-90b-vision",
+  "quotes": [
+   "llama3.2-3b and llama3.2-90b-vision demonstrate latencies of 2.23 and 2.77 seconds",
+   "API: We utilize the latest APIs and libraries provided by each model’s developers."
+  ]
+ },
+ "ZVHXFH9Y#0": {
+  "label": "Llama 3.1 8B LoRA fine-tuned",
+  "quotes": [
+   "Max Steps 200",
+   "Effective Batch Size 8",
+   "Base Model Meta-Llama-3.1-8B-Instruct",
+   "Training is performed separately for each dataset level (inline, listing_coarse, listing, yaml) with 5 different random seeds."
+  ]
+ },
+ "ZVHXFH9Y#1": {
+  "label": "Llama-3-8B-Instruct few-shot",
+  "quotes": [
+   "Specifically, we use Llama-3-8B-Instruct.",
+   "capable of running on consumer-grade GPUs"
+  ]
+ },
+ "LGU8LGES#0": {
+  "label": "ASP+T5-base (CoNLL04)",
+  "quotes": [
+   "One single A100-40GB GPU is used for train-",
+   "It takes around 0.1",
+   "seconds for base-scale models and 1 second per",
+   "we train 100 epochs with batch size 8",
+   "the training (922 sentences)",
+   "{T5,T0,flan-T5}-{11B,XXL} have 220 million,"
+  ]
+ },
+ "LGU8LGES#1": {
+  "label": "ASP+T0-3B (CoNLL04)",
+  "quotes": [
+   "are required to train models that use 3B or XL.",
+   "updating step for {3B,11B,XXL} models.",
+   "770 million, 3 billion, and 11 billion parameters",
+   "we train 100 epochs with batch size 8",
+   "the training (922 sentences)"
+  ]
+ },
+ "LGU8LGES#2": {
+  "label": "ASP+T5-large",
+  "quotes": [
+   "One single A100-40GB GPU is used for train-",
+   "770 million, 3 billion, and 11 billion parameters",
+   "we train 100 epochs with batch size 8"
+  ]
+ },
+ "LGU8LGES#3": {
+  "label": "ASP+T5-3B (ACE05)",
+  "quotes": [
+   "are required to train models that use 3B or XL.",
+   "updating step for {3B,11B,XXL} models.",
+   "we train 100 epochs with batch size 8"
+  ]
+ },
+ "K6TIXUKZ#0": {
+  "label": "ATG",
+  "quotes": [
+   "We train it for a max-\nimum of 70k steps using AdamW",
+   "We use De-\nBERTa (He, Gao, and Chen 2021) for Conll-04 and ACE 05\nand SciBERT (Beltagy, Lo, and Cohan 2019) for SciERC"
+  ]
+ },
+ "U37WIMVG#0": {
+  "label": "LLaMA2-7B-Chat DPO sample generator",
+  "quotes": [
+   "we used LLaMA2-7bChat (Touvron et al., 2023) in our experiments",
+   "we use LoRA to accomplish DPO fine-tuning of LLMs. We set truncation length = 1024, learning rate = 5e-5, batch size = 4, epoch = 20."
+  ]
+ },
+ "U37WIMVG#1": {
+  "label": "KnowPrompt / RetrievalRE on generated samples",
+  "quotes": [
+   "use RoBERTA_LARGE (Liu et al., 2019) in all the experiments for a fair comparison"
+  ]
+ },
+ "68L4FK23#0": {
+  "label": "LMRC pre-classifier (RCP stage)",
+  "quotes": [
+   "RoBERTalarge (Liu et al., 2019) is chosen as the foundational PLM encoder",
+   "We train and evaluate the pre-classifier on a single NVIDIA A100 GPU during the RCP stage",
+   "4 20, 30, 40 {5, 3, 1}e-5"
+  ]
+ },
+ "68L4FK23#1": {
+  "label": "LMRC RC stage (LLaMA2-7B/13B-Chat, LLaMA3/3.1-8B-Instruct)",
+  "quotes": [
+   "fine-tune LLMs on 4 NVIDIA A100",
+   "LMRC LLaMA2-7B-Chat LMRC LLaMA2-13B-Chat LMRC LLaMA3-8B-Instruct LMRC LLaMA3.1-8B-Instruct",
+   "Table 8: Settings for LoRA fine-tuning. (Pre stands for preliminary experiment)"
+  ]
+ },
+ "68L4FK23#2": {
+  "label": "GPT-3.5-turbo-16k / GPT-4-turbo (3-shot, +LMRC)",
+  "quotes": [
+   "Considering budget constraints, our experimental analysis is conducted on a randomly selected subset of 100 documents from the DocRED development set."
+  ]
+ },
+ "L9IRLA7C#0": {
+  "label": "R1-RE-7B",
+  "quotes": [
+   "Training was conducted on\na cluster with eight NVIDIA A100 (80 GB) GPUs.",
+   "total_training_steps\n400\n600",
+   "train_batch_size\n32\n16",
+   "RE-7B substantially outper-\nforms its backbone (Qwen-2.5-7B-Instruct)"
+  ]
+ },
+ "L9IRLA7C#1": {
+  "label": "R1-RE-8B",
+  "quotes": [
+   "Training was conducted on\na cluster with eight NVIDIA A100 (80 GB) GPUs.",
+   "total_training_steps\n400\n600",
+   "R1-RE-8B (MDKG)"
+  ]
+ },
+ "L9IRLA7C#2": {
+  "label": "SFT baselines (SFT-7B / SFT-8B)",
+  "quotes": [
+   "total_training_steps\n400\n600",
+   "train_batch_size\n32\n16",
+   "training the SFT baselines with LLamMA-Factory frame-\nwork"
+  ]
+ },
+ "9KV3ZD4I#0": {
+  "label": "WAVE-CRE",
+  "quotes": [
+   "we used a single NVIDIA A100 for all methods",
+   "Our proposed model has in total 114M parameters",
+   "rameters is thus only 3.8M. Training on the FewRel dataset took approximately 7 hours, while for the TACRED dataset, it took approximately 3 hours using our method."
+  ]
+ },
+ "8UZS8J6U#0": {
+  "label": "Minion (BERT)",
+  "quotes": [
+   "All BERT-based experiments were performed on an NVIDIA RTX 3090 GPU with 24GB of memory",
+   "Minion 65.58 109.10",
+   "same batch size of 16 and BERT as the backbone model on a Tesla P100-PCIE with16GB VRAM",
+   "we conduct 6 independent runs with different random seeds"
+  ]
+ },
+ "8UZS8J6U#1": {
+  "label": "Minion (LLM2Vec LLaMA3-8B / Mistral-7B / LLaMA2-7B)",
+  "quotes": [
+   "experiments using the LLME backbone were conducted on an NVIDIA A100 GPU with 80GB of VRAM",
+   "Lora config target modules"
+  ]
+ },
+ "6DIZR8ZU#0": {
+  "label": "GPT-RE (text-davinci-003 ICL)",
+  "quotes": [
+   "we select “text-davinci-003” with maximal 4,097 input tokens",
+   "2,717 (2,717) 15,509 (1,600) 4,088 (4,088) 24,420 (2,442)",
+   "Due to the cost of running the model in the API with GPT-3, in our main results, we sample a subset"
+  ]
+ },
+ "6DIZR8ZU#1": {
+  "label": "PURE fine-tuned retriever / baseline (GPT-RE_FT)",
+  "quotes": [
+   "We used 2 NVIDIA RTX3090 for training.",
+   "scibert-scivocabuncased (Beltagy et al., 2019) as the base encoder for SciERC and bert-base-uncased"
+  ]
+ },
+ "F9ZCQS2K#0": {
+  "label": "Poincaré Event Embeddings (static RoBERTa)",
+  "quotes": [
+   "The entire training of the Poincaré event embeddings (static RoBERTa) only takes about 4 minutes (single Nvidia RTX 2080 Ti, 20 epochs).",
+   "the Poincaré event embeddings (static RoBERTa) are trained with a shallow network with just 1.5k parameters"
+  ]
+ },
+ "F9ZCQS2K#1": {
+  "label": "TempRel HGRU (static RoBERTa)",
+  "quotes": [
+   "The training time of the proposed TempRel HGRU (static RoBERTa) is about 2 minutes per epoch on the MATRES dataset (single Nvidia RTX 2080Ti GPU, batch_size=250). Evaluation on the validation set takes around 23 seconds. The best validation score tends to appear at around the 10th epoch."
+  ]
+ },
+ "F9ZCQS2K#2": {
+  "label": "TempRel HGRU (RoBERTa fine-tuning)",
+  "quotes": [
+   "Our HGRU with RoBERTa ﬁne-tuning takes about 32 minutes per training and validation epoch to train on a single Nvidia RTX 3090 GPU. The best validation score also tends to appear at around the 10th epoch.",
+   "We use the RoBERTa base model"
+  ]
+ },
+ "L3T33GNU#0": {
+  "label": "SiftingLogic (Llama3.1-8B + Llama3.3-70B)",
+  "quotes": [
+   "Both models are Q6_K-quantized and run via llama-cpp-python on an NVIDIA A100 GPU.",
+   "found Llama3.18B best suited for structured JSON output. Hence, we pick Llama3.3-70B (MetaAI, 2024b) as the large LLM"
+  ]
+ },
+ "JYDBKKGZ#0": {
+  "label": "APO (DSPy MIPROv2 / APE / TextGrad) prompt optimization + extraction",
+  "quotes": [
+   "In this study, we define the computational cost of training as the number of LLM calls made during the process.",
+   "IBM Granite3.2-8B Instruct8"
+  ]
+ },
+ "JYDBKKGZ#1": {
+  "label": "TextGrad (Llama3-70B)",
+  "quotes": [
+   "The evaluation and training engines are chosen to be the LLama3-70b\nmodel. Training is performed for a maximum of 5 epochs, batch size of 16",
+   "requires at least two API calls for each element of the training set per epoch"
+  ]
+ },
+ "VSKIA7VB#0": {
+  "label": "CNN RC (fastText / BERT / SciBERT embeddings)",
+  "quotes": [
+   "All experiments were ran on an NVIDIA",
+   "SXM4 40 GB GPU and an AMD EPYCTM 7662",
+   "three different seeds and the results reported are"
+  ]
+ },
+ "VSKIA7VB#1": {
+  "label": "SciBERT fine-tuned (MaChAmp)",
+  "quotes": [
+   "full transformer model. For the latter we use the",
+   "SXM4 40 GB GPU and an AMD EPYCTM 7662"
+  ]
+ },
+ "UGNNVVR3#0": {
+  "label": "SynthIE T5-base / GenIE T5-base (all models except SynthIE T5-large)",
+  "quotes": [
+   "441 GB of RAM, equipped with 4 Tesla V100-",
+   "PCIE-16GB GPUs. Each training run took 40-",
+   "45 wall-clock hours (160-180 GPU hours), and",
+   "decay of 0.05. We trained the models for 8000",
+   "steps, with a batch size of 2568, and a polynomial",
+   "it to finetune small models (220M and 770M",
+   "Wiki-cIE Code consists of around 1.8M training,"
+  ]
+ },
+ "UGNNVVR3#1": {
+  "label": "SynthIE T5-large",
+  "quotes": [
+   "with 8 Tesla A100-PCIE-40GB GPUs. A train-",
+   "ing run, in this case, took around 30 wall-clock",
+   "hours (240 GPU hours), and an inference run took",
+   "it to finetune small models (220M and 770M"
+  ]
+ },
+ "UGNNVVR3#2": {
+  "label": "SynthIE / GenIE T5-base inference",
+  "quotes": [
+   "each inference run on REBEL took around 16 wall-",
+   "clock hours (64 GPU hours) and 6 wall-clock hours",
+   "(24 GPU hours) on the Wiki-cIE Code and Wiki-"
+  ]
+ },
+ "UGNNVVR3#3": {
+  "label": "SynthIE T5-large inference",
+  "quotes": [
+   "around 11 and 4 wall-clock hours (88 and 24 GPU",
+   "hours) on REBEL, and the Wiki-cIE Code or Wiki-"
+  ]
+ },
+ "UGNNVVR3#4": {
+  "label": "Synthetic data generation (Wiki-cIE Code / Text)",
+  "quotes": [
+   "the cost for constructing the Wiki-cIE Code data-",
+   "set was $ 0. text-davinci-003 was priced",
+   "at $ 0.02 per 1K tokens, and the total cost of con-",
+   "structing the Wiki-cIE Text was $ 223.55.",
+   "Wiki-cIE Text consists of 10K validation and 50K"
+  ]
+ }
+}

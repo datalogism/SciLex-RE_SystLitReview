@@ -1,0 +1,192 @@
+config,system,extracted_score,verdict,new_score,new_config,source,note
+NYT11-HRL,RIN,57.6,drop,,,RIN (EMNLP 2020) main text,NYT11 results are said to be in a supplement that could not be found; 57.61 is CasRel on NYT21 in another paper
+NYT11-HRL,CasRel,53.9,ok,,,CasRel (ACL 2020),partial match
+NYT11-HRL,HRL,53.8,ok,,,HRL (AAAI 2019) Table 2,
+NYT11-HRL,SPTree,53.1,ok,,,HRL (AAAI 2019) Table 2,re-run by HRL
+NYT11-HRL,NovelTagging,47.9,ok,,,HRL (AAAI 2019) Table 2,re-run by HRL
+NYT11-HRL,CoType,43.0,ok,,,HRL (AAAI 2019) Table 2,re-run by HRL
+NYT24-exact,REBELpre-training,92.0,corrected,93.4,,REBEL (Findings EMNLP 2021),92.0 is strict (entity types required); 93.4 = exact boundaries without types as TPLinker/ReLiK
+NYT24-exact,CGT BERT,89.1,move,,NYT24-unspecified,CGT (AAAI 2021),matching not stated in the paper; data from the CasRel repository (likely partial)
+NYT24-partial,IPED,93.9,ok,,,IPED,NYT* partial
+NYT24-partial,TPLinker BERT,91.9,ok,,,TPLinker (COLING 2020) 4.2,partial
+NYT24-partial,PFN,91.8,corrected,92.4,,PFN (EMNLP 2021),91.8 is CasRel on WebNLG in the same table
+NYT24-partial,CasRel BERT,89.6,ok,,,CasRel (ACL 2020) 4.1,partial
+NYT24-partial,RIN,87.3,ok,,,RIN (EMNLP 2020) 5.1,partial
+NYT24-unspecified,ReLiK-L,95.0,move,,NYT24-exact,ReLiK (Findings ACL 2024),exact spans without entity types (boundaries evaluation)
+NYT24-unspecified,IPED,94.1,move,,NYT24-exact,IPED 4.2,whole-span version
+NYT24-unspecified,LLaMA 3.1 8B,94.0,drop,,,,relation classification on a 7-relation biographical subset of another NYT version
+NYT24-unspecified,DeepStruct,93.7,move,,NYT24-exact,DeepStruct (Findings ACL 2022) Table 2,full-span NYT of Yu et al. 2020 evaluated with TANL scripts; multi-task 10B
+NYT24-unspecified,,92.8,ok,,,Applied Sciences 2025 (MoE + dependency parsing),matching not stated
+NYT24-unspecified,OneRel,92.8,move,,NYT24-partial,OneRel (AAAI 2022) Table 2,partial match
+NYT24-unspecified,TPLinker BERT,92.0,move,,NYT24-exact,TPLinker (COLING 2020) 4.2,whole-span version
+NYT29,CasRel,73.0,ok,,,CasRel (ACL 2020),partial match
+NYT29,NovelTagging,46.4,ok,,,HRL (AAAI 2019) Table 2,
+WebNLG-partial,IPED,95.5,ok,,,IPED 4.2,WebNLG* partial
+WebNLG-partial,TPLinker BERT,91.9,ok,,,TPLinker (COLING 2020),partial
+WebNLG-partial,RIN,87.3,ok,,,RIN (EMNLP 2020) 5.1,partial
+WebNLG-partial,CasRel,83.7,drop,,,TPLinker Table 2,83.7 is the CasRel LSTM variant; CasRel BERT (91.8) is kept from its own paper
+WebNLG-partial,GraphRel,42.9,ok,,,GraphRel (ACL 2019),partial (head only)
+WebNLG-partial,GraphRel 2p,42.9,drop,,,,same model and score as GraphRel
+WebNLG-unspecified,PFN BERT,93.6,move,,WebNLG-partial,PFN (EMNLP 2021),partial
+WebNLG-unspecified,IPED,93.3,move,,WebNLG-exact,IPED 4.2,whole-span version
+WebNLG-unspecified,CasRel,91.8,move,,WebNLG-partial,CasRel (ACL 2020) 4.1,partial (heads only)
+WebNLG-unspecified,TPLinker BERT,86.7,move,,WebNLG-exact,TPLinker (COLING 2020) 4.2,whole-span version
+WebNLG-unspecified,SGEP,85.2,ok,,,SGEP,follows ETL-Span evaluation; matching not stated
+WebNLG-unspecified,CGT(UniLM),83.4,ok,,,CGT (AAAI 2021),matching not stated
+WebNLG-unspecified,RSAN,82.1,move,,WebNLG-exact,RSAN (IJCAI 2020),exactly matched
+ACE2005,TableSequence,89.5,corrected,67.6,,Table-Sequence (EMNLP 2020),89.5 is NER F1; relation F1 boundaries 67.6 (strict 64.3)
+ACE2005,MRC4ERE++,85.5,corrected,62.1,,MRC4ERE++ (IJCAI 2020),85.5 is entity F1; relation F1 62.1 (criterion not stated)
+ACE2005,A-GCN (BERT) (L + G),79.05,drop,,,A-GCN (ACL 2021),relation classification with gold entities
+ACE2005,Entity-Aware BERT SP (Linear),69.25,drop,,,Wang et al. (ACL 2019),relation classification with gold entities; one test domain
+ACE2005,GraphER,68.4,ok,,,GraphER,boundaries (strict 66.4)
+ACE2005,DeepStruct,66.8,ok,,,DeepStruct (Findings ACL 2022),criterion not stated
+ACE2005,TriMF,66.49,ok,,,TriMF,boundaries (strict 62.77)
+ADE,PFN,91.0,corrected,83.2,,PFN (EMNLP 2021),91.0 not in the paper; relation macro-F1 strict 83.2 (ALBERT; BERT 80.0)
+ADE,TableSequence,89.7,corrected,80.1,,Table-Sequence (EMNLP 2020),89.7 is NER F1; relation macro-F1 80.1
+ADE,Structured Prediction as Translation between Augmented Natural Languages,88.2,corrected,80.6,,TANL (ICLR 2021),88.2 is a FewRel score; ADE relation macro-F1 80.6
+ADE,DeepStruct,83.8,drop,,,DeepStruct,first split only; not the 10-fold average
+ADE,REBELpre-training,82.2,drop,,,REBEL,micro-F1 (the other ADE scores are macro)
+ADE,TANL,80.6,ok,,,TANL,macro 10-fold
+ADE,SpERT,79.2,corrected,79.24,,SpERT (ECAI 2020),macro strict
+CDR,Ours,88.2,drop,,,LLaMA2-7B with ChatGPT synthetic documents and retrieval (2025),extra synthetic data and knowledge-base retrieval: not the standard setting
+CDR,DORE-BioBART large,72.6,ok,,,DORE,training data not stated
+CDR,SciBERT-ATLOP,69.4,ok,,,ATLOP,train only
+CDR,SSAN Biaffine,68.7,ok,,,SSAN,train+dev
+CDR,SSAN,68.7,drop,,,SSAN,same system as SSAN Biaffine
+CDR,GLRE,68.6,ok,,,GLRE (BERT-Large),train only (train+dev 72.5)
+CDR,BERT-GT,65.99,ok,,,BERT-GT,train+dev
+ChemProt,SARE,82.8,ok,,,SARE (2024),averaging not stated; baseline columns of its table copied with errors (caution)
+ChemProt,PubMedBERT+CLEK,78.7,ok,,,CLEK,micro; external knowledge-base data
+ChemProt,PubMedBERT,77.3,corrected,77.24,,PubMedBERT (2021),micro
+ChemProt,BioBERT,75.3,corrected,76.46,,BioBERT v1.1,75.3 is CLEK's re-run
+ChemProt,Our BERT Large (P),74.4,ok,,,BLUE (BlueBERT large),micro
+ChemProt,SUP-REsdp,34.0,drop,,,SUP-REsdp,low-resource setting (500 examples)
+CoNLL04,Structured Prediction as Translation between Augmented Natural Languages,96.4,corrected,71.4,,TANL (ICLR 2021),96.4 is FewRel 5-way 5-shot; CoNLL04 relation micro-F1 71.4
+CoNLL04,ASP + l,90.5,corrected,76.3,,ASP (EMNLP 2022),90.5 is entity F1; best ASP relation F1 76.3
+CoNLL04,MRC4ERE++,88.9,corrected,71.9,,MRC4ERE++,88.9 is entity F1; relation micro-F1 71.9
+CoNLL04,,88.9,drop,,,SpERT baseline row,NER F1 of SpERT; SpERT relation strict micro 71.47
+CoNLL04,TableSequence,86.9,corrected,73.6,,Table-Sequence,86.9 is macro NER F1; relation strict micro 73.6
+CoNLL04,DeepStruct,78.3,ok,,,DeepStruct,TANL scripts
+CoNLL04,GraphER + Edge features,76.6,ok,,,GraphER,strict = boundaries
+DDI,SARE,92.0,ok,,,SARE (2024),averaging not stated (caution)
+DDI,PubMedBERT+CLEK,82.9,ok,,,CLEK,micro; external DrugBank data
+DDI,PubMedBERT,82.3,corrected,82.36,,PubMedBERT,micro
+DDI,Our BERT Large (P),79.9,ok,,,BLUE,micro
+DDI,BioBERT,79.0,corrected,78.8,,BLUE,79.0 is CLEK's re-run
+DDI,SUP-REsdp,42.0,drop,,,SUP-REsdp,low-resource setting
+GDA,Ours,88.7,drop,,,LLaMA2-7B with ChatGPT synthetic documents and retrieval (2025),extra data: not the standard setting
+GDA,DORE-BioBART large,85.3,ok,,,DORE,
+GDA,SSAN Biaffine,83.9,ok,,,SSAN (BERT-Large),
+GDA,SciBERT-ATLOP,83.9,ok,,,ATLOP,train only
+GDA,SSAN,83.7,drop,,,SSAN,same system as SSAN Biaffine (SciBERT variant)
+GDA,EoG,81.5,ok,,,EoG,
+GDA,LSR,79.6,ok,,,LSR,full model (best variant 82.2)
+SciERC,SciERC,64.5,corrected,39.3,,SciIE (EMNLP 2018),"system is SciIE; 64.5 not in the paper; relation F1 39.3"
+SciERC,CTN,57.5,drop,,,CTN,rule-based linking of gold entities; not comparable
+SciERC,TriMF,52.44,ok,,,TriMF,boundaries
+SciERC,ATG,51.1,ok,,,ATG,boundaries (strict 38.6)
+SciERC,SpERT (using SciBERT),50.84,ok,,,SpERT,boundaries
+SciERC,GraphER,50.6,ok,,,GraphER,boundaries (strict 39.1)
+SciERC,PURE,48.2,ok,,,PURE (NAACL 2021),boundaries single-sentence (strict 35.6)
+DocRED,DocRE-CLiP,68.51,ok,,,DocRE-CLiP (2024),test; no distant data but external knowledge-base context
+DocRED,DREEAM,67.5,move,67.53,DocRED-DS,DREEAM (EACL 2023),with distantly supervised data
+DocRED,KD-Rb-l,67.3,move,67.28,DocRED-DS,KD-DocRE (Findings ACL 2022),with distantly supervised data
+DocRED,DREEAM +Refiner,65.82,move,,DocRED-DS,,with distantly supervised data
+DocRED,DORE + negative sampling diagonal + distant,65.26,move,,DocRED-DS,DORE,with distantly supervised data
+DocRED,SAIS,65.1,corrected,65.11,,SAIS (NAACL 2022),test; no distant data
+DocRED,EIDER-RoBERTa large,64.79,ok,,,EIDER (Findings ACL 2022),test; no distant data
+Re-DocRED,AA +Refiner,82.03,ok,,,,test; distant data not stated
+Re-DocRED,DocRE-CLiP,81.55,ok,,,DocRE-CLiP,test; external knowledge-base context
+Re-DocRED,DREEAM,80.7,corrected,80.73,,DREEAM,test; without distant data
+Re-DocRED,JMRL-DREEAM,78.61,ok,,,JMRL,test
+Re-DocRED,ATLOP,77.6,corrected,77.56,,Tan et al. 2022 (Re-DocRED),test
+Re-DocRED,NCRL-RoBERTa large + EVRT,77.48,ok,,,NCRL,test (plain NCRL-RoBERTa-large 79.31)
+Re-DocRED,DuRE,76.84,ok,,,DuRE,semi-supervised with the distant set as unlabelled data
+SemEval2010T8,A-GCN (BERT) (L + G),89.85,ok,,,A-GCN (ACL 2021),official macro-F1; best run
+SemEval2010T8,"BERTEM+MTB (entity markers, entity start)",89.2,corrected,89.5,,MTB (ACL 2019) Table 4,89.2 is BERTEM without MTB
+SemEval2010T8,ERICA RoBERTa,89.2,ok,,,ERICA (ACL 2021),metric not named (F1)
+SemEval2010T8,Wu and He [25],89.2,corrected,89.25,,R-BERT (CIKM 2019),official macro-F1
+SemEval2010T8,BERT EM,89.2,ok,,,MTB (ACL 2019) Table 4,
+SemEval2010T8,Entity-Aware BERT SP,89.0,ok,,,Wang et al. (ACL 2019),official macro-F1
+TACRED,DeepStruct,76.8,ok,,,DeepStruct,original TACRED test
+TACRED,LUKE,72.7,ok,,,LUKE (EMNLP 2020),
+TACRED,KnowBERT,71.5,ok,,,KnowBert (EMNLP 2019),
+TACRED,SpanBERT,70.8,ok,,,SpanBERT (TACL 2020),
+TACRED,GDPNet,70.5,ok,,,GDPNet (AAAI 2021),
+TACRED,"BERTEM+MTB (entity markers, entity start)",70.1,corrected,71.5,,MTB (ACL 2019) Table 4,70.1 is BERTEM without MTB
+TACRED,BERT EM,70.1,ok,,,MTB (ACL 2019) Table 4,
+FewRel-5w1s,MapRE,95.73,ok,,,MapRE (Findings EMNLP 2021),test
+FewRel-5w1s,BERTEM+MTB,93.9,ok,,,MTB (ACL 2019),test
+FewRel-5w1s,DiffFSRE,93.14,corrected,96.35,,DiffFSRE (2024) Table 1,93.14 is validation; test 96.35
+FewRel-5w1s,MTB,91.1,drop,,,DiffFSRE/MapRE tables,BERT-base re-run of MTB (the original MTB score is kept)
+FewRel-5w1s,BERT-PAIR,88.3,corrected,88.32,,FewRel 2.0 paper (on 1.0),test
+FewRel-5w1s,Proto (BERT),80.7,corrected,80.68,,FewRel 2.0 paper (on 1.0),test
+FewRel-5w1s,Proto-ADV (BERT),73.35,ok,,,FewRel 2.0 paper,domain-adaptation variant tested on 1.0
+FewRel-5w5s,MapRE,97.84,ok,,,MapRE,test
+FewRel-5w5s,BERTEM+MTB,97.1,ok,,,MTB,test
+FewRel-5w5s,MTB,95.4,drop,,,,BERT-base re-run
+FewRel-5w5s,DiffFSRE,94.97,corrected,97.86,,DiffFSRE Table 1,validation -> test
+FewRel-5w5s,BERT-PAIR,93.2,corrected,93.22,,FewRel 2.0 paper,test
+FewRel-5w5s,Proto (BERT),89.6,ok,,,FewRel 2.0 paper,test
+FewRel-5w5s,Prototypical Network (CNN),84.8,corrected,84.79,,FewRel (EMNLP 2018),test
+FewRel-10w1s,MapRE,93.18,ok,,,MapRE,test
+FewRel-10w1s,DiffFSRE,91.12,corrected,95.64,,DiffFSRE Table 1,validation -> test
+FewRel-10w1s,BERTEM+MTB,89.2,ok,,,MTB,test
+FewRel-10w1s,MTB,84.3,drop,,,,BERT-base re-run
+FewRel-10w1s,Prototypical Network (CNN),56.4,corrected,56.44,,FewRel (EMNLP 2018),test
+FewRel-10w5s,MapRE,95.64,ok,,,MapRE,test
+FewRel-10w5s,DCRE,94.93,drop,,,DCRE,few-shot continual RE (accuracy after the first task)
+FewRel-10w5s,BERTEM+MTB,94.3,ok,,,MTB,test
+FewRel-10w5s,DiffFSRE,92.79,corrected,96.47,,DiffFSRE Table 1,validation -> test
+FewRel-10w5s,MTB,91.8,drop,,,,BERT-base re-run
+FewRel-10w5s,Prototypical Network (CNN),75.5,corrected,75.55,,FewRel (EMNLP 2018),test
+TACRED,QA4RE (text-003),59.4,drop,,,QA4RE (Findings ACL 2023),zero-shot prompting of text-davinci-003 (no training on TACRED): not the standard supervised setting
+ADE,Flan T5 (Large) + GPT-3-generated CoT,92.17,drop,,,Wadhwa et al. (ACL 2023) Table 2 row 1.f,micro-F1 averaged over the 10 folds (the ADE config is macro-F1); also best checkpoint per fold; strict (entity types required)
+CoNLL04,Flan T5 (Large) + GPT-3-generated CoT,80.76,ok,,,Wadhwa et al. (ACL 2023) Table 2 row 1.f,end-to-end strict micro-F1 (entity types required); fine-tuned on full train labels + GPT-3-generated CoT explanations
+NYT24-unspecified,Flan T5 (Large) + GPT-3-generated CoT,95.23,move,,NYT24-exact,Wadhwa et al. (ACL 2023) Table 2 row 1.f,strict exact-match evaluation with entity types (same protocol as REBEL 92.0 in that table); NYT of Zeng et al. 2018; CoT explanations for 25k of 56k train sentences
+NYT24-unspecified,REBEL,91.9,drop,,,REBEL (Findings EMNLP 2021) Table 2,91.9 is TPLinker (boundaries) in REBEL Table 2; REBEL reports 91.8 (strict) and REBELpre-training 92.0 strict / 93.4 boundaries; duplicate of the REBELpre-training NYT24-exact row (93.4)
+Re-TACRED,TCohPrompt,91.4,ok,,,TCohPrompt (2024) Table 2,micro-F1; row labelled KCohPrompt (ours); cell 91.4 (+0.1); also Table 3 full model 91.4
+SciERC,LLaMA w/ RE4,91.7,drop,,,RE4 (IJCAI 2024) Table 2,relation classification with gold entity pairs (micro-F1 excl. NA); not end-to-end
+SemEval2010T8,TCohPrompt,94.3,drop,,,TCohPrompt (2024) Table 2,metric stated as micro-F1 (not the official macro-F1); handling of Other unclear; +4.1 over the best baseline
+SemEval2010T8,LLaMA w/ RE4,92.1,drop,,,RE4 (IJCAI 2024) Table 2,micro-F1 excluding NA (not the official macro-F1); LLaMA-7B LoRA with retrieved demonstrations; avg of 3 seeds
+TACRED,LLM-OREF,90.7,drop,,,LLM-OREF (EMNLP 2025) results table,open relation extraction (new relations unseen in training) on TACRED; 0.907 is an OpenRE score not supervised RC micro-F1
+TACRED,LLaMA w/ RE4,77.2,ok,,,RE4 (IJCAI 2024) Table 2,micro-F1 excluding NA; full training set (LoRA LLaMA-7B + retrieved demonstrations); avg of 3 seeds
+TACRED,TCohPrompt,73.4,ok,,,TCohPrompt (2024) Table 2,micro-F1; row labelled KCohPrompt (ours); cell 73.4 (+0.7); also Table 3
+TACREV,TCohPrompt,84.0,ok,,,TCohPrompt (2024) Table 2,TACRED-Revisit column; micro-F1; cell 84.0 (+1.6)
+ACE2005,PL-Marker (ALBERT),91.1,corrected,73.0,,PL-Marker (ACL 2022) Table 3,91.1 is ACE05 entity F1 (ALBERT-xxlarge row; not ACE04); relation F1 boundaries 73.0 (strict Rel+ 71.1); uses cross-sentence context (paper's main test result)
+ACE2005,MIUK (two-view),75.7,drop,,,MIUK (AAAI 2021) Table 3,"sentence-level relation classification on entity-pair instances of ACE2005 (Ye et al. 2019 setup, 5-fold CV), gold entities; not end-to-end on the standard split"
+ADE,CMAN,81.14,ok,,,CMAN (IJCAI 2020) Table 2,"end-to-end relation F1, 10-fold CV; strict evaluation stated (entities + relation type); macro/micro not stated; entity F1 is 89.40"
+NYT11-HRL,TDEERBERT,59.3,ok,,,TDEER (EMNLP 2021) Table 2,"NYT11-HRL of Takanobu et al. 2019; micro F1 (P 63.5, R 55.7); matching not stated"
+NYT24-partial,PMEIBERT,90.1,ok,,,PMEI (AAAI 2021) Table 3,"NYT of Zeng et al. 2018, partial match (heads of entities) section; exact match is 88.7; average of 3 runs"
+NYT24-unspecified,TDEERBERT,92.5,ok,,,TDEER (EMNLP 2021) Table 2,"NYT of Zeng et al. 2018; matching not stated (baseline numbers copied are the partial ones of CasRel/TPLinker, so likely partial)"
+SciERC,PL-Marker (BERT/SciBERT),69.9,corrected,53.2,,PL-Marker (ACL 2022) Table 3,69.9 is SciERC entity F1 (SciBERT); relation F1 boundaries 53.2 (strict Rel+ 41.6); uses cross-sentence context
+WebNLG-partial,PMEIBERT,92.0,ok,,,PMEI (AAAI 2021) Table 3,"WebNLG of Zeng et al. 2018, partial match (heads of entities) section; exact match is 81.8; average of 3 runs"
+WebNLG-unspecified,TDEERBERT,93.1,ok,,,TDEER (EMNLP 2021) Table 2,"WebNLG of Zeng et al. 2018; matching not stated (baseline numbers copied are the partial ones of CasRel/TPLinker, so likely partial)"
+NYT29,WDec,68.2,ok,,,WDec/PNDec (Nayak & Ng AAAI 2020) Table 3,"single model (median of 5 runs), exact match; ensemble is 71.6"
+NYT29,MrMep,67.3,drop,,,,not verifiable: MrMep (Chen et al. 2019) not available locally; 0.673 on NYT29 only appears in the survey itself; CGT reports MrMep only on NYT24/WebNLG
+NYT29,PNDec,67.3,ok,,,WDec/PNDec (Nayak & Ng AAAI 2020) Table 3,"single model (median of 5 runs), exact match; ensemble is 71.6"
+TACREV,TRE,75.3,ok,,,TACRED Revisited (ACL 2020) Table 5,Revised column; original TACRED 67.4
+WebNLG-exact,CGT BERT,83.4,move,,WebNLG-unspecified,CGT (AAAI 2021) Table 3,"value is CGT(UniLM), not BERT; matching not stated (data from CasRel repo and compared against partial-match baselines, so probably partial); same entry as CGT(UniLM) 83.4 already in WebNLG-unspecified"
+WebNLG-exact,ETLSpan,83.1,ok,,,TPLinker (COLING 2020) Table 2,"ETL-Span original not available locally; TPLinker reports 84.3/82.0/83.1 on WebNLG (whole-span, exact match)"
+WebNLG-partial,SPN BERT,93.4,drop,,,,not verifiable: SPN (Sui et al.) not available locally; 93.4 only appears in the survey itself
+CDR,BioREDirect (Ours),71.4,ok,,,BioREDirect (2025) Table 3,BC5CDR test F1; train+dev (retrained on combined sets); initialised from BioREx checkpoint trained on nine combined RE datasets (caution: extra RE data)
+ChemProt,MedicalBERT,92.05,drop,,,MedicalBERT (2025) Tables 3-4,"92.0 labelled Accuracy in Table 3; Table 4 F1 92.053 exceeds both its P 88.622 and R 90.053 (inconsistent); own 80/10/10-style splits, not official test micro-F1"
+FewRel-10w5s,Mistral-7B-CPL + MI,96.55,drop,,,Mistral-7B-CPL (2024) Table 4,few-shot continual RE (FCRE accuracy after first task): not standard episodic FewRel
+FewRel-10w5s,Minion (LLama3),95.97,drop,,,Minion (2025) Table 1,few-shot continual RE (FCRE accuracy after first task): not standard episodic FewRel
+FewRel-10w5s,ConPL,95.2,drop,,,Mistral-7B-CPL (2024) / Minion (2025) tables,"few-shot continual RE (reproduced ConPL, 95.18 after first task); ConPL's own paper not in the corpus"
+GDA,MRN,82.9,ok,,,MRN (Findings ACL 2021) Table 3,GDA test F1 (non-BERT model)
+FewRel-10w5s,SCKD,94.8,drop,,,Minion (2025) Table 1; CPL (2024) Table 4,few-shot continual RE (accuracy after the first task); not the standard FewRel few-shot test
+FewRel-10w5s,CRL,94.7,drop,,,Minion (2025) Table 1,few-shot continual RE (accuracy after the first task); not the standard FewRel few-shot test
+TACRED,KnowPrompt,72.4,ok,,,TCohPrompt (2024) Table 2; RE4 (IJCAI 2024) Table 2,"same value in both tables (KnowPrompt, WWW 2022); original paper not available locally"
+WebNLG-exact,PMEIBERT,81.8,ok,,,PMEI (2021) Table 3,exact match (bottom block); partial 92.0
+FewRel-10w5s,RP-CRE,94.0,drop,,,Minion (2025) Table 1,few-shot continual RE (accuracy after the first task); not the standard FewRel few-shot test
+FewRel-10w5s,CRECL,93.9,drop,,,Minion (2025) Table 1,few-shot continual RE (accuracy after the first task); not the standard FewRel few-shot test
+FewRel-10w5s,ERDA,92.4,drop,,,Minion (2025) Table 1,few-shot continual RE (accuracy after the first task); not the standard FewRel few-shot test
+TACREV,GDPNet,80.2,ok,,,GDPNet (AAAI 2021) Table 5,TACRED-Revisit test F1
+TACREV,KnowBERT,79.3,ok,,,TACRED Revisited (ACL 2020) Table 5,Revised column
+TACREV,SpanBERT,78.0,ok,,,TACRED Revisited (ACL 2020) Table 5,Revised column; also GDPNet Table 5
+TACREV,"CNN, masked",66.5,ok,,,TACRED Revisited (ACL 2020) Table 5,Revised column
+ACE2005,ATG,68.7,ok,,,ATG (2024) Table 2,boundaries (strict 66.2); dataset labelled ACE with version 05 in the extraction
+NYT29,PMEIBERT,74.5,ok,,,PMEI (2021) Table 4,"NYT10 preprocessed by Takanobu et al. 2019 (= NYT29, 4,006 test sentences); partial match"
+SemEval2010T8,KnowPrompt,90.2,drop,,,KnowPrompt (WWW 2022) Table 3 and Sec. 5.2,"micro-F1 (""we use micro F1 scores of RE as the primary metric""), not the official macro-F1; same rule as RE4, TCohPrompt and GPT-RE"
+DocRED-IgnF1,DocRE-CLiP,66.31,ok,,,DocRE-CLiP (2024) Table 3,"test Ign F1 (F1 68.51), same row; no distant data, external KB context"

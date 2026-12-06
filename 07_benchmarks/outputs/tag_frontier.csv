@@ -1,0 +1,138 @@
+config,system,year,score,gap,sota,backbone,regime,ptm,eval_setting,llm_role,gold_entities,graph_layers
+ACE2005,PL-Marker (ALBERT),2022,73.0,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,gold entities,no graph layers
+ACE2005,ATG,2024,68.7,-4.3,False,encoder-decoder,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+ACE2005,GraphER,2024,68.4,-4.6,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+ACE2005,TableSequence,2020,67.6,0.0,True,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+ACE2005,DeepStruct,2022,66.8,-6.2,False,decoder-only,continued pre-training,other,fewshot|supervised|zeroshot,LLM extractor,text only,no graph layers
+ACE2005,TriMF,2021,66.49,-1.11,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+ACE2005,UniRE (ALBERT XXLARGE),2021,66.0,-1.6,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+ACE2005,Structured Prediction as Translation between Augmented Natural Languages,2021,63.7,-3.9,False,encoder-decoder,fine-tuning,T5/BART,fewshot|supervised,no LLM,text only,no graph layers
+ACE2005,No walks l = 1,2019,62.7,-2.6,False,non-Transformer,fine-tuning,other,supervised,no LLM,text only,no graph layers
+ACE2005,MRC4ERE++,2020,62.1,-5.5,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+ACE2005,GCN (dynamic + hard),2019,59.1,-6.2,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,graph layers
+ADE,PFN,2021,83.2,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,no LLM,text only,no graph layers
+ADE,CMAN,2020,81.14,0.0,True,non-Transformer,other,"word vectors only (GloVe, word2vec)",supervised,not coded,text only,no graph layers
+ADE,Structured Prediction as Translation between Augmented Natural Languages,2021,80.6,-2.6,False,encoder-decoder,fine-tuning,T5/BART,fewshot|supervised,no LLM,text only,no graph layers
+ADE,TableSequence,2020,80.1,-1.04,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+CDR,DORE-BioBART large,2022,72.6,0.0,True,encoder-decoder,fine-tuning,T5/BART,supervised,not coded,text only,no graph layers
+CDR,BioREDirect (Ours),2025,71.4,-1.2,False,encoder-only,PEFT,other,supervised,LLM extractor,text only,no graph layers
+CDR,SciBERT-ATLOP,2020,69.4,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+CDR,SSAN Biaffine,2021,68.7,-0.7,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+CDR,GLRE,2020,68.6,-0.8,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,LLM extractor,text only,graph layers
+CDR,BERT-GT,2021,65.99,-3.41,False,encoder-decoder,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|supervised,no LLM,text only,no graph layers
+CDR,MRN,2021,65.9,-3.5,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+ChemProt,SARE,2024,82.8,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,LLM extractor,gold entities,no graph layers
+ChemProt,PubMedBERT+CLEK,2021,78.7,0.0,True,encoder-only,continued pre-training,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+ChemProt,Our BERT Large (P),2019,74.4,-2.06,False,not coded,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+CoNLL04,Flan T5 (Large) + GPT-3-generated CoT,2023,80.76,0.0,True,decoder-only,fine-tuning,T5/BART,fewshot|incontextlearning|supervised,LLM extractor,text only,no graph layers
+CoNLL04,DeepStruct,2022,78.3,0.0,True,decoder-only,continued pre-training,other,fewshot|supervised|zeroshot,LLM extractor,text only,no graph layers
+CoNLL04,GraphER + Edge features,2024,76.6,-4.16,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+CoNLL04,ASP + l,2022,76.3,-2.0,False,encoder-decoder,fine-tuning,T5/BART,supervised,not coded,text only,no graph layers
+CoNLL04,REBELpre-training,2021,75.4,0.0,True,encoder-decoder,continued pre-training,RoBERTa/DeBERTa,not coded,not coded,text only,no graph layers
+CoNLL04,ReLiK-L,2024,75.0,-5.76,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,crossdomain|supervised,not coded,text only,no graph layers
+CoNLL04,TableSequence,2020,73.6,0.0,True,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+CoNLL04,CMAN,2020,72.97,-0.63,False,non-Transformer,other,"word vectors only (GloVe, word2vec)",supervised,not coded,text only,no graph layers
+CoNLL04,SpERT,2020,72.87,-0.73,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+CoNLL04,TriMF,2021,72.35,-3.05,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+CoNLL04,MRC4ERE++,2020,71.9,-1.7,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+CoNLL04,Structured Prediction as Translation between Augmented Natural Languages,2021,71.4,-4.0,False,encoder-decoder,fine-tuning,T5/BART,fewshot|supervised,no LLM,text only,no graph layers
+DDI,SARE,2024,92.0,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,LLM extractor,gold entities,no graph layers
+DDI,PubMedBERT+CLEK,2021,82.9,0.0,True,encoder-only,continued pre-training,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+DDI,Our BERT Large (P),2019,79.9,0.0,True,not coded,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+DDI,MedicalBERT,2025,76.89,-15.11,False,encoder-only,continued pre-training,BERT/SpanBERT/ALBERT,supervised,not coded,gold entities,no graph layers
+DocRED,DocRE-CLiP,2024,68.51,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,gold entities,no graph layers
+DocRED,EIDER-RoBERTa large,2022,64.79,0.0,True,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+DocRED,DocuNet-RoBERTa large,2021,64.55,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,no LLM,text only,no graph layers
+DocRED,RoBERTa-ATLOP LARGE,2020,63.4,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+DocRED,GAIN-BERT large,2020,62.76,-0.64,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,graph layers
+DocRED,DocuNet-RoBERTa large + EVRT,2024,62.46,-6.05,False,decoder-only,fine-tuning,RoBERTa/DeBERTa,incontextlearning|supervised,LLM extractor,gold entities,no graph layers
+DocRED,SIRE-BERT,2021,62.05,-2.5,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,no LLM,text only,no graph layers
+DocRED,MRN+BERT,2021,61.74,-2.81,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+DocRED,ATLOP + LogiRE,2021,61.45,-3.1,False,encoder-only,fine-tuning,not coded,supervised,not coded,text only,no graph layers
+DocRED,DRN +BERT base,2021,61.37,-3.18,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,graph layers
+DocRED,LMRC LLaMA3-8B-Instruct,2024,60.84,-7.67,False,decoder-only,PEFT,RoBERTa/DeBERTa,incontextlearning|supervised,LLM extractor,gold entities,no graph layers
+DocRED,ERICA BERT DocRED (Entity Marker),2020,60.8,-2.6,False,encoder-only,continued pre-training,RoBERTa/DeBERTa,supervised,not coded,text only,no graph layers
+DocRED,(MRC),2021,60.4,-4.15,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+DocRED,MIUK (three-view),2021,59.99,-4.56,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+DocRED,BERT+LSR,2020,59.05,-4.35,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,graph layers
+DocRED,GLRE,2020,59.0,-4.4,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,LLM extractor,text only,graph layers
+DocRED,ContextAware,2019,50.7,-0.8,False,not coded,not coded,not coded,not coded,not coded,text only,no graph layers
+DocRED,JMRL-GAIN,2024,49.58,-18.93,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,not coded,gold entities,no graph layers
+DocRED-DS,DREEAM +Refiner,2025,65.82,-1.71,False,decoder-only,fine-tuning,not coded,incontextlearning|supervised,LLM extractor,text only,no graph layers
+DocRED-DS,DORE + negative sampling diagonal + distant,2022,65.26,0.0,True,encoder-decoder,fine-tuning,T5/BART,supervised,not coded,text only,no graph layers
+FewRel-10w1s,DiffFSRE,2024,95.64,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|fewshot,not coded,gold entities,no graph layers
+FewRel-10w1s,MapRE,2021,93.18,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,not coded,text only,no graph layers
+FewRel-10w1s,BERTEM+MTB,2019,89.2,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+FewRel-10w5s,DiffFSRE,2024,96.47,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|fewshot,not coded,gold entities,no graph layers
+FewRel-10w5s,MapRE,2021,95.64,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,not coded,text only,no graph layers
+FewRel-10w5s,BERTEM+MTB,2019,94.3,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+FewRel-5w1s,DiffFSRE,2024,96.35,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|fewshot,not coded,gold entities,no graph layers
+FewRel-5w1s,MapRE,2021,95.73,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,not coded,text only,no graph layers
+FewRel-5w1s,BERTEM+MTB,2019,93.9,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+FewRel-5w1s,Proto-ADV (BERT),2019,73.35,-20.55,False,not coded,not coded,not coded,not coded,not coded,text only,no graph layers
+FewRel-5w5s,DiffFSRE,2024,97.86,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|fewshot,not coded,gold entities,no graph layers
+FewRel-5w5s,MapRE,2021,97.84,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,not coded,text only,no graph layers
+FewRel-5w5s,BERTEM+MTB,2019,97.1,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+FewRel-5w5s,Proto-ADV (CNN),2019,84.63,-12.47,False,not coded,not coded,not coded,not coded,not coded,text only,no graph layers
+GDA,DORE-BioBART large,2022,85.3,0.0,True,encoder-decoder,fine-tuning,T5/BART,supervised,not coded,text only,no graph layers
+GDA,SSAN Biaffine,2021,83.9,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+GDA,SciBERT-ATLOP,2020,83.9,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+GDA,MRN,2021,82.9,-1.0,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+GDA,LSR,2020,79.6,-4.3,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,graph layers
+NYT11-HRL,TDEERBERT,2021,59.3,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT11-HRL,ReRe,2021,56.23,-3.07,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+NYT11-HRL,CasRel,2020,53.9,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+NYT24-exact,Flan T5 (Large) + GPT-3-generated CoT,2023,95.23,0.0,True,decoder-only,fine-tuning,T5/BART,fewshot|incontextlearning|supervised,LLM extractor,text only,no graph layers
+NYT24-exact,ReLiK-L,2024,95.0,-0.23,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,crossdomain|supervised,not coded,text only,no graph layers
+NYT24-exact,IPED,2024,94.1,-1.13,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT24-exact,DeepStruct,2022,93.7,0.0,True,decoder-only,continued pre-training,other,fewshot|supervised|zeroshot,LLM extractor,text only,no graph layers
+NYT24-exact,REBELpre-training,2021,93.4,0.0,True,encoder-decoder,continued pre-training,RoBERTa/DeBERTa,not coded,not coded,text only,no graph layers
+NYT24-exact,TPLinker BERT,2020,92.0,0.0,True,encoder-only,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+NYT24-exact,PMEIBERT,2021,88.7,-4.7,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT24-exact,RIN,2020,84.7,-7.3,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,no graph layers
+NYT24-partial,IPED,2024,93.9,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT24-partial,PFN,2021,92.4,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,no LLM,text only,no graph layers
+NYT24-partial,TPLinker BERT,2020,91.9,0.0,True,encoder-only,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+NYT24-partial,PMEIBERT,2021,90.1,-2.3,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT24-partial,RIN,2020,87.3,-4.6,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,no graph layers
+NYT29,PMEIBERT,2021,74.5,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+NYT29,ReRe,2021,73.95,-0.55,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,no LLM,text only,no graph layers
+NYT29,CasRel,2020,73.0,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+Re-DocRED,AA +Refiner,2025,82.03,0.0,True,decoder-only,fine-tuning,not coded,incontextlearning|supervised,LLM extractor,text only,no graph layers
+Re-DocRED,DocRE-CLiP,2024,81.55,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,gold entities,no graph layers
+Re-DocRED,JMRL-DREEAM,2024,78.61,-2.94,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised,not coded,gold entities,no graph layers
+Re-DocRED,NCRL-RoBERTa large + EVRT,2024,77.48,-4.07,False,decoder-only,fine-tuning,RoBERTa/DeBERTa,incontextlearning|supervised,LLM extractor,gold entities,no graph layers
+Re-DocRED,DuRE,2024,76.84,-4.71,False,encoder-decoder,fine-tuning,T5/BART,supervised,not coded,gold entities,no graph layers
+Re-DocRED,GLiREL (+ predicted coref clusters),2025,25.08,-56.95,False,encoder-only,fine-tuning,RoBERTa/DeBERTa,supervised|zeroshot,LLM extractor,gold entities,no graph layers
+SciERC,PL-Marker (BERT/SciBERT),2022,53.2,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,gold entities,no graph layers
+SciERC,TriMF,2021,52.44,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+SciERC,ATG,2024,51.1,-2.1,False,encoder-decoder,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+SciERC,SpERT (using SciBERT),2020,50.84,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+SciERC,GraphER,2024,50.6,-2.6,False,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,not coded,text only,no graph layers
+SciERC,DyGIE++ (mean),2019,46.2,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,LLM extractor,text only,no graph layers
+SciERC,SciERC,2018,39.3,0.0,True,not coded,not coded,not coded,not coded,not coded,text only,no graph layers
+SciERC,UniRE (SciBERT),2021,36.9,-15.54,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+SemEval2010T8,A-GCN (BERT) (L + G),2021,89.85,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,graph layers
+SemEval2010T8,"BERTEM+MTB (entity markers, entity start)",2019,89.5,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+SemEval2010T8,ERICA RoBERTa,2020,89.2,-0.3,False,encoder-only,continued pre-training,RoBERTa/DeBERTa,supervised,not coded,text only,no graph layers
+SemEval2010T8,Entity-Aware BERT SP,2019,89.0,-0.5,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,crossdomain|supervised,no LLM,text only,no graph layers
+SemEval2010T8,C-AGGCN,2019,85.7,-3.8,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,graph layers
+TACRED,LLaMA w/ RE4,2024,77.2,0.0,True,decoder-only,not coded,T5/BART,not coded,not coded,text only,no graph layers
+TACRED,TCohPrompt,2024,73.4,-3.8,False,encoder-only,fine-tuning,not coded,supervised,not coded,gold entities,no graph layers
+TACRED,LUKE,2020,72.7,0.0,True,encoder-only,continued pre-training,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+TACRED,"BERTEM+MTB (entity markers, entity start)",2019,71.5,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,fewshot,no LLM,text only,no graph layers
+TACRED,GDPNet,2020,70.5,-2.2,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,graph layers
+TACRED,ERICA RoBERTa,2020,69.8,-2.9,False,encoder-only,continued pre-training,RoBERTa/DeBERTa,supervised,not coded,text only,no graph layers
+TACRED,C-AGGCN,2019,69.0,-2.5,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,graph layers
+TACRED,SA-LSTM+D,2019,67.6,-3.9,False,non-Transformer,fine-tuning,other,supervised,no LLM,text only,no graph layers
+WebNLG-exact,IPED,2024,93.3,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+WebNLG-exact,TPLinker BERT,2020,86.7,0.0,True,encoder-only,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+WebNLG-exact,RSAN,2020,82.1,-4.6,False,non-Transformer,fine-tuning,other,supervised,not coded,text only,no graph layers
+WebNLG-exact,PMEIBERT,2021,81.8,-4.9,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+WebNLG-exact,RIN,2020,77.0,-9.7,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,no graph layers
+WebNLG-partial,IPED,2024,95.5,0.0,True,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+WebNLG-partial,PFN BERT,2021,93.6,0.0,True,encoder-only,fine-tuning,domain BERT (Sci/Bio/PubMed),supervised,no LLM,text only,no graph layers
+WebNLG-partial,PMEIBERT,2021,92.0,-1.6,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,not coded,text only,no graph layers
+WebNLG-partial,TPLinker BERT,2020,91.9,0.0,True,encoder-only,not coded,BERT/SpanBERT/ALBERT,not coded,not coded,text only,no graph layers
+WebNLG-partial,CasRel,2020,91.8,-0.1,False,encoder-only,fine-tuning,BERT/SpanBERT/ALBERT,supervised,no LLM,text only,no graph layers
+WebNLG-partial,RIN,2020,87.3,-4.6,False,non-Transformer,fine-tuning,"word vectors only (GloVe, word2vec)",supervised,no LLM,text only,no graph layers

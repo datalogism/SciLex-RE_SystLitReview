@@ -1,0 +1,26 @@
+\begin{table}[ht!]
+\centering
+\footnotesize
+\caption{Agreement of Claude Opus 5.5, run as an annotation agent without the expert's codes, with the expert on 12 validated papers (3 per contribution type; free-text \textit{KeyFindings} excluded). Same measures as Table~\ref{tab:model_vs_expert}; confidence is the one stated by the model. Origin: whether the expert coded the cell from scratch or decided a DeepSeek/GLiNER2 proposal; 12 papers are too few for a bootstrap CI.}
+\label{tab:claude_agent_vs_expert}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Subset} & \textbf{Papers} & \textbf{Cells} & \textbf{Exact} & \textbf{F1} & \textbf{$\alpha$} \\
+\midrule
+All cells & 12 & 437 & 0.57 & 0.67 & 0.41 \\
+\midrule
+Coded from scratch & 9 & 126 & 0.48 & 0.64 & 0.29 \\
+From an accepted proposal & 12 & 235 & 0.60 & 0.68 & 0.42 \\
+From a corrected proposal & 6 & 76 & 0.62 & 0.69 & 0.34 \\
+\midrule
+Model papers & 3 & 136 & 0.55 & 0.67 & 0.34 \\
+Dataset papers & 3 & 109 & 0.53 & 0.59 & 0.23 \\
+Surveys & 3 & 65 & 0.52 & 0.71 & 0.33 \\
+Benchmark papers & 3 & 127 & 0.65 & 0.72 & 0.39 \\
+\midrule
+Confidence high & 12 & 200 & 0.69 & 0.78 & 0.51 \\
+Confidence medium & 12 & 187 & 0.51 & 0.64 & 0.32 \\
+Confidence low & 12 & 50 & 0.32 & 0.36 & 0.05 \\
+\bottomrule
+\end{tabular}
+\end{table}
