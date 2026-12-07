@@ -1,0 +1,5 @@
+paper_key,name,basis
+BDCWEM32,BlueBERT,"BLUE benchmark paper (Peng et al. 2019): 'Our BERT' is the model released as BlueBERT"
+4ZTC677B,PA-LSTM,"TACRED paper (Zhang et al. 2017): 'Our model' is the position-aware attention LSTM, known as PA-LSTM"
+38YVNXFQ,RAG4RE,"name given in the paper's own table: 'Ours (RAG4RE)'"
+VSAVPIBS,TANL,"Paolini et al. 2021: the tables name the system by the title of the paper; the model is known as TANL"

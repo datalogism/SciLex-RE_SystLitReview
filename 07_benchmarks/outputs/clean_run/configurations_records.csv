@@ -1,0 +1,32 @@
+config,dataset,version,setting,metric,matching,n_test,unit
+NYT24-exact,NYT24,,standard supervised,^(micro|macro|rel(at,exact,8616,triples
+NYT24-partial,NYT24,,standard supervised,^(micro|macro|rel(at,partial,8110,triples
+NYT24-unspecified,NYT24,,standard supervised,^(micro|macro|rel(at,none,8110,triples (matching not stated)
+NYT29,NYT29,,standard supervised,^(micro|macro|rel(at,any,5859,triples
+NYT11-HRL,NYT11,,standard supervised,^(micro|macro|rel(at,any,370,triples
+NYT10-Riedel-AUC,NYT10,,standard supervised,^(auc|aucpr|pr ?auc),any,,?
+WebNLG-exact,WebNLG,,standard supervised,^(micro|macro|rel(at,exact,1607,triples
+WebNLG-partial,WebNLG,,standard supervised,^(micro|macro|rel(at,partial,1591,triples
+WebNLG-unspecified,WebNLG,,standard supervised,^(micro|macro|rel(at,none,1591,triples (matching not stated)
+TACRED,TACRED,,standard supervised,^(micro|macro|rel(at,any,3325,positive instances
+TACREV,TACREV,,standard supervised,^(micro|macro|rel(at,any,3325,positive instances before relabelling (TACRED test; TACREV Table 1)
+Re-TACRED,Re,,standard supervised,^(micro|macro|rel(at,any,,?
+SemEval2010T8,SemEval2010T8,,standard supervised,^(micro|macro|rel(at,any,2717,test instances
+DocRED,DocRED,,standard supervised,^f1$|^relf1$,any,12101,facts
+DocRED-DS,DocRED,,standard supervised,^$,any,12101,facts (filled by the paper check: trained with distant data)
+DocRED-IgnF1,DocRED,,standard supervised,^(ign|igf1|ignf1|rel,any,12101,facts
+Re-DocRED,Re,,standard supervised,^f1$,any,17450,"triples (500 docs x 34.9; Tan et al. 2022 Table 5, derived)"
+FewRel-5w1s,FewRel,,5-way 1-shot,accuracy,any,10000,"episodes (10,000 sampled per setting, CodaLab; one query each assumed)"
+FewRel-5w5s,FewRel,,5-way 5-shot,accuracy,any,10000,"episodes (10,000 sampled per setting, CodaLab; one query each assumed)"
+FewRel-10w1s,FewRel,,10-way 1-shot,accuracy,any,10000,"episodes (10,000 sampled per setting, CodaLab; one query each assumed)"
+FewRel-10w5s,FewRel,,10-way 5-shot,accuracy,any,10000,"episodes (10,000 sampled per setting, CodaLab; one query each assumed)"
+ACE2005,ACE2005,,standard supervised,^(micro|macro|rel(at,any,1151,relations (80 docs; Taille et al. 2020 Table 8)
+SciERC,SciERC,,standard supervised,^(micro|macro|rel(at,any,974,relations (100 abstracts; Taille et al. 2021 Table 4)
+CoNLL04,CoNLL04,,standard supervised,^(micro|macro|rel(at,any,422,relations (288 sentences; Taille et al. 2020 Table 7)
+ADE,ADE,,standard supervised,^(micro|macro|rel(at,any,6821,relations over the 10 folds (SpERT)
+CDR,CDR,,standard supervised,^(micro|macro|rel(at,any,1066,CID relations (500 abstracts; Li et al. 2016 Table 2)
+GDA,GDA,,standard supervised,^(micro|macro|rel(at,any,1502,"positive pairs (1,000 abstracts; EoG Table 8)"
+ChemProt,ChemProt,,standard supervised,^(micro|macro|rel(at,any,3458,"relations, 5 classes (BLUE Table 1)"
+DDI,DDI,,standard supervised,^(micro|macro|rel(at,any,979,relations (BLUE Table 1)
+BioRED,BioRED,,standard supervised,^(micro|macro|rel(at,any,1163,relations (100 abstracts; Luo et al. 2022 Table 4)
+DialogRE,DialogRE,,standard supervised,^(micro|macro|rel(at,any,1526,positive triples (357 dialogues; v1 test)

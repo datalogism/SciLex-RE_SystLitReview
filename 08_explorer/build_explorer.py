@@ -8,7 +8,10 @@ Inputs (all in this repository):
 - ../04_citation_network/data.json        backbone network: review papers + works linked to 2+ of them
 - ../04_citation_network/data_core.json   notices of the review papers and the V7 annotation grid
 - ../07_benchmarks/data/results_records.jsonl, results_decisions.jsonl
-                                          scores read from the papers' tables (SciLEx Results tab)
+                                          scores read from the papers' tables (SciLEx Results tab), with the
+                                          decisions of the review: the system names cleaned by
+                                          ../07_benchmarks/00_clean_records.py are applied, the rows it
+                                          left out are dropped
 - ../07_benchmarks/data/results_papers.csv year and title of the papers reporting scores
 - template.html, explorer.css, explorer.js, ../04_citation_network/css/scilex.css, js/d3.min.js
 
@@ -83,13 +86,18 @@ def results() -> dict:
     def code(name: str, value: str) -> int:
         return tables[name].setdefault(value, len(tables[name]))
 
-    rows, dropped = [], 0
+    # one record per id (the latest extraction replaces an older one, as in SciLEx)
+    records = {}
     for line in (BENCH / "results_records.jsonl").open(encoding="utf-8"):
         r = json.loads(line)
+        records[r["id"]] = r
+    rows, dropped, corrected = [], 0, 0
+    for r in records.values():
         d = decisions.get(r["id"], {})
         if d.get("outcome") == "rejected":
             dropped += 1
             continue
+        corrected += bool(d.get("fields"))
         r.update(d.get("fields") or {})
         try:
             value = float(r.get("value"))
@@ -107,7 +115,9 @@ def results() -> dict:
     out["papers"] = [{"key": k, "title": info.get(k, {}).get("title", ""), "year": info.get(k, {}).get("year", "")}
                      for k in tables["papers"]]
     out["rows"] = rows
-    print(f"results: {len(rows)} scores from {len(out['papers'])} papers ({dropped} rejected or not numeric)")
+    unnamed = sum(out["systems"][row[1]] == "?" for row in rows)
+    print(f"results: {len(rows)} scores from {len(out['papers'])} papers ({dropped} rejected or not numeric, "
+          f"{corrected} corrected, {unnamed} without a system name)")
     return out
 
 

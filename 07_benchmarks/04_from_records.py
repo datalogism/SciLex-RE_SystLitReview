@@ -33,11 +33,17 @@ import csv
 import json
 import re
 import statistics
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA, OUT = HERE / "data", HERE / "outputs"
+# --clean: read the records cleaned by 00_clean_records.py and write to outputs/clean_run/ (comparison run)
+CLEAN = "--clean" in sys.argv
+RECORDS = DATA / ("results_records_clean.jsonl" if CLEAN else "results_records.jsonl")
+WOUT = OUT / "clean_run" if CLEAN else OUT
+WOUT.mkdir(exist_ok=True)
 
 
 def norm(x: str) -> str:
@@ -164,7 +170,7 @@ def assign(r: dict) -> str | None:
 
 def main() -> None:
     log = []
-    R = [json.loads(l) for l in (DATA / "results_records.jsonl").open(encoding="utf-8")]
+    R = [json.loads(l) for l in RECORDS.open(encoding="utf-8")]
     year = {r["paper_key"]: int(r["year"]) for r in csv.DictReader((DATA / "results_papers.csv").open(encoding="utf-8"))}
     title = {r["paper_key"]: r["title"] for r in csv.DictReader((DATA / "results_papers.csv").open(encoding="utf-8"))}
     log.append(f"records: {len(R)} from {len({r['paper_key'] for r in R})} papers")
@@ -206,7 +212,9 @@ def main() -> None:
         name = Counter(sysname(r["system"]) for r in rs).most_common(1)[0][0]
         for r in rs:
             own_names[cfg].add(sysname(r["system"]))
-        systems[(cfg, f"{name}@{key}")] = dict(config=cfg, model=best["system"], key=name, year=year[key], score=round(best["v"], 2),
+        systems[(cfg, f"{name}@{key}")] = dict(config=cfg, model=best["system"], key=name,
+                                               model_raw=best.get("system_raw", best["system"]),  # name before 00_clean_records
+                                               year=year[key], score=round(best["v"], 2),
                                                status="own paper", source=f"{key}", n_reports=len(rs),
                                                note=f"best of {len(rs)} test scores of the proposed model ({title[key][:60]})")
     log.append(f"4. proposed systems: {len(systems)}")
@@ -276,7 +284,7 @@ def main() -> None:
     applied = Counter()
     if vfile.exists():
         for v in csv.DictReader(vfile.open(encoding="utf-8")):
-            hits = [k for k, s in systems.items() if s["config"] == v["config"] and s["model"] == v["system"]
+            hits = [k for k, s in systems.items() if s["config"] == v["config"] and v["system"] in (s["model"], s.get("model_raw"))
                     and abs(s["score"] - float(v["extracted_score"])) < 0.01]
             if not hits:  # already merged with another name of the same system (aliases)
                 applied[f"{v['verdict']} (merged under another name)"] += 1
@@ -290,7 +298,7 @@ def main() -> None:
                     s["score"] = float(v["new_score"])
                 if v["new_config"]:
                     s["config"] = v["new_config"]
-                s["status"] = s["status"].replace(" (unverified)", "") + " (checked in paper)"
+                s["status"] = s["status"].replace(" (unverified)", "").replace(" (checked in paper)", "") + " (checked in paper)"
                 s["note"] = f"checked: {v['verdict']}; {v['note']} [{v['source']}]"
             applied[v["verdict"]] += 1
         # a system moved into a configuration where it already was: keep the checked entry
@@ -307,13 +315,15 @@ def main() -> None:
                 best[d] = k
     log.append(f"8. top scores checked in the papers: {dict(applied)}")
 
+    for s in systems.values():
+        s.pop("model_raw", None)
     rows = sorted(systems.values(), key=lambda s: (s["config"], -s["score"]))
-    with (OUT / "benchmark_records.csv").open("w", encoding="utf-8", newline="") as f:
+    with (WOUT / "benchmark_records.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, ["config", "model", "key", "year", "score", "status", "corroborated", "n_papers_same_value",
                                "source", "n_reports", "note"])
         w.writeheader()
         w.writerows(rows)
-    with (OUT / "configurations_records.csv").open("w", encoding="utf-8", newline="") as f:
+    with (WOUT / "configurations_records.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, ["config", "dataset", "version", "setting", "metric", "matching", "n_test", "unit"])
         w.writeheader()
         for k, c in CONFIGS.items():
@@ -339,7 +349,7 @@ def main() -> None:
         check.append(dict(config=c["config"], model=c["model"], consolidated=c["score"], extracted=h["score"] if h else "",
                           extracted_config=h["config"] if h else "", status=h["status"] if h else "",
                           agree="" if not h else abs(h["score"] - float(c["score"])) <= 0.15))
-    with (OUT / "records_check.csv").open("w", encoding="utf-8", newline="") as f:
+    with (WOUT / "records_check.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, ["config", "model", "consolidated", "extracted", "extracted_config", "status", "agree"])
         w.writeheader()
         w.writerows(check)
@@ -352,7 +362,7 @@ def main() -> None:
     for k in CONFIGS:
         top = ", ".join(f"{s['model'][:18]} {s['score']:g}" for s in rows if s["config"] == k and "unverified" not in s["status"])
         log.append(f"  {k:20} {counts[k]:3} / {corr[k]:3}   {top[:150]}")
-    (OUT / "records_log.txt").write_text("\n".join(log) + "\n", encoding="utf-8")
+    (WOUT / "records_log.txt").write_text("\n".join(log) + "\n", encoding="utf-8")
     print("\n".join(log))
 
 

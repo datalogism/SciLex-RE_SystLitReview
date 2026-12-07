@@ -1,0 +1,16 @@
+records in: 36017 from 259 papers
+C0 older versions of a record id dropped: 575
+C1 exact duplicates dropped: 14
+C2 of which flagged as not the paper's own (flag corrected): 9
+C2 own results renamed (Ours-like): 475
+C2 own results renamed (empty): 571
+C2 own results renamed (title of the paper): 71
+C3 unattributable results left out (%): 2
+C3 unattributable results left out (baseline): 143
+C3 unattributable results left out (empty): 1094
+C3 unattributable results left out (model): 12
+C3 unattributable results left out (none): 11
+C3b unnamed rows named by hand in SciLEx (Consolidate step): 130
+records out: 34166 from 254 papers
+papers with a renamed system: 25
+papers left with no record: 5

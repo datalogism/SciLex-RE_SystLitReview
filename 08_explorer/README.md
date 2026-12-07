@@ -24,6 +24,11 @@ it opens as a local file, with no web server and no network access.
     restricted by the other selection (the datasets a model is scored on, the models scored on a
     dataset).
 
+  The scores are the consolidated ones of `../07_benchmarks` (`00_clean_records.py`): one record per id, the
+  papers' own systems called "Ours" or left unnamed carry the name of the paper's model, and the rows that
+  cannot be attributed to a system are left out. These changes are decisions of the SciLEx review
+  (`results_decisions.jsonl`), so the page, SciLEx and the results notes in Zotero show the same data.
+
   Same rules as SciLEx: names are grouped whatever their case, spaces and punctuation and shown
   under their most frequent spelling; a row is the best score of a system in a paper; rejected
   records are dropped and the corrections of `results_decisions.jsonl` applied; metrics named as

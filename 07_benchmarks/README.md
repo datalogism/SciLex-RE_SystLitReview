@@ -89,3 +89,30 @@ python -I 02_saturation.py --source records      # outputs/saturation_records.*,
 
 Metric note: some papers (Distill-RE, ODDA) count `no_relation` in their TACRED/TACREV/Re-TACRED micro-F1 (accuracy-like, about
 40 points above the standard metric); their scores are excluded from the comparisons and flagged in `data/llm_verified.csv`.
+
+## 0. Cleaning of the system names (`00_clean_records.py`, 2026-12-07)
+
+```bash
+python -I 00_clean_records.py           # data/results_records_clean.jsonl, data/system_names.csv, outputs/clean_log.txt,
+                                        # outputs/records_rejected.jsonl, outputs/clean_decisions.jsonl
+python -I 04_from_records.py --clean    # consolidation on the cleaned records, written to outputs/clean_run/ (comparison run)
+<SciLEx venv>/python push_clean_decisions_to_scilex.py [--apply] [--notes]   # decisions into SciLEx, results notes into Zotero
+```
+
+- **One record per id**: 575 older versions of a record are dropped (the latest extraction wins, as in SciLEx); 14 exact duplicates
+  in the same table are kept once.
+- **Own results without a name** (empty, "Ours", "Our model", "Full model", or the title of the paper): 1,117 records of 25 papers (9 of them were flagged as baselines) take the
+  name of the paper's model; variants are kept ("Ours (pure)" → "<name> (pure)"). The name is the hand-set one
+  (`data/system_names_overrides.csv`: BlueBERT, PA-LSTM, RAG4RE, TANL), else the label of the paper in the review when it is a model name,
+  else "<first author> et al. <year>". `data/system_names.csv` lists the name used for each paper, to review.
+- **Other results without a name** (empty, "Baseline", "None", "Model"): 130 rows that a person had named in SciLEx (Consolidate step:
+  GenRES, ReLiK, GLiREL, REDFM, MapRE, GPT-RE; `data/system_row_names.csv`) take that name; the other 1,262 cannot be attributed to a
+  system and are left out (`outputs/records_rejected.jsonl`). Before, they were pooled as one anonymous baseline per configuration.
+- Result: 34,166 records from 254 papers. Effect on the consolidated table (1,059 → 1,051 rows): 10 unverified anonymous or duplicate
+  baselines removed, 2 unverified ReLiK rows added, 7 systems renamed; no checked score and no top-5 changes. The hand checks
+  (`data/topk_verification.csv`) are matched on the name before cleaning.
+- **SciLEx and Zotero.** The same changes are written as decisions of the review (`corrected` with the new system name, `rejected`;
+  reviewer `script:00_clean_records.py`), so that SciLEx's board, the results notes in Zotero (62 notes rewritten on 2026-12-07; their
+  former content is in `outputs/zotero_notes_backup_*.json`) and the explorer (`../08_explorer`) show the same data.
+  `data/results_decisions.jsonl` is the export of the review's decisions after this step (32,919 kept, 1,247 corrected, 1,276 rejected).
+- Without `--clean`, `04_from_records.py` reads the raw records and reproduces the outputs of 2026-11-24.
